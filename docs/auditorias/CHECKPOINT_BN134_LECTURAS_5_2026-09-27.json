@@ -1,0 +1,666 @@
+{
+  "version": 1,
+  "revisor_lector": "/root/inspeccion_relojes",
+  "utc_real": "2026-09-27T17:09:20Z",
+  "naturaleza": "CHECKPOINT_DE_LECTURA_INDEPENDIENTE_PARCIAL_NO_CIERRE",
+  "canon_modificado": false,
+  "fuentes": [
+    {
+      "clave": "S456",
+      "ruta": "fuentes/S456 [2025] Genomes of nitrogen-fixing eukaryotes reveal an alternate path for org.xml",
+      "sha256": "97fd9edcd3015622b26a8a7e1cb0035382556daf5f88a93ab6cb6e433eb6d6db"
+    },
+    {
+      "clave": "S259",
+      "ruta": "fuentes/S259 [2001] The highly reduced genome of an enslaved algal nucleus.pdf",
+      "sha256": "6dd99e59a932e57ba0ed966fa00676c2ee0edb91d3b5e13f693b5da7b48e7e44"
+    },
+    {
+      "clave": "S511",
+      "ruta": "fuentes/S511 [2016] Integration mechanism of endosymbiotic algae as organelles through sec.pdf",
+      "sha256": "043b47b2eafa8d00d14a760194757808d449764fd654c5fb5a776708e5275ffa"
+    }
+  ],
+  "convencion_huella_fila": "JSON ensure_ascii=False,sort_keys=True,separators=comma-colon + LF UTF8",
+  "pasajes": [
+    {
+      "fuente": "S456",
+      "selector": ".//abstract[@id='abstract2']",
+      "texto": "Abstract Endosymbiotic gene transfer (EGT) and import of host-encoded proteins have been considered hallmarks of organelles necessary for stable integration of two cells. However, newer endosymbiotic models have challenged the origin and timing of such genetic integration during organellogenesis. Epithemia diatoms contain diazoplasts, obligate endosymbionts derived from cyanobacteria that are closely phylogenetically related to UCYN-A, a recently described nitrogen-fixing organelle. Diazoplasts function as permanent membrane compartments in Epithemia hosts, but it is unknown if genetic integration has occurred. We report genomic analyses of two Epithemia diatom species, freshwater Epithemia clementina and marine E. pelagica , which are highly divergent but share a common ancestor at the origin of the endosymbiosis <35Mya. We find minimal evidence for genetic integration. Segments of fragmented and rearranged DNA from the diazoplast were detected integrated into the E. clementina nuclear genome, but the transfers that have occurred so far are nonfunctional. No DNA or gene transfers were detected in E. pelagica. In E. clementina , 6 host-encoded proteins of unknown function were identified in the diazoplast proteome, far fewer than detected in recently acquired endosymbiotic organelles. Overall, Epithemia diazoplasts are a valuable counterpoint to existing organelle models, demonstrating that endosymbionts can function as integral compartments—maintained over millions of years of host speciation—absent significant genetic integration. The minimal genetic integration makes diazoplasts valuable blueprints for bioengineering endosymbiotic compartments de novo.",
+      "sha256_texto_normalizado_utf8_lf": "ff9e0b56a801216f18914d47666f0eb0c9a892a62f78a1d8591da46294ccb0e8"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s2']/p[1]",
+      "texto": "Epithemia spp. are raphid, pennate diatoms composed of at least 50 freshwater species and 2 reported marine species ( 30 , 31 ). Isolation and characterization of freshwater E. clementina was previously reported ( 29 ) ( SI Appendix , Fig. S1 A ). We isolated high molecular weight DNA from axenic E. clementina cultures, performed sequencing by long-read Nanopore and short-read Illumina and assembled a 418 Mbp haploid assembly with a high level of heterozygosity of 1.48% ( SI Appendix , Fig. S1 B ). The final reported haploid assembly is complete, contiguous, and of high sequence quality ( Table 1 and SI Appendix , Fig. S1 C ). A chromosome-level 60 Mbp genome assembly (GCA_946965045) of E. pelagica , a marine species, was reported by the Sanger Institute ( 45 ). Whole-genome alignments of E. clementina and E. pelagica did not show significant syntenic blocks in their nuclear genomes ( SI Appendix , Fig. S1 E ). In contrast, their diazoplast genomes showed 5 major and 2 minor syntenic blocks ( SI Appendix , Fig. S1 F ), similar to the synteny reported between diazoplast genomes of other Epithemia species ( 34 , 37 ).",
+      "sha256_texto_normalizado_utf8_lf": "e4f7b2dc6539d10519b7059b7882eba19e807c6351fc56c5476ff63d5ac193c2"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s4']/p[1]",
+      "texto": "Having broadly compared the Epithemia genomes for shared features, we turned to specifically interrogate genetic integration between Epithemia and their diazoplasts. We specifically distinguished EGT, which we defined as the transfer of functional genes from the endosymbiont to the host nucleus, from endosymbiont-to-nucleus transfers of DNA, which is believed to be more frequent and often nonfunctional. Indeed, it has been shown that nuclear integrations of organellar DNA originating from mitochondria (designated NUMT) and plastids (NUPT) still occur ( 51 , 52 ). Given the significantly younger age of the diazoplast, it is not clear whether nuclear integrations of diazoplast DNA (which we will refer to as NUDT) and/or functional transfers of genes (EGT) have occurred. To identify transfers of endosymbiont DNA to the host nucleus, we performed homology searches against the nuclear assemblies of E. clementina and E. pelagica. As queries, we used the diazoplast genomes of 4 Epithemia species (including E. clementina and E. pelagica ) and the 5 most closely related free-living cyanobacteria species for which whole genomes were available ( SI Appendix , Table S1 ). To prevent spurious identifications, alignments were excluded if they were <500 contiguous base pairs in length. In E. clementina , we identified seven segments, ranging from 1700 to 6400 bp, with homology to the E. clementina diazoplast ( Fig. 2 A and B and SI Appendix , Fig. S4 A – G ). No homology to free-living cyanobacteria genomes was detected. The E. coli genome and a reversed sequence of the E. pelagica diazoplast were used as negative control queries and yielded no alignments. Finally, no regions of homology to any of the queries were detected in the nuclear genome of E. pelagica .",
+      "sha256_texto_normalizado_utf8_lf": "e8edd3ea2a23099ab77966f4c755a185f59fc0cddc80d99f721905c3af4f924c"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s4']/p[2]",
+      "texto": "NUDTs showed features suggesting they were distinct from diazoplast genomic sequences and unlikely to be assembly errors. First, 4 of the 7 NUDTs were supported by long reads equivalent to 1x coverage of the genome indicating the insertions were homozygous. 3 NUDTs contained on ctg003410, ctg001640, ctg005680 showed the equivalent of 0.5x genome coverage, consistent with a heterozygous insertion in the diploid eukaryotic genome ( Fig. 2 E and SI Appendix , Fig. S4 A, B , and D ). Second, NUDTs had low GC content similar to that of the diazoplast but contain many single nucleotide variants (SNVs) with mean identity of 98.4% to their source sequences, indicative of either neutral or relaxed selection ( Figs. 2 F and 3 B ). Finally, each NUDT was composed of multiple fragments corresponding to distal regions in the endosymbiont genome, ranging from as few as 8 distal fragments composing the NUDT on ctg002090 to as many as 42 on ctg003780 ( Fig. 2 C and D , and SI Appendix , Fig. S3 A – E ). This composition of NUDTs indicates either that fragmentation and rearrangement of the diazoplast genome occurred prior to insertion into the eukaryotic genome or that NUDTs were initially large insertions that then underwent deletion and recombination. Overall, the detection of NUDTs shows that diazoplast-to-nucleus DNA transfer is occurring in this very young endosymbiosis.",
+      "sha256_texto_normalizado_utf8_lf": "a6928301e7f4ec3e9a8aa97c2eea524168c9f9488dea3d50e7ceb2f3104ada3e"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s5']/p[1]",
+      "texto": "To determine whether any of the identified NUDTs have resulted in EGT, we identified diazoplast genes present in NUDTs and evaluated their potential for function. A total of 124 diazoplast genes and gene fragments were carried over into the NUDTs ( Fig. 3 A ). [A few of these diazoplast genes have conserved eukaryotic homologs and were also predicted as eukaryotic genes in the E. clementina genome annotation ( SI Appendix , Fig. S4 A – G ).] 121 diazoplast genes detected in NUDTs are truncated >30% compared to the full-length diazoplast gene ( Fig. 3 A ). Of the three remaining, two genes contained on ctg002090 showed accumulation of SNVs that resulted in a premature stop codon and a nonstop mutation ( Fig. 3 B , S3F and S3G). We performed transcriptomics to assess the expression from NUDTs. Neither of the two genes on ctg002090 showed appreciable expression. All except one NUDT showed <2 bins per million mapped reads (BPM), equivalent to background transcription levels within the region ( Fig. 3 C and SI Appendix , Fig. S4 A – G ). The truncation, mutation accumulation, and lack of appreciable expression of diazoplast genes encoded in NUDTs suggest that most are nonfunctional.",
+      "sha256_texto_normalizado_utf8_lf": "dba00b65e6d80602b8e98e50d6cd007f9d7ab78ac5dc2f55dbd98a7a24f311e0"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s5']/p[2]",
+      "texto": "Only a single EGT candidate was detected contained on ctg005680: an intact sulfotransferase ( tusA ) gene that is 100% identical to the diazoplast-encoded gene ( Fig. 3 A and B and SI Appendix , Fig. S4 A ). The NUDT that contains this candidate appears to be very recent as it is heterozygous and shows 99.7% identity to the source diazoplast sequence ( Fig. 3 B ). Interestingly, tusA is implicated in Fe-S cluster regulation that could be relevant for nitrogenase function. Due to the high sequence identity, it is not possible to distinguish transferred tusA from that of tusA encoded in the diazoplast genome by sequence alone. However, transcript abundance above background levels was only detected in rRNA depleted samples that contain diazoplast transcripts and not in polyA-selected samples that remove diazoplast transcripts, indicating that the observed expression is largely attributed to diazoplast-encoded tusA ( Fig. 3 C ). Moreover, host proteins imported to endosymbiotic compartments often use N -terminal (occasionally C -terminal) targeting sequences ( 10 , 53 , 54 ). We were unable to identify any added sequences in the transferred tusA indicative of a targeting sequence; the sequence immediately surrounding consisted only of native diazoplast sequence carried over with the larger fragment ( SI Appendix , Fig. S4 A ). Though there is no evidence for gene function, the transfer of this intact gene indicates that the conditions for EGT are present in E. clementina ( 4 ).",
+      "sha256_texto_normalizado_utf8_lf": "70bf24b27e9076b2005dafb0f2c1a7d0f6a509cb6153fc42e2d4c8b47ccabc95"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s6']/p[2]",
+      "texto": "To determine whether host protein import is occurring in the diazoplast, we identified the proteome of the E. clementina diazoplast. We were unable to maintain long-term E. pelagica cultures to perform proteomics for comparison. Diazoplasts were isolated from E. clementina cells by density gradient centrifugation ( Fig. 4 A ). The purity of isolated diazoplasts was evaluated by light microscopy. The protein content of isolated diazoplasts and whole E. clementina cells containing diazoplasts were determined by LC–MS/MS. A total of 2481 proteins were identified with ≥2 unique peptides: 754 proteins were encoded by the diazoplast genome (detected/total protein coding = 43% coverage) and 1727 proteins encoded by the nuclear genome (6.5% coverage) ( Fig. 4 B and SI Appendix , Table S4 ). Of note, TusA, the only EGT candidate identified, was not detected in either proteome. To identify proteins enriched in either the diazoplast or host compartments, we compared protein abundance in isolated diazoplasts and whole cell samples across 3 biological replicates ( Fig. 4 C ). 492 diazoplast-encoded proteins were significantly enriched in the diazoplast and none were enriched in whole cell samples, supporting the purity of the isolated diazoplast sample. Similarly, most host-encoded proteins (1281) were significantly enriched in whole cell samples, indicating localization in host compartments. Six unique host-encoded proteins were significantly enriched in diazoplast samples, suggesting possible localization to the diazoplast. Five were encoded by Ec_g00815, Ec_g12982, Ec_g13000, Ec_g13118, and Ec_g25610. The sixth protein was encoded by two identical genes, Ec_g24166 and Ec_g03819, resulting from an apparent short duplication of it and two neighboring genes. Because the duplication makes Ec_g24166 and Ec_g03819 indistinguishable by amino acid sequence, we considered them one import candidate. Of the 6 host protein import candidates, Ec_g25610 and Ec_g13000 were detected only in the diazoplast sample, while the rest were identified in both diazoplast and whole cell samples. We are unable to rule out the possibility of nonspecific enrichment since neither genetics nor immunofluorescence are available in E. clementina to further validate their protein localization.",
+      "sha256_texto_normalizado_utf8_lf": "8ffb85d1e455e63f90a2ed31b09ff41095c50b4a0828d430fef191aeb8fd003b"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s6']/p[3]",
+      "texto": "Since the sensitivity of proteomics is highly dependent on biomass, we estimated the coverage of the diazoplast proteome based on the ratio of diazoplast-encoded proteins detected (754) compared to the total diazoplast protein-coding genes (1585). The coverage of the diazoplast proteome (48%) was comparable to the coverage of the published chromatophore proteome (422/867 = 49%) and that of UCYN-A (609/1186 = 51%). Proteome coverage therefore does not account for differences in the number of import candidates ( 9 , 10 ). Rather, the detection of ~100 fold fewer import candidates in the diazoplast indicate that host protein import, if occurring, is far less extensive than in the chromatophore or UCYN-A.",
+      "sha256_texto_normalizado_utf8_lf": "53ba314192e685696f36b978eaa35ed7bcfad532800b638b6499b831eea3c234"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s7']/p[1]",
+      "texto": "We sought additional evidence to support the import of these host proteins by evaluating their potential functions ( 55 ). No domains, GO terms, or BLAST hits (other than to hypothetical proteins found in other diatoms) were identified for any of the candidates except for Ec_g13118 which is annotated as an E3 ubiquitin ligase. In contrast, several host proteins detected in the chromatophore and UCYN-A proteome were assigned to conserved cyanobacterial growth, division, or metabolic pathways in these organelles. Moreover, none of the candidates for import into the diazoplast have homology to proteins encoded in diazoplast or free-living Crocosphaera genomes to suggest they might fulfill unidentified cyanobacterial functions. Instead, all candidates are diatom-specific proteins: 3 candidates (Ec_g24166/Ec_g03819, Ec_g12982, and Ec_g13000) belonged to orthogroup OG0000250 which is uniquely shared with E. pelagica but no other diatoms ( Fig. 1 E ). The remaining 3 belonged to separate orthogroups (OG0001966, OG0004498, and OG0009247) which are shared broadly among diatoms including E. pelagica . Alignments of these candidates with their orthologs did not show N - or C -terminal extensions consistent with possible targeting sequences for endosymbiont localization. Even if imported into the diazoplast, we hypothesize that exclusively eukaryotic proteins, especially diatom-specific proteins, are less likely to substitute for endosymbiont functions than proteins conserved in bacteria. Our functional analysis does not provide support for the import of these host proteins or their function in cyanobacterial pathways.",
+      "sha256_texto_normalizado_utf8_lf": "fd28e063f584dab9d5c6c6c58909f826cca6972a6ce082d2942aaeb4a6a7f903"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s7']/p[2]",
+      "texto": "We also took a targeted approach to look for host proteins that might fulfill missing endosymbiont functions. Among host proteins identified in the UCYN-A proteome, several have functional annotations that indicate they substitute for genes missing from the UCYN-A genome. We specifically identified the presence of these genes in diazoplast genomes of E. clementina, E. pelagica, E. gibberula, and E. turgida . In contrast to their absence in the UCYN-A genome, IspD, ThrC, PGLS, and PyrE are retained in diazoplast genomes, obviating the need for host proteins to fulfill their functions ( SI Appendix , Fig. S5 ). One gene missing from UCYN-A and all diazoplast genomes is phosphofructokinase (PFK), a gatekeeper enzyme in glycolysis ( SI Appendix , Fig. S5 ). In both UCYN-A and diazoplast genomes, all other enzymes of the glycolysis pathway are present. A host protein encoding PFK was detected in the UCYN-A proteome, indicating it likely substitutes for cyanobacterial PFK to complete glycolysis. The E. clementina genome contains 3 annotated PFK genes: Ec_g17255, Ec_g24955, and Ec_g25659. We specifically looked for these Ec PFKs in diazoplast versus whole cell samples. Ec_g17255 was detected in all three whole cell replicates and one diazoplast replicate. Ec_g25659 was identified in 2 of 3 whole cell samples but not in any diazoplast samples. Finally, Ec_g24955 was not uniquely identified, as only a single peptide shared with Ec_g25659 was detected in whole cell samples. These results do not support Ec PFKs being imported into diazoplasts and are consistent with observations that diazoplasts rely on the oxidative pentose phosphate pathway for carbohydrate catabolism, similar to nitrogen- fixing heterocystous bacteria ( 29 , 56 , 57 ).",
+      "sha256_texto_normalizado_utf8_lf": "8f549a9ddb1e88fdb94c838d924b0f3fe5afb87c172daca345b7fc683f844460"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s8']/p[2]",
+      "texto": "A window into the early dynamics of nuclear gene transfers. Our first significant finding was the detection of active diazoplast-to-nucleus DNA transfers but, as yet, no functional EGT in Epithemia . Our observations support findings in the chromatophore and UCYN-A that EGT is not necessary for genetic integration ( 10 , 16 , 59 ). Given that EGT does not necessarily precede evolution of host protein import pathways, it may be a suboptimal solution for the inevitable genome decay in small asexual endosymbiont populations as a consequence of Muller’s ratchet ( 60 , 61 ). Instead, the decayed nature of the NUDTs we detected in E. clementina is consistent with stochastic, transient, ongoing DNA transfer. Nonfunctional DNA transfers were previously described from highly reduced mitochondria and plastids. The status of nuclear transfers from more recently acquired organelles is unknown, as only protein-coding regions were used as queries to identify chromatophore transfers in Paulinella and only a transcriptome is available for the UCYN-A host, B. bigelowii ( 10 , 16 , 62 ). Transfers from bacterial endosymbionts to animal hosts have also been described but likely have different dynamics, as the endosymbionts infect germline cells undergoing meiosis ( 63 , 64 ). NUDTs in Epithemia genomes therefore provide a rare window into the early dynamics of DNA transfer. For example, using the same homology criteria, we identified 5 NUMTs but no NUPTs in E. clementina . The NUMTs were significantly shorter than NUDTs and did not show rearrangement, which may suggest different mechanisms of transfer for NUDTs, NUMTs, and NUPTs in the same host nucleus. In addition, between-species differences may identify factors that affect transfer rates. The lack of observed NUDTs in E. pelagica suggest constraints on diazoplast-to-nucleus transfers. Previous observations in plant chloroplasts supported the limited transfer window hypothesis, which proposes the mechanism of gene transfer requires endosymbiont lysis and therefore the frequency of gene transfers correlates with the number of endosymbionts per cell ( 65 – 67 ). However since E. pelagica and E. clementina contain similar numbers of diazoplasts per cell (1 and 2) ( 29 , 31 ), the limited transfer window hypothesis does not explain the observed differences. Instead, there may be additional constraints imposed such as lower tolerance to DNA insertions in the comparatively smaller, nonrepetitive genome of E. pelagica . Finally, the lack of NUDT gene expression, even with transfer of a full-length unmutated tusA gene, points to barriers to achieving eukaryotic expression from bacterial gene sequence. Epithemia is an apt model system to interrogate how horizontal gene transfer impacts eukaryotic genome evolution with at least 20 species easily obtained from freshwater globally and consistently adaptable to laboratory cultures ( 29 – 31 , 34 , 37 ).",
+      "sha256_texto_normalizado_utf8_lf": "51940a99f69bb3163f6b01292f0ec4145e261606df8886f4f0c462877195d9fa"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s8']/p[3]",
+      "texto": "Epithemia diazoplasts as a counterpoint to existing models of organellogenesis. A second unexpected finding was the detection of only 6 host protein candidates in the diazoplast proteome, much fewer and with less clear functional significance than in comparable endosymbionts that have been designated organelles. Methods for validating the localization of these import candidates are unavailable in Epithemia. Even if confirmed to be targeted to the diazoplast, the candidates lack conserved domains or homology with cyanobacterial proteins to indicate they replace or supplement diazoplast metabolic function, growth, or division. Our findings are not explained by current models of organellogenesis that propose import of host proteins as a necessary step to establish an integral endosymbiotic compartment. In the traditional model described in the introduction, host protein targeting is a “late” bottleneck step required for the regulation of the endosymbiont growth and division. More recently, “targeting-early” has been proposed to account for establishment of protein import pathways prior to cellular integration as observed in kleptoplasts ( 20 , 21 ). In this model, protein import is selected over successive transient endosymbioses, possibly driven by the host’s need to export metabolites from the endosymbiont via transporters ( 68 ). The establishment of protein import pathways then facilitates endosymbiont gene loss with metabolic functions fulfilled by host proteins leading to endosymbiont fixation. Contradicting both models, we observed minimal evidence for genetic integration despite millions of years of coevolution resulting in diverse Epithemia species retaining diazoplasts, indicating that genetic integration is not necessary for its stable maintenance. At a minimum, the unclear functions of the few host proteins identified in the diazoplast proteome, if imported, suggest that the genesis of host protein import in Epithemia is very different than would be predicted by current models.",
+      "sha256_texto_normalizado_utf8_lf": "8b431e2ba6ab6f215b1b97c43a369807c91fcd2f15b76b959b91e6f01894087f"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s8']/p[8]",
+      "texto": "Ongoing genome reduction may drive genetic integration in diazotroph endosymbioses . The fewer number of host protein candidates and their lack of clear function in diazoplasts versus UCYN-A is not associated with differences in their function as nitrogen-fixing cellular compartments. Rather, an alternative explanation lies in differences in the extent of genome reduction: diazoplasts encode 1585-1848 protein-coding genes (31% of free-living Crocosphaera genes), compared to 1200-1246 in UCYN-A (22%) ( 82 ). As noted above, several missing UCYN-A genes whose functions are replaced by imported host proteins (IspD, ThrC, PGLS, and PyrE) ( 10 ) are retained in diazoplast genomes, obviating the need for host proteins to fulfill their functions in diazoplasts ( SI Appendix , Fig. S5 ). Host protein import observed in kleptoplasts, despite absence of vertical inheritance, may also be the result of their highly reduced genomes. Moreover, some dinotom dinoflagellates have acquired diatoms as permanent tertiary plastids. The diatom plastids show no genome reduction nor evidence of genome integration and, similar to diazoplasts, are likely maintained by nongenetic mechanisms ( 58 , 83 ).",
+      "sha256_texto_normalizado_utf8_lf": "cf0105f295938dae6c54014514a5b8525ad87844010fe9ec577e4dc44d7d931b"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s8']/p[9]",
+      "texto": "Consistent with diazoplasts and UCYN-A being at different stages of genome reduction, diazoplast genomes contain >150 pseudogenes compared to 57 detected in the UCYN-A genome, suggesting diazoplasts are in a more active stage of genome reduction ( 28 , 34 , 37 ). Interestingly, even genes retained in UCYN-A, namely PyrC and HemE, have imported host-encoded counterparts ( 10 ). The endosymbiont copies may have acquired mutations resulting in reduced function, necessitating import of host proteins to compensate. Alternatively, once efficient host protein import pathways were established, import of redundant host proteins may render endosymbiont genes obsolete, further accelerating genome reduction. Genetic integration may in fact be destabilizing for an otherwise stably integrated endosymbiont, at least initially, as it substitutes essential endosymbiont genes with host-encoded proteins that may not be functionally equivalent and require energy-dependent import pathways. Comparing these related but independent diazotroph endosymbioses yields valuable insight, which otherwise would not be apparent. Diazoplasts may represent an earlier stage of the same evolutionary path as UCYN-A, in which continued genome reduction will eventually select for protein import pathways. Alternatively, diazoplasts may have evolved unique solutions to combat destabilizing genome decay, for example through the early loss of mobile elements. ( 28 , 34 , 84 ) Whether they represent an early intermediate destined for genetic integration or an alternative path, diazoplasts provide a valuable new perspective on endosymbiotic evolution.",
+      "sha256_texto_normalizado_utf8_lf": "9bb536d58cb061e452930828bb0e61262086befe6b2f05973f98297a9710547e"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s14']/p[1]",
+      "texto": "Initial genome size, ploidy, and repeat content estimates were made by counting k-mers in the axenic Illumina reads with jellyfish v2.2.10 (-C -m -k 35 -s 5G) and plotting with GenomeScope ( 87 , 88 ). Raw fast5 files were basecalled with guppy v1.1.alpha13-0-g1ec7786. Reads were filtered on minimum length 3 kb and quality 20 with Nanofilt v2.8.0 ( 89 ). Read statistics were calculated with NanoPlot v1.30.1. Quality checks were performed with fastqc v0.11.9 ( 90 ). 19.5 Gb of sequence data from axenic cultures of E. clementina and 30.2 Gb of sequence data from xenic cultures were used for a two-step assembly process. First, axenic reads were assembled with NextDenovo v2.5.0 ( 91 ). Then, xenic nanopore sequencing data were aligned to the axenic assembly using minimap2 (-ax map-ont) v2.24-r1122 to identify diatom reads in the xenic data ( 92 ). Finally, axenic and diatom-mapped xenic nanopore reads were combined and assembled with NextDenovo (defaults, except read_cutoff = 5 k, genome_size = 350 M). Axenic Illumina data were mapped to the assembly with BWA v0.7.17-r1188 ( 93 ). Contigs in the assembly were removed if <70% of the contig was covered by axenic Illumina reads or if reads mapped at <4% of mean depth of the other contigs. The axenic Illumina reads were used for 3 rounds of polishing with Racon v1.5.0 and one of Polca (MaSuRCA v4.0.5) ( 94 – 96 ). Further contamination analysis of the assembly and reads was performed with blobtools v1.1.1 ( 97 ). Genomes for the diazoplast, chloroplast, and mitochondria were assembled and annotated as previously reported ( 29 ). All contigs in the assembly were aligned to the organellar and diazoplast genomes to check for remaining contaminants. Any remaining organellar contigs in the nuclear assembly were removed if they aligned end-to-end to the organellar or endosymbiont genomes. Assembly statistics were extracted with QUAST v5.2.0 ( 98 ). Final assembly completeness and quality was assessed with the k-mer tool Merqury v1.3 ( 99 ) and BUSCO v5.3.2 ( 100 ).",
+      "sha256_texto_normalizado_utf8_lf": "9405a22b9bb8e72524d6e3c2e0f8c01e21f293110bb02d6b19e77f27944effe7"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s17']/p[1]",
+      "texto": "Whole genomes of free-living cyanobacteria which were previously shown to be phylogenetically close relatives of the diazoplast ( 31 ) and two other genomes of Crocosphaera available on NCBI were curated along with available whole endosymbiont genomes ( SI Appendix , Table S1 ). These were used as queries for homology searches against the nuclear genomes of E. pelagica and E. clementina . Command line BLASTN with defaults, BLASTN using the custom settings previously validated for NUMT search ( 128 , 129 ) (-reward 1 -penalty -1 -gapopen 7 -gapextend 2), minimap2 (-ax asm5 and -HK19), and nucmer v4.0.0rc1 were used to perform these searches ( 92 , 130 ). As negative controls, the reversed sequence of the E. pelagica mitochondria and the E. coli genome were used. BLASTN identified all homology regions identified by other programs. Contiguous regions of homology <500 bp in length were not considered. >500 bp contiguous regions were considered candidate NUDTs. To verify that these alignments were not misassemblies, relative depth of long nanopore reads from axenic cultures spanning each insertion border was calculated. Contig read depth was calculated with samtools v1.16.1 (only primary alignments) ( 131 ). Mapped RNA-seq data from polyA enrichment and rRNA depletion experiments were normalized with deeptools v3.3.1 bamCoverage (--normalizeUsing BPM -p max -bs 100) ( 132 ). Using bedtools v2.30.0 intersect, the source regions were overlapped with endosymbiont gene regions ( 133 ). Nuclear and diazoplast sequences corresponding to gene fragment containing regions were aligned and % identity calculated using EMBOSS Needle v6.6.0.0 ( 134 ). Truncation was calculated by dividing gene fragment length by total source gene length. For both nuclear and diazoplast genomes, GC content variation was analyzed in sliding windows of 5000 bp and step size 1000 bp using bedtools makewindows and bedtools nuc. Alignments were visualized on Integrative Genomics Viewer ( 135 ) (IGV) and plotted with circlize ( 136 ).",
+      "sha256_texto_normalizado_utf8_lf": "dfa2208c20091edfdffe231292b6b2f764a925652ade22297ea512c352344389"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s18']/p[1]",
+      "texto": "E. clementina cells were harvested by scraping, then washed twice in CSI-N growth medium by centrifugation at 2,000× g , and resuspended in isolation buffer (50 mM HEPES pH 8.0, 330 mM D-sorbitol, 2 mM EDTA NaOH pH 8.0, 1 mM MgCl 2 ). Cells were placed in a bath sonicator for 10 min followed by 3 low pressure cycles (500 psi) and by 5 high pressure cycles (2,000 psi) in an EmulsiFlex-C5 Homogenizer or until most cells appeared lysed. After a 1-min spin at 100xg to pellet the unbroken cells and broken frustules, supernatant was collected and centrifuged at 3,000xg for 5 min to concentrate the diazoplasts and other organelles to a volume of 3 to 4 mL. This fraction was split equally, and each half was laid on a discontinuous Percoll gradient. 89% Percoll, 10% 10xPBS, and 1% 1 M HEPES pH 8.0 was diluted with IB to generate the gradient, which consisted of 2 mL 90%, 3 mL 70%, 3 mL 60%, 3 mL 50%. The gradient was centrifuged for 20 min at 12,000× g , 4 °C.",
+      "sha256_texto_normalizado_utf8_lf": "26e29ab972e5f2eebd411808fd94c2a0062c1bc3c3aea792ce3da54ee4cfe979"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s18']/p[2]",
+      "texto": "The boundaries between the 60 and 70% layers and the 70 and 90% were collected, counted, and checked for purity via light microscopy. They were then diluted 1:6 in IB and centrifuged at 2,000× g for 2 to 3 min to collect diazoplasts, which were resuspended in 200 µL Extraction Buffer [100 mM Tris-HCl, pH8.0, 2% (wt/vol) SDS, 5 mM EGTA, 10 mM EDTA, 1 mM PMSF, 2× protease inhibitor (1 tablet each of cOmplete™ Protease Inhibitor Cocktail, and Pierce™ Protease Inhibitor, EDTA free)]. During optimization, enrichment was assessed by Western blot for NifDK on both the diazoplast and whole cell extracts.",
+      "sha256_texto_normalizado_utf8_lf": "1e180203f18d6494dbc740b88277756fbef69ba25b27d826112c4f97ecdc93a9"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s19']/p[1]",
+      "texto": "We generated whole cell lysate by homogenizing with a bead beater at 3000 strokes per minute for 3 min with 1 mm glass beads or until most cells appeared lysed under a microscope. Diazoplasts were lysed similarly using 0.5 mm beads. Beads were pelleted at 100× g for 1 min and the supernatant was removed; the beads were washed twice with 50 µL extraction buffer each by vortexing and centrifugation. These fractions were added to the supernatant for a total of 300µL, followed by an equal volume of cold Tris-buffered phenol (pH 7.5 to 7.9). This solution was vortexed for 1 min, centrifuged at 18,000× g for 15 min at 4 °C. The upper phase was discarded, then extracted with an equal volume of cold 50 mM Tris-HCl, pH8.0. The phenol phase was extracted with Tris-HCl three times, followed by addition of 0.1 M ammonium acetate in methanol and overnight incubation at −80 °C. Samples were transferred to new tubes and centrifuged at 18,000× g for 20 min at 4 °C. The supernatant was discarded and the pellet washed once in 0.1 M ammonium acetate in methanol and twice in 1 mL cold methanol by centrifugation for 5 min at 18,000 x g at 4 °C, followed by a short spin to remove trace methanol. The pellet was resuspended in 150µL resuspension buffer (6 M Guanidine-HCl in 25 mM NH 4 HCO 3 pH8.0). Each sample was then reduced with TCEP at a concentration of 2 µM for 1 h at 56 °C, alkylated with iodoacetamide at a concentration of 10 mM for 1 h at ambient temperature, and then diluted with 3 volumes of 25 mM NH4HCO3. Sequencing grade modified trypsin was added at a ratio of 1:50 followed by overnight incubation at 37 °C, then repeated the next morning, followed by quenching the reaction by adding formic acid to a concentration of 1%. Each sample was then loaded onto a C18 cartridge, activated with 80% acetonitrile and 0.1% formic acid. The flow-through was loaded three times, followed by five washes with 1 mL 0.1% formic acid. The samples were eluted with 200 µL of 80% acetonitrile 1% formic acid and the flow-through loaded three times.",
+      "sha256_texto_normalizado_utf8_lf": "7bee9bf798a4d10eeb223845b5a5936e35bf86a88a9089991c4b30db0a4ae88c"
+    },
+    {
+      "fuente": "S456",
+      "selector": ".//sec[@id='s19']/p[2]",
+      "texto": "Peptide concentration was determined using Pierce™ Quantitative Colorimetric Peptide Assay. LC–MS/MS of the peptides was performed as in ( 137 ) with minor adjustments (see SI Appendix for details). MaxQuant v2.5.0 and Perseus v2.0.10.0 were used for proteomics analysis (see SI Appendix for details).",
+      "sha256_texto_normalizado_utf8_lf": "5b018c1e0b4dc494b3bce7d0ba2db11d3b98b15c1a5acfe6a8afba1158914301"
+    },
+    {
+      "fuente": "S259",
+      "pagina_pdf_fisica_1_based": 1,
+      "texto_pdftotext_layout": "                                                                                                                                                                                      letters to nature\nsubsequent direct sequence assays were performed from each puri®ed DNA extract. The                             .................................................................\n                                                                                                                The highly reduced genome\nmtDNA sequences derived from each bone were therefore multiply veri®ed through\nindependent samples, extractions, ampli®cations and sequence determinations. In all\ncases for each bone in the panel, the replicated mtDNA sequences were consistent across all\nsamples and extractions. The veracity and integrity of the aurochs sequence haplogroup is\nstrongly supported by the congruity of the bones analysed in Dublin (CHWF, TP65,\n                                                                                                                of an enslaved algal nucleus\nCPC98 and NORF) with those previously examined in Oxford (D740 and D812).\n                                                                                                                Susan Douglas*, Stefan Zauner², Martin Fraunholz²³,\nAnalysis of mitochondrial sequence data                                                                         Margaret Beaton³§, Susanne Penny*, Lang-Tuo Deng§, Xiaonan Wu§,\n                                                                                                                Michael Reith*, Thomas Cavalier-Smith³§ & Uwe-G Maier²\nWe aligned sequences by eye. Data from previous studies5±7,17 were also included and novel\nsequences were submitted to GenBank (accession numbers AF336383±AF3366748). We\nconstructed a neighbour-joining phylogeny using uncorrected distances with gapped                               * National Research Council of Canada Institute for Marine Biosciences and\npositions excluded and the Neighbour program in the Phylip package19. Arlequin 2.0                              Program in Evolutionary Biology, Canadian Institute of Advanced Research, 1411\n(ref. 20) was used to estimate nucleotide diversity values for each population, to estimate                     Oxford Street, Halifax, Nova Scotia B3H 3ZI, Canada\nparameters and goodness of ®t from mismatch distributions and to compute Fu's Fs test of                        ² Cell Biology and Applied Botany, Philipps-University Marburg, Karl-von-\nselective neutrality10. Phylogenetic analysis was also performed using reduced median\n                                                                                                                Frisch-Strasse, D-35032 Marburg, Germany\nnetworks, constructed manually according to ref. 21. Sites prone to hypermutablity were\nidenti®ed using a network of zebu and taurine samples examined in ref. 6. For the reduced                       § Program in Evolutionary Biology, Canadian Institute of Advanced Research,\nmedian networks shown, most of the reductions (71%) were at these sites. The mutation                           Department of Botany, University of British Columbia, Vancouver,\nrate for the 240-bp region of the cattle D-loop was calculated using the estimate of the                        British Columbia V6T 1Z4, Canada\ntransition/transversion ratio for the sequence data presented here (61/1). This agrees well\n                                                                                                                ..............................................................................................................................................\nwith previous estimates on smaller data sets 57/1 (ref. 6) and 41/1 (ref. 7), and as the new\nrate incorporates data presented in those papers it is used in preference to either. The                        Chromophyte algae differ fundamentally from plants in possess-\nBison±Bos divergence is considered to be around 1 Myr. The three transversions observed                         ing chloroplasts that contain chlorophyll c and that have a more\nin the 240-bp region between the Bison±Bos groups constitute the equivalent of 183                              complex bounding-membrane topology1. Although chromo-\ntransitions. The one-lineage rate was estimated as 38% per Myr or one substitution per\n10,928 yr. The central 95% credible region for the expansion time was calculated for each\n                                                                                                                phytes are known to be evolutionary chimaeras of a red alga\nof the four main cattle haplogroups using the program CRED22.                                                   and a non-photosynthetic host1, which gave rise to their excep-\n                                                                                                                tional membrane complexity, their cell biology is poorly under-\nReceived 10 August 2000; accepted 19 January 2001.\n                                                                                                                stood. Cryptomonads are the only chromophytes that still retain\n1. Smith, B. D. The Emergence of Agriculture (Scienti®c American Library, New York, 1995).                      the enslaved red algal nucleus as a minute nucleomorph2±4. Here\n2. Harris, D. R. in The Origins and Spread of Agriculture and Pastoralism in Eurasia (ed. Harris, D. R.)\n    (UCL, London, 1996).\n                                                                                                                we report complete sequences for all three nucleomorph chromo-\n3. Epstein, H. The Origin of the Domestic Animals of Africa (Africana, New York, 1971).                         somes from the cryptomonad Guillardia theta. This tiny 551-\n4. BoÈkoÈnyi, S. The History of Domestic Animals in Central and Eastern Europe (AkadeÂmiai KiadoÂ,              kilobase eukaryotic genome is the most gene-dense known, with\n    Budapest, 1974).\n                                                                                                                only 17 diminutive spliceosomal introns and 44 overlapping\n5. Loftus, R. T., MacHugh, D. E., Bradley, D. G., Sharp, P. M. & Cunningham, P. Evidence for two\n    independent domestications of cattle. Proc. Natl Acad. Sci. USA 91, 2757±2761 (1994).                       genes. Marked evolutionary compaction hundreds of millions\n6. Bradley, D. G., MacHugh, D. E., Cunningham, P. & Loftus, R. T. Mitochondrial diversity and the               of years ago1,4,5 eliminated nearly all the nucleomorph genes for\n    origins of African and European cattle. Proc. Natl Acad. Sci. USA 93, 5131±5135 (1996).                     metabolic functions, but left 30 for chloroplast-located proteins.\n7. Bailey, J. F. et al. Ancient DNA suggests a recent expansion of European cattle from a diverse wild\n    progenitor species. Proc. R. Soc. Lond. B 263, 1467±1473 (1996).\n                                                                                                                To allow expression of these proteins, nucleomorphs retain\n8. Richards, M. B., Macaulay, V. A., Bandelt, H.-J. & Sykes, B. C. Phylogeography of mitochondrial DNA          hundreds of genetic-housekeeping genes5. Nucleomorph DNA\n    in western Europe. Ann. Hum. Genet. 62, 241±260 (1998).                                                     replication and periplastid protein synthesis require the import\n9. Rogers, A. R. & Harpending, H. Population growth makes waves in the distribution of pairwise                 of many nuclear gene products across endoplasmic reticulum\n    genetic differences. Mol. Biol. Evol. 9, 552±569 (1992).\n10. Fu, Y.-X. Statistical tests of neutrality of mutations against population growth, hitchhiking and\n                                                                                                                and periplastid membranes. The chromosomes have centro-\n    background selection. Genetics 147, 915±925 (1997).                                                         meres, but possibly only one loop domain, offering a means\n11. Excof®er, L. & Schneider, S. Why hunter-gatherer populations do not show signs of Pleistocene               for studying eukaryotic chromosome replication, segregation and\n    demographic expansions. Proc. Natl Acad. Sci. USA 96, 10597±10602 (1999).\n                                                                                                                evolution.\n12. Cymbron, T., Loftus, R. T., Malheiro, M. I. & Bradley, D. G. Mitochondrial sequence variation suggests\n    an African in¯uence in Portuguese cattle. Proc. R. Soc. Lond. B 266, 597±603 (1999).                           Soon after the symbiogenetic origin of chloroplasts from\n13. Troy, C. S. Mitochondrial DNA Phylogeny and Biogeography of Domestic Cattle. Ph.D Thesis, Univ.-            cyanobacteria1 to form the common ancestor of green plants, red\n    Dublin (1998).                                                                                              and glaucophyte algae (kingdom Plantae6,7), even more complex\n14. Macaulay, V. et al. The emerging tree of West Eurasian mtDNAs: a synthesis of control-region\n    sequences and RFLPs. Am. J. Hum. Genet. 64, 232±249 (1999).\n                                                                                                                eukaryotic cells arose by secondary symbiogenesis1,3,4 (Fig. 1). Such\n15. Wendorf, F. & Schild, R. Nabta Playa and its role in northeastern African prehistory. J. Anthropol.         chimaeric integration of two evolutionarily distant eukaryotic cells\n    Archaeol. 17, 97±123 (1998).                                                                                occurred independently in the common ancestor of cryptomonads\n16. Yang, D. Y., Eng, B., Waye, J. S., Dudar, J. C. & Saunders, S. R. Technical note: improved DNA extraction   and other chromophytes, in which the endosymbiont was a red alga,\n    from ancient bones using silica-based spin columns. Am. J. Phys. Anthropol. 105, 539±543 (1998).\n17. MacHugh, D. E. et al. Early mediaeval cattle remains from a Scandinavian settlement in Dublin:\n                                                                                                                and in chlorarachneans, which acquired a green alga1,3,4. In both\n    genetic analysis and comparison with extant breeds. Phil. Trans. R. Soc. Lond. B 354, 99±109 (1999).        cryptomonads and chlorarachneans, a ¯agellate host contributed\n18. Anderson, S. et al. Complete sequence of bovine mitochondrial DNA. J. Mol. Biol. 156, 683±717 (1982).       the nucleus, endomembranes and mitochondria to the chimaera,\n19. Felsenstein, J. PHYLIP: Phylogeny Inference Package. (University of Washington, Seattle, 1993).\n                                                                                                                whereas the photosynthetic endosymbiont provided its chloroplast,\n20. Schneider, S., Roessli, D. & Excof®er, L. ARLEQUIN Ver. 2.0: a Software for Population Genetics Data\n    Analysis (Department of Anthropology, University of Geneva, Switzerland, 1999).                             plasma membrane (the periplastid membrane1,3,4) and a second\n21. Bandelt, H. J., Forster, P., Sykes, B. C. & Richards, M. B. Mitochondrial portraits of human                nucleus (the nucleomorph), which became miniaturized3±5. The\n    populations using median networks. Genetics 141, 743±753 (1995).                                            nucleomorph of both groups kept its envelope, nuclear pores8 and\n22. Macaulay, V. A. CRED: Credible Regions for Coalescence Times. (Univ. Oxford, 1998).\n                                                                                                                three minute chromosomes9. In the ancestor of cryptomonads and\nAcknowledgements\n                                                                                                                chromobiotes (treated as kingdom Chromista6,8) but not chlorar-\n                                                                                                                achneans, the former food vacuole membrane originally enclosing\nWe thank C. Hawkes, O. Ertugrul, A. H. Al Haboby, A. H. Harba, M. A. A. El-Barody, E.\nThompson, T. Goodchild, H. Halila, A. Swaid, G. Guneren, B. Tekbas, M. Bruford, B.                              the enslaved endosymbiont apparently fused with the nuclear\nSauveroche, G. Kana, D. Achu-Kwi, M. Diallo, L. Gnaho, K. Papadopolous, A. G.                                   envelope10, placing it in the rough endoplasmic reticulum8,10\nGeorgoudis, C. Gaillard, O. Hanotte, E. Rege, the Nordic GeneBank and C. Hawes for                              (RER; Fig. 1). Cryptomonad cells depend on four genomes, each\nassistance or provision of samples. We also thank the Highland Cattle Society and the                           encoding distinct protein synthesis machineries in discrete\nBlack and Belted Galloway Societies for sample information. This work was partly funded\nby a European Commission contract. D.E.M. was supported by a Wellcome Trust\nFellowship in Bioarchaeology. J.F.B. is a European Commission Marie Curie Fellow.\nRadiocarbon dating at the Oxford Radiocarbon Accelerator Unit was funded by NERC.                               ³ Present addresses: Goddard Laboratories, University of Philadelphia, 415 South University Avenue,\n                                                                                                                Philadelphia, Pennsylvannia 19104-6018, USA (M.F.); Biology Department, 63B York Street, Mount\nCorrespondence and requests for materials should be addressed to D.G.B.                                         Allison University, Sackville, NB, Canada E4L 1G7 (M.B.); Department of Zoology, University of Oxford,\n(e-mail: dbradley@tcd.ie).                                                                                      South Parks Road, Oxford OX1 3PS, UK (T.C.-S.).\n\n\nNATURE | VOL 410 | 26 APRIL 2001 | www.nature.com                                       © 2001 Macmillan Magazines Ltd                                                                                                                             1091\n",
+      "sha256_fragmento_utf8": "be6678d95075ecf87255846aa629fccaa752b954428b67a1fdf20e88fe21ac8c",
+      "limite_extraccion": "S259 p1 incluye columna ajena de un artículo anterior: sólo se interpretó el artículo Douglas et al.; texto japonés S511 no se trata como resumen inglés. No convertir glifos OCR de unidades sin inspección visual."
+    },
+    {
+      "fuente": "S259",
+      "pagina_pdf_fisica_1_based": 2,
+      "texto_pdftotext_layout": "letters to nature\ncompartments, between which proteins are translocated. Until now,         It was not known previously that nuclear gene products not\nunderstanding how these genomes cooperate has been limited by           destined for the chloroplast were imported into the periplastid\nthe availability of only partial sequences for nucleomorph              space4. As in mitochondria and chloroplasts, DNA polymerase\ngenomes11,12.                                                           genes are absent. DNA polymerases must be nuclear encoded and\n   We report the ®rst complete genome sequence of a nucleomorph         imported across the RER and periplastid membranes, and onwards\n(551,264 base pairs (bp)), which proves conclusively that it is a       into the nucleomorphs through their nuclear pores. As we identi®ed\nvestigial nucleus13 and that cryptomonads comprise one eukaryotic       so few genes for transporters, most must be encoded by nuclear\ncell nested in another. Gene density is extremely high (1 gene per      genes or nucleomorph ORFs. As chromobiotes lost the nucleo-\n977 bp) and non-coding regions are ultrashort, with only one            morph, they are likely to have homologous transport proteins in\npseudogene wrpl24 (Fig. 2). The six chromosome ends are identical       their nuclei. If chromists are sisters of alveolate protozoa, sharing a\nrepeats, comprising telomeres ([AG]7AAG6A)11, 5S and 28S/5.8S/          photosynthetic common ancestor1,4,16, some may be also present in\n18S ribosomal RNA genes and ®ve open reading frames (ORFs); the         Sporozoa, such as malaria parasites, and important for their\nubiquitin conjugation enzyme gene is repeated at ®ve ends, and the      periplastid membranes and as potential drug targets.\nTATA-box binding protein gene (tfIId) at three ends. Except in these       Under 10% of the genes encode end-product functions5 that are\nrepeats and ®ve central 200±500-bp regions (possibly centromeric),      useful to the rest of the cell. Originally three end-product functions\nintergenic spacers have few, if any, nucleotides. Forty-four genes\noverlap by up to seventy-six nucleotides (Fig. 2). One gene has three\ncopies, one on chromosome 1 (ORF 160a) and two on chromosome\n                                                                                                                              Secondary endosymbiosis\n3 (ORF 160b,c); the only other repeated genes are in the termini.          Primary                  Primary\nCoding regions of some genes are shorter than their homologues in          endosymbiosis            eukaryotic alga\nother organisms.\n   Only 17 protein-coding genes contain spliceosomal introns (42±\n52 bp long; see Supplementary Information), all located in the 59\nregion, as in yeast14, many immediately after the initiator AUG.             Cyanobacterium\nEleven are in ribosomal protein genes, as in yeast where their\nsplicing negatively regulates messenger RNA levels14. Like the even\nshorter pygmy introns of chlorarachnean nucleomorphs12, they                         Cryptomonad cell\nhave standard GT/AG boundaries. Twelve transfer RNA genes\nhave protein-spliced introns. The marked contrast between the                                                                           Mitochondrion\neffective elimination of non-coding DNA from cryptomonad                                                                                (48 kb)\nnucleomorphs and the accumulation of vast amounts of non-\ncoding DNA in coexisting cryptomonad nuclei indicates that\nnuclear non-coding DNA in general is functional and positively\nselected5, and is not purely sel®sh or junk. Chromosomal A+T\n                                                                                              Chloroplast\ncontent varies, suggesting that there have been three different                               (121 kb)\nmutational and selective pressures on base composition: on the\nterminal repeats (45.5% G+C); on housekeeping genes with a very\n                                                                                             Nucleomorph\nlow G+C content (23%); and on transfer RNA genes and genes for                               (551 kb)\nplastid proteins with intermediate G+C content (35%).\n   The function of 219 of the 464 putative protein-coding genes is                                                                             Nucleus\nunknown, but 31 have convincing database matchesÐ11 to cyano-                                                                                  (~350 Mb)\nbacteria and 20 to eukaryotes. Retention of the latter, even in this\n                                                                               Periplastid Starch       Periplastid Rough\nexceptionally compacted genome, shows that they must have                          space grain          membrane ER\nimportant functions in all eukaryotes. The other 245 genes have\nhomologues of known function, mostly for chromosome reproduc-           Figure 1 Secondary symbiogenetic origin and membrane topology of cryptomonads. After\ntion or gene expression, with very few for cytoplasmic functions        the primary endosymbiotic incorporation of a cyanobacterium to form the ®rst chloroplast\nsuch as protein assembly and degradation, signal transduction/          (green), many of its genes were transferred into the host nucleus. After this ancestral plant\nregulation, cell-cycle control and membrane transport (Fig. 3).         diversi®ed to form green plants, red algae and glaucophytes, more complex algae were\nOnly one gene for metabolism (carotenoid synthesis) was found.          formed by independent secondary symbioses involving green or red algae, after which\nThere are 47 different genes for non-mRNAs (rRNA, tRNA, small           many or all plastid protein genes were transferred from the algal to the secondary host's\nnuclear RNA, small nucleolar RNA).                                      nucleus. Shown here is the symbiosis of a red alga to form cryptomonads, where (as in all\n   Three conclusions can be drawn about intergenome cooperation         chromists) the food vacuole membrane fused with the RER. This fusion did not occur in\nin these complex eukaryote/eukaryote chimaeras. First, most iden-       alveolates, chlorarachneans or euglenoids. Former cyanobacterial genes now inserted in\nti®ed genes (. 250/302) are needed simply for self-perpetuation of      nucleomorph or nuclear chromosomes are shown in green, and former red algal genes\nthe nucleomorph and its periplastid ribosomes. End products             now in the host nucleus in red. In cryptomonads, the chloroplast and nucleomorph (former\ndirectly useful to the rest of the cell are encoded by only a few       red algal nucleus) are topologically in the periplastid space (starch- and ribosome-\ngenes including 30 chloroplast proteins, 3 transporters (Sut1 for       containing residual cytoplasm of the former red algal cell, yellow) in the periplastid\nsulphate; Kea1 for potassium; Rli1, an ABC transporter), an ana-        membrane (former red algal plasma membrane), which is located in the lumen of the\nbolic enzyme (Ggt), and a few regulatory enzymes. Second, even          host's rough endoplasmic reticulum (RER). Chloroplast proteins are coded by three\nfewer cryptomonad plastid proteins are encoded by the nucleo-           genomes (chloroplast, nucleomorph and nucleus) and mitochondrial proteins by two\nmorph than by the plastid genome15, so at least a thousand more1        genomes (mitochondrion and nucleus). Nucleomorph and periplastid proteins are coded\nmust be imported into the plastid across four membranes, not two        by two genomes (nucleus and nucleomorph). Coloured dots indicate protein translocation\nmembranes as for nucleomorph-encoded ones. Third, as certain            pathways in the periplastid complex: nuclear- or nucleomorph-encoded proteins targeted\nwell-conserved genes essential for nucleomorph functions are            to the chloroplast are green; nuclear-encoded proteins imported into the periplastid\nabsent from the nucleomorph genome, these functions must be             space, and both nuclear- and nucleomorph-encoded proteins imported into the\nprovided by nuclear genes and imported into the periplastid             nucleomorph, are red. Mitochondrial proteins (brown) are encoded by both nuclear and\ncompartment.                                                            mitochondrial genomes.\n\n1092                                                     © 2001 Macmillan Magazines Ltd                      NATURE | VOL 410 | 26 APRIL 2001 | www.nature.com\n",
+      "sha256_fragmento_utf8": "2954a02e3004f5d80d222f1600688494b508de3208d459d0e896c559d47c132f",
+      "limite_extraccion": "S259 p1 incluye columna ajena de un artículo anterior: sólo se interpretó el artículo Douglas et al.; texto japonés S511 no se trata como resumen inglés. No convertir glifos OCR de unidades sin inspección visual."
+    },
+    {
+      "fuente": "S259",
+      "pagina_pdf_fisica_1_based": 4,
+      "texto_pdftotext_layout": "letters to nature\nwere envisaged: plastid proteins not made in the chloroplast itself or                                                                                                               the N-terminal extension of rubredoxin acts as a transit peptide\nin the host cytosol; periplastid space functions in starch metabo-                                                                                                                   with pea or cryptomonad plastids and is removed after import18.\nlism; and periplastid membrane transporters mediating metabolite                                                                                                                        Acquiring solar-powered carbohydrate synthesis is the main\nexchange between host and symbiont. We identi®ed 30 genes                                                                                                                            advantage of enslaving a photosynthetic cell. As glucose produced\nencoding proteins for chloroplast function, including two known                                                                                                                      by degrading periplastid starch is used mainly in the host\nproteins11, but very few for periplastid functions.                                                                                                                                  cytosol, starch metabolism must be responsive to its needs. If the\n   Sequence comparisons show that two nucleomorph genes for                                                                                                                          phosphatidylinositol-4-OH kinase (PI(4)K) is associated with the\nplastid proteins are eukaryotic inventions (Iap100, Met), one                                                                                                                        periplastid membrane, it may mediate such signalling through the\n(CbbX) is a-proteobacterial17, and the others are cyanobacterial.                                                                                                                    second messenger inositol trisphosphate. In response, nucleo-\nOnly two encode molecules directly needed for photosynthesis: an                                                                                                                     morph-encoded GTP-binding proteins (GbIp, GTPbp) may\nelectron transfer molecule (rubredoxin)11 and a carotene-binding                                                                                                                     regulate periplastid starch metabolism and protein synthesis, as\nprotein (Hlip). Some genes are needed for chloroplast division                                                                                                                       may a protein kinase similar to glycogen synthase kinase; this AMP-\n(FtsZ11) or gene expression (ribosomal protein Rps15, products for                                                                                                                   activated kinase (AakB) might control starch degradation (like its\nDNA and RNA metabolism, and a factor for RuBisCo expression,                                                                                                                         homologue in animal glycogen degradation). The nucleomorph has\nCbbX). Others encode components of the chloroplast protein-                                                                                                                          four other kinase genes (gs, mps1, snf1, snf2). Protein phosphatase,\nimport machinery (Iap100, Tic22), translocation into the thylakoid                                                                                                                   Pp1, may function complementarily in starch regulation and/or\nlumen (Tha4, SecE), chaperonins (Cpn60, Hcf136) and a protease                                                                                                                       kinase-regulated cell-cycle controls. The presence of a geranyl-\n(ClpP).                                                                                                                                                                              geranyl-transferase (Ggt) lacking a transit peptide indicates that at\n   All are essential for chloroplast function, explaining why the                                                                                                                    least one intermediate stage in carotenoid synthesis may occur in\nnucleomorph has persisted for hundreds of millions of years.                                                                                                                         the periplastid space. As plastids typically make carotenoids using\nCompared with their cyanobacterial homologues, the nucleo-                                                                                                                           isoprenoid precursors from the host, intermediates presumably\nmorph-encoded plastid proteins have amino-terminal extensions                                                                                                                        traverse the periplastid space.\n(transit peptides; see Supplementary Information) to specify                                                                                                                            The red algal symbiont lost mitochondria, peroxisomes, lyso-\nimport into the chloroplast, although only those of Hcf136,                                                                                                                          somes, Golgi membranes and most metabolic enzymes. Possibly it\nCpn60, Tic22 and GyrB were recognized by the search tool ChloroP                                                                                                                     also lost all ER lumenal proteins and protein glycosylation, perhaps\n(http://www.cbs.dtu.dk/services/ChloroP/). Nevertheless, in vitro                                                                                                                    facilitating an unprecedented simpli®cation of eukaryotic mem-\n                                                                                                                                                                                     brane-protein targeting. This red algal vestige may differ from true\n                                                                                                                                                                                     eukaryotic and bacterial cells by lacking co-translational protein\n                                                                                                                                                                                     insertion into membranes by the signal recognition particle (SRP):\n                                                        Housekeeping genes                                                                                                           the nucleomorph outer membrane, phylogenetically equivalent to\n                                                                                                                                                                                     RER8, uniquely lacks obvious surface ribosomes13,19, and we found\n                          Non-mRNA 9%                                                  15% Translation\n                                                                                                                                                                                     no 7S SRP RNA or other genes for SRPs. Perhaps nucleomorph\n                                                                                                                                                                                     envelope and periplastid membrane proteins are inserted post-\n                                                                                                                                                                                     translationally, as in mitochondria and plastids1 (which analogously\n                                                                                                        6% Transcription                                                             both lost the ancestral eubacterial SRP RNA), using the nucleo-\n                                                                                                              Protein folding, assembly\n                                                                                                           7% and degradation                                                        morph-encoded Hsp70 chaperone.\n         Unknown 37%\n                                                                                                                                                                                        Genes for DNA polymerase are absent, but there are genes for its\n                                                                                                           1% Mitotic apparatus\n                                                                                                                                                                                     sliding clamp (Pcna), a replication co-factor (RfC) for primer\n                                                                                                            DNA metabolism, cell cycle\n                                                                                                         5% and signalling                                                           extension, and a RecA-like protein (Rad51). Replicon origins\n                                                                                                  9% RNA metabolism                                                                  might lie in the terminal repeats proximal to the 18S rRNA genes,\n                         Miscellaneous 1%                                              4% Homologue in other organism                                                                where there is more non-coding DNA than elsewhere; if there are no\n                                              Plastid 4%                  2% Homologue in cyanobacteria                                                                              others, each chromosome will consist of just two 80±100-kilobase\n                                                                                                                                                                                     (kb) replicons. As eukaryotic replicons average 100 kb (ref. 20), no\n                                                           End product genes                                                                                                         origins need lie in unique chromosome regions where intergenic\nFigure 3 The fraction of genes in each functional category and their classi®cation as end-                                                                                           spacers are almost all shorter than the minimal 250 bases needed for\nproduct or genetic housekeeping genes. The genes in each category are listed in the                                                                                                  origins.\nSupplementary Information.                                                                                                                                                              Genes for three core histones (H2b, H3, H4) are present. H2b is\n\n\nTable 1 Codon usage, introns and chromosomal location of tRNA genes\n\nCodon                               Chr*                             %                            Codon                            Chr*                          %                         Codon                            Chr*                           %                         Codon                              Chr*                             %\nTTC F                                2²                              21.4                        TCC S                                                          5.6                       TAC Y                                1²                       20.2                        TGC C                                3²                              24.6\nTTT F                                                                78.6                        TCT S                                2²                       34.1                       TAT Y                                                         79.8                        TGT C                                2²                              75.4\nTTA L                                3²                              50.8                        TCA S                                                         34.1                       TAA Z                                                         60.0                        TGA Z                                                                20.0\nTTG L                                2²                              17.6                        TCG S                                1                         5.6                       TAG Z                                                         20.0                        TGG W                                3²                             100\nCTC L                                                                 1.9                        CCC P                                                         12.6                       CAC H                                2                        18.4                        CGC R                                                                 0.8\nCTT L                                 3                              14.9                        CCT P                                3                        32.3                       CAT H                                                         81.6                        CGT R                                 3                               2.4\nCTA L                                 1                              12.2                        CCA P                                                         48.3                       CAA Q                                1                        78.2                        CGA R                                 2                               8.1\nCTG L                                                                 2.7                        CCG P                                1                         6.9                       CAG Q                                2                        21.8                        CGG R                                                                 2.4\nATC I                                                                12.9                        ACC T                                                         10.6                       AAC N                                3                        23.6                        AGC S                                 2                               6.0\nATT I                                1                               48.6                        ACT T                                2                        34.1                       AAT N                                                         76.4                        AGT S                                                                14.5\nATA I                                2                               38.5                        ACA T                                3                        49.2                       AAA K                                2                        87.1                        AGA R                                1²                              77.4\nATG Mi                               3                              100                          ACG T                                3                         6.2                       AAG K                                2                        12.9                        AGG R                                3²                               8.9\nATG Me                               3²                             100\nGTC V                                                                 7.5                        GCC A                                                          9.1                       GAC D                                1                        18.6                        GGC G                                 3                                9.2\nGTT V                                2²                              48.4                        GCT A                                                         32.6                       GAT D                                                         81.4                        GGT G                                                                 36.2\nGTA V                                1                               34.4                        GCA A                                3                        50.8                       GAA E                                                         84.1                        GGA G                                 3                               48.5\nGTG V                                                                 9.7                        GCG A                                                          7.6                       GAG E                                                         15.9                        GGG G                                                                  6.1\n...................................................................................................................................................................................................................................................................................................................................................................\nMe, elongator methionine; Mi, initiatior methionine.\n* Chromosome on which tRNA gene is located.\n² tRNA gene contains non-spliceosomal intron.\n\n\n1094                                                                                                                                             © 2001 Macmillan Magazines Ltd                                                                            NATURE | VOL 410 | 26 APRIL 2001 | www.nature.com\n",
+      "sha256_fragmento_utf8": "93cf7387a7e3266b6bbae5fd3d925aa95524f071962a4ff0a978b0c6d1e760c4",
+      "limite_extraccion": "S259 p1 incluye columna ajena de un artículo anterior: sólo se interpretó el artículo Douglas et al.; texto japonés S511 no se trata como resumen inglés. No convertir glifos OCR de unidades sin inspección visual."
+    },
+    {
+      "fuente": "S259",
+      "pagina_pdf_fisica_1_based": 5,
+      "texto_pdftotext_layout": "                                                                                                                      letters to nature\nexceptionally divergent with its normally acetylated basic N-            functions. Supporting this is a gene for an AAA-ATPase (Cdc48;\nterminal tail mostly deleted, so nucleosomes may be simpli®ed            plus a partially related gene cdc48a) implicated in ubiquitin-\ncompared with those of typical nuclei. Histones probably undergo         dependent mitotic events, including membrane fusion26. There\nacetylation, as genes for a histone acetyltransferase (Hat) and          are 21 nucleomorph genes for different subunits of the 20S core\ndeacetylase (Hda) are found, and all H3 and H4 acetylation sites         proteasome and its 19S cap. Two 20S proteasome subunits (a4 and\nare conserved. H3 and H4 genes are adjacent, divergently tran-           b2) and ten 19S cap subunits are absent, and must be imported like\nscribed and relatively well-conserved, but have evolved more rapidly     all 11S activator subunits.\nthan nuclear homologues (like most nucleomorph genes).                      Elements of the nuclear pore-complex export/import machinery,\nAlthough H2a and H1 are undetectable, neither is likely to be            the key nucleolar structural protein ®brillarin (Nop1), and elabo-\ndispensable, as a string of nucleosomes, unlike a 30-nm ®lament          rate RNA processing machinery con®rm that the nucleomorph is a\nrequiring H1, would be too long for segregation without them.            miniaturized nucleus. The surmise13 that nucleomorph envelope\n   One gene each for a-, b-, and g-tubulin is present11, and in          pores are genuine nuclear pores is con®rmed by well-conserved\naddition to g-tubulin three other centrosomal proteins21 are nucleo-     importin genes (impA; imb1) and a protein interacting with nuclear\nmorph-encodedÐRanbpm11; Hsp82 (in the cytosolic Hsp90                    pores and needed for transport (CRM). Neither transcription nor\nfamily) and Hsp 70 (cytosolic family). As centrosome activation          RNA processing was radically simpli®ed by symbiogenesis. All three\ninvolves the cyclinB±cdc2 complex22 (both nucleomorph encoded),          RNA polymerases and several transcription factors are nucleo-\nmitotic control is present. Nuclear localization signals on Hsp82        morph encoded, including TfIID for promoter recognition, TfIIB\nand Hsp70 suggest that the centrosome is inside the nucleomorph,         for binding polymerase II, and two components (Rad3; Rad25) of\nconsistent with the intact envelope during division19 and the intra-     TfIIH. Nucleomorph messengers are probably capped and poly-\nnuclear red algal spindles. Presence of a centromere-speci®c H3-like     adenylated, for mRNA-capping enzyme (Mce), cap-binding protein\nhistone (Cenp-A) suggests that nucleomorph chromosomes have              (Cbp), and poly(A)-binding protein (Pab) genes exist. Many\ncentromeres, con®rming that nucleomorphs have a relict mitotic           spliceosomal splicing components (including U6 snRNA and\napparatus11 despite the lack of ultrastructural evidence for a           snRNPE, as in chlorarachneans12) and some for tRNA intron\nspindle19.                                                               removal are present, as are 5 RNAs and 17 proteins of the nucleolar\n   We cannot be certain of centromere positions. Only the terminal       snoRNP machinery for processing rRNA (cleavage, methylation\nrepeats have signi®cant non-coding DNA regions repeated on all           and pseudouridylation). The gene for pseudouridylate synthase is of\nchromosomes, but we doubt that they are centromeric because two          the eukaryotic type (cbf5) with ancillary centromere±microtubule\nper chromosome would upset segregation. Assuming nucleomorph             binding properties, but lacks several normally conserved features.\ncentromere sizes to be similar to Saccharomyces cerevisiae23, chro-      The thesis that snoRNAs are ancestral for all cells but were lost in\nmosome 1 has two non-genic regions long enough to be centro-             eubacteria by `streamlining'27 is rendered implausible by their\nmeric (520 nucleotides between ORFs 147 and 471; 540 nucleotides         persistence in this ultra-streamlined genome.\nbetween ORFs 244 and 446); chromosome 2 has one (,200                       Thirty-seven genes encode large subunit periplastid ribosomal\nnucleotides between ORFs 80a and 231); chromosome 3 has two              proteins and 28 small subunit ones, so about 14 are imported or\n(374 nucleotides between ORFs 141 and 180; ,300 nucleotides              coded by unidenti®ed ORFs. The nucleomorph encodes 37 tRNAs\nbetween ORF 62 and Ebi). As these candidate centromere regions           (12 with introns; Table 1) and standard protein synthesis initiation\nare near chromosome midpoints and other intergenic regions seem          and elongation factors, but only one amino-acyl-tRNA synthetase\ntoo short, all three chromosomes may be metacentric.                     (seryl). As we found no gene for glutamyl-tRNA, it must be\n   Eukaryotic chromosomes are linear arrays of looped domains            imported unless its codons are recognized by another tRNA with\nattached to a nuclear skeleton by their replicon origins24. Each         `super-wobble'.\nnucleomorph chromosome may constitute a single loop domain,                 Cryptomonad and chlorarachnean nucleomorphs are natural\nbeing similar in size. If nucleomorph histones compact the DNA           experiments in genome miniaturization and cell simpli®cation\ninto typical 30-nm chromatin threads, the longest chromosome             that can test basic ideas about genome and cell functions. If\nwould be 1.5 mm in the absence of higher-order condensation; if          domain organization, folding, and mitotic segregation of nucleo-\nmetacentric, each chromosome arm would be 0.75 mm. As                    morph chromosomes are indeed exceptionally simpli®ed, they\nnucleomorphs are about 1.5-mm across and longer when dividing19,         could become important models for understanding the more\nextra folding would be unneccessary for mitotic segregation, unlike      complex chromosomes of typical nuclei.                            M\nfor other eukaryotic chromosomes. Compacted chromosomes\ncannot be seen during nucleomorph division19. Analogous folding          Methods\nconstraints may explain why cryptomonad and chlorarachnean               Nucleomorph DNA\nnucleomorphs retained three short chromosomes3,9,12 instead of           As nucleomorph DNA is only about 0.1% of cellular DNA, we could not obtain pure\naggregating them into a larger one, which would be feasible only         enough samples or suf®cient amounts of it for a single mechanically fragmented library.\nwith higher-order mitotic compaction.                                    We prepared several libraries slightly contaminated by DNA from the other three genomes:\n   Genes for key cell-cycle control proteins include a replication-      random libraries from the nucleomorph DNA band on CsCl density gradients28 (with\n                                                                         major mitochondrial DNA contamination) and others enriched in one individual\nlicensing protein (Mcm2), which mediates the G1/S-phase                  nucleomorph chromosome extracted from bands excised from pulsed ®eld gels9. DNA was\ntransition22, and a cyclin-dependent Cdc2 kinase and its cyclin B,       partially digested by Sau3AI and cloned into phage l as described11, or completely digested\nwhich are involved in the G2/M-phase checkpoint. The persistence         with one of EcoRI, HindIII, PstI, BglII, XbaI, ClaI, SpeI, BclI or BamHI and cloned into\nof a nucleomorph-speci®c cell-cycle kinase system, even in this          plasmids (pUC18).\nsimpli®ed cell vestige, emphasizes that it remains conceptually\nequivalent to a cell, despite its long integration and loss of metabo-   Sequencing and gene identi®cation\n                                                                         Sequencing, editing and contig assembly were done as described11. Clones were\nlism and most genes. The nucleomorph encodes ubiquitin (fused to\n                                                                         sequenced fully on both strands by primer walking, and gaps between contigs ®lled by\ntwo ribosomal proteins), the ubiquitin-fusion-degradation enzyme         polymerase chain reaction of genomic DNA. Preliminary gene identi®cation and analysis\n(Ufd), and three E2 enzyme subunits (Ubc2, Ubc4, UbcE2). The             used MAGPIE29. tRNA and snoRNA genes were detected using the search tools tRNAscan\ncell-cycle regulatory role of proteasomes (degrading cyclin B to         (http://www.genetics.wustl.edu/eddy/ tRNAscan-SE) and snoscan30. Further gene\nensure exit from mitosis, and also controlling exit from S phase25)      analyses used a Perl script to identify all possible ORFs and search them against GenBank\n                                                                         (BLAST results available at http:// reith.imb.nrc.ca/nucleomorph/nucleomorph.html).\nmay be the key reason why such complex multiprotein assemblies as        Spliceosomal introns were ®rst found manually, and then using a Perl script that\nproteasomes and their associated ubiquitin pathway are conserved         searched for conserved splice junctions and extension of the ORF by removing the\nin the periplastid space, otherwise so reduced in normal cytosolic       putative intron.\n\n\nNATURE | VOL 410 | 26 APRIL 2001 | www.nature.com       © 2001 Macmillan Magazines Ltd                                                                      1095\n",
+      "sha256_fragmento_utf8": "57f7308ee32697df1c48b812eb1246aba010c730b96a6a4f83f8fc26bb92d4ec",
+      "limite_extraccion": "S259 p1 incluye columna ajena de un artículo anterior: sólo se interpretó el artículo Douglas et al.; texto japonés S511 no se trata como resumen inglés. No convertir glifos OCR de unidades sin inspección visual."
+    },
+    {
+      "fuente": "S511",
+      "pagina_pdf_fisica_1_based": 1,
+      "texto_pdftotext_layout": "The hypothesis that the plastids drive the evolution and parasitization of\norganism has been studied in three organisms with different stages of secondary plastids: Hatena\narenicola, chlorarachniophytes, and Perkinsus marinus. Comparative transcriptome analysis and genome\nanalysis in Hatena, which has a kleptochloroplast, discovered 30 genes for possible endosymbiotic gene\ntransfer (EGT) and provide an estimate for the level of integration. In the chlorarachniophytes with\npermanent secondary plastids, a part of cooperation mechanism between the endosymbiont and nucleus and\nthe evolution of endosymbiont nuclear genome has been clarified, which greatly contributed to\nunderstanding the gain and maintenance mechanisms of secondary plastids. In Perkinsus, an oyster\nparasite, an efficient isolation method for the reduced plastids, which is essential for uncovering its\nfunction, has been established. This opens the door to clarifying the principle of parasitism\nacquisition.\n\n\n\n",
+      "sha256_fragmento_utf8": "1c9aa81d0d81626e9f2cbb9ad2c94363a562f2c6be11a1e650aa64a9b0b4ae8d",
+      "limite_extraccion": "S259 p1 incluye columna ajena de un artículo anterior: sólo se interpretó el artículo Douglas et al.; texto japonés S511 no se trata como resumen inglés. No convertir glifos OCR de unidades sin inspección visual."
+    },
+    {
+      "fuente": "S511",
+      "pagina_pdf_fisica_1_based": 3,
+      "texto_pdftotext_layout": "胞から全 RNA を抽出、cDNA を増幅し解析サン             ことなど、ヌクレオモルフゲノムに関する新\nプルとした。その結果、多くのコンティグは                   規の特徴を発見し、国際学術雑誌に報告した。\n得られなかった。そこで、より多くの単離ハ                     さらにヌクレオモルフゲノムにコードさ\nテナ細胞を用いてトランスクリプトーム解                    れる遺伝子の発現パターンを把握するため、\n析をやり直し、今度は十分な配列を得ること                   Bigelowiella natans を用いて、qPCR および\nができた。自由生活の共生藻とハテナ細胞内                   RNA‑seq による発現解析を行なった。その結\nの共生藻の間での比較の結果、両者の遺伝子                   果、ヌクレオモルフコード遺伝子のほとんど\n発現は、ミトコンドリア関連遺伝子を中心に                   で発現調節の存在が示唆されなかったが、\n一部が異なっていることがわかった。更なる                   cpn60 と機能未知遺伝子 bnatcher2110 のみ有\n詳細な解析の結果、ハテナ細胞内の共生藻で                   意に発現量が変化し、さらなる詳細な解析に\nは、光化学系や炭酸固定の経路の遺伝子が選                   よりヌクレオモルフ遺伝子の転写制御因子\n択的に発現していることも明らかとなった。                   の存在を初めて示唆した。\n  また、 共生藻を含むハテナの RNA-seq               ②クロララクニオン藻の葉緑体と宿主細胞\n配列と自由生活する共生藻の RNA-seq 配                の分裂および細胞周期の同調に関連して、核\n列から両者に共通する配列を検索し、380                   分裂過程の詳細な情報が皆無であったため、\n配列を得た。これらの配列について、GC                    現象面での知見の蓄積を進め、          まず B. natans\n含量の違いをもとに、EGT（Endsymbiotic             を用いて核分裂過程の微細構造レベルでの\ngene transfer）由来遺伝子の探索を行った。            詳細な観察を行い、核分裂の全貌を明らかに\nその結果、共生藻核から宿主核へ水平転移                    した。さらに、核だけでなく葉緑体とヌクレ\nした候補遺伝子として 30 配列を得た。こ                  オモルフについても解析を進め、葉緑体−ヌ\nれらは共生藻からハテナへ EGT した遺伝                  クレオモルフ―核の分裂プロセスを微細構\n子の有力な候補である。系統解析を行った                    造レベルでほぼ明らかにすることができた。\n結果、色素体型のプロテアーゼ遺伝子は                       また、色素体分裂関連タンパク質の ftsZ\nEGT に 由 来 し 、 ス タ ー チ 合 成 酵 素 は        遺伝子ホモログを単離し、その発現解析をリ\nNephroselmis 以外の他の生物からの水平              アルタイム PCR により行い、細胞周期におけ\n伝播に由来する可能性が高いことが示唆さ                    る発現時期を特定した。加えて、クロララク\nれた。                                    ニオン藻の葉緑体 DNA の複製機構の一部につ\n  ハテナゲノム解析については、当初、少数                  いても明らかにし、二次葉緑体の DNA 複製に\nの細胞を用いた全ゲノム増幅殻の解析を試                    関わるポリメラーゼ遺伝子を新規に同定し\nみたが、成功しなかったため、天然のサンプ                   た。\nルからフローサイトメーターを用いてハテ                      次に、明暗周期により同調分裂させた B.\nナが優占するフラクションを得て、直接 DNA                 natans を用いて、細胞周期を通した網羅的ト\n抽出を行い、次世代シーケンス解析を行った。                  ランスクリプトーム解析を行い、全核遺伝子\nその結果、混入ゲノムが少ない良好な配列                    の発現量変動パターンを解析した。約 7000\n18.5 Gbp を得た。今後これについては詳しい              の核遺伝子が周期的な発現変動しており、二\n解析を行う予定である。                            次色素体に関連するタンパク質の約 8 割は、\n（２）二次共生における共生藻ゲノムの進化、                  転写レベルでの発現調節を受けていること\n宿主との相互作用                               を明らかにした。二次色素体の機能（光合成、\n  ①共生藻ゲノムの進化を比較ゲノム解析                   代謝、分裂や DNA 複製）は、大部分が核コー\nによって明らかにするために、クロララクニ                   ドタンパク質に依存しているが、その遺伝子\nオン藻３種（ Amorphochlora amoebiformis 、    発現は細胞周期を通して高度にコントロー\nLotharella vacuolata 、 Partenskyella   ルされていた。つまり、二次共生により宿主\nglossopodia）についてヌクレオモルフゲノ              核へと転移した多くの遺伝子が、転写制御機\nム解読をおこなった。P. glossopodia のヌク           構を獲得・進化したことを示した。\nレオモルフゲノムサイズはクロララクニオ                    ③色素体へのタンパク質輸送機構の解明に\nン藻で最も大きい（約 1 Mbp）ことが推定さ                ついては、B. natans の全ゲノム配列より核\nれているので、解析に含めた。解読の結果、                   コード色素体タンパク質遺伝子配列を網羅\nP. glossopodia の Nm ゲノムは、Nm 染色体構       的に取得し、色素体への輸送シグナル配列を\n造が非常に特異であることを見いだした。ま                   比較して、多様なタンパク質輸送機構の存在\nた 、 他 2 種 と 既 知 の １ 種 （ Bigelowiella   を示唆した。さらに、クロララクニオン藻か\nnatans）を含めて比較解析を行ない、クロラ                らの無傷色素体単離法を開発した。今後の生\nラクニオン藻の共通祖先で Nm ゲノムはほぼ                 化学的実験を進める上で大きなブレイクス\n現在と同程度に縮小していたことを明らか                    ルーとなった。\nにした（国際学術雑誌に報告済み）。                      （３）寄生性原生生物における二次葉緑体の\n  また、ゲノムサイズが縮小傾向にあるヌク                  機能と寄生性獲得との関連\nレオモルフの染色体が倍数化しており、コピ                     パーキンサスの二次葉緑体を、ミトコンド\nー数が増加していること、ヌクレオモルフの                   リアとの物理的相互作用に 注意しながら、\n遺伝子の進化速度が核ゲノム遺伝子の約 3 倍                 単離する方法を検討した。まず、オルガネラ\nであること、その原因の一つとしてヌクレオ                   を蛍光タンパク質で標識した形質転換株を\nモルフで分子シャペロンが高発現している                    用い、オルガネラ形態を維持したまま細胞破\n",
+      "sha256_fragmento_utf8": "0ec4357979c9a5384ae594758e3987e4ba86854dd9fffc832f18ed30f16a7ed6",
+      "limite_extraccion": "S259 p1 incluye columna ajena de un artículo anterior: sólo se interpretó el artículo Douglas et al.; texto japonés S511 no se trata como resumen inglés. No convertir glifos OCR de unidades sin inspección visual."
+    }
+  ],
+  "objetos_C": [
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "fila": {
+        "#": "C-1062",
+        "Afirmación": "Hatena arenicola incorpora por fagocitosis una célula de Nephroselmis.",
+        "Sujeto": "Hatena arenicola",
+        "Predicado": "depreda_a",
+        "Objeto": "Nephroselmis",
+        "Atribución": "expresa",
+        "Fuente": "S249 resultados; S250 resultados",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "La ingestión fue observada directamente.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "e77b62ff90a47ff15a4a908dbc48d20d86df0832bfa56025e93dbf3860c345d8"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "fila": {
+        "#": "C-1063",
+        "Afirmación": "El simbionte de Nephroselmis aumenta de tamaño y reorganiza estructuras dentro de Hatena.",
+        "Sujeto": "Nephroselmis dentro de Hatena",
+        "Predicado": "posee_rasgo",
+        "Objeto": "remodelación intracelular",
+        "Atribución": "expresa",
+        "Fuente": "S249 resultados",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Los cambios morfológicos se documentaron por microscopía.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "b5b737b36401c9df1faf5ddc0e9697486e9881dc061cf03e6bc51fd805ecf32c"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "fila": {
+        "#": "C-1064",
+        "Afirmación": "Durante la división de Hatena, solo una célula hija hereda el compartimento de Nephroselmis.",
+        "Sujeto": "Hatena arenicola",
+        "Predicado": "posee_rasgo",
+        "Objeto": "herencia asimétrica del simbionte",
+        "Atribución": "expresa",
+        "Fuente": "S249 resultados; S250 resumen",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "La asimetría fue observada en divisiones celulares.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "a2f3c49316a76c36f239051f714f6ea95f15a1b49d97a8096462f8edab78e533"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "fila": {
+        "#": "C-1065",
+        "Afirmación": "La hija sin Nephroselmis conserva un aparato de alimentación y puede capturar otra presa compatible.",
+        "Sujeto": "célula hija de Hatena sin simbionte",
+        "Predicado": "posee_rasgo",
+        "Objeto": "reacquisición horizontal por alimentación",
+        "Atribución": "expresa",
+        "Fuente": "S250 resultados",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "La alimentación fue observada por microscopía de alta resolución.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "1e573f2277f7b6657bc47da1814255a15b559da1dd7125c6a5574c45c2599316"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "fila": {
+        "#": "C-1066",
+        "Afirmación": "Hatena combina transmisión vertical incompleta con readquisición horizontal.",
+        "Sujeto": "Hatena–Nephroselmis",
+        "Predicado": "posee_rasgo",
+        "Objeto": "transmisión mixta asimétrica",
+        "Atribución": "sintesis(C-1064, C-1065)",
+        "Fuente": "S249; S250",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Una hija hereda el socio y la otra debe capturarlo.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "899d2af8d81fedef0a6ede347837a45a04771c2b815758a960611b53cde8d3ce"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "fila": {
+        "#": "C-1067",
+        "Afirmación": "No se localizó una demostración revisada por pares de EGT funcional desde Nephroselmis al núcleo de Hatena con localización y validación de los candidatos.",
+        "Sujeto": "Hatena–Nephroselmis",
+        "Predicado": "carece_de_demostración_funcional*",
+        "Objeto": "EGT funcional revisada por pares con localización y validación",
+        "Atribución": "glosa",
+        "Fuente": "BN-040",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Un listado de candidatos posibles no demuestra origen, inserción nuclear, expresión ni función de una transferencia.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "5307b33ebf13c9b66e4811bbd5f9e539f00234efba0b1942ee708649b8e826ba"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "fila": {
+        "#": "C-1068",
+        "Afirmación": "Los cuerpos esferoidales de Rhopalodia gibba poseen genes de fijación de nitrógeno de afinidad cianobacteriana.",
+        "Sujeto": "cuerpo esferoidal de Rhopalodia gibba",
+        "Predicado": "posee_rasgo",
+        "Objeto": "aparato nif de origen cianobacteriano",
+        "Atribución": "expresa",
+        "Fuente": "S251 resultados",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Las filogenias de 16S y nifD y la fisiología convergen.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "d67ba6051a4346620c5bc0a7499ceff67635d6127046729a36cde328b9bcbdb4"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "fila": {
+        "#": "C-1069",
+        "Afirmación": "El cuerpo esferoidal de Epithemia turgida conserva un genoma cianobacteriano reducido y no fotosintético.",
+        "Sujeto": "cuerpo esferoidal de Epithemia turgida",
+        "Predicado": "posee_rasgo",
+        "Objeto": "genoma reducido especializado en fijación de nitrógeno",
+        "Atribución": "expresa",
+        "Fuente": "S252 resumen y resultados",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "El genoma completo fue secuenciado.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "c8b229cbea7299ec2101032b8556fe184c53f128169fc7758aad83fd378c8c5e"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "fila": {
+        "#": "C-1070",
+        "Afirmación": "Los cuerpos esferoidales muestran que la fijación de nitrógeno puede mantenerse después de perder la fotosíntesis del simbionte.",
+        "Sujeto": "cuerpos esferoidales de Rhopalodia y Epithemia",
+        "Predicado": "pierde_rasgo",
+        "Objeto": "fotosíntesis con retención de fijación de N₂",
+        "Atribución": "sintesis(C-1068, C-1069)",
+        "Fuente": "S251; S252",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Los genomas y la fisiología separan ambas funciones.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "29a83cd104a8b7e7ab9af62a35bd2d7a6c6fdb8986001cc154741b8be98c3c0e"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "fila": {
+        "#": "C-1071",
+        "Afirmación": "El informe final KAKENHI 23117004 declaró 30 genes de Hatena como posibles candidatos de transferencia génica endosimbiótica.",
+        "Sujeto": "genes de Hatena analizados por el proyecto KAKENHI 23117004",
+        "Predicado": "tiene_numero_de_candidatos*",
+        "Objeto": "30 posibles candidatos de EGT",
+        "Atribución": "expresa",
+        "Fuente": "S511 resumen final del proyecto",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Es un informe institucional de proyecto y formula candidatos posibles; no aporta allí validación funcional ni un genoma nuclear completo publicado.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "71be7dec5219dcca40969d20537c4f39300420f23f91d4b3c06e1aa8f362540a"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "fila": {
+        "#": "C-1082",
+        "Afirmación": "El nucleomorfo de Bigelowiella natans mide aproximadamente 373.000 bp y contiene 331 genes.",
+        "Sujeto": "genoma nucleomórfico de Bigelowiella natans",
+        "Predicado": "tiene_valor_medido",
+        "Objeto": "373.000 bp y 331 genes",
+        "Atribución": "expresa",
+        "Fuente": "S258 resumen",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "El genoma fue secuenciado por completo.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "4f4b0b83189de956d4b9646239c7a91d034696cdd02bc599961f358dfe6729df"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "fila": {
+        "#": "C-1083",
+        "Afirmación": "El nucleomorfo de Bigelowiella natans está distribuido en tres cromosomas lineales.",
+        "Sujeto": "genoma nucleomórfico de Bigelowiella natans",
+        "Predicado": "posee_rasgo",
+        "Objeto": "tres cromosomas lineales",
+        "Atribución": "expresa",
+        "Fuente": "S258 resultados",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "La arquitectura se obtuvo del ensamblaje completo.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "c7180a3b57c7fe9dc2c2c73e4cac691c1be9ff5c45a4f40ba916624837378a46"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "fila": {
+        "#": "C-1084",
+        "Afirmación": "El nucleomorfo de Guillardia theta mide aproximadamente 551 kb.",
+        "Sujeto": "genoma nucleomórfico de Guillardia theta",
+        "Predicado": "tiene_valor_medido",
+        "Objeto": "551 kb",
+        "Atribución": "expresa",
+        "Fuente": "S259 resumen",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "El genoma completo fue secuenciado.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "0f22da8e298422f457cf85ed5caad3183cdd9833b1217d0df053152c7a51981b"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "fila": {
+        "#": "C-1085",
+        "Afirmación": "El nucleomorfo de Guillardia theta contiene 17 intrones espliceosomales diminutos y 44 genes solapados.",
+        "Sujeto": "genoma nucleomórfico de Guillardia theta",
+        "Predicado": "tiene_valor_medido",
+        "Objeto": "17 intrones y 44 genes solapados",
+        "Atribución": "expresa",
+        "Fuente": "S259 resumen",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Los recuentos proceden de la anotación completa.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "97023e49dd5b3b6ed1a743c18f04c279ab950891be89d8018221469e0a69f50b"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "fila": {
+        "#": "C-1086",
+        "Afirmación": "Los nucleomorfos de criptófitos y cloraracniófitos tuvieron orígenes independientes en algas rojas y verdes incorporadas.",
+        "Sujeto": "nucleomorfos",
+        "Predicado": "posee_rasgo",
+        "Objeto": "dos orígenes endosimbióticos eucariotas independientes",
+        "Atribución": "expresa",
+        "Fuente": "S258 introducción; S259 introducción",
+        "Aceptación": "consenso amplio",
+        "Fuerza": "alta",
+        "Motivo": "La identidad filogenética de los núcleos donantes es diferente.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "4638569e785f6e6e7b987b7dafc98518897e1f2f0152d383d929b251dbd0da74"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "fila": {
+        "#": "C-1087",
+        "Afirmación": "Un nucleomorfo no es una etapa cronológica universal situada entre endosimbionte y orgánulo.",
+        "Sujeto": "nucleomorfo",
+        "Predicado": "no_equivale_a*",
+        "Objeto": "fase intermedia obligatoria",
+        "Atribución": "sintesis(C-1082, C-1083, C-1084, C-1085, C-1086)",
+        "Fuente": "n/a; síntesis de C-1082–C-1086",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Es un desenlace retenido en dos linajes, mientras otros perdieron el núcleo endosimbiótico.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "ea62edb8edf7d62ec73b3accb92285f3591f7ca372376ce8b630fb6198b5b55f"
+    },
+    {
+      "ruta": "data/afirmaciones/13.csv",
+      "fila": {
+        "#": "C-1637",
+        "Afirmación": "Nakayama et al. situaron el origen único de los cuerpos esferoidales de Rhopalodiaceae aproximadamente en 12 Ma mediante filogenias de hospedador y simbionte e información fósil.",
+        "Sujeto": "origen de cuerpos esferoidales de Rhopalodiaceae",
+        "Predicado": "tiene_edad_estimada",
+        "Objeto": "aproximadamente 12 Ma",
+        "Atribución": "expresa",
+        "Fuente": "S454 resumen; fig. 2",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "La estimación combina reconstrucción filogenética y calibración fósil.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "6284b02900c1cd5fe1ebb98d63be1fa80a5b5f15d925fe36f35cbb1656404e27"
+    },
+    {
+      "ruta": "data/afirmaciones/13.csv",
+      "fila": {
+        "#": "C-1640",
+        "Afirmación": "Frail et al. situaron el ancestro común de las endosimbiosis de Epithemia estudiadas en menos de 35 Ma.",
+        "Sujeto": "origen común de diazoplastos de Epithemia muestreados",
+        "Predicado": "tiene_edad_estimada",
+        "Objeto": "menos de 35 Ma",
+        "Atribución": "expresa",
+        "Fuente": "S456 resumen",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "El límite se aplica al clado muestreado y no reemplaza la estimación aproximada de 12 Ma de otro muestreo.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "cbf2eb14b90098fd0fe4d84a5039eb80a344f4b6e33ba6d3ef6573c663851a11"
+    },
+    {
+      "ruta": "data/afirmaciones/13.csv",
+      "fila": {
+        "#": "C-1641",
+        "Afirmación": "Frail et al. detectaron fragmentos de ADN de diazoplasto integrados en el genoma nuclear de Epithemia clementina, pero las transferencias detectadas eran no funcionales.",
+        "Sujeto": "transferencias diazoplasto-núcleo en Epithemia clementina",
+        "Predicado": "posee_rasgo",
+        "Objeto": "fragmentos integrados no funcionales",
+        "Atribución": "expresa",
+        "Fuente": "S456 resumen; Results",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "El estudio distingue integración física de ADN de transferencia génica funcional.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "86e43d53a95e1373498f776148dc55c93d2dff20561fca0ff7149bd40ec25665"
+    },
+    {
+      "ruta": "data/afirmaciones/13.csv",
+      "fila": {
+        "#": "C-1650",
+        "Afirmación": "El nitroplasto UCYN-A no entra en el recuento estricto de tres porque las fuentes recuperadas documentan importación de proteínas pero no EGT desde UCYN-A al núcleo del hospedador.",
+        "Sujeto": "nitroplasto UCYN-A",
+        "Predicado": "no_satisface_criterio*",
+        "Objeto": "EGT funcional demostrada desde el endosimbionte",
+        "Atribución": "sintesis(C-1058, C-1649)",
+        "Fuente": "S246; S456; BN-111",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Importación de proteínas codificadas por el hospedador y transferencia desde el endosimbionte son evidencias distintas.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "3fd71c5fb3fc1ec5b3bcb1a5ec2e45358ea36f75e706fb5a6381557f0077cab4"
+    },
+    {
+      "ruta": "data/afirmaciones/13.csv",
+      "fila": {
+        "#": "C-1651",
+        "Afirmación": "Los diazoplastos de Epithemia no entran en el recuento estricto porque las transferencias nucleares detectadas eran no funcionales.",
+        "Sujeto": "diazoplastos de Epithemia",
+        "Predicado": "no_satisface_criterio*",
+        "Objeto": "EGT funcional demostrada",
+        "Atribución": "sintesis(C-1641, C-1649)",
+        "Fuente": "S456",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "El criterio aplicado exige transferencia funcional y no solo fragmentos integrados.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila": "35be61d5ae38dd176bde8c1c49a95e8d7ef0747093cc18c85b731f75cff429cc"
+    }
+  ],
+  "tabla43_sha256": "24fa1c7c386343177c0bfdccef64f990ae7c3af0d5172375982d96b4bb3ee2cd",
+  "filas_tabla": [
+    {
+      "fila_fisica_csv": 10,
+      "fila": {
+        "caso ordenado por grado de integración": "Mecanismo: transmisión vertical incompleta con readquisición — *Hatena arenicola*–*Nephroselmis*",
+        "hospedador": "*Hatena arenicola*",
+        "socio": "*Nephroselmis*",
+        "aporte documentado del hospedador; aporte documentado del socio": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-480]",
+        "antigüedad estimada del inicio": "NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+        "transmisión": "vertical incompleta; readquisición horizontal",
+        "genoma del socio comparado con parientes de vida libre": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-481]",
+        "EGT al núcleo; importación de proteínas de vuelta": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-482]",
+        "estado obligado, facultativo o reversible": "reversible por linaje celular: la hija sin socio puede readquirirlo",
+        "filas": "C-1062–C-1067; C-1071; S511; BN-040; BN-111"
+      },
+      "sha256_fila": "39e843ac664e9b7d79bc575c7aa3032ed0d30b98f8fa0be9c19c9ae1a0302934"
+    },
+    {
+      "fila_fisica_csv": 11,
+      "fila": {
+        "caso ordenado por grado de integración": "Mecanismo: cuerpo esferoidal fijador de nitrógeno tras pérdida fotosintética — *Rhopalodia*/*Epithemia*",
+        "hospedador": "*Rhopalodia gibba* y *Epithemia turgida*",
+        "socio": "cuerpo esferoidal cianobacteriano no fotosintético",
+        "aporte documentado del hospedador; aporte documentado del socio": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-483]",
+        "antigüedad estimada del inicio": "aprox. 12 Ma para el origen único inferido de Rhopalodiaceae muestreadas",
+        "transmisión": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-484]",
+        "genoma del socio comparado con parientes de vida libre": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-485]",
+        "EGT al núcleo; importación de proteínas de vuelta": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-486]",
+        "estado obligado, facultativo o reversible": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-487]",
+        "filas": "C-1068–C-1070; C-1637; C-1640–C-1641"
+      },
+      "sha256_fila": "daea44f80a49c9ba5a1b4e6205511d1aab3e3d1d080c8eb173550a8c49179e3e"
+    },
+    {
+      "fila_fisica_csv": 15,
+      "fila": {
+        "caso ordenado por grado de integración": "Mecanismo: endosimbiosis secundaria con núcleo reducido retenido — criptófitos/cloraracniófitos–nucleomorfo",
+        "hospedador": "criptófitos y cloraracniófitos",
+        "socio": "núcleo de alga roja o verde incorporada",
+        "aporte documentado del hospedador; aporte documentado del socio": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-496]",
+        "antigüedad estimada del inicio": "NO LOCALIZADO EN ESTA SESIÓN para el inicio de las dos adquisiciones",
+        "transmisión": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-497]",
+        "genoma del socio comparado con parientes de vida libre": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-498]",
+        "EGT al núcleo; importación de proteínas de vuelta": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-499]",
+        "estado obligado, facultativo o reversible": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-500]",
+        "filas": "C-990; C-1082–C-1087; BN-111"
+      },
+      "sha256_fila": "bc3af965a374e88410000b4eea0185faab56dacfce7606f24f28a45a046b0a89"
+    }
+  ],
+  "hallazgos": [
+    {
+      "fila": 10,
+      "estado": "LECTURA_PARCIAL_S511; S249/S250_NO_COTEJADAS",
+      "aporte": "Informe institucional2016: resumen inglés informa30genes para EGT posible mediante análisis comparativo de transcriptoma/genoma. C1071 puede cotejarse con ese alcance, no con demostración funcional.",
+      "limites": [
+        "El informe no equivale a publicación revisada por pares de validación funcional y no anula BN040 por sí solo.",
+        "S249/S250 no están entre las copias locales halladas; ingestión, herencia asimétrica y readquisición no se certifican desde este informe.",
+        "18.5Gbp en p3 describe secuencia obtenida para Hatena; no tamaño ensamblado de Nephroselmis ni comparador de vida libre.",
+        "Fechas2011–2015/2016 son del proyecto/informe, no edad de inicio evolutivo.",
+        "Los hallazgos de cloraracniófitos y Perkinsus del mismo informe no se adjudican a Hatena."
+      ]
+    },
+    {
+      "fila": 11,
+      "estado": "LECTURA_PARCIAL_S456; NO_TRASLADAR_TAXONES",
+      "aporte": "S456 estudia E.clementina/E.pelagica. Abstract2 <35Mya, C1640 conserva ese límite y su diferencia respecto de12Ma. Results distingue NUDT no funcional de EGT funcional y seis candidatos de proteínas del hospedador en fracción enriquecida.",
+      "limites": [
+        "No se reemplazan Rhopalodia gibba/E.turgida de la celda por E.clementina/E.pelagica sin una descomposición explícita. S251/S252/S454 aún no cotejadas aquí.",
+        "418Mbp y60Mbp son genomas del hospedador, no del diazoplasto ni comparador de vida libre.1585–1848 son genes codificantes, no pb.",
+        "No detectar funcionalidad no demuestra imposibilidad ni ausencia universal; seis candidatos enriquecidos no prueban importación/función individual.",
+        "Texto s6 presenta754proteínas como43% y luego48%: conservar diferencia interna, no recalcular/arreglar ni mezclar denominadores.",
+        "El umbral de homología descarta regiones contiguas <500bp; no transformar búsqueda acotada en ausencia de transferencia.",
+        "Se leyeron Methods s10–19 completos; suplementos y referencias experimentales/fósiles no se consideran leídos por citarse."
+      ]
+    },
+    {
+      "fila": 15,
+      "estado": "LECTURA_PARCIAL_S259; S258_NO_COTEJADA",
+      "aporte": "S259 publica551kilobases(resumen) y551,264bp(p1092) para nucleomorfo deGuillardia theta; tres cromosomas,464genes codificantes putativos,17intrones y44genes solapados. Se leyó Methods sobre secuenciación/anotación.",
+      "limites": [
+        "~350Mb deFig1 corresponde al núcleo hospedador; no es un pariente de vida libre que resuelva BN498.",
+        "No adjudicar los valores deG.theta aBigelowiella; S258 no recuperada localmente en esta lectura.",
+        "Importación de numerosos productos se infiere desde genes faltantes; experimento de extensión Nterminal de rubredoxina se atribuye aWastl yMaier2000ref18, no leído aquí.",
+        "C1085 contiene dos recuentos independientes; evidencia de ambos no resuelve atomicidad de la fila. C1082 también combina tamaño y número, pero su fuenteS258 no se cotejó.",
+        "La antigüedad general de cientos de millones de años no da dos fechas nominales de adquisiciones.",
+        "Captura pdftotext conserva artefactos de glifos: no certificar unidades microscópicas desde OCR ni mezclar el artículo adyacente del PDF."
+      ]
+    }
+  ],
+  "cobertura_acumulada": "19filas inventariadas;18casos tienen al menos lectura primaria/institucional parcial en checkpoints1–5; Perkinsela(fila7) excluida de revisión científica independiente por autoría del lector en la propuestaS240. Esto no mide completitud por campo ni cierre.",
+  "pendientes": [
+    "Cotejar primarias todavía no disponibles/leídas y cada campo del literal§9; no imponer método homogéneo ausente del encargo.",
+    "Mantener NO_CONFORME/huecos documentados hasta propuesta explícita y revisión nominal; ninguna de estas lecturas modifica consultas históricas BN ni demuestra ausencia biológica.",
+    "No se aprueba BN134, MREQ0032/R0200,19filas, censo ni segunda revisión global."
+  ]
+}

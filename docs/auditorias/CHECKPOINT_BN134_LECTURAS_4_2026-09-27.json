@@ -1,0 +1,541 @@
+{
+  "tipo": "CHECKPOINT_LECTURA_INDEPENDIENTE_PARCIAL_NO_CIERRE",
+  "revisor": "/root/inspeccion_relojes",
+  "fecha_utc": "2026-09-27T16:44:52Z",
+  "antecedente": {
+    "ruta": "docs/auditorias/CHECKPOINT_BN134_LECTURAS_3_2026-09-27.json",
+    "sha256": "3afed225c2f5e6812f865fa8f1f19ef74470756554357a7c87e9b0406dde7d0c"
+  },
+  "alcance": "BN134/table43: lectura primaria adicional de tres asociaciones; no integración, no nueva firma global ni cierre de las 19 fichas.",
+  "captura": {
+    "artefactos": [
+      {
+        "clave": "S253",
+        "ruta": "fuentes/S253 [2017] Dynamics of Sequestered Cryptophyte Nuclei in Mesodinium rubrum during.xml",
+        "sha256": "136313ab3722160d5f91207257b6ec242ec0d689bac56bbc041770fbbcf3f970"
+      },
+      {
+        "clave": "S254",
+        "ruta": "fuentes/S254 [2019] Genes functioned in kleptoplastids of Dinophysis are derived from hapt.xml",
+        "sha256": "21201411cb017df441df0de3ef68e5ea2d3771cfd7a0f7a23df9ea7e0e1c430c"
+      },
+      {
+        "clave": "S256",
+        "ruta": "fuentes/S256 [2013] Genome Analysis of Elysia chlorotica Egg DNA Provides No Evidence for.xml",
+        "sha256": "e6feb45834db7ba8e6ae1b183c06fae6f609c419ce0fa3178844e3f32a598bd0"
+      }
+    ],
+    "pasajes": [
+      {
+        "fuente": "S253",
+        "id_seccion": "sec3",
+        "localizador": "Cultures, párrafo directo 1",
+        "pasaje": "Cultures of Mesodinium rubrum (MBL-DK2009) and Teleaulax amphioxeia (SCCAP K-0434; SCCAP) were established using single cells isolated from Helsingør harbor, Denmark, in 2009. Both species were grown in f/2 medium based on autoclaved seawater (Guillard, 1975) with a salinity of 30 and maintained in 24-well tissue culture plates (TPP, Switzerland). Both species were grown at 15°C ± 1.0 in a temperature regulated room, under a photon irradiance of 100 μmol photons m-2 s-1 (PAR, 400–700 nm), and on a light:dark cycle of 14:10. Light was provided by cool white fluorescent tubes (OSRAM, 58W, 840). Irradiance was measured (in seawater) at the level of incubation flasks using a light meter equipped with a spherical quantum sensor (ULM and US-SQS/L, Walz GmbH, Germany). T. amphioxeia was supplied as prey at a predator:prey ratio of approximately 10:1 when M. rubrum was transferred weekly to new medium.",
+        "sha256_texto_normalizado_sin_LF": "06fec23a8b3af876ec4822c82b8034f844abbf3ff3136d1765218e680a841e74"
+      },
+      {
+        "fuente": "S253",
+        "id_seccion": "sec12",
+        "localizador": "Nuclei of Prey and Well-Fed Mesodinium rubrum, párrafo directo 2",
+        "pasaje": "After staining with a combination of Hoechst 3325 and CellMask Green, the ciliate micronucleus always emitted stronger fluorescence than the two macronuclei (Figures 2B,C). EPNs were typically spherical (Figure 2C), while CPNs varied from spherical to irregular in shape (Figure 2C). EPNs were never clustered close together, and none of 181 EPNs examined during the experiment showed evidence of fusing with another EPN or a CPN. Dividing M. rubrum cells were common in stained preparations, but none of 388 CPNs examined for the experiment appeared to be undergoing nuclear division. The location, size, and shape of CPNs present in dividing M. rubrum cells (Figure 9) were indistinguishable from that of CPNs occurring in non-dividing cells.",
+        "sha256_texto_normalizado_sin_LF": "868ff60c56e418a024bc87349f2149c4cc1914f8db40b7b51bfa5e5ea6110157"
+      },
+      {
+        "fuente": "S253",
+        "id_seccion": "sec16",
+        "localizador": "Inorganic Carbon Uptake, párrafo directo 1",
+        "pasaje": "Mesodinium rubrum maintained an inorganic carbon uptake of 45.2 ± 2.5 pg C cell-1 h-1 (n = 6) until Day 11 (Figure 3C). Subsequently, photosynthetic activity steadily decreased in conjunction with prey depletion, reaching a value of 16 ± 1.4 pg C cell-1 h-1 at Day 29. Over the course of the experiment, inorganic carbon uptake displayed a direct relationship to the prevalence of cells with a CPN (r2 = 0.955, p < 0.0001; Figure 4). No relationship was observed between inorganic carbon uptake and the number of chloroplasts per cell (r2 = 0.0, p = 1; Figure 4).",
+        "sha256_texto_normalizado_sin_LF": "9839c85fb94bd22f3fd21d477f805fe382287b025c2a64e55aa06ffcfd27f6f5"
+      },
+      {
+        "fuente": "S253",
+        "id_seccion": "sec23",
+        "localizador": "Formation and Enlargement of the CPN, párrafo directo 3",
+        "pasaje": "Our results support the alternative hypothesis that CPNs are formed by the relocation of a single EPN from the periphery to the center of the M. rubrum cell where it becomes part of the ciliate-cryptophyte nuclear complex and increases in size without fusing with EPNs. Under that scenario, EPNs remaining at the periphery of cells after formation of a ‘new’ CPN might be digested, or might be distributed to daughter cells during division of M. rubrum where they would be available to form a ‘new’ CPN. The latter possibility assumes that CPNs do not divide along with the ciliate, as our data suggest (see below). If EPNs are distributed to daughter cells to form ‘new’ CPN, then the mean number of EPNs cell-1 would influence the number of cell divisions that could occur without a decline in the frequency of M. rubrum with a CPN. That seems to be the case in our starvation/refeeding experiment, as M. rubrum in the low, medium, and high prey treatments had a maximum mean number EPNs cell-1 of 1, 2, and 5 divided 3, 4, and 5 times, respectively, before showing a drop in CPN frequency.",
+        "sha256_texto_normalizado_sin_LF": "6a3b8b71e03a7bddd8ee3370dc67b9b11a1acfd4c38322b5e7e44e79cca354d5"
+      },
+      {
+        "fuente": "S253",
+        "id_seccion": "sec24",
+        "localizador": "Lack of Division and Disappearance of the CPN, párrafo directo 1",
+        "pasaje": "Our results imply that the CPN of M. rubrum does not divide. Not only did we fail to observe indications of division in any of the more than 600 CPNs examined, CPNs of dividing M. rubrum were indistinguishable from the CPNs of non-dividing cells. Also, CPN prevalence decreased with division of host cells as prey were depleted, suggesting dilution of CPN cell-1 due to lack of CPN division. As mentioned above, the total number of ingested prey nuclei (EPNs + CPNs) ml-1 as prey were depleted remained relatively constant, due to apparent transformation of EPNs into CPNs. Were CPNs to have divided during that time, total ingested prey nuclei ml-1 should have increased. Hence, during cell division of M. rubrum, the CPN appears to be inherited by only one of the two daughter cells. The lack of the ability of M. rubrum to divide the CPN has previously been reported by Johnson et al. (2007). During prey starvation they found a disappearance of the CPN (termed kleptokaryon in their study) in M. rubrum over time and could estimate a half time of its disappearance. Hansen and Fenchel (2006) and Kim et al. (2016), asserted that the CPN in M. rubrum is able to divide at least once in prey starved cultures, since cells that had undergone one cell division all had a CPN. Based on our observations, however, their results could be explained by the retention of EPNs prior to cell division and distribution of EPN to daughter cells to generate CPNs, rather than by division of the CPNs.",
+        "sha256_texto_normalizado_sin_LF": "e10eece02ae4e8dc301f757a58b16ce5d7a4c40967abacb28e83226c12743dfe"
+      },
+      {
+        "fuente": "S253",
+        "id_seccion": "sec24",
+        "localizador": "Lack of Division and Disappearance of the CPN, párrafo directo 2",
+        "pasaje": "Through the present study, enlargement of the CPN was inferred to result from an increase in size of only one EPN. However, one question still remains to be answered: what causes enlargement of the CPN. Prior studies (Hibberd, 1977; Kim et al., 2016; Nam et al., 2016) have provided ultrastructural images of the enlarged prey nucleus (i.e., CPN) within M. rubrum. Here the chromosomes seemed to be untangled or less dense, the nucleolus had a large size and large amounts of nucleoplasm surrounded the expanded nuclear envelope. We also observed similar morphological changes of the CPN under the confocal microscope, with less dense chromosomes and an enlarged nucleolus present in large irregular shaped CPNs (Supplementary Figure S2). The chromosome just seemed to be loose or swollen, but the possibility of replication cannot be ruled out. Surprisingly, two enlarged nucleoli were found in one CPN, a phenomenon that also appeared in the study of Johnson et al. (2007). Nevertheless our quantitative data do not indicate that M. rubrum can replicate the CPN and the results seem inconsistent with a recent study by Qiu et al. (2016). They observed gene transcripts for prey nucleus replication on field populations of M. rubrum. Since their study was carried out on field populations, it is difficult to interpret their data. It is possible that M. rubrum population they studied function differently than those isolates from Korea, Denmark, and Antarctica that have been studied in detail in laboratory culture. After all six clades (Clades A–F) of the M. rubrum/M. major species complex have been described recently (Herfort et al., 2011; Johnson et al., 2016). However, it is also possible that the M. rubrum population studied by Qiu et al. (2016) functions similar to the ones studied in detail in the laboratory, but the authors may have simply caught M. rubrum cells that recently ingested a diving cryptophyte cell. Future studies will show which of the two interpretations are right.",
+        "sha256_texto_normalizado_sin_LF": "82f45bf163a421fe6005a9204fba22b336afd7043a241166d605efe0274e1d37"
+      },
+      {
+        "fuente": "S253",
+        "id_seccion": "sec25",
+        "localizador": "Prey Nucleus Effects on Photosynthetic Ability of M. rubrum, párrafo directo 2",
+        "pasaje": "The sequestered prey nucleus has been inferred to allow the host cell to exploit photosynthetic performance of its sequestered prey chloroplasts; e.g., the dinoflagellates Amylax triacantha, Nusuttodinium aeruginosum, and N. myriopyrenoides and the ciliate M. rubrum (Johnson and Stoecker, 2005; Johnson et al., 2007; Kim et al., 2014, 2016; Onuma and Horiguchi, 2015). A few molecular and transcriptome studies focusing on the photosynthetic ability of M. rubrum in association with the sequestered prey nucleus (Johnson et al., 2007; Lasek-Nesselquist et al., 2015; Kim et al., 2016) have shown expression of nuclear-encoded plastid-targeted algal genes. Subsequently, the retained prey nucleus was suggested to mainly contribute to sustained chloroplasts function (Johnson et al., 2007; Hansen et al., 2012; Lasek-Nesselquist et al., 2015; Kim et al., 2016). It has previously been shown that photosynthetic activity in different M. rubrum strains declines in prey starved cultures (Johnson and Stoecker, 2005; Hansen and Fenchel, 2006; Johnson et al., 2007). It has also been shown that the declines in photosynthetic parameters coincided with the loss of CPN (called prey nuclei) from M. rubrum cells, implicating a possible functional role for retained prey nuclei (Johnson and Stoecker, 2005; Johnson et al., 2007). Our work confirms that the presence of a CPN substantially affects the photosynthetic performance of the M. rubrum chloroplasts. A reduction in prevalence of the CPNs in starved populations of M. rubrum led to a significant decline in inorganic carbon uptake while chloroplast number cell-1 showed little change. This result might help to explain the formation of the ‘CCN’ complex; the position could facilitate the gene exchange related with nuclear-encoded, chloroplasts targeted genes for stable photosynthesis, between the host nuclei and prey nucleus (Martin et al., 1998; Martin and Herrmann, 1998). Even though our results imply that a CPN is involved with photosynthetic ability of M. rubrum, it cannot be ruled out that the ciliate nuclei also participate in the photosynthetic ability of M. rubrum. We do not know whether retention of a CPN and chloroplasts derived from prey in M. rubrum is an evolutionary step toward establishing permanent chloroplasts, but M. rubrum is notable for showing the unique photosynthetic performance from the acquired chloroplasts and nucleus of prey.",
+        "sha256_texto_normalizado_sin_LF": "9236a71809e415843b63bf06b7028ac65fca1dc3aaead5e5cd932be40b1d32f5"
+      },
+      {
+        "fuente": "S253",
+        "id_seccion": "sec25",
+        "localizador": "Prey Nucleus Effects on Photosynthetic Ability of M. rubrum, párrafo directo 3",
+        "pasaje": "Hansen et al. (2012) proved that M. rubrum chloroplasts derived from T. amphioxeia can be replaced by chloroplasts derived from T. acuta. Whether or not the sequestered prey nucleus was simultaneously replaced, however, remains unknown. Addressing the possibility of replacement of the prey nucleus in M. rubrum may enhance our understanding of sequestration, enlargement, and function of the prey nucleus inside M. rubrum.",
+        "sha256_texto_normalizado_sin_LF": "6205fc3affbc206fdb50310085f64e5f4f3c83a4c2dd43dd3034fc05d9722d0d"
+      },
+      {
+        "fuente": "S253",
+        "id_seccion": "sec26",
+        "localizador": "Model for CPN Maintenance and Increase in Size, párrafo directo 1",
+        "pasaje": "Based on the results of our study, we propose the following model to explain the dynamics of acquisition, enlargement, and distribution of prey nuclei to daughter cells in Mesodinium rubrum. When M. rubrum having only three ciliate nuclei (one micronucleus and two macronuclei positioned at the center of the cell) feeds on the cryptophyte Teleaulax amphioxeia, prey nuclei (i.e., EPNs) are acquired at the periphery of the cell. The number of acquired nuclei is equal to the number of prey ingested (Figure 9). Subsequently, one of the EPNs relocates to the center of the cell (or anterior to the three ciliate nuclei) to become a CPN, thus forming a CCN complex. The newly formed CPN is small at first, but continuously increases in size over time, without fusing with EPNs that persist in the cell. With division of M. rubrum, the enlarged CPN does not divide and is inherited by only one of the daughter cells, with the other daughter cell having the possibility of receiving one or more of the persisting EPNs. If the daughter cell lacking a CPN receives one or more EPNs, then a single EPN relocates to the center of the cell to form a CCN complex and a CPN which enlarges over time. The inherited CPN continues to enlarge until reaching maximum size as seen in starved M. rubrum. Once the ‘old’ inherited CPN senesces, it can be replaced by a new CPN if one or more EPNs are present in the peripheral cytoplasm of M. rubrum or are acquired through feeding.",
+        "sha256_texto_normalizado_sin_LF": "9cdeb1915c205b9c095f600bd12d61f4dc008d2453a015c6b40f9ac534510952"
+      },
+      {
+        "fuente": "S253",
+        "id_seccion": "sec27",
+        "localizador": "Conclusion, párrafo directo 1",
+        "pasaje": "Our study show that the sequestered prey nucleus (CPN) associated with the CCN complex (Cryptophyte-Ciliate Nuclear complex) of M. rubrum is derived from a single prey nucleus, enlarges over time without fusing with other ingested prey nuclei (EPNs), does not divide, and is inherited by only one daughter cell when M. rubrum divides. Also, EPNs present in M. rubrum possessing a CPN can be inherited by and form a CPN in the daughter cell that does not receive the parental CPN. How the EPN-CPN system of M. rubrum works when the ciliate is fed a mixture of prey species is unknown. Will M. rubrum then contain two CPNs or can one CPN control the chloroplasts from two species? To elucidate this, development of species specific molecular techniques is required. Our study was conducted using M. rubrum isolated from Danish waters, while reports of fusion of ingested prey nuclei to form the enlarged prey nucleus (i.e., CPN) of the CCN complex (Kim et al., 2016; Nam et al., 2016) was based on a Korean strain (MR-MAL01) of Mesodinium cf. rubrum. Since our Danish M. rubrum and the Korean M. cf. rubrum differ at the strain level and may even represent different species, it is possible that the two cultures process ingested prey nuclei in different way. Additional studies using the Korean isolate of M. cf. rubrum and other isolates of M. rubrum from other parts of the world may help to resolve this issue.",
+        "sha256_texto_normalizado_sin_LF": "663b90f8c6965bfe20e0afb47acb3ccd9098c4bcfcff07b88447ee477afca8ef"
+      },
+      {
+        "fuente": "S254",
+        "id_seccion": "Sec1",
+        "localizador": "Introduction, párrafo directo 2",
+        "pasaje": "Dinophysis spp. can serve as potential models for studying plastid establishment since they acquire plastids from their ciliate prey Mesodinium rubrum12, which itself derives plastids from its cryptophyte prey9,13. Therefore, Dinophysis spp. acquire plastids of cryptophyte origin (kleptoplastids). Although Dinophysis spp. primarily depend on their prey for nutrition, they can survive for several months without feeding by relying on photosynthesis through kleptoplastids14,15. However, unlike permanent plastids, kleptoplastids in Dinophysis spp. are not maintained for a sufficiently long-term and eventually need to be replenished via the consumption of more prey. Expression of genes related to cryptophyte plastid function and maintenance is lower in D. acuminata than in completely phototrophic algae with permanent plastids16, suggesting that D. acuminata cannot establish permanent plastids. However, products of at least five genes are reportedly transported to kleptoplastids, three of which are acquired by LGT from fucoxanthin dinoflagellates, haptophytes and cryptophytes16. Furthermore, additional genes that likely function in plastids have been reported17, although their phylogenetic origins have not been analysed in detail. Studies conducted to date have focused on D. acuminata alone, and the extent of dominance of laterally transferred genes in the kleptoplastids of Dinophysis remains unknown.",
+        "sha256_texto_normalizado_sin_LF": "7eb0b40e0c09e2fe6850d93876f9eedc478ad7b0d8893d1559c3a8eb71a898c1"
+      },
+      {
+        "fuente": "S254",
+        "id_seccion": "Sec3",
+        "localizador": "Genes expressed in kleptoplastid-retaining D. fortii, párrafo directo 2",
+        "pasaje": "Based on the assigned EC numbers and annotated descriptions, 58 of the amino acid sequences were found to be related to isoprenoid, carotenoid, porphyrin and chlorophyll biosyntheses as well as to photosynthesis; all sequences were registered with DDBJ as transcriptome shotgun assembly (TSA) sequences (Supplementary Table 2). High-resolution phylogenetic trees revealed that 12 D. fortii enzymes originated from other organisms, while another 13 originated from peridinin dinoflagellates. Of note, in phylogenetic trees, almost all proteins identified protein in D. fortii branched with those in D. acuminata with high statistical support and genes of both species shared almost the same evolutionary backgrounds.",
+        "sha256_texto_normalizado_sin_LF": "06cec0d2c97d906541995c326fac6e18df0c19c776f84e1f406e5a93f2763896"
+      },
+      {
+        "fuente": "S254",
+        "id_seccion": "Sec7",
+        "localizador": "Discussion, párrafo directo 1",
+        "pasaje": "In this study, we examined the origins of genes encoding D. fortii proteins, which are involved in the biosyntheses of porphyrins, chlorophylls and isoprenoids as well as in photosynthesis. We identified 58 proteins involved in these processes, 30 of which originated from peridinin dinoflagellates, 21 from other species via LGT and the origin of the remaining 7 could not be identified. Our findings indicate that the mosaic origin of plastid genes may be a common characteristic of Dinophysis spp. and that LGT occurred in common ancestral species of D. fortii and D. acuminata. Moreover, gene replacement may have occurred, followed by LGT, which is rather rare in some pathways. All proteins involved in porphyrin and isoprenoid biosyntheses appear to have originated from peridinin dinoflagellates, although the phylogenies of three of these proteins (HemL, C and D) could not be resolved in the present study (Supplementary Fig. 1). In addition, HemH originated from peridinin dinoflagellates, although it formed a cluster with the HemH of red algae and delta-proteobacteria (Supplementary Fig. 1j). According to a previous phylogenetic analysis, HemH originated from proteobacteria19. Thus, the ancestral species of the peridinin dinoflagellates likely obtained HemH from red algae.",
+        "sha256_texto_normalizado_sin_LF": "41ec97602e344bcff0ec60077f21ea4fda81f52c099f653488c27405050250ef"
+      },
+      {
+        "fuente": "S254",
+        "id_seccion": "Sec7",
+        "localizador": "Discussion, párrafo directo 5",
+        "pasaje": "Our findings indicated that in Dinophysis, the genes involved in porphyrin, chlorophyll and isoprenoid biosyntheses as well as in photosynthesis are acquired from fucoxanthin dinoflagellates, haptophytes, chlorarachniophytes, cyanobacteria and cryptophytes via LGT (Fig. 4a). Furthermore, the D. fortii genome may harbour other proteins encoded by genes acquired via LGT because approximately half of the analysed proteins were homologues of proteins of the peridinin dinoflagellate Symbiodinium microadriaticum, whereas the remainder were homologues of proteins of other organisms, particularly haptophytes (2.5% of Emiliania huxleyi and 1.6% of Chrysochromulina sp.; Fig. 4b). In contrast, we obtained very little evidence of LGT from cryptophytes (0.7% of Guillardia theta, Fig. 4b). These results suggest a close relationship between ancestral Dinophysis spp. and haptophytes and/or fucoxanthin dinoflagellates during the course of evolution. Conventionally, the phagocytotic digestion of other organisms has been considered the driving force for the acquisition of genes from other organisms (according to the ‘you are what you eat’ ratchet model26). Reportedly, D. fortii possesses digestive food vacuoles in their body27. In addition, our results indicate that the target genes in Dinophysis were derived from various organisms. Therefore, the major LGT events likely occurred within the common ancestors of Dinophysis spp., and their close relationships with symbionts accelerated gene flow, as illustrated in the ‘shopping bag’ model28. Once the ancestral species of Dinophysis began engulfing or living in the proximity of haptophytes and/or fucoxanthin dinoflagellates, the peridinin plastid may have reduced along with the gene flow to the Dinophysis genome from the potential symbionts. Phalacroma mitra belonging to a sister linage of Dinophysis29 predominantly derived kleptoplastids from haptophytes and may have continued to derive these even after the species diverged. Conversely, although plastids of peridinin dinoflagellate origin are generally considered to have been derived from red algae, some studies have postulated these to have been derived from haptophytes2,30. Moreover, the heterotrophic dinoflagellate Pfiesteria piscicida has been reported to harbour genes derived from fucoxanthin dinoflagellates31. Based on this evidence, we suggest that the genes derived from fucoxanthin dinoflagellates and/or haptophytes have been either vertically inherited from the ancestor of dinoflagellates and/or horizontally transferred from haptophytes as in fucoxanthin dinoflagellates. Nonetheless, in the present study, since the major genes acquired via LGT originated from haptophytes and/or fucoxanthin dinoflagellates, the relationship between ancestral Dinophysis and haptophytes and/or fucoxanthin dinoflagellates may have remained steady. Since such kleptoplastids were not permanently retained in Dinophysis, its ancestors may have been required to continue feeding on other organisms to derive plastids. Consequently, LGT may have occurred from various organisms such as cyanobacteria and chlorarachniophytes (Fig. 1b, e). Because the extant Dinophysis spp. feed on other potential prey organisms in addition to M. rubrum32, LGT from other organisms is possible in these species. However, this scenario is only an evolutionary hypothesis (Fig. 5) and remains to be discussed in the light of further evidence and other speculations. During the course of evolution of kleptoplastids in Dinophysis from the time when they began feeding on M. rubrum and utilising the derived plastid, an evolutionary transition towards the retention of plastids obtained from cryptophytes may have begun before the plastids of haptophyte origin were established.Figure 4(a) The deduced origins of proteins involved in porphyrin, chlorophyll, isoprenoid and carotenoid biosyntheses as well as in photosynthesis, and (b) the top 10 species in the Basic Local Alignment Search Tool (BLAST) search are shown. Yellow, green, blue, pink and grey boxes in (a) indicate proteins related to the biosynthesis pathways for porphyrins (haem), chlorophylls, isoprenoids and carotenoids, as well as photosynthesis, respectively. Names presented in black and grey indicate identified and unidentified proteins in this study, respectively. Pie charts present identified proteins, and the colours denote proteins originated from peridinin dinoflagellates (orange), fucoxanthin dinoflagellates (yellow), haptophytes (blue), chlorarachniophytes (magenta), cryptophytes (light blue) and cyanobacteria (grey). White pie charts indicate proteins for which the origin is unclear due to a low phylogenetic tree resolution. ‘G’ in the ChlI pie chart indicates that the ChlI gene was coded in the chloroplast genome of T. amphioxeia (accession no. YP_009159192). In (b), homologous species in the BLAST search are arranged by relative abundance in descending order in a clockwise direction.Figure 5Schematic illustration of the proposed mechanism of plastid acquisition in Dinophysis. The model proposed by Bodył (2018)2 was modified. (1) A common ancestor of dinoflagellates, perkinsids, apicomplexans, colpodellids and chromerids acquired plastids from Ochrophyta. (2) The ancestor of peridinin dinoflagellates acquired a haptophyte plastid and evolved into both the peridinin and fucoxanthin dinoflagellates that exist today. (3) Dinophysis retained the original haptophyte plastid or evolved a peridinin plastid and then acquired a new plastid from either haptophytes or Kareniaceae, which possess the original haptophyte plastid. Dinopysis subsequently evolved into two lineages: a lineage that primarily possessed the haptophyte plastid, e.g. Phalacroma mitra, and (4) a lineage that switched from using a haptophyte to using a cryptophyte plastid via Mesodinium.",
+        "sha256_texto_normalizado_sin_LF": "efe893342c073dcbb88a23d1749199d17aad20ce098a74f2f016109a44c07934"
+      },
+      {
+        "fuente": "S254",
+        "id_seccion": "Sec9",
+        "localizador": "Establishment of clonal strains, párrafo directo 2",
+        "pasaje": "D. fortii culture was established from a seawater sample collected from Saloma Lake, Japan (143°148′E, 44°15′N) in October 2015. Cells were picked up by micropipetting and rinsed several times in filtered seawater (0.22 µm). The established D. fortii culture was maintained by re-inoculating 15 mL of culture (500–1,000 cells mL−1) into 150 mL of M. rubrum culture (containing 500–1,000 cells mL−1; 1:4 dilution of fresh culture medium) in 250-mL polycarbonate Erlenmeyer flasks once every 3 weeks under the same conditions as outlined above.",
+        "sha256_texto_normalizado_sin_LF": "34a9796a29be39f75e3e67dd6f98393ec9587cae989ed7f309568f5b62b60630"
+      },
+      {
+        "fuente": "S254",
+        "id_seccion": "Sec10",
+        "localizador": "Culture conditions for RNA sequencing, párrafo directo 2",
+        "pasaje": "At the start of the experiment, M. rubrum cultures were transferred D. fortii cultures (in duplicate) at a predator:prey ratio of 1:10, thus allowing D. fortii to acquire and retain plastids from M. rubrum. After 5 days, D. fortii cultures were filtered through a 20-µm nylon mesh to remove any remaining M. rubrum cells, and the filtered culture media were filtered again through 8-µm polycarbonate filters (GE Healthcare, Tokyo, Japan). D. fortii cells were then re-inoculated into culture media devoid of prey and incubated for 1 week. Thereafter, D. fortii cells were once again trapped by filtering the media through a 20-µm nylon mesh and collected by centrifugation at 5,000 × g for 2 min. The cells were immediately immersed in RNALater (Thermo Fisher Scientific, Waltham, MA, USA), left overnight at 4 °C and stored at −80 °C until further use.",
+        "sha256_texto_normalizado_sin_LF": "6d5a1e33d4a1c2721627323faf3fa7f96251d472a1ff26a35ddf65dc4b9ed290"
+      },
+      {
+        "fuente": "S254",
+        "id_seccion": "Sec12",
+        "localizador": "Sequence analysis, párrafo directo 1",
+        "pasaje": "Sequences from individual samples were generated using the bcl2fastq pipeline ver. 2.17 (Illumina, Inc.). Any adapter sequences, low-quality ends (<QV30) and unpaired reads were removed from the sequences using Trimmomatic36. The sequence length and the quality of the remaining reads were confirmed using FastQC37, then the remaining paired-end reads were assembled using Trinity18 using the ‘-min_kmer_cov = 2′ command option and under default settings for all other options. ORFs of >300 bp were extracted from the assembled sequences and translated into amino acid sequences using TransDecoder38. ORFs of 95% homologous amino acid sequences were clustered using the CD-HIT programme39 using the ‘–c 0.95′ command option and under default settings for all other options to remove redundant amino acid sequences. The remaining amino acid sequences were searched against those of T. amphioxeia and M. rubrum using the Protein Basic Local Alignment Search Tool (BLASTP) programme, with a threshold of sequence homology of >98% identity to remove the amino acid sequences of the prey species.",
+        "sha256_texto_normalizado_sin_LF": "270fe307fe9095032e836b352d5cf27b6e25949361e2fb75435cd0978a135aa6"
+      },
+      {
+        "fuente": "S254",
+        "id_seccion": "Sec14",
+        "localizador": "Phylogenetic analysis, párrafo directo 1",
+        "pasaje": "Amino acid sequences of several organisms, including Viridiplantae, Rhodophyta, Stramenopiles, Haptophyta, Cryptophyta, Chromerida, Chlorarachniophyta and Dinoflagellates were obtained from public databases (Supplementary Tables 3 and 4). Protein sequences several organisms were retrieved based on their homology to the target proteins of D. fortii using the BLASTP programme. Multiple sequence alignments were performed using MAFFT ver. 7.21249, and gaps were automatically trimmed by trimAl50 using the ‘–automated1′ command option and under default settings for all other options. The best-fit evolutionary model for each alignment was identified by ModelFinder51 using the Akaike information criterion (Supplementary Table 4) and subjected to the maximum-likelihood (ML) and Bayesian phylogenetic analyses. ML trees were inferred using RAxML ver. 8.2.452 with 100 bootstrap replicates, while the posterior probabilities of nodes in ML trees were calculated with MrBayes ver. 3.1.253 using a Metropolis-coupled Markov chain Monte Carlo procedure starting from a random tree and sampled every 100 generations for a total of 1 million generations. One heated and three cold chains were simultaneously started, and the best fitting substitution model for each protein set was used for analyses. The initial 25% of the sampled trees were discarded as ‘burn in’ prior to the construction of the consensus phylogeny.",
+        "sha256_texto_normalizado_sin_LF": "eb761bfd49905e608c271481e1388d411ec0d0b424ffff3771fd9e68c88ed047"
+      },
+      {
+        "fuente": "S256",
+        "id_seccion": "sec1",
+        "localizador": "Introduction, párrafo directo 3",
+        "pasaje": "Sequence analysis of transcript data from multiple adult photosynthetic E. chlorotica has provided conflicting evidence for Vaucheria- or other algal-derived transcripts in this animal (Pelletreau et al. 2011; Pierce et al. 2012). In the initial transcriptome studies carried out by our laboratory, no evidence was found in the E. chlorotica raw or assembled transcripts for horizontally transferred algal genes (Pelletreau et al. 2011). This was based on Basic Local Alignment Search Tool (BLAST) analysis against the nonredundant National Center for Biotechnology Information (NCBI) database and also by using Phylosort, a phylogenomic pipeline designed to identify candidates of gene transfer (Moustafa et al. 2009). Although a handful of putatively transferred genes (mostly of bacterial or viral origin) emerged from these analyses, they were neither algal derived nor involved in photosynthetic processes. This study complemented the results obtained by Wägele et al. (2011) whose partial transcriptome data from two, albeit very different kleptoplastic sea slugs (E. timida and Plakobranchus ocellatus), also revealed no evidence for HGT. In contrast, Pierce et al. (2012) reported the presence of 111 algal transcripts, 52 of which are the products of nuclear genes, in the adult nuclear genome of E. chlorotica. Although each of these transcripts was only found as a singleton read in the animal transcriptome library, and none were greater than 90 bp in length, these authors presumed the presence of these transcripts indicated HGT from the algal nucleus and integration into sea slug genomic DNA (Pierce et al. 2012). More recent data clearly indicate the presence of algal transcripts in the form of singletons in the animal transcriptome; however, no data to date provide strong evidence for integration of intact algal nuclear genes into the sea slug genome or, more specifically, into the germ line (also see discussion with supplementary fig. S1, Supplementary Material online).",
+        "sha256_texto_normalizado_sin_LF": "564218016cced259dacaa97c2334a0aa6b4851786eb4e532592c4353992f5281"
+      },
+      {
+        "fuente": "S256",
+        "id_seccion": "sec1",
+        "localizador": "Introduction, párrafo directo 4",
+        "pasaje": "Given these conflicting data, we took the direct approach of generating significant genome data from naturally aposymbiotic E. chlorotica egg DNA that had never come in contact with algal prey. We analyzed individual genome reads using BLAST methods to search for evidence of HGT. To strengthen our analysis, we also generated transcriptome data from the algal prey V. litorea and used these sequences to query the egg DNA to look for instances of DNA transfer. Finally, we used all the putative HGT transcript data from Pierce et al. (2012) as a query against egg DNA. Taken together, the results of our analyses indicate the absence of algal-derived genes in the germ line of E. chlorotica. Therefore, all these results point to yet-to-be-explained mechanisms for the long-term maintenance of photosynthesis in the gut of this animal. Here, we present initial results from the PCR analysis of individual animals that suggest the existence of a novel mechanism of transient gene expression in adult sea slugs that may help explain the conflicting data.",
+        "sha256_texto_normalizado_sin_LF": "117842bba0e70997cefb412cdb5520d3a7b6ab7ccce1284702c2e3f2152e9bd1"
+      },
+      {
+        "fuente": "S256",
+        "id_seccion": "sec3",
+        "localizador": "Looking for Hits to V. litorea Transcripts in the E. chlorotica Genome, párrafo directo 2",
+        "pasaje": "Although a large number of hits were returned between the algal EST contigs and animal singletons, the average length of these hits was 36 bp (four were >100 bp), and only 76 had an e-value less than 10−20. Nonetheless, to investigate the function of these algal hits, each sequence was annotated using the NCBI nr database. This analysis showed that 730 had no significant hit to the NCBI database, and the remaining 568 contigs were comprised predominantly of housekeeping and/or conserved genes (e.g., actins, tubulins, and some hypothetical proteins; see supplementary table S2, Supplementary Material online; fig. 2). Although this comparison generated numerous top hits to stramenopiles, this result reflects the phylogenetic affiliation of the V. litorea query sequence and does not indicate that the homolog in E. chlorotica is of algal origin. Indeed, when the corresponding E. chlorotica singletons (241 were unique of the 1,298 matches) were blasted against the NCBI nr database, 96 were annotated and many of the top hits were to metazoan or bacterial sequences (supplementary table S3, Supplementary Material online; fig. 2). A handful of genes appeared to be of plant origin; however, on closer inspection, each of these genes aligned to the same singleton (see supplementary table S3, Supplementary Material online; HWUSI-EAS1588:2:10:13875:15105#0/3) derived from E. chlorotica, which, alone, had no significant similarity to any gene in NCBI. Therefore, in spite of the finding of regions of limited similarity between the algal transcriptome and the animal genome (as might be expected for such complex data), we conclude that genomic DNA from E. chlorotica eggs is devoid of any full-length (or identifiable, partial) genic regions from V. litorea. Most importantly, our analysis does not return any genes or DNA regions shared by V. litorea and the sea slug that are involved in photosynthesis.",
+        "sha256_texto_normalizado_sin_LF": "0a9290a699bd6f6f60857efcf0a1c56e5be51ffc8f9e8640b34ad9914b7fc8e4"
+      },
+      {
+        "fuente": "S256",
+        "id_seccion": "sec4",
+        "localizador": "Examining Possible Instances of HGT in the E. chlorotica Genome, párrafo directo 1",
+        "pasaje": "The results described earlier, combined with our previous work (Pelletreau et al. 2011), stand in stark contrast to the results of Pierce et al. (2012). These latter authors compared a transcriptome from pooled adult, starved E. chlorotica against a draft assembly of the genome of V. litorea and with EST contigs (independently derived from our data) from this alga, and identified 111 HGT candidates (derived from 431 ESTs). Of these 111 animal-derived individual transcripts (out of a total of 98,238,204 EST reads [i.e., 0.00011% of the total read count]), 52 were nuclear-encoded plastid proteins with 27 involved directly in photosynthesis. Given these results, we searched the 22.5 Gbp of raw sea slug egg genome reads that we generated for hits to any of the existing photosynthesis genes that have been identified in previous transcriptome analyses of adult E. chlorotica (“HGT Library” fig. 2C). These included the 431 transcripts identified by Pierce et al. (2012) and the psbO and prk transcripts identified using targeted PCR (Rumpho et al. 2008, 2009; Schwartz et al. 2010). We found BLASTn hits (e-value cut off of ≤10−5) for 177 of the 431 transcript sequences from Pierce et al. (2012) in our E. chlorotica egg genome library (supplementary table S4, Supplementary Material online); however, none of the hits, aside from an HSP70 molecular chaperone, had a blast score more than 59 or an alignment length of greater than 46 nucleotides (see example in supplementary fig. S2, Supplementary Material online). All three positive control sequences were returned in the BLAST output. Thus, we were unable to identify any of the putative algal-derived examples of HGT in individual reads from the egg genome.",
+        "sha256_texto_normalizado_sin_LF": "7dc977776895c4d6ecb13e6910adb89e2ecdb3b432fa9e471b4d0821804c293c"
+      },
+      {
+        "fuente": "S256",
+        "id_seccion": "sec5",
+        "localizador": "Testing the Robustness of Our Analysis, párrafo directo 1",
+        "pasaje": "One commonly cited reason for the lack of evidence of HGT in transcriptomic and genomic analysis is insufficient coverage resulting in the failure to detect rare transcripts or low copy number genes (e.g., Pierce et al. 2012). To test the completeness of our egg genome sequence data, we mapped the reads onto the E. chlorotica mitochondrial genome (Rumpho et al. 2008) using the CLC Genomics Workbench (similarity = 0.90, length fraction = 0.90). This analysis showed that the egg data spanned 14,132 bp (100%) of the organelle genome with an average coverage of 1,976×. We repeated the analysis with the nuclear-encoded histone H3 and actin sequences available in GenBank (accession nos. JN819183 and AF448493) and found our data span 100% of each coding region at average coverage of 10,319× and 126×, respectively. Finally, we mapped the E. chlorotica egg genome reads against a subset of the assembled EST contigs from Pelletreau et al. (2011) that had a length ≥300 bp (i.e., a total of 16,012 contigs). This analysis showed that 16.01 million reads were aligned (at a stringency of 92.5% similarity over 55% coverage; the latter to allow for introns in the egg genome) to 15,771 (98.5%) of the EST contigs. The median coverage of the mapping was 19.23×, and the average coverage was 198×. These results suggest that the majority of the animal gene inventory is present in our egg genome data and, therefore, is present in the germ line. The coding regions we have identified occurred in gene-rich regions that have more than 100× average genome read coverage. Nevertheless, we stress that our results do not prove the absence of HGT candidates in the nuclear genome but do, however, argue strongly against their presence. To unambiguously prove this point will require a completed sea slug genome sequence.",
+        "sha256_texto_normalizado_sin_LF": "4892815b2a0c0e2296cf0fe668e6b5dd547a1250f8fa072fcbce48bdb854d1c6"
+      },
+      {
+        "fuente": "S256",
+        "id_seccion": "sec5",
+        "localizador": "Testing the Robustness of Our Analysis, párrafo directo 2",
+        "pasaje": "Previous studies have demonstrated the presence of plastid-encoded gene transcripts in adult sea slugs, even though polyadenylated transcripts were targeted to exclude much of the plastid-derived RNA during library construction (Müjer et al. 1996; Pelletreau et al. 2011; Pierce et al. 2012). The presence of plastid transcripts is nevertheless expected because sea slugs maintain photosynthesis for protracted periods of time (at least 6 months). Given this observation, it was also crucial to show that our egg DNA assembly did not contain plastid genes. To address this issue, we used BLASTn and the completed V. litorea plastid genome (Rumpho et al. 2008) as a query against the egg DNA data. This analysis did not turn up a single significant hit (e-value cut off ≤10−5), indicating the absence of algal plastid DNA (i.e., lack of algal contamination) in our sea slug egg genomic DNA preparation.",
+        "sha256_texto_normalizado_sin_LF": "01dcaa321a7f1fbe9cd23d0861dc68ed67ff0290fd62db4eb3a1a615fcb042f7"
+      },
+      {
+        "fuente": "S256",
+        "id_seccion": "sec6",
+        "localizador": "Explaining the Inconsistency in Evidence for HGT in Sea Slugs, párrafo directo 1",
+        "pasaje": "As discussed earlier, previous work has suggested in E. chlorotica the presence of genomic DNA or cDNA encoding Vaucheria-derived genes involved in photosynthesis, not only in adult animals but also in veliger and egg DNA (for discussion, see Pierce et al. 2012). Given that our analysis of genomic and EST data do not provide any support for the presence of algal genes of any kind in the germ line of the sea slug, it becomes important to explain the findings of algal genes in previous studies. The absence of algal genes found in our analysis of the egg genome and in a comprehensive analysis of the V. litorea cDNAs leaves at least two possible explanations for the inconsistency in current data. The first is that contamination of algal DNA or cDNAs in the PCR reactions may have provided artifactual evidence for Vaucheria sequences in the sea slug. This explanation seems on the surface to be unlikely because the PCR experiments have been done by different investigators over the course of several years and have relied on different DNA/cDNA sources and PCR reagents. The second explanation is that the trace amounts of algal DNA recovered using PCR may indicate true HGT events that have simply gone undetected in our draft assembly. If, however, our egg genome data are an accurate representation of this compartment, then it is also possible that the algal DNAs are not integrated into the egg genome but rather may reside in extrachromosomal or other forms of DNA that were not sequenced using our approach (see Discussion later). Therefore, regardless of whether evidence is ultimately found for algal DNAs in the sea slug genome, the overwhelming evidence until now suggests that, consistent with a growing list of other studies, no evidence exists for massive HGT from partner symbionts into chromosomal DNA of the host (e.g., Wisecaver and Hackett 2010; Pelletreau et al. 2011; Wägele et al. 2011; Pillet and Pawlowski 2013). An interesting exception is the recent finding of gene acquisition “from the environment” by bdelloid rotifers that provides this lineage with novel physiological adaptations (Boschetti et al. 2012).",
+        "sha256_texto_normalizado_sin_LF": "54989d5ccabb5c9cb5afc8f71f6f367300f3a68393521a9c5b3b6c91e5d55570"
+      },
+      {
+        "fuente": "S256",
+        "id_seccion": "sec7",
+        "localizador": "A Final Note on Study Design and PCR Data, párrafo directo 3",
+        "pasaje": "Our work with the egg genome data suggests that foreign genes, either integrated or as extrachromosomal DNA, were not present in these data. In the latter case, the total DNA preparation we used for the egg genome would be expected to contain extrachromosomal material, including mini-circles (i.e., gradient fractionation was not included during DNA isolation). This idea is supported by the finding of many copies of mitochondrial and bacterial DNA in the egg genome data. However, the copy number of extrachromosomal DNA could be below detection limits compared with the genomic (or mitochondrial and bacterial) DNA. The DNA used to generate the E. chlorotica genome data was isolated from multiple egg ribbons produced by multiple pairs of animals, resulting in thousands of individuals contributing their nucleic acids, and yet we did not observe any evidence of HGT. Although we cannot rule out that all these egg ribbons were unique in not possessing any HGT candidates, we can conclude that HGT is not universal throughout the population of E. chlorotica collected from Martha’s Vineyard, MA.",
+        "sha256_texto_normalizado_sin_LF": "ca5654158487d25b090fb1572ee7a9238b6d83af37f927c237df0331f9413f22"
+      },
+      {
+        "fuente": "S256",
+        "id_seccion": "sec7",
+        "localizador": "A Final Note on Study Design and PCR Data, párrafo directo 4",
+        "pasaje": "In summary, despite the apparent complexity of the sea slug system, our data answer the fundamental question in this field: Is the ability of sea slugs to maintain algal plastids explained by massive HGT to its germ line nucleus? Our work convincingly demonstrates that this is not the case. Elysia chlorotica does not appear to “endanger” its germ line by introducing dozens of foreign algal genes to support its photosynthetic lifestyle. This leaves the far more interesting possibility that the animal is able to harvest plastids and carry out photosynthesis using nonchromosomally integrated algal-derived genes, modified animal genes, or some combination of the two. Exploring these mechanisms using a combination of developmentally targeted mRNA-seq approaches, proteomics, and deeper genome sequencing offer potential avenues to elucidate the (nearly abominable) mystery of long-term sea slug photosynthesis.",
+        "sha256_texto_normalizado_sin_LF": "9b8cd917a2bd59b3fd03a12a2663a6de8764b6df1535cac4e1c7af332c33c050"
+      },
+      {
+        "fuente": "S256",
+        "id_seccion": "sec9",
+        "localizador": "Collection of Sea Slug Tissue and Preparation of Egg Genomic DNA, párrafo directo 1",
+        "pasaje": "Specimens of E. chlorotica were collected from Martha’s Vineyard, MA, in November 2009. Animal pairs were isolated and maintained at room temperature in the absence of algal prey in 0.2 µm filtered, autoclaved 32 practical salinity units artificial sea water (ASW; 925 mosmol kg−1 Instant Ocean, Aquarium Systems, OH) and observed for mating. The subsequent egg ribbons were removed immediately upon laying, dipped in a 5% (v/v) sodium hypochlorite solution and rinsed in fresh water. The water was aspirated, and the eggs were flash frozen in liquid nitrogen. DNA was extracted using the Qiagen Plant DNeasy Kit (Qiagen Inc., Valencia, CA) and concentrated by precipitation with ammonium acetate. Illumina paired-end sequencing libraries were prepared using the Nextera sample prep kit (Illumina Inc., San Diego, CA) before sequencing on an Illumina Genome Analyzer IIx instrument using TruSeq SBS v5-GA reagents (Illumina Inc., San Diego, CA) following the manufacturer’s protocols. Two flowcell lanes were sequenced in a paired-end (150 bp × 150 bp) manner.",
+        "sha256_texto_normalizado_sin_LF": "57f92b41ca548e096058c5067b2ad2966b169ec71279373e33e8aec6524f204b"
+      }
+    ],
+    "tabla": {
+      "ruta": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+      "sha256": "24fa1c7c386343177c0bfdccef64f990ae7c3af0d5172375982d96b4bb3ee2cd",
+      "filas": [
+        {
+          "numero_csv": 12,
+          "fila": {
+            "caso ordenado por grado de integración": "Mecanismo: adquisición trófica reiterada de orgánulos y núcleo — *Mesodinium rubrum*–criptófita",
+            "hospedador": "*Mesodinium rubrum*",
+            "socio": "criptófita ingerida",
+            "aporte documentado del hospedador; aporte documentado del socio": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-488]",
+            "antigüedad estimada del inicio": "NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+            "transmisión": "reposición por alimentación periódica",
+            "genoma del socio comparado con parientes de vida libre": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-489]",
+            "EGT al núcleo; importación de proteínas de vuelta": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-490]",
+            "estado obligado, facultativo o reversible": "reversible y dependiente de reposición trófica",
+            "filas": "C-1072–C-1074; BN-111"
+          },
+          "sha256_fila": "5fabeb10ed1f5e270e0bf2b2d2fceb49a81d7139275cc94161eb0e62c7b992d0"
+        },
+        {
+          "numero_csv": 13,
+          "fila": {
+            "caso ordenado por grado de integración": "Mecanismo: kleptoplastia vía presa intermediaria — *Dinophysis*–plastos criptófitos",
+            "hospedador": "*Dinophysis*",
+            "socio": "plastos obtenidos vía *Mesodinium*",
+            "aporte documentado del hospedador; aporte documentado del socio": "Hospedador: retención selectiva; socio: función fotosintética con fotoaclimatación limitada.",
+            "antigüedad estimada del inicio": "NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+            "transmisión": "adquisición trófica vía *Mesodinium*",
+            "genoma del socio comparado con parientes de vida libre": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-491]",
+            "EGT al núcleo; importación de proteínas de vuelta": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-492]",
+            "estado obligado, facultativo o reversible": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-493]",
+            "filas": "C-1075–C-1077; BN-111"
+          },
+          "sha256_fila": "a0b4a893b50700eb082979769d782b0f8d009d2289cbdd7e6d52b91c487658ca"
+        },
+        {
+          "numero_csv": 14,
+          "fila": {
+            "caso ordenado por grado de integración": "Mecanismo: kleptoplastia animal sin HGT nuclear extensa — *Elysia*/*Plakobranchus*–plastos",
+            "hospedador": "*Elysia chlorotica* y *Plakobranchus ocellatus*",
+            "socio": "plastos de algas",
+            "aporte documentado del hospedador; aporte documentado del socio": "Hospedador: retención intracelular; socio: fotosíntesis temporal.",
+            "antigüedad estimada del inicio": "NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+            "transmisión": "adquisición alimentaria sin transferencia hereditaria de genes nucleares",
+            "genoma del socio comparado con parientes de vida libre": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-494]",
+            "EGT al núcleo; importación de proteínas de vuelta": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-495]",
+            "estado obligado, facultativo o reversible": "reversible y no hereditaria en los casos citados",
+            "filas": "C-1078–C-1081; BN-111"
+          },
+          "sha256_fila": "f79b1fcc7d1f79bb0f8c9b4d04189ce5de22af4f473c2e1cdf5ad5493c4c7212"
+        }
+      ]
+    },
+    "C": [
+      {
+        "ruta": "data/afirmaciones/09.csv",
+        "fila": {
+          "#": "C-1072",
+          "Afirmación": "Mesodinium rubrum adquiere de criptófitas plastos, mitocondrias, nucleomorfos y núcleos.",
+          "Sujeto": "Mesodinium rubrum",
+          "Predicado": "depreda_a",
+          "Objeto": "orgánulos y núcleo de criptófitas",
+          "Atribución": "expresa",
+          "Fuente": "S253 resumen",
+          "Aceptación": "no evaluado",
+          "Fuerza": "alta",
+          "Motivo": "El destino de los componentes se siguió durante hambre y realimentación.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "sha256_fila": "05b0b5f0487abe874e0ae71d2d82348b79007dfbc0470571ccab2a449c02305a"
+      },
+      {
+        "ruta": "data/afirmaciones/09.csv",
+        "fila": {
+          "#": "C-1073",
+          "Afirmación": "Los núcleos criptófitos secuestrados por Mesodinium cambian en número y tamaño durante hambre y realimentación.",
+          "Sujeto": "núcleos secuestrados en Mesodinium",
+          "Predicado": "posee_rasgo",
+          "Objeto": "dinámica dependiente de alimentación",
+          "Atribución": "expresa",
+          "Fuente": "S253 resultados",
+          "Aceptación": "no evaluado",
+          "Fuerza": "alta",
+          "Motivo": "La dinámica se observó en series temporales.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "sha256_fila": "66b40ec7b1a04af04e84318c38654d99b29e6eafdfff4ae794a0c58caeecc8a9"
+      },
+      {
+        "ruta": "data/afirmaciones/09.csv",
+        "fila": {
+          "#": "C-1074",
+          "Afirmación": "Mesodinium necesita reponer material criptófito para mantener a largo plazo el sistema fotosintético.",
+          "Sujeto": "Mesodinium rubrum",
+          "Predicado": "posee_rasgo",
+          "Objeto": "dependencia de alimentación periódica",
+          "Atribución": "expresa",
+          "Fuente": "S253 discusión",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "La persistencia disminuye con hambre y se restaura con presas.",
+          "Resolución": "parcialmente resuelta",
+          "Vigencia": "vigente"
+        },
+        "sha256_fila": "56b81322baf1f80592988126b833e6051b90f0de00494c83ae6cc9dd5d3e0a3b"
+      },
+      {
+        "ruta": "data/afirmaciones/09.csv",
+        "fila": {
+          "#": "C-1075",
+          "Afirmación": "Dinophysis consume Mesodinium y retiene plastos de origen criptófito.",
+          "Sujeto": "Dinophysis",
+          "Predicado": "depreda_a",
+          "Objeto": "Mesodinium y sus plastos criptófitos",
+          "Atribución": "expresa",
+          "Fuente": "S254 introducción; S255 resumen",
+          "Aceptación": "no evaluado",
+          "Fuerza": "alta",
+          "Motivo": "La ruta trófica se documentó en cultivo y por marcadores plastidiales.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "sha256_fila": "26182d235ad4f67fc03fdb53aca910f6ea7031baac46ba7e4459b19d99a0cb85"
+      },
+      {
+        "ruta": "data/afirmaciones/09.csv",
+        "fila": {
+          "#": "C-1076",
+          "Afirmación": "Dinophysis no retiene de forma equivalente todos los componentes celulares que Mesodinium obtiene de su presa.",
+          "Sujeto": "Dinophysis",
+          "Predicado": "posee_rasgo",
+          "Objeto": "retención selectiva principalmente de plastos",
+          "Atribución": "expresa",
+          "Fuente": "S255 resumen y resultados",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "La comparación ultraestructural distingue plastos de otros componentes.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "sha256_fila": "b39c2c0058a4086483b2f1bd7c3b456598721c26c43c3e960d764b6132db3351"
+      },
+      {
+        "ruta": "data/afirmaciones/09.csv",
+        "fila": {
+          "#": "C-1077",
+          "Afirmación": "La fotoaclimatación de los plastos retenidos por Dinophysis es más limitada que en el donante fotosintético.",
+          "Sujeto": "Dinophysis con kleptoplastos",
+          "Predicado": "posee_rasgo",
+          "Objeto": "control fotoaclimatativo limitado",
+          "Atribución": "expresa",
+          "Fuente": "S255 resultados",
+          "Aceptación": "no evaluado",
+          "Fuerza": "alta",
+          "Motivo": "La respuesta fotosintética se midió bajo cambios de luz.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "sha256_fila": "6efa086cd822907c211a9d67aac68191594491608e7db18817dd8b416a1f7ebb"
+      },
+      {
+        "ruta": "data/afirmaciones/09.csv",
+        "fila": {
+          "#": "C-1078",
+          "Afirmación": "Elysia chlorotica obtiene plastos al consumir el alga Vaucheria litorea.",
+          "Sujeto": "Elysia chlorotica",
+          "Predicado": "depreda_a",
+          "Objeto": "Vaucheria litorea y sus plastos",
+          "Atribución": "expresa",
+          "Fuente": "S256 introducción",
+          "Aceptación": "no evaluado",
+          "Fuerza": "alta",
+          "Motivo": "La adquisición por alimentación está observada.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "sha256_fila": "299f455303bf6eb0c0b4ace7d84d984815e2a26064e379484e35f60b000859fd"
+      },
+      {
+        "ruta": "data/afirmaciones/09.csv",
+        "fila": {
+          "#": "C-1079",
+          "Afirmación": "El análisis de ADN de huevos de Elysia chlorotica no encontró evidencia de transferencia extensa de genes fotosintéticos a la línea germinal.",
+          "Sujeto": "Elysia chlorotica",
+          "Predicado": "no_posee_rasgo*",
+          "Objeto": "HGT germinal extensa localizada",
+          "Atribución": "expresa",
+          "Fuente": "S256 título y resultados",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "La búsqueda genómica dirigida contradijo reclamos previos.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "sha256_fila": "382cce5be655577add26941fddd463435a0efdc87364fe5c44e0dfee4450e1bc"
+      },
+      {
+        "ruta": "data/afirmaciones/09.csv",
+        "fila": {
+          "#": "C-1080",
+          "Afirmación": "El genoma de Plakobranchus ocellatus no contiene los genes nucleares algales necesarios para explicar la fotosíntesis por transferencia horizontal.",
+          "Sujeto": "Plakobranchus ocellatus",
+          "Predicado": "no_posee_rasgo*",
+          "Objeto": "genes nucleares fotosintéticos adquiridos",
+          "Atribución": "expresa",
+          "Fuente": "S257 resumen y resultados",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "La conclusión se basa en ensamblaje genómico y búsquedas de homología.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "sha256_fila": "52793318e642e27b4e7ce2f1183a8b2e14150b5666875fc4385a8aa52680d18a"
+      },
+      {
+        "ruta": "data/afirmaciones/09.csv",
+        "fila": {
+          "#": "C-1081",
+          "Afirmación": "La kleptoplastia puede transferir temporalmente una función sin transferir hereditariamente los genes nucleares que la sostienen en el donante.",
+          "Sujeto": "kleptoplastia",
+          "Predicado": "posee_rasgo",
+          "Objeto": "adquisición fenotípica no genética",
+          "Atribución": "sintesis(C-1078, C-1079, C-1080)",
+          "Fuente": "S253; S256; S257",
+          "Aceptación": "no evaluado",
+          "Fuerza": "alta",
+          "Motivo": "Mesodinium y babosas marinas separan persistencia funcional de HGT germinal.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "sha256_fila": "0713e18b8c7893318d7922aadd683498f0f30af40e5c737270ed96e0207b102e"
+      }
+    ]
+  },
+  "lectura_efectuada": {
+    "S253": "Abstract; Introduction; Methods Cultures/Experiment1/Experiment2; Results sec12/15/16/19/20; Discussion sec22–27 íntegros. No tablas/figuras visuales ni suplementos.",
+    "S254": "Abstract; Introduction; Results sec3–6; Discussion sec7 íntegro; Methods sec9/10/12/14. No suplementos ni figuras visuales; leyendas embebidas en texto sí leídas.",
+    "S256": "Abstract; Introduction; todos los párrafos de Results and Discussion sec3–7 y Materials and Methods sec9–20. No suplementos ni examen visual de figuras/tablas."
+  },
+  "dictamenes_parciales": [
+    {
+      "fila_csv": 12,
+      "caso": "Mesodinium rubrum",
+      "resultado": "COBERTURA_PARCIAL_NO_CIERRE",
+      "participantes": "El estudio experimental usa M. rubrum MBL-DK2009 y Teleaulax amphioxeia SCCAP K-0434, ambos aislados en Helsingør en 2009. Socio retenido son componentes de presa; no un endosimbionte completo permanente.",
+      "aportes": "S253 sec16 mide captación de carbono y relación con prevalencia del núcleo central CPN. La contribución del CPN a sostener fotosíntesis se interpreta en sec25; hipótesis de intercambio génico entre núcleos no se demuestra. BN488 sigue histórico y no cubre positivamente toda pareja de aportes por sí solo.",
+      "edad": "No fecha de origen localizada en los pasajes leídos; aislamiento 2009/días de experimento no son inicio evolutivo.",
+      "transmision": "S253 sec24/26/27 propone herencia del CPN a una hija y posible recepción de EPN por la otra; reposición por alimentación observada. La tabla sólo dice alimentación periódica: es parcial si se pretende describir toda transmisión. Conservar modalidad modelística y diferencia de cepa coreana MR-MAL01.",
+      "genoma": "No tamaño del genoma nuclear/plastidial retenido ni comparación cuantitativa con libre en esta lectura. Diámetro nuclear en µm no es tamaño genómico; BN489 permanece acotado.",
+      "egt_importacion": "Sec25 propone que proximidad nuclear podría facilitar intercambio; no prueba EGT nuclear ni importación desde núcleo hospedador. Expresión de genes algales se remite a estudios anteriores. BN490 no resuelto como celda integral.",
+      "estado": "Adquisición y pérdida con realimentación están sustentadas para el sistema y cepa; no convertir 'reversible' en crecimiento indefinido facultativo sin alimentación. C1072 resumen y C1073 series sí respaldados nominalmente; C1074 debe conservar alcance experimental.",
+      "recomendacion": "Recuperar campos parciales con C atómicas y citas originales de modalidad si raíz propone corrección; no borrar BN históricas ni cerrar faltantes."
+    },
+    {
+      "fila_csv": 13,
+      "caso": "Dinophysis",
+      "resultado": "COBERTURA_PARCIAL_NO_CIERRE",
+      "participantes": "S254 D. fortii aislada de Saloma Lake en octubre2015; prey M. rubrum→T. amphioxeia. No tratar la fecha de cultivo como edad de asociación ni extrapolar sin límite al género entero.",
+      "aportes": "Retención de plastos se realiza en cultivo; fotosíntesis/meses de supervivencia es antecedente de Introduction P2. Comparación de fotoaclimatación C1077 depende de S255 no accesible aquí; no queda aprobada por S254.",
+      "edad": "Sin fecha evolutiva localizada. Escenario histórico de Discussion P5 está expresamente como hipótesis.",
+      "transmision": "Methods sec10 describe adquisición por alimentación, retirada de presa y cultivo sin ella por una semana. No demuestra transmisión vertical indefinida.",
+      "genoma": "RNA-seq/contigs/transcritos no son tamaño del genoma del socio. BN491 no resuelto.",
+      "egt_importacion": "S254 sec3/7 y filogenias infieren orígenes por LGT múltiples, no equivalen todos a EGT del actual donante criptófito. Sec7P1 publica 58 proteínas:30 peridiniales/21 de otros taxones/7 sinorigen, y sec3P2 habla 12 enzimas de otrosorganismos; no fusionar universos. Importación de productos en Introduction se atribuye a ref16; no hay ensayo propio de localización/importación en métodos leídos. BN492 puede recibir componentes positivos acotados, no celda integral sin límite.",
+      "estado": "S254 Introduction declara persistencia finita y necesidad de reposición; no se autoriza ausencia biológica de capacidad propia. S255 aún no verificada. BN493 permanece documental hasta adjudicaciónnominal.",
+      "recomendacion": "Separar filogenia de LGT de mecanismo EGT/importación experimental; leer primaria citada16 si se quiere afirmar transporte y S255 para fotoaclimatación."
+    },
+    {
+      "fila_csv": 14,
+      "caso": "Elysia/Plakobranchus",
+      "resultado": "NO_CONFORME_NOMINAL_POR_ALCANCE_ABSOLUTO",
+      "participantes": "S256 E. chlorotica y V. litorea; no prueba propia sobre P. ocellatus (S257 no leído/disponible localmente en este lote). Genomas de huevo de población Martha’s Vineyard recogida noviembre2009.",
+      "aportes": "S256 Abstract/Introduction documentan adquisición de plastos y persistencia fotosintética en adultos como contexto; no equivaler duración a integración germinal. Host retención intracelular es contexto sostenido; no prueba mecanismo completo de mantenimiento.",
+      "edad": "Sin fecha de origen de la asociación en pasajes leídos; noviembre2009 no es edad.",
+      "transmision": "La tabla afirma 'sin transferencia hereditaria de genes nucleares' sin límite. S256 sec5P1 advierte literalmente 'our results do not prove the absence of HGT candidates in the nuclear genome' y exige genoma completo para prueba concluyente; sec7P3 limita conclusión poblacional. Es una negación demasiado amplia para este soporte.",
+      "genoma": "22.5Gbp es cantidad de lecturas de huevo;25.5Mbp ensamblaje transcriptómico alga;14,132bp genoma MITOCONDRIAL del HOSPEDADOR usado como control. Ninguno rellena tamaño del genoma del socio vs libre. BN494 no resuelto.",
+      "egt_importacion": "C1079 describe honestamente resultado negativo de búsqueda extensa, pero falta fragmento original/limitación relevante en fila; fuente mantiene incertidumbre para candidatos raros. Hipótesis ADN extrachromosomal no demostración; importación de proteínas no probada en este estudio. BN495 sólo puede sustituirse por componentes negativos acotados y límites explícitos.",
+      "estado": "Separar adquisición alimentaria de plastos de herencia nuclear; no convertir límite de detección en ausencia ni trasladar automáticamente conclusión a Plakobranchus. C1080/S257 permanece no verificada en esta lectura y C1081 requiere sus premisas.",
+      "recomendacion": "Corregir representación absoluta de transmisión con propuesta posterior y revisión independiente; conservar controversia/alternativas y literal epistémico. No editar C por ahora."
+    }
+  ],
+  "inventario19": {
+    "lectura_primaria_parcial_acumulada_filas": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "excluida_independencia_fila7": "Perkinsela: el revisor es autor del lote S240 prospectivo, no revisa su propia propuesta como independiente; canon aún no integrado.",
+    "pendientes_lectura_filas": [
+      10,
+      11,
+      15
+    ],
+    "pendientes": "Hatena; Rhopalodia/Epithemia; nucleomorfos. Los 15 casos leídos parcialmente siguen teniendo límites y/o primarias faltantes; no hay 15 cierres."
+  },
+  "invariantes": [
+    "No se ha cambiado canon ni fuentes/; las propuestas y fuentes temporales no integradas siguen fuera del catálogo vivo.",
+    "Los resultados históricos de BN no se reescriben; un positivo semántico nuevo no se convierte en coincidencia de consulta literal vieja.",
+    "No se requiere método homogéneo que el literal §9 no pide; sí cada campo solicitado, con organismo, unidad, genoma y modalidad precisos.",
+    "Toda propuesta de reparación necesita autorización e independencia posterior; este checkpoint no cierra BN134/R0200/MREQ0032."
+  ]
+}

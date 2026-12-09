@@ -1,0 +1,29 @@
+{
+  "tipo": "MATERIALIZACION_REPARACION_NC_MAT_CHR01",
+  "materializador": "/root",
+  "fecha_comprobacion_real_utc": "2026-09-27T18:42:21Z",
+  "propuesta": {
+    "ruta": "docs/auditorias/PROPUESTA_AUTOR_REPARACION_FECHAS_BN455_2026-09-27.json",
+    "sha256": "4d2bb496c0d4680212a58a235b64553ef4be40b0141a215afde0a551820479ff"
+  },
+  "revision_independiente": {
+    "ruta": "docs/auditorias/revision_independiente_reparacion_fechas_bn455_2026-09-27.json",
+    "sha256": "d84691e849e54843445b5fd49675cab925dd1554d04381840a42e270a2c27e58"
+  },
+  "archivo": {
+    "ruta": "data/auditoria/fechas_ejecuciones_bn.csv",
+    "sha256_antes": "ce3d5777ad85dcc134ffb4f67b1edb9dec030b5c61b832dca75e34cce52b15b3",
+    "sha256_despues": "8caa116a397914959d962796d02d2ebe74118c1db0ea50232316e32120843763",
+    "filas_antes": 2881,
+    "filas_despues": 2473
+  },
+  "preservacion": "Snapshot íntegro previo: docs/auditorias/historial_fechas_bn_2881_antes_reparacion_2026-09-27.csv, mismo SHA que antes. Ambas series de consultas CSV/JSON se conservan intactas.",
+  "aplicacion": "apply_patch de eliminación nominal, tras cotejar preimagen y408 parejas completas; cabecera y2065previas y408independientes conservan bytes. No deduplicador genérico ni reasignación de fechas.",
+  "verificacion": {
+    "consumidor": "scripts.audit_chronology.load_search_dates",
+    "errores": [],
+    "identidades": 2473,
+    "bytes": 957266
+  },
+  "limite": "Candidato exacto materializado y comprobado por raíz. Pendiente cotejo posterior independiente. Ninguna Q histórica, BN, fuente o regla modificada. No cierra ciencia ni make verify."
+}

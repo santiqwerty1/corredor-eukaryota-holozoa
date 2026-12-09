@@ -19,6 +19,7 @@ verify-core:
 	$(PYTHON) scripts/reconstruct_audit_inputs.py --check
 	$(PYTHON) scripts/sync_claim_key_map.py
 	$(PYTHON) scripts/check_preserved_rows.py
+	$(PYTHON) scripts/check_claim_successions.py
 	$(PYTHON) scripts/build_material_g_trace.py
 	$(PYTHON) scripts/check_density_reference.py
 	$(PYTHON) scripts/check_required_evidence_fields.py

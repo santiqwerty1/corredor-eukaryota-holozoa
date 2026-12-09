@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "claim_id": "C-2611",
+  "disposicion_sha256": "1735554efa64bfaaa849d2dc1e88fdf0563df7c951b5228d0b816fcb62e472ed",
+  "revisor": "/root/verificacion_fuentes_nuevas",
+  "fecha_utc": "2026-09-27T16:37:13Z",
+  "dictamen": "CONFORME",
+  "independencia": "REVISION_INDEPENDIENTE_SIN_PARTICIPACION_EN_CORRECCION",
+  "cobertura": {
+    "Soporte PP = 0.98": [
+      0,
+      1
+    ],
+    "Nodo: eucariotas + Heimdallarchaeota": [
+      0,
+      1
+    ],
+    "Condición: 35 genes recodificados con SR4 bajo CAT+GTR+G4": [
+      0,
+      1
+    ]
+  },
+  "pasajes": [
+    {
+      "artefacto": "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.xml",
+      "sha256_artefacto": "7e6d524b255fe17298149e1f0295b5350413ae68b5f6242f44f3014101cb5c98",
+      "localizador": "JATS P11, frase final: nodoEuk+Heim, PP0.98 trasSR4/CAT; SHA párrafo completo.",
+      "fragmento_control": "0.98",
+      "sha256_pasaje": "8c7ffcdcd315aa841291ef2911d01febc3c041d4fb7ba15524d4ef18d00bf7c3"
+    },
+    {
+      "artefacto": "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life - suplemento.pdf",
+      "sha256_artefacto": "dfe47e4d3e8a1fb086db29ae6f423cf92d55037ef411f77bc4fa84cb4d01d6c5",
+      "localizador": "Supplementary Table11, PDFp12, fila35genes/81taxa/CAT+GTR+G4/SR4 y Support0.98Euk+Heim; inspección visual, SHA página completa.",
+      "fragmento_control": "0.98",
+      "sha256_pasaje": "bbc887ed692d067efb071e359bd43db6e0343c9f7e930977130fc6b1af60552c"
+    }
+  ],
+  "limitaciones": "Nueva revisión nominal V3 de esta disposición exacta; lectura y cotejo propio, no importación de firma V2. Sólo la proposición y sus componentes declarados quedan conformes. No aprueba paquete S10 (NO_CONFORME), C2598/C2601/C2612, BN115, censo global ni controles. El suplemento se leyó en /tmp/s10-figuras-cierre-20260927.pBwbOd/EMS84653-supplement-Supplementary_information.pdf con SHA declarado; la ruta fuentes/ es futura, aún no materializada. No se ejecutó consumidor real contra C/archivos futuros. Integración y bytes deberán verificarse aparte. No reescribe consultas negativas ni su rechazo histórico, ni prueba ausencia biológica. Lista completa de especies, posiciones del alineamiento y método integral fuera de esta proposición siguen sin cierre. Normalización: XML join(itertext) sin separador; PDF pdftotext -layout página; espacios colapsados yLF paraSHA."
+}

@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "autor": "/root",
+  "fecha_registro_utc": "2026-09-27T16:14:28Z",
+  "estado": "ORIGINALES_PRESERVADOS; TRANSICIONES_PROPUESTAS_NO_MATERIALIZADAS",
+  "autorizacion": "Regla general de partición de filas no atómicas autorizada por el usuario el 2026-09-27; IDs no reutilizados, originales íntegros y posiciones preservadas.",
+  "normalizacion_sha256_fila": "JSON ensure_ascii=False, sort_keys=True, separadores coma/dos puntos, LF final, UTF-8",
+  "transiciones": [
+    {
+      "fila_retirada": "C-029",
+      "ruta_canonica": "data/afirmaciones/02.csv",
+      "sha256_archivo_original": "d3cb5e24eb9f17b98e2e9ee2c3f1b2cb01b816fa9eb2568041c342a16b2fb751",
+      "original_integro": {
+        "#": "C-029",
+        "Afirmación": "Bajo LG+G4+F, Williams et al. obtuvieron log-verosimilitudes de −684701.2 para dos dominios y −684716.1 para tres dominios.",
+        "Sujeto": "comparación LG+G4+F de Williams et al. 2020",
+        "Predicado": "tiene_valor_medido",
+        "Objeto": "−684701.2 y −684716.1",
+        "Atribución": "expresa",
+        "Fuente": "S10 tabla 1",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Los valores se transcriben sin convertirlos a otra medida.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_original": "86458ff1374498cedbaf96b0bde0c5f33d2f55d0fc8b90fef48a51ebaed1076e",
+      "sustitutas": [
+        "C-2905",
+        "C-2884"
+      ],
+      "fecha_materializacion": null,
+      "alcance": "Las dos cifras originales se conservan en proposiciones separadas y con localizadores. No se elige ni promedia un valor."
+    },
+    {
+      "fila_retirada": "C-030",
+      "ruta_canonica": "data/afirmaciones/02.csv",
+      "sha256_archivo_original": "d3cb5e24eb9f17b98e2e9ee2c3f1b2cb01b816fa9eb2568041c342a16b2fb751",
+      "original_integro": {
+        "#": "C-030",
+        "Afirmación": "Bajo LG+G4+F, la prueba AU de Williams et al. dio 0.771 para dos dominios y 0.229 para tres dominios.",
+        "Sujeto": "prueba AU bajo LG+G4+F",
+        "Predicado": "tiene_valor_medido",
+        "Objeto": "0.771 y 0.229",
+        "Atribución": "expresa",
+        "Fuente": "S10 tabla 1",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Valores publicados de la prueba de topología.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_original": "2b3a39b0e4565d670f9a635773ea757e775ed85cd4bdb73fff27aa6557293095",
+      "sustitutas": [
+        "C-2906",
+        "C-2885"
+      ],
+      "fecha_materializacion": null,
+      "alcance": "Las dos cifras originales se conservan en proposiciones separadas y con localizadores. No se elige ni promedia un valor."
+    },
+    {
+      "fila_retirada": "C-034",
+      "ruta_canonica": "data/afirmaciones/02.csv",
+      "sha256_archivo_original": "d3cb5e24eb9f17b98e2e9ee2c3f1b2cb01b816fa9eb2568041c342a16b2fb751",
+      "original_integro": {
+        "#": "C-034",
+        "Afirmación": "El diseño ampliado de Williams et al. comprendió una matriz de 21 proteínas universales y otra de 43 proteínas arqueano-eucariotas, ambas dentro del muestreo de 125 genomas declarado.",
+        "Sujeto": "diseño ampliado de Williams et al. 2020",
+        "Predicado": "tiene_valor_medido",
+        "Objeto": "dos matrices emparejadas: 21 y 43 proteínas; muestreo común de 125 genomas",
+        "Atribución": "expresa",
+        "Fuente": "S10 §Methods, figs. 2–3",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Se conserva como un único vector de diseño experimental porque las dos matrices se comparan sobre el mismo muestreo; no se usa como tres magnitudes biológicas independientes.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_original": "38c775230855d8423cf793f8ce6e6a859e741c53d9614a5b4c8c14566fdfc0c8",
+      "sustitutas": [
+        "C-2907",
+        "C-2886",
+        "C-2887",
+        "C-2889"
+      ],
+      "fecha_materializacion": null,
+      "alcance": "Se conservan ambas dimensiones génicas y los muestreos publicados, con atribución diferenciada. La frase original que atribuye un muestreo común de 125 a ambas matrices se preserva aquí, sin convertir ese error de representación en una nueva posición de la fuente."
+    }
+  ]
+}

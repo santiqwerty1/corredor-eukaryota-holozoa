@@ -1,0 +1,2550 @@
+{
+  "revisor": "/root/revision_residuales/candidatos_editoriales",
+  "inicio_utc": "2026-09-27T18:04:59Z",
+  "rol": "REVISION_TECNICA_LIMITADA_NO_CIENCIA_NI_BUSQUEDAS_BN",
+  "huellas_antes": {
+    "scripts/build_atomic_cell_claims.py": "84d60b0fbbe3882bb5159510fa2b6eba37c5760f700a791d83044dbb52cb255c",
+    "tests/test_build_atomic_cell_claims.py": "32046f8226b81e815a0d3fa429c751d3f8fd40b8cdaa78a231ef06b75832c19d",
+    "scripts/remediate_trace_residuals.py": "87ec861f175946c51bea6f3cde9b9cf9e3ddf3ede5dfe0aaed57df612dd2f037",
+    "scripts/residual_semantic_dispositions.py": "222a9dd383dc904a08ccb881fd8122abd9b337e24a062e0b5c84cc32b3a593d4",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v1.csv": "30cd2599d1af58479a8e3e6448ca4323d366be5487d28866561e3d0063583630",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+    "data/auditoria/correcciones_celdas_semanticas_v1.csv": "5cfad5a16210d698f42d5a850e325ec9a441724ee8e9909741ec5928a180a270",
+    "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+    "data/auditoria/sucesiones_afirmaciones.csv": "0844073c7b8750d3def69eb9ef8acf8e79dbc2ec1c44dcfb073200abfab0d0fa",
+    "data/afirmaciones/00.csv": "f50b35b608ae2fc64719c64c83a5bac8c07b0ab4e0aed44a69e2aef326f53ebf",
+    "data/afirmaciones/01.csv": "38de749941d4f51521128aeda668bf763cee96cdb513fd3a6636e2c95bc6cd81",
+    "data/afirmaciones/02.csv": "d3cb5e24eb9f17b98e2e9ee2c3f1b2cb01b816fa9eb2568041c342a16b2fb751",
+    "data/afirmaciones/03.csv": "505032b2984240f59946c1c9fdbd1f2e7c73608a6bce1ff9d79d02a25630302a",
+    "data/afirmaciones/04.csv": "d7a20a2ef232c72fc8ad30a48b4f32db74d70ffd0c055a4518f9fff5b2a4aa70",
+    "data/afirmaciones/05.csv": "9e729fabdb7357cf6af1089b70f0887563d32c44ff3df933aba9fdd5ad91b29d",
+    "data/afirmaciones/06.csv": "864b16d4e79c51d8a9df1d29fb91de585aeb0ae902a0a7faf85582cae065e902",
+    "data/afirmaciones/07.csv": "8c129adcd24e778637936a7f8f7f10f941120ce3a109363b2b071033dc2bdea7",
+    "data/afirmaciones/08.csv": "1a23e72fcc1061e9a7cfe28c68f8d922e8f7d852e220852e882e0e4db064f306",
+    "data/afirmaciones/09.csv": "dc7294444975e529f52bb9142cb13d061c768964ed0525d4a040ecd8538aabbf",
+    "data/afirmaciones/10.csv": "2293d4e86dba99c1374537ba31b7579e0b26a2979fc42e11c39a2f0c55202585",
+    "data/afirmaciones/11.csv": "d9c744bd6293f9c5128d5667e79dbc49ff645bcdd78202ba7a9fe2a31aa2ee02",
+    "data/afirmaciones/12.csv": "709d603806f38ef18d909665a1e277bd5c45d88330793f4c33994f3056f575b8",
+    "data/afirmaciones/13.csv": "bd73c68d1a6d8302e952708479b8cc3de6e321f47c59aa89cd6edcb11f18a7e9",
+    "data/afirmaciones/14.csv": "251b70fc87f3a748113c5edef2360e7cad06bef8c34f3ebb0515b4e7d586b207",
+    "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+    "docs/auditorias/PROPUESTA_AUTOR_TRES_GLOSAS_PERKINSELA_2026-09-27.json": "7315db1c3e597af0052bb7c83872825ae54af6a73df0c3bfa66cee4afbc8f28f",
+    "docs/auditorias/revision_independiente_tres_glosas_perkinsela_2026-09-27.json": "76459421e684f2fa9a98eb18fa3ce97ee7430510d80d124399c4d93be5a30e7c",
+    "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv": "24fa1c7c386343177c0bfdccef64f990ae7c3af0d5172375982d96b4bb3ee2cd"
+  },
+  "casos": [
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2705",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «aporte documentado del hospedador; aporte documentado del socio» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "aporte documentado del hospedador; aporte documentado del socio: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]",
+        "Atribución": "glosa",
+        "Fuente": "BN-471, términos exactos y resultado de la consulta documental del campo; no ausencia biológica",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:aporte documentado del hospedador; aporte documentado del socio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La celda conserva un hueco nominal de aporte del hospedador y del socio. BN-471 documenta una consulta literal exacta sin coincidencia del valor anterior, no la inexistencia de aportes publicados. Esta glosa no adjudica un aporte positivo ni usa la comparación genómica o las hipótesis de captación de otras columnas como evidencia del hueco. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2705_viva",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2705",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «aporte documentado del hospedador; aporte documentado del socio» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "aporte documentado del hospedador; aporte documentado del socio: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]",
+        "Atribución": "glosa",
+        "Fuente": "BN-471, términos exactos y resultado de la consulta documental del campo; no ausencia biológica",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:aporte documentado del hospedador; aporte documentado del socio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La celda conserva un hueco nominal de aporte del hospedador y del socio. BN-471 documenta una consulta literal exacta sin coincidencia del valor anterior, no la inexistencia de aportes publicados. Esta glosa no adjudica un aporte positivo ni usa la comparación genómica o las hipótesis de captación de otras columnas como evidencia del hueco. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2705_prospectiva",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2705",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «aporte documentado del hospedador; aporte documentado del socio» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "aporte documentado del hospedador; aporte documentado del socio: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]",
+        "Atribución": "glosa",
+        "Fuente": "BN-471, términos exactos y resultado de la consulta documental del campo; no ausencia biológica",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:aporte documentado del hospedador; aporte documentado del socio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La celda conserva un hueco nominal de aporte del hospedador y del socio. BN-471 documenta una consulta literal exacta sin coincidencia del valor anterior, no la inexistencia de aportes publicados. Esta glosa no adjudica un aporte positivo ni usa la comparación genómica o las hipótesis de captación de otras columnas como evidencia del hueco. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2705_sin_bibliografia",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2705",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «aporte documentado del hospedador; aporte documentado del socio» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "aporte documentado del hospedador; aporte documentado del socio: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]",
+        "Atribución": "glosa",
+        "Fuente": "BN-471, términos exactos y resultado de la consulta documental del campo; no ausencia biológica",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:aporte documentado del hospedador; aporte documentado del socio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La celda conserva un hueco nominal de aporte del hospedador y del socio. BN-471 documenta una consulta literal exacta sin coincidencia del valor anterior, no la inexistencia de aportes publicados. Esta glosa no adjudica un aporte positivo ni usa la comparación genómica o las hipótesis de captación de otras columnas como evidencia del hueco. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2705_bibliografia_ajena",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_mutado_csv_path",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_omitido_csv_path",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_mutado_fila",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_omitido_fila",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_mutado_columna",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_omitido_columna",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_mutado_contenido_sha256",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_omitido_contenido_sha256",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_mutado_contenido",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_omitido_contenido",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_mutado_afirmaciones_previas",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_omitido_afirmaciones_previas",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705 alterado: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_mutado_claim_id",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "KeyError",
+      "error": "'claim_id'",
+      "caso": "C-2705_target_omitido_claim_id",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_mutado_revisor_origen",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_omitido_revisor_origen",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_mutado_evidencia_dictamen",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_omitido_evidencia_dictamen",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_target_extra",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_fila_valor",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_fila_valor_omitido",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_fila_identidad",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_fila_taxon_extra",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_fila_dimension_extra",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_fila_primera_columna",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2705",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «aporte documentado del hospedador; aporte documentado del socio» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "aporte documentado del hospedador; aporte documentado del socio: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]",
+        "Atribución": "glosa",
+        "Fuente": "BN-471, términos exactos y resultado de la consulta documental del campo; no ausencia biológica",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:aporte documentado del hospedador; aporte documentado del socio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La celda conserva un hueco nominal de aporte del hospedador y del socio. BN-471 documenta una consulta literal exacta sin coincidencia del valor anterior, no la inexistencia de aportes publicados. Esta glosa no adjudica un aporte positivo ni usa la comparación genómica o las hipótesis de captación de otras columnas como evidencia del hueco. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2705_orden_claves_target",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2705",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «aporte documentado del hospedador; aporte documentado del socio» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "aporte documentado del hospedador; aporte documentado del socio: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]",
+        "Atribución": "glosa",
+        "Fuente": "BN-471, términos exactos y resultado de la consulta documental del campo; no ausencia biológica",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:aporte documentado del hospedador; aporte documentado del socio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La celda conserva un hueco nominal de aporte del hospedador y del socio. BN-471 documenta una consulta literal exacta sin coincidencia del valor anterior, no la inexistencia de aportes publicados. Esta glosa no adjudica un aporte positivo ni usa la comparación genómica o las hipótesis de captación de otras columnas como evidencia del hueco. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2705_retorno_no_compartido",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2705",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «aporte documentado del hospedador; aporte documentado del socio» tiene el valor literal «Ficción [C-032]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "aporte documentado del hospedador; aporte documentado del socio: Ficción [C-032]",
+        "Atribución": "sintesis(C-032)",
+        "Fuente": "n/a; dependencias canónicas C-032",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:aporte documentado del hospedador; aporte documentado del socio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2705_correccion_propia",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2705",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «aporte documentado del hospedador; aporte documentado del socio» tiene el valor literal «Ficción [C-032; BN-010]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "aporte documentado del hospedador; aporte documentado del socio: Ficción [C-032; BN-010]",
+        "Atribución": "sintesis(C-032)",
+        "Fuente": "n/a; dependencias canónicas C-032; BN-010 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:aporte documentado del hospedador; aporte documentado del socio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2705_correccion_propia_y_BN",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2705",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «aporte documentado del hospedador; aporte documentado del socio» tiene el valor literal «Ficción [C-032–C-033]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "aporte documentado del hospedador; aporte documentado del socio: Ficción [C-032–C-033]",
+        "Atribución": "sintesis(C-032, C-033)",
+        "Fuente": "n/a; dependencias canónicas C-032; C-033",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:aporte documentado del hospedador; aporte documentado del socio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2705_correccion_rango",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: dependencia inexistente C-999",
+      "caso": "C-2705_correccion_ausente",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: autocita en soporte corregido",
+      "caso": "C-2705_correccion_autocita",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: rango C invertido en corrección",
+      "caso": "C-2705_correccion_rango_inverso",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2705_correccion_sin_C",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2706",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «antigüedad estimada del inicio» tiene el valor literal «NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "antigüedad estimada del inicio: NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+        "Atribución": "glosa",
+        "Fuente": "n/a; constancia editorial de data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv, fila 7, campo antigüedad estimada del inicio",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:antigüedad estimada del inicio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La glosa sólo constata que esta celda está marcada NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación; no afirma haber agotado una búsqueda nominal de antigüedad de Perkinsela ni que no exista una datación publicada. El hueco cronológico permanece pendiente. La glosa agregada C-1987 y los registros BN-111/BN-134 no se convierten aquí en una revisión científica de esta asociación. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2706_viva",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2706",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «antigüedad estimada del inicio» tiene el valor literal «NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "antigüedad estimada del inicio: NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+        "Atribución": "glosa",
+        "Fuente": "n/a; constancia editorial de data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv, fila 7, campo antigüedad estimada del inicio",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:antigüedad estimada del inicio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La glosa sólo constata que esta celda está marcada NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación; no afirma haber agotado una búsqueda nominal de antigüedad de Perkinsela ni que no exista una datación publicada. El hueco cronológico permanece pendiente. La glosa agregada C-1987 y los registros BN-111/BN-134 no se convierten aquí en una revisión científica de esta asociación. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2706_prospectiva",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2706",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «antigüedad estimada del inicio» tiene el valor literal «NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "antigüedad estimada del inicio: NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+        "Atribución": "glosa",
+        "Fuente": "n/a; constancia editorial de data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv, fila 7, campo antigüedad estimada del inicio",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:antigüedad estimada del inicio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La glosa sólo constata que esta celda está marcada NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación; no afirma haber agotado una búsqueda nominal de antigüedad de Perkinsela ni que no exista una datación publicada. El hueco cronológico permanece pendiente. La glosa agregada C-1987 y los registros BN-111/BN-134 no se convierten aquí en una revisión científica de esta asociación. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2706_sin_bibliografia",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2706",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «antigüedad estimada del inicio» tiene el valor literal «NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "antigüedad estimada del inicio: NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+        "Atribución": "glosa",
+        "Fuente": "n/a; constancia editorial de data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv, fila 7, campo antigüedad estimada del inicio",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:antigüedad estimada del inicio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La glosa sólo constata que esta celda está marcada NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación; no afirma haber agotado una búsqueda nominal de antigüedad de Perkinsela ni que no exista una datación publicada. El hueco cronológico permanece pendiente. La glosa agregada C-1987 y los registros BN-111/BN-134 no se convierten aquí en una revisión científica de esta asociación. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2706_bibliografia_ajena",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_mutado_csv_path",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_omitido_csv_path",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_mutado_fila",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_omitido_fila",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_mutado_columna",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_omitido_columna",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_mutado_contenido_sha256",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_omitido_contenido_sha256",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_mutado_contenido",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_omitido_contenido",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_mutado_afirmaciones_previas",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_omitido_afirmaciones_previas",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706 alterado: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_mutado_claim_id",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "KeyError",
+      "error": "'claim_id'",
+      "caso": "C-2706_target_omitido_claim_id",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_mutado_revisor_origen",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_omitido_revisor_origen",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_mutado_evidencia_dictamen",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_omitido_evidencia_dictamen",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_target_extra",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_fila_valor",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_fila_valor_omitido",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_fila_identidad",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_fila_taxon_extra",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_fila_dimension_extra",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_fila_primera_columna",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2706",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «antigüedad estimada del inicio» tiene el valor literal «NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "antigüedad estimada del inicio: NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+        "Atribución": "glosa",
+        "Fuente": "n/a; constancia editorial de data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv, fila 7, campo antigüedad estimada del inicio",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:antigüedad estimada del inicio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La glosa sólo constata que esta celda está marcada NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación; no afirma haber agotado una búsqueda nominal de antigüedad de Perkinsela ni que no exista una datación publicada. El hueco cronológico permanece pendiente. La glosa agregada C-1987 y los registros BN-111/BN-134 no se convierten aquí en una revisión científica de esta asociación. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2706_orden_claves_target",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2706",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «antigüedad estimada del inicio» tiene el valor literal «NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "antigüedad estimada del inicio: NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+        "Atribución": "glosa",
+        "Fuente": "n/a; constancia editorial de data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv, fila 7, campo antigüedad estimada del inicio",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:antigüedad estimada del inicio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La glosa sólo constata que esta celda está marcada NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación; no afirma haber agotado una búsqueda nominal de antigüedad de Perkinsela ni que no exista una datación publicada. El hueco cronológico permanece pendiente. La glosa agregada C-1987 y los registros BN-111/BN-134 no se convierten aquí en una revisión científica de esta asociación. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2706_retorno_no_compartido",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2706",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «antigüedad estimada del inicio» tiene el valor literal «Ficción [C-032]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "antigüedad estimada del inicio: Ficción [C-032]",
+        "Atribución": "sintesis(C-032)",
+        "Fuente": "n/a; dependencias canónicas C-032",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:antigüedad estimada del inicio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2706_correccion_propia",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2706",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «antigüedad estimada del inicio» tiene el valor literal «Ficción [C-032; BN-010]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "antigüedad estimada del inicio: Ficción [C-032; BN-010]",
+        "Atribución": "sintesis(C-032)",
+        "Fuente": "n/a; dependencias canónicas C-032; BN-010 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:antigüedad estimada del inicio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2706_correccion_propia_y_BN",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2706",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «antigüedad estimada del inicio» tiene el valor literal «Ficción [C-032–C-033]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "antigüedad estimada del inicio: Ficción [C-032–C-033]",
+        "Atribución": "sintesis(C-032, C-033)",
+        "Fuente": "n/a; dependencias canónicas C-032; C-033",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:antigüedad estimada del inicio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2706_correccion_rango",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: dependencia inexistente C-999",
+      "caso": "C-2706_correccion_ausente",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: autocita en soporte corregido",
+      "caso": "C-2706_correccion_autocita",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: rango C invertido en corrección",
+      "caso": "C-2706_correccion_rango_inverso",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2706_correccion_sin_C",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2707",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «transmisión» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "transmisión: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]",
+        "Atribución": "glosa",
+        "Fuente": "BN-472, términos exactos y resultado de la consulta documental del campo; no ausencia biológica",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:transmisión. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La celda conserva un hueco nominal de transmisión. BN-472 documenta una consulta literal exacta sin coincidencia del valor anterior, no la ausencia de transmisión ni de estudios publicados. Esta glosa no adjudica una modalidad de transmisión ni usa la comparación genómica o las hipótesis de captación de otras columnas como evidencia del hueco. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2707_viva",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2707",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «transmisión» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "transmisión: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]",
+        "Atribución": "glosa",
+        "Fuente": "BN-472, términos exactos y resultado de la consulta documental del campo; no ausencia biológica",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:transmisión. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La celda conserva un hueco nominal de transmisión. BN-472 documenta una consulta literal exacta sin coincidencia del valor anterior, no la ausencia de transmisión ni de estudios publicados. Esta glosa no adjudica una modalidad de transmisión ni usa la comparación genómica o las hipótesis de captación de otras columnas como evidencia del hueco. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2707_prospectiva",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2707",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «transmisión» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "transmisión: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]",
+        "Atribución": "glosa",
+        "Fuente": "BN-472, términos exactos y resultado de la consulta documental del campo; no ausencia biológica",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:transmisión. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La celda conserva un hueco nominal de transmisión. BN-472 documenta una consulta literal exacta sin coincidencia del valor anterior, no la ausencia de transmisión ni de estudios publicados. Esta glosa no adjudica una modalidad de transmisión ni usa la comparación genómica o las hipótesis de captación de otras columnas como evidencia del hueco. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2707_sin_bibliografia",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2707",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «transmisión» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "transmisión: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]",
+        "Atribución": "glosa",
+        "Fuente": "BN-472, términos exactos y resultado de la consulta documental del campo; no ausencia biológica",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:transmisión. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La celda conserva un hueco nominal de transmisión. BN-472 documenta una consulta literal exacta sin coincidencia del valor anterior, no la ausencia de transmisión ni de estudios publicados. Esta glosa no adjudica una modalidad de transmisión ni usa la comparación genómica o las hipótesis de captación de otras columnas como evidencia del hueco. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2707_bibliografia_ajena",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_mutado_csv_path",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_omitido_csv_path",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_mutado_fila",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_omitido_fila",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_mutado_columna",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_omitido_columna",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_mutado_contenido_sha256",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_omitido_contenido_sha256",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_mutado_contenido",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_omitido_contenido",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_mutado_afirmaciones_previas",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_omitido_afirmaciones_previas",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707 alterado: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_mutado_claim_id",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "KeyError",
+      "error": "'claim_id'",
+      "caso": "C-2707_target_omitido_claim_id",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_mutado_revisor_origen",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_omitido_revisor_origen",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_mutado_evidencia_dictamen",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_omitido_evidencia_dictamen",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_target_extra",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_fila_valor",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_fila_valor_omitido",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_fila_identidad",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_fila_taxon_extra",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_fila_dimension_extra",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_fila_primera_columna",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2707",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «transmisión» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "transmisión: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]",
+        "Atribución": "glosa",
+        "Fuente": "BN-472, términos exactos y resultado de la consulta documental del campo; no ausencia biológica",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:transmisión. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La celda conserva un hueco nominal de transmisión. BN-472 documenta una consulta literal exacta sin coincidencia del valor anterior, no la ausencia de transmisión ni de estudios publicados. Esta glosa no adjudica una modalidad de transmisión ni usa la comparación genómica o las hipótesis de captación de otras columnas como evidencia del hueco. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2707_orden_claves_target",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2707",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «transmisión» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "transmisión: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]",
+        "Atribución": "glosa",
+        "Fuente": "BN-472, términos exactos y resultado de la consulta documental del campo; no ausencia biológica",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:transmisión. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Registro documental del estado editorial del campo, no síntesis científica: La celda conserva un hueco nominal de transmisión. BN-472 documenta una consulta literal exacta sin coincidencia del valor anterior, no la ausencia de transmisión ni de estudios publicados. Esta glosa no adjudica una modalidad de transmisión ni usa la comparación genómica o las hipótesis de captación de otras columnas como evidencia del hueco. Fuerza desconocida e información insuficiente se refieren al dato sustantivo pendiente; ninguna fuerza se hereda de las referencias bibliográficas de toda la fila.",
+        "Resolución": "información insuficiente",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2707_retorno_no_compartido",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2707",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «transmisión» tiene el valor literal «Ficción [C-032]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "transmisión: Ficción [C-032]",
+        "Atribución": "sintesis(C-032)",
+        "Fuente": "n/a; dependencias canónicas C-032",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:transmisión. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2707_correccion_propia",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2707",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «transmisión» tiene el valor literal «Ficción [C-032; BN-010]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "transmisión: Ficción [C-032; BN-010]",
+        "Atribución": "sintesis(C-032)",
+        "Fuente": "n/a; dependencias canónicas C-032; BN-010 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:transmisión. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2707_correccion_propia_y_BN",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "salida": {
+        "#": "C-2707",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «transmisión» tiene el valor literal «Ficción [C-032–C-033]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "transmisión: Ficción [C-032–C-033]",
+        "Atribución": "sintesis(C-032, C-033)",
+        "Fuente": "n/a; dependencias canónicas C-032; C-033",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:transmisión. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "caso": "C-2707_correccion_rango",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: dependencia inexistente C-999",
+      "caso": "C-2707_correccion_ausente",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: autocita en soporte corregido",
+      "caso": "C-2707_correccion_autocita",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: rango C invertido en corrección",
+      "caso": "C-2707_correccion_rango_inverso",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "C-2707_correccion_sin_C",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    }
+  ],
+  "pipelines": [
+    {
+      "resultado": "ACEPTADO",
+      "ids": 816,
+      "idempotente_tras_materializar": true,
+      "payload_sha256": "ad9e95aff2e6b6986e8e16ad9839162e9cbbbd4bb239924615614781ad0ff24d",
+      "mapa_sha256": "90ae04f5d4d90049f91eb27c4ed889b81e429bc09ad13572608e3fbb7e075e3d",
+      "caso": null,
+      "claim_id": null,
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true,
+      "historia_intacta": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "ids": 816,
+      "idempotente_tras_materializar": true,
+      "payload_sha256": "ad9e95aff2e6b6986e8e16ad9839162e9cbbbd4bb239924615614781ad0ff24d",
+      "mapa_sha256": "90ae04f5d4d90049f91eb27c4ed889b81e429bc09ad13572608e3fbb7e075e3d",
+      "caso": "metadata",
+      "claim_id": null,
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true,
+      "historia_intacta": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Celda objetivo cambió desde la revisión: ('data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv', 7, 'aporte documentado del hospedador; aporte documentado del socio')",
+      "caso": "valor",
+      "claim_id": "C-2705",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true,
+      "historia_intacta": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Celda objetivo cambió desde la revisión: ('data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv', 7, 'antigüedad estimada del inicio')",
+      "caso": "valor",
+      "claim_id": "C-2706",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true,
+      "historia_intacta": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Celda objetivo cambió desde la revisión: ('data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv', 7, 'transmisión')",
+      "caso": "valor",
+      "claim_id": "C-2707",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true,
+      "historia_intacta": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2705: glosa fuera de su identidad nominal revisada",
+      "caso": "target_anotacion",
+      "claim_id": "C-2705",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true,
+      "historia_intacta": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: glosa fuera de su identidad nominal revisada",
+      "caso": "target_anotacion",
+      "claim_id": "C-2706",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true,
+      "historia_intacta": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2707: glosa fuera de su identidad nominal revisada",
+      "caso": "target_anotacion",
+      "claim_id": "C-2707",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true,
+      "historia_intacta": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Disposición semántica residual: correcciones residuales sin disposición revisada: ['C-2705']",
+      "caso": "residual_sin_revision",
+      "claim_id": "C-2705",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true,
+      "historia_intacta": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Disposición semántica residual: correcciones residuales sin disposición revisada: ['C-2706']",
+      "caso": "residual_sin_revision",
+      "claim_id": "C-2706",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true,
+      "historia_intacta": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Disposición semántica residual: correcciones residuales sin disposición revisada: ['C-2707']",
+      "caso": "residual_sin_revision",
+      "claim_id": "C-2707",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true,
+      "historia_intacta": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "ids": 816,
+      "idempotente_tras_materializar": true,
+      "payload_sha256": "d478543475f5a48bc5c4646628cde99a87691f0afdb2401cc7738f41c68d8965",
+      "mapa_sha256": "462504355fa6a1eed71b53cb0d1a71c24e92ca0c929c3e98f001fecf98f59f78",
+      "caso": "correccion_propia",
+      "claim_id": "C-2706",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true,
+      "historia_intacta": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2706: dependencia inexistente C-999",
+      "caso": "correccion_ausente",
+      "claim_id": "C-2706",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true,
+      "historia_intacta": true
+    }
+  ],
+  "serializacion_errata_revisor": [
+    {
+      "claim_id": "C-2705",
+      "fila_sha256_con_lf": "d7356c3a0de456880a89850a81ab3ff95c81c061635c2efd61139298233d949c",
+      "fila_sha256_sin_lf": "e5305e046a8f38f0308f03892370d127d1cfc3c91554d668c1db392a4a50a510",
+      "target_sha256_con_lf": "451fbd46e89873bc1968e4247e099b1387dbb9b851168cef99776be7e9836705",
+      "target_sha256_sin_lf": "ef567aff0d37bc7a9177967c2aadc73b08b4c122795f25f2bc33933a1db0e04a",
+      "errata": "Las claves del operativo anterior dicen sin_lf pero contienen hashes con LF; no se altera el original."
+    },
+    {
+      "claim_id": "C-2706",
+      "fila_sha256_con_lf": "709beaa5d5e882a80d332afced2ab5d87cec0c3a47ef3cd3579f8b84e12ca645",
+      "fila_sha256_sin_lf": "8f7ff52b1e94fbaecf4c0ff61ae3ec4ca88e25d5e0e81e8e55ec5078d7e69fd1",
+      "target_sha256_con_lf": "92350d6190ecab0a86b723a4c6f20711e8b851b6ae649b8acd78613ea4cecf42",
+      "target_sha256_sin_lf": "b728d6e9baad501de9279b680d8c2bd6f71e8f0be7044c068ace86719a53fe31",
+      "errata": "Las claves del operativo anterior dicen sin_lf pero contienen hashes con LF; no se altera el original."
+    },
+    {
+      "claim_id": "C-2707",
+      "fila_sha256_con_lf": "60c5dea1fd728504c910de1601a6977a0ef4eb9ba3ce6add833e98962ee607b0",
+      "fila_sha256_sin_lf": "a1a0f884cd5da3d565c5fc1b66bb1f2afd046644952eb3eab2581a526edd0975",
+      "target_sha256_con_lf": "45a318510c9392a8439eb00e0d489d90b7a9a265499182cc225b639926d8b840",
+      "target_sha256_sin_lf": "3a36e189150b39a7ecb5514fcd2edad29f500a19c4ed37472232504d27476782",
+      "errata": "Las claves del operativo anterior dicen sin_lf pero contienen hashes con LF; no se altera el original."
+    }
+  ],
+  "reversion_delta_sha256": "760892c34f00ff582223fcf08e48a6cf46adf2dbd2a3cb65f9da6aa459bbe066",
+  "regresion_propia_retiradas_dependencias_carreras": {
+    "rol": "REVISION_TECNICA_INDEPENDIENTE_NO_CIENCIA",
+    "revisor": "/root/revision_residuales/candidatos_editoriales",
+    "utc_inicio": "2026-09-27T18:05:01Z",
+    "huellas_antes": {
+      "scripts/build_atomic_cell_claims.py": "84d60b0fbbe3882bb5159510fa2b6eba37c5760f700a791d83044dbb52cb255c",
+      "tests/test_build_atomic_cell_claims.py": "32046f8226b81e815a0d3fa429c751d3f8fd40b8cdaa78a231ef06b75832c19d",
+      "scripts/check_claim_successions.py": "e2ebc93da039cacca0ce23be4a444ae1e8c84abd3289119991cb1050593b8e80",
+      "data/auditoria/celdas_no_conformes_trazabilidad_v1.csv": "30cd2599d1af58479a8e3e6448ca4323d366be5487d28866561e3d0063583630",
+      "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+      "data/auditoria/correcciones_celdas_semanticas_v1.csv": "5cfad5a16210d698f42d5a850e325ec9a441724ee8e9909741ec5928a180a270",
+      "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+      "data/auditoria/sucesiones_afirmaciones.csv": "0844073c7b8750d3def69eb9ef8acf8e79dbc2ec1c44dcfb073200abfab0d0fa",
+      "data/afirmaciones/00.csv": "f50b35b608ae2fc64719c64c83a5bac8c07b0ab4e0aed44a69e2aef326f53ebf",
+      "data/afirmaciones/01.csv": "38de749941d4f51521128aeda668bf763cee96cdb513fd3a6636e2c95bc6cd81",
+      "data/afirmaciones/02.csv": "d3cb5e24eb9f17b98e2e9ee2c3f1b2cb01b816fa9eb2568041c342a16b2fb751",
+      "data/afirmaciones/03.csv": "505032b2984240f59946c1c9fdbd1f2e7c73608a6bce1ff9d79d02a25630302a",
+      "data/afirmaciones/04.csv": "d7a20a2ef232c72fc8ad30a48b4f32db74d70ffd0c055a4518f9fff5b2a4aa70",
+      "data/afirmaciones/05.csv": "9e729fabdb7357cf6af1089b70f0887563d32c44ff3df933aba9fdd5ad91b29d",
+      "data/afirmaciones/06.csv": "864b16d4e79c51d8a9df1d29fb91de585aeb0ae902a0a7faf85582cae065e902",
+      "data/afirmaciones/07.csv": "8c129adcd24e778637936a7f8f7f10f941120ce3a109363b2b071033dc2bdea7",
+      "data/afirmaciones/08.csv": "1a23e72fcc1061e9a7cfe28c68f8d922e8f7d852e220852e882e0e4db064f306",
+      "data/afirmaciones/09.csv": "dc7294444975e529f52bb9142cb13d061c768964ed0525d4a040ecd8538aabbf",
+      "data/afirmaciones/10.csv": "2293d4e86dba99c1374537ba31b7579e0b26a2979fc42e11c39a2f0c55202585",
+      "data/afirmaciones/11.csv": "d9c744bd6293f9c5128d5667e79dbc49ff645bcdd78202ba7a9fe2a31aa2ee02",
+      "data/afirmaciones/12.csv": "709d603806f38ef18d909665a1e277bd5c45d88330793f4c33994f3056f575b8",
+      "data/afirmaciones/13.csv": "bd73c68d1a6d8302e952708479b8cc3de6e321f47c59aa89cd6edcb11f18a7e9",
+      "data/afirmaciones/14.csv": "251b70fc87f3a748113c5edef2360e7cad06bef8c34f3ebb0515b4e7d586b207",
+      "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac"
+    },
+    "casos": [
+      {
+        "resultado": "ACEPTADO",
+        "count": 816,
+        "fila_preservada": true,
+        "mapa_preservado": true,
+        "claim": {
+          "#": "C-1996",
+          "Afirmación": "Registro FICTICIO retirado; sustitutas C-032, C-033",
+          "Sujeto": "registro C-1996",
+          "Predicado": "tiene_estado*",
+          "Objeto": "retirada documental",
+          "Atribución": "glosa",
+          "Fuente": "n/a",
+          "Aceptación": "no evaluado",
+          "Fuerza": "desconocida",
+          "Motivo": "FICCIÓN sin preservación histórica ni revisión científica",
+          "Resolución": "resuelta",
+          "Vigencia": "superada"
+        },
+        "caso": "preservacion_sin_promocion",
+        "esperado": "ACEPTADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "ACEPTADO",
+        "count": 816,
+        "fila_preservada": true,
+        "mapa_preservado": true,
+        "claim": {
+          "#": "C-1996",
+          "Afirmación": "Registro FICTICIO retirado; sustitutas C-032, C-033",
+          "Sujeto": "registro C-1996",
+          "Predicado": "tiene_estado*",
+          "Objeto": "retirada documental",
+          "Atribución": "glosa",
+          "Fuente": "n/a",
+          "Aceptación": "no evaluado",
+          "Fuerza": "desconocida",
+          "Motivo": "FICCIÓN sin preservación histórica ni revisión científica Afirmación atómica de celda; cierre de trazabilidad v1:",
+          "Resolución": "resuelta",
+          "Vigencia": "superada"
+        },
+        "caso": "marker_preservado",
+        "esperado": "ACEPTADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "Retiradas sin inscripción de sucesión: C-1996",
+        "clase": "SuccessionError",
+        "caso": "registro_omitido",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "Entrada ausente o inaccesible: /tmp/ind-builder-retired-eo2f8dzr/data/auditoria/sucesiones_afirmaciones.csv",
+        "clase": "RuntimeError",
+        "caso": "registro_ausente",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "Retirada ausente del catálogo: C-1996",
+        "clase": "SuccessionError",
+        "caso": "fila_retirada_ausente",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "Celda objetivo cambió desde la revisión: ('data/tablas/ficticia.csv', 2, 'dato')",
+        "clase": "RuntimeError",
+        "caso": "sin_correccion",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "La corrección no enlaza el dictamen original exacto: ('data/tablas/ficticia.csv', 478, 'dato', 'C-2472')",
+        "clase": "RuntimeError",
+        "caso": "hash_original_falso",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "Celda objetivo sin manifiesto exacto: ('data/tablas/ficticia.csv', 2, 'dato', '3aaa44f8164d63d61b4c3317727955704bdf72c48fa7d3560f8f40a15b52e5f0')",
+        "clase": "RuntimeError",
+        "caso": "mapa_original_no_fallback",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "C-1996: faltan sustitutas terminales en celda o manifiesto",
+        "clase": "RuntimeError",
+        "caso": "mapa_terminal_omitido",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "C-1996: celda y manifiesto no declaran las mismas C propias",
+        "clase": "RuntimeError",
+        "caso": "mapa_ref_retirada",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "C-1996: celda y manifiesto no declaran las mismas C propias",
+        "clase": "RuntimeError",
+        "caso": "mapa_ref_desconocida",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "C-1996: manifiesto de retirada exige C explícitas y únicas",
+        "clase": "RuntimeError",
+        "caso": "mapa_duplicado",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "C-1996: manifiesto de retirada exige C explícitas y únicas",
+        "clase": "RuntimeError",
+        "caso": "mapa_rango",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "Manifiesto con identidades/huellas duplicadas",
+        "clase": "RuntimeError",
+        "caso": "identidad_mapa_duplicada",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "C-1996: faltan sustitutas terminales en celda o manifiesto",
+        "clase": "RuntimeError",
+        "caso": "celda_terminal_omitido",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "C-1996: rango C invertido en celda retirada",
+        "clase": "RuntimeError",
+        "caso": "celda_rango_inverso",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "C-1996: una retirada se usa como apoyo científico de la celda",
+        "clase": "RuntimeError",
+        "caso": "celda_ref_retirada",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "C-1996: celda o manifiesto con C inexistentes",
+        "clase": "RuntimeError",
+        "caso": "celda_desconocida",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "ACEPTADO",
+        "count": 816,
+        "fila_preservada": true,
+        "mapa_preservado": false,
+        "claim": {
+          "#": "C-1996",
+          "Afirmación": "Registro FICTICIO retirado; sustitutas C-032, C-033",
+          "Sujeto": "registro C-1996",
+          "Predicado": "tiene_estado*",
+          "Objeto": "retirada documental",
+          "Atribución": "glosa",
+          "Fuente": "n/a",
+          "Aceptación": "no evaluado",
+          "Fuerza": "desconocida",
+          "Motivo": "FICCIÓN sin preservación histórica ni revisión científica",
+          "Resolución": "resuelta",
+          "Vigencia": "superada"
+        },
+        "caso": "celda_soporte_extra_explicito_existente",
+        "esperado": "ACEPTADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "Disposición semántica residual: correcciones residuales sin disposición revisada: ['C-1996']",
+        "clase": "RuntimeError",
+        "caso": "residual_retirado_sin_disposicion",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "Disposición semántica residual: correcciones residuales sin disposición revisada: ['C-2472']",
+        "clase": "RuntimeError",
+        "caso": "positivo_historico_no_corregible_C-2472",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "Disposición semántica residual: correcciones residuales sin disposición revisada: ['C-2489']",
+        "clase": "RuntimeError",
+        "caso": "positivo_historico_no_corregible_C-2489",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "ACEPTADO",
+        "count": 816,
+        "fila_preservada": false,
+        "mapa_preservado": true,
+        "claim": {
+          "#": "C-1996",
+          "Afirmación": "Registro FICTICIO retirado; sustitutas C-099, C-033",
+          "Sujeto": "registro C-1996",
+          "Predicado": "tiene_estado*",
+          "Objeto": "retirada documental",
+          "Atribución": "glosa",
+          "Fuente": "n/a",
+          "Aceptación": "no evaluado",
+          "Fuerza": "desconocida",
+          "Motivo": "FICCIÓN sin preservación histórica ni revisión científica",
+          "Resolución": "resuelta",
+          "Vigencia": "superada"
+        },
+        "caso": "cadena_terminales_sin_aplanar",
+        "esperado": "ACEPTADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "Ciclo de sucesión: C-099 -> C-1996 -> C-099",
+        "clase": "SuccessionError",
+        "caso": "ciclo",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "Sustitutas ausentes de C-1996: C-033",
+        "clase": "SuccessionError",
+        "caso": "sucesor_ausente",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "C-2009: dependencia inexistente C-1996",
+        "clase": "RuntimeError",
+        "caso": "premisa_retirada_en_correccion_otra_C",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "Entradas cambiaron durante materialización atómica",
+        "clase": "RuntimeError",
+        "caso": "registry_ABA",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "Membresía del catálogo C cambió durante materialización atómica",
+        "clase": "RuntimeError",
+        "caso": "nested_uppercase",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "error": "Symlink no permitido: data/afirmaciones/link",
+        "clase": "SuccessionError",
+        "caso": "nested_symlink",
+        "esperado": "RECHAZADO",
+        "expectativa_cumplida": true,
+        "historia_intacta": true
+      }
+    ],
+    "determinismo": true,
+    "sin_escrituras_fixture": true,
+    "idempotencia_materializacion_tmp": true,
+    "regresion_propia_V1": {
+      "rol": "PRUEBAS_FICTICIAS_INDEPENDIENTES_NO_REVISION_CIENTIFICA",
+      "revisor": "/root/revision_residuales/candidatos_editoriales",
+      "utc_inicio": "2026-09-27T18:05:09Z",
+      "huellas_antes": {
+        "scripts/build_atomic_cell_claims.py": "84d60b0fbbe3882bb5159510fa2b6eba37c5760f700a791d83044dbb52cb255c",
+        "tests/test_build_atomic_cell_claims.py": "32046f8226b81e815a0d3fa429c751d3f8fd40b8cdaa78a231ef06b75832c19d",
+        "data/auditoria/celdas_no_conformes_trazabilidad_v1.csv": "30cd2599d1af58479a8e3e6448ca4323d366be5487d28866561e3d0063583630",
+        "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+        "data/auditoria/correcciones_celdas_semanticas_v1.csv": "5cfad5a16210d698f42d5a850e325ec9a441724ee8e9909741ec5928a180a270",
+        "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+        "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3"
+      },
+      "casos": [
+        {
+          "resultado": "ACEPTADO",
+          "salida": {
+            "claim": {
+              "#": "C-2606",
+              "Afirmación": "Para estudio «FICTICIO C-2606», el campo «dato» tiene el valor literal «nuevo [C-032]».",
+              "Sujeto": "estudio «FICTICIO C-2606»",
+              "Predicado": "tiene_valor_literal_de_campo*",
+              "Objeto": "dato: nuevo [C-032]",
+              "Atribución": "sintesis(C-032)",
+              "Fuente": "n/a; dependencias canónicas C-032",
+              "Aceptación": "no evaluado",
+              "Fuerza": "baja",
+              "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/ficticia.csv:fila 610:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+              "Resolución": "resuelta",
+              "Vigencia": "vigente"
+            },
+            "manifest": {
+              "csv_path": "data/tablas/ficticia.csv",
+              "fila": "610",
+              "columna": "dato",
+              "contenido_sha256": "2bc5b0754380e49b4fe6a13bfce57db37c20f9a723692b22adb973224feecd51",
+              "contenido": "nuevo [C-032]",
+              "afirmaciones": "C-032; C-2606",
+              "base_semantica": "cita_en_celda+manifiesto_explicito",
+              "estado_revision": "REVISADA",
+              "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+            },
+            "claims_sha256": "78b7d648b95c79608a66991dbddfe582c87d40d8a95ece4b52c81a51bafdf64b",
+            "manifest_sha256": "ac0e856269b47d638721d58651720a3cedbf56c34f4601de4a848b4ed1b69aa5",
+            "count": 816
+          },
+          "caso": "correccion_explicita_generica",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "ACEPTADO",
+          "salida": {
+            "claim": {
+              "#": "C-2606",
+              "Afirmación": "Para estudio «FICTICIO C-2606», el campo «dato» tiene el valor literal «nuevo [C-029–C-032; C-032]».",
+              "Sujeto": "estudio «FICTICIO C-2606»",
+              "Predicado": "tiene_valor_literal_de_campo*",
+              "Objeto": "dato: nuevo [C-029–C-032; C-032]",
+              "Atribución": "sintesis(C-029, C-030, C-031, C-032)",
+              "Fuente": "n/a; dependencias canónicas C-029; C-030; C-031; C-032",
+              "Aceptación": "no evaluado",
+              "Fuerza": "baja",
+              "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/ficticia.csv:fila 610:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+              "Resolución": "resuelta",
+              "Vigencia": "vigente"
+            },
+            "manifest": {
+              "csv_path": "data/tablas/ficticia.csv",
+              "fila": "610",
+              "columna": "dato",
+              "contenido_sha256": "a3a70da12c74842516c406d4f70e23d43089a8151f0f22c56f7575b2ad755bd7",
+              "contenido": "nuevo [C-029–C-032; C-032]",
+              "afirmaciones": "C-029; C-030; C-031; C-032; C-2606",
+              "base_semantica": "cita_en_celda+manifiesto_explicito",
+              "estado_revision": "REVISADA",
+              "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+            },
+            "claims_sha256": "e9e9f3cfcaa1d9f52ab865dbdd07d3af41a51159f1b5fb0261bf7d252a36044a",
+            "manifest_sha256": "a8eb33fb8da960e9639709b754088203b6415600eaad3e96be3c50e973539ee0",
+            "count": 816
+          },
+          "caso": "rango_ascendente_incluye_interiores",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "ACEPTADO",
+          "salida": {
+            "claim": {
+              "#": "C-2606",
+              "Afirmación": "Para estudio «FICTICIO C-2606», el campo «dato» tiene el valor literal «nuevo [C-032]; límite [BN-010]».",
+              "Sujeto": "estudio «FICTICIO C-2606»",
+              "Predicado": "tiene_valor_literal_de_campo*",
+              "Objeto": "dato: nuevo [C-032]; límite [BN-010]",
+              "Atribución": "sintesis(C-032)",
+              "Fuente": "n/a; dependencias canónicas C-032; BN-010 términos exactos y resultado",
+              "Aceptación": "no evaluado",
+              "Fuerza": "baja",
+              "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/ficticia.csv:fila 610:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+              "Resolución": "resuelta",
+              "Vigencia": "vigente"
+            },
+            "manifest": {
+              "csv_path": "data/tablas/ficticia.csv",
+              "fila": "610",
+              "columna": "dato",
+              "contenido_sha256": "04629a1ea3cba228cc3b533f8bb29c289946434e35933b994ccdb2bdedab5a5f",
+              "contenido": "nuevo [C-032]; límite [BN-010]",
+              "afirmaciones": "C-032; C-2606",
+              "base_semantica": "cita_en_celda+manifiesto_explicito",
+              "estado_revision": "REVISADA",
+              "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+            },
+            "claims_sha256": "24bc7d44b21308df1a3955ceed5f5a1303c8a98e0bbe4887140b5d19719d5432",
+            "manifest_sha256": "eff30fd403270d6f7ff6f123df38eb42086d9ad527931381efac2a479f7a545e",
+            "count": 816
+          },
+          "caso": "BN_local_conservada_fila_excluida",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "ACEPTADO",
+          "salida": {
+            "claim": {
+              "#": "C-2606",
+              "Afirmación": "Para estudio «FICTICIO C-2606», el campo «dato» tiene el valor literal «nuevo sin referencia».",
+              "Sujeto": "estudio «FICTICIO C-2606»",
+              "Predicado": "tiene_valor_literal_de_campo*",
+              "Objeto": "dato: nuevo sin referencia",
+              "Atribución": "sintesis(C-029, C-1983, C-028)",
+              "Fuente": "n/a; dependencias canónicas C-029; C-1983; C-028; BN-115 términos exactos y resultado",
+              "Aceptación": "no evaluado",
+              "Fuerza": "alta",
+              "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/ficticia.csv:fila 610:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+              "Resolución": "resuelta",
+              "Vigencia": "vigente"
+            },
+            "manifest": {
+              "csv_path": "data/tablas/ficticia.csv",
+              "fila": "610",
+              "columna": "dato",
+              "contenido_sha256": "b77ff9f9f58fe8cc6713c3ca7731619baf8f9817aba792cc8ae7c187288132f3",
+              "contenido": "nuevo sin referencia",
+              "afirmaciones": "C-2606",
+              "base_semantica": "cotejo_literal_C_atomica_por_celda",
+              "estado_revision": "REVISADA",
+              "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+            },
+            "claims_sha256": "dc7d9727431fc4864214b9fc1d7bf1981916a49d4e28bbbf3ae451a3403f92bb",
+            "manifest_sha256": "14ee7d08e63b14f0a7c87c79f1372ee354525ff2235aac54443a911f63986657",
+            "count": 816
+          },
+          "caso": "correccion_sin_C_conserva_candidatos",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "ACEPTADO",
+          "salida": {
+            "claim": {
+              "#": "C-2606",
+              "Afirmación": "Para estudio «FICTICIO C-2606», el campo «dato» tiene el valor literal «viejo [C-029]».",
+              "Sujeto": "estudio «FICTICIO C-2606»",
+              "Predicado": "tiene_valor_literal_de_campo*",
+              "Objeto": "dato: viejo [C-029]",
+              "Atribución": "sintesis(C-029, C-1983, C-028)",
+              "Fuente": "n/a; dependencias canónicas C-029; C-1983; C-028; BN-115 términos exactos y resultado",
+              "Aceptación": "no evaluado",
+              "Fuerza": "alta",
+              "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/ficticia.csv:fila 610:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+              "Resolución": "resuelta",
+              "Vigencia": "vigente"
+            },
+            "manifest": {
+              "csv_path": "data/tablas/ficticia.csv",
+              "fila": "610",
+              "columna": "dato",
+              "contenido_sha256": "ce33699d40620b7cbe88e4741c3fa0bd8577eba7c23defbab06924ee38eb06ec",
+              "contenido": "viejo [C-029]",
+              "afirmaciones": "C-029; C-2606",
+              "base_semantica": "cita_en_celda+manifiesto_explicito",
+              "estado_revision": "REVISADA",
+              "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+            },
+            "claims_sha256": "eb1af005836f961e8ac1a2ccd17285165e4702b5c999458df7e9f94ad800b6ff",
+            "manifest_sha256": "d833c2d7030744e02233e5fb0c3324ca16a00019c424ef9d6d167a41d6435da5",
+            "count": 816
+          },
+          "caso": "objetivo_no_corregido_conserva_candidatos",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "ACEPTADO",
+          "salida": {
+            "claim": {
+              "#": "C-2009",
+              "Afirmación": "Para estudio «FICTICIO tabla06», el campo «dato» tiene el valor literal «NUEVO FICTICIO [C-032]».",
+              "Sujeto": "estudio «FICTICIO tabla06»",
+              "Predicado": "tiene_valor_literal_de_campo*",
+              "Objeto": "dato: NUEVO FICTICIO [C-032]",
+              "Atribución": "sintesis(C-032)",
+              "Fuente": "n/a; dependencias canónicas C-032",
+              "Aceptación": "no evaluado",
+              "Fuerza": "baja",
+              "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/table-06-ficticia.csv:fila 5:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+              "Resolución": "resuelta",
+              "Vigencia": "vigente"
+            },
+            "manifest": {
+              "csv_path": "data/tablas/table-06-ficticia.csv",
+              "fila": "5",
+              "columna": "dato",
+              "contenido_sha256": "9404f491d187746defe578afe34f05f130350d14db715cf1a2c6caf340f608b0",
+              "contenido": "NUEVO FICTICIO [C-032]",
+              "afirmaciones": "C-032; C-2009",
+              "base_semantica": "cita_en_celda+manifiesto_explicito",
+              "estado_revision": "REVISADA",
+              "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+            },
+            "claims_sha256": "22a633de8532ca38cfd3f05702e861dc1d5114cf7b46e165a3d9efc830d8a52d",
+            "manifest_sha256": "0075f22db5d014599ea4eeda4dacc4b4a8a399432643c849e6d83129e9e622df",
+            "count": 816
+          },
+          "caso": "rama_directa_C-2009",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "ACEPTADO",
+          "salida": {
+            "claim": {
+              "#": "C-2029",
+              "Afirmación": "Para estudio «FICTICIO tabla06», el campo «dato» tiene el valor literal «NUEVO FICTICIO [C-032]».",
+              "Sujeto": "estudio «FICTICIO tabla06»",
+              "Predicado": "tiene_valor_literal_de_campo*",
+              "Objeto": "dato: NUEVO FICTICIO [C-032]",
+              "Atribución": "sintesis(C-032)",
+              "Fuente": "n/a; dependencias canónicas C-032",
+              "Aceptación": "no evaluado",
+              "Fuerza": "baja",
+              "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/table-06-ficticia.csv:fila 25:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+              "Resolución": "resuelta",
+              "Vigencia": "vigente"
+            },
+            "manifest": {
+              "csv_path": "data/tablas/table-06-ficticia.csv",
+              "fila": "25",
+              "columna": "dato",
+              "contenido_sha256": "9404f491d187746defe578afe34f05f130350d14db715cf1a2c6caf340f608b0",
+              "contenido": "NUEVO FICTICIO [C-032]",
+              "afirmaciones": "C-032; C-2029",
+              "base_semantica": "cita_en_celda+manifiesto_explicito",
+              "estado_revision": "REVISADA",
+              "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+            },
+            "claims_sha256": "26ef7bec03c8159471e176f59fe2d43a0f6ff5790fcaba4ddf2c361aee71260a",
+            "manifest_sha256": "dcb8d579e1ec12dd9995f633f6c254fb67c866d413b8720b82000c58d1969007",
+            "count": 816
+          },
+          "caso": "rama_directa_C-2029",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "ACEPTADO",
+          "salida": {
+            "claim": {
+              "#": "C-2472",
+              "Afirmación": "Para estudio «FICTICIO C-2472», el campo «dato» tiene el valor literal «NUEVO FICTICIO [C-032]».",
+              "Sujeto": "estudio «FICTICIO C-2472»",
+              "Predicado": "tiene_valor_literal_de_campo*",
+              "Objeto": "dato: NUEVO FICTICIO [C-032]",
+              "Atribución": "sintesis(C-032)",
+              "Fuente": "n/a; dependencias canónicas C-032",
+              "Aceptación": "no evaluado",
+              "Fuerza": "baja",
+              "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/ficticia.csv:fila 478:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+              "Resolución": "resuelta",
+              "Vigencia": "vigente"
+            },
+            "manifest": {
+              "csv_path": "data/tablas/ficticia.csv",
+              "fila": "478",
+              "columna": "dato",
+              "contenido_sha256": "9404f491d187746defe578afe34f05f130350d14db715cf1a2c6caf340f608b0",
+              "contenido": "NUEVO FICTICIO [C-032]",
+              "afirmaciones": "C-032; C-2472",
+              "base_semantica": "cita_en_celda+manifiesto_explicito",
+              "estado_revision": "REVISADA",
+              "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+            },
+            "claims_sha256": "be30667cbefbc29eedf419c2237c09dd235a18fbaf531af84b732c223961391f",
+            "manifest_sha256": "3e13280735cb13dc58650f0541e7f184219c32ec13664bbe030f61d9e4ce3516",
+            "count": 816
+          },
+          "caso": "rama_directa_C-2472",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "ACEPTADO",
+          "salida": {
+            "claim": {
+              "#": "C-2489",
+              "Afirmación": "Para estudio «FICTICIO C-2489», el campo «dato» tiene el valor literal «NUEVO FICTICIO [C-032]».",
+              "Sujeto": "estudio «FICTICIO C-2489»",
+              "Predicado": "tiene_valor_literal_de_campo*",
+              "Objeto": "dato: NUEVO FICTICIO [C-032]",
+              "Atribución": "sintesis(C-032)",
+              "Fuente": "n/a; dependencias canónicas C-032",
+              "Aceptación": "no evaluado",
+              "Fuerza": "baja",
+              "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/ficticia.csv:fila 495:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+              "Resolución": "resuelta",
+              "Vigencia": "vigente"
+            },
+            "manifest": {
+              "csv_path": "data/tablas/ficticia.csv",
+              "fila": "495",
+              "columna": "dato",
+              "contenido_sha256": "9404f491d187746defe578afe34f05f130350d14db715cf1a2c6caf340f608b0",
+              "contenido": "NUEVO FICTICIO [C-032]",
+              "afirmaciones": "C-032; C-2489",
+              "base_semantica": "cita_en_celda+manifiesto_explicito",
+              "estado_revision": "REVISADA",
+              "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+            },
+            "claims_sha256": "42ba93d6d2ac93caa03498151bcf68746f17d8793723598714fe67d10ce15c3d",
+            "manifest_sha256": "d00523f45e4cf9a9e9966ada85981b059d70e7ada1641a3880afa1bc1347c6c1",
+            "count": 816
+          },
+          "caso": "rama_directa_C-2489",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "RECHAZADO",
+          "clase": "RuntimeError",
+          "error": "C-2606: autocita en soporte corregido",
+          "caso": "autocita",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "RECHAZADO",
+          "clase": "RuntimeError",
+          "error": "C-2606: autocita en soporte corregido",
+          "caso": "autocita_en_rango",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "RECHAZADO",
+          "clase": "RuntimeError",
+          "error": "C-2606: rango C invertido en corrección",
+          "caso": "rango_inverso",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "RECHAZADO",
+          "clase": "RuntimeError",
+          "error": "C-2606: rango C invertido en corrección",
+          "caso": "rango_inverso_mixto",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "RECHAZADO",
+          "clase": "RuntimeError",
+          "error": "C-2606: dependencia inexistente C-999",
+          "caso": "dependencia_ausente",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "RECHAZADO",
+          "clase": "RuntimeError",
+          "error": "La corrección no enlaza el dictamen original exacto: ('data/tablas/ficticia.csv', 610, 'dato', 'C-2606')",
+          "caso": "hash_previo_invalido",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "RECHAZADO",
+          "clase": "RuntimeError",
+          "error": "Corrección sin autor/evidencia: ('data/tablas/ficticia.csv', 610, 'dato', 'C-2606')",
+          "caso": "evidencia_autoral_vacia",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "RECHAZADO",
+          "clase": "RuntimeError",
+          "error": "Correcciones sin objetivo original: [('data/tablas/ficticia.csv', 610, 'dato', 'C-9999')]",
+          "caso": "correccion_huerfana",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "RECHAZADO",
+          "clase": "RuntimeError",
+          "error": "Disposición semántica residual: correcciones residuales sin disposición revisada: ['C-2708']",
+          "caso": "residual_con_C_sin_disposicion",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "RECHAZADO",
+          "clase": "RuntimeError",
+          "error": "Entradas cambiaron durante materialización atómica",
+          "caso": "mutacion_tabla_durante_build",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "RECHAZADO",
+          "clase": "RuntimeError",
+          "error": "Entradas cambiaron durante materialización atómica",
+          "caso": "mutacion_Csoporte_fuera_15_durante_build",
+          "historia_objetivos_intacta": true
+        },
+        {
+          "resultado": "RECHAZADO",
+          "clase": "RuntimeError",
+          "error": "Entradas cambiaron durante materialización atómica",
+          "caso": "mutacion_semantica_Fuerza_C032_fuera_15_durante_build",
+          "historia_objetivos_intacta": true
+        }
+      ],
+      "determinismo_fixture_dos_builds": true,
+      "huellas_despues": {
+        "scripts/build_atomic_cell_claims.py": "84d60b0fbbe3882bb5159510fa2b6eba37c5760f700a791d83044dbb52cb255c",
+        "tests/test_build_atomic_cell_claims.py": "32046f8226b81e815a0d3fa429c751d3f8fd40b8cdaa78a231ef06b75832c19d",
+        "data/auditoria/celdas_no_conformes_trazabilidad_v1.csv": "30cd2599d1af58479a8e3e6448ca4323d366be5487d28866561e3d0063583630",
+        "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+        "data/auditoria/correcciones_celdas_semanticas_v1.csv": "5cfad5a16210d698f42d5a850e325ec9a441724ee8e9909741ec5928a180a270",
+        "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+        "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3"
+      },
+      "canon_historia_codigo_tests_intactos": true,
+      "utc_fin": "2026-09-27T18:05:12Z"
+    },
+    "intercalaciones_previas": [
+      {
+        "accion": "alta_no_citada",
+        "fase": "antes_catalogo",
+        "esperado": "RECHAZADO",
+        "catalogo_consumido": [
+          "baja"
+        ],
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "Membresía del catálogo C cambió durante materialización atómica",
+        "historia_intacta": true,
+        "expectativa_cumplida": true
+      },
+      {
+        "accion": "baja_no_citada",
+        "fase": "antes_catalogo",
+        "esperado": "RECHAZADO",
+        "catalogo_consumido": [
+          "baja"
+        ],
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "Membresía del catálogo C cambió durante materialización atómica",
+        "historia_intacta": true,
+        "expectativa_cumplida": true
+      },
+      {
+        "accion": "renombre_misma_cantidad",
+        "fase": "antes_catalogo",
+        "esperado": "RECHAZADO",
+        "catalogo_consumido": [
+          "baja"
+        ],
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "Membresía del catálogo C cambió durante materialización atómica",
+        "historia_intacta": true,
+        "expectativa_cumplida": true
+      },
+      {
+        "accion": "reemplazo_bytes_identicos",
+        "fase": "antes_catalogo",
+        "esperado": "RECHAZADO",
+        "catalogo_consumido": [
+          "baja"
+        ],
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "Entradas cambiaron durante materialización atómica",
+        "historia_intacta": true,
+        "expectativa_cumplida": true
+      },
+      {
+        "accion": "ABA_bytes_semanticos",
+        "fase": "antes_catalogo",
+        "esperado": "RECHAZADO",
+        "catalogo_consumido": [
+          "baja"
+        ],
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "Entradas cambiaron durante materialización atómica",
+        "historia_intacta": true,
+        "expectativa_cumplida": true,
+        "captura_usada_sin_estado_intermedio": true
+      },
+      {
+        "accion": "alta_no_citada",
+        "fase": "durante_generacion",
+        "esperado": "RECHAZADO",
+        "catalogo_consumido": [],
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "Membresía del catálogo C cambió durante materialización atómica",
+        "historia_intacta": true,
+        "expectativa_cumplida": true
+      },
+      {
+        "accion": "baja_no_citada",
+        "fase": "durante_generacion",
+        "esperado": "RECHAZADO",
+        "catalogo_consumido": [],
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "Membresía del catálogo C cambió durante materialización atómica",
+        "historia_intacta": true,
+        "expectativa_cumplida": true
+      },
+      {
+        "accion": "renombre_misma_cantidad",
+        "fase": "durante_generacion",
+        "esperado": "RECHAZADO",
+        "catalogo_consumido": [],
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "Membresía del catálogo C cambió durante materialización atómica",
+        "historia_intacta": true,
+        "expectativa_cumplida": true
+      },
+      {
+        "accion": "reemplazo_bytes_identicos",
+        "fase": "durante_generacion",
+        "esperado": "RECHAZADO",
+        "catalogo_consumido": [],
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "Entradas cambiaron durante materialización atómica",
+        "historia_intacta": true,
+        "expectativa_cumplida": true
+      },
+      {
+        "accion": "ABA_bytes_semanticos",
+        "fase": "durante_generacion",
+        "esperado": "RECHAZADO",
+        "catalogo_consumido": [],
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "Entradas cambiaron durante materialización atómica",
+        "historia_intacta": true,
+        "expectativa_cumplida": true
+      }
+    ],
+    "bloqueo_C2472": {
+      "target": {
+        "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+        "fila": "7",
+        "columna": "Metazoa",
+        "contenido_sha256": "5ccdfa7edbe69aaeec74305710af19af3b4d915a86861c9281b8e4b47bc7b15e",
+        "contenido": "presente",
+        "afirmaciones_previas": "C-1581",
+        "claim_id": "C-2472",
+        "revisor_origen": "Codex-Revisor-A",
+        "evidencia_dictamen": "La celda afirma «presente», pero las C asignadas no cubren la presencia en este linaje o dejan sin sostén una cláusula sobre criterio, función, matriz completa o alcance. C cotejadas: C-1581: Suga et al. no localizaron receptores ni ligandos de la vía Hedgehog en Capsaspora owczarzaki ni Monosiga brevicollis. Localizadores: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:Metazoa;C-1581 Corrección de autor v3: valor positivo retirado tras rerevisión; hueco nominal pendiente de nueva revisión independiente. Corrección de autor v3: pasaje positivo nominal localizado; pendiente de nueva revisión independiente."
+      },
+      "fila_generada_antes": {
+        "#": "C-2472",
+        "Afirmación": "Para familia o sistema «Hedgehog», el campo «Metazoa» tiene el valor literal «presente».",
+        "Sujeto": "familia o sistema «Hedgehog»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "Metazoa: presente",
+        "Atribución": "expresa",
+        "Fuente": "S435 Results §Choanozoan-specific gene families: innovation and loss, párrafo 3 (JATS sec[@id='s2-4']/p[3]); §Animal-specific gene families: innovation and loss, párrafo 1 (sec[@id='s2-3']/p[1]); Introduction, párrafo 3 (sec[@id='s1']/p[3], límite de alcance)",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:Metazoa. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Fuerza alta para la presencia de Hedgehog en el repertorio de Metazoa: S435 lo identifica expresamente como vía de señalización animal y como familia génica del linaje animal. No significa presencia en todos los animales: el propio trabajo registra su pérdida en C. elegans. No acredita función experimental en cada especie ni ausencia en todos los no metazoos; no toma fuerza ni evidencia de C-1581.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sin_C1581": null,
+      "herencia_fuerza": [
+        {
+          "fuerza_C1581_ficticia": "baja",
+          "C2472": {
+            "#": "C-2472",
+            "Afirmación": "Para familia o sistema «Hedgehog», el campo «Metazoa» tiene el valor literal «presente».",
+            "Sujeto": "familia o sistema «Hedgehog»",
+            "Predicado": "tiene_valor_literal_de_campo*",
+            "Objeto": "Metazoa: presente",
+            "Atribución": "expresa",
+            "Fuente": "S435 Results §Choanozoan-specific gene families: innovation and loss, párrafo 3 (JATS sec[@id='s2-4']/p[3]); §Animal-specific gene families: innovation and loss, párrafo 1 (sec[@id='s2-3']/p[1]); Introduction, párrafo 3 (sec[@id='s1']/p[3], límite de alcance)",
+            "Aceptación": "no evaluado",
+            "Fuerza": "alta",
+            "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:Metazoa. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Fuerza alta para la presencia de Hedgehog en el repertorio de Metazoa: S435 lo identifica expresamente como vía de señalización animal y como familia génica del linaje animal. No significa presencia en todos los animales: el propio trabajo registra su pérdida en C. elegans. No acredita función experimental en cada especie ni ausencia en todos los no metazoos; no toma fuerza ni evidencia de C-1581.",
+            "Resolución": "resuelta",
+            "Vigencia": "vigente"
+          }
+        },
+        {
+          "fuerza_C1581_ficticia": "desconocida",
+          "C2472": {
+            "#": "C-2472",
+            "Afirmación": "Para familia o sistema «Hedgehog», el campo «Metazoa» tiene el valor literal «presente».",
+            "Sujeto": "familia o sistema «Hedgehog»",
+            "Predicado": "tiene_valor_literal_de_campo*",
+            "Objeto": "Metazoa: presente",
+            "Atribución": "expresa",
+            "Fuente": "S435 Results §Choanozoan-specific gene families: innovation and loss, párrafo 3 (JATS sec[@id='s2-4']/p[3]); §Animal-specific gene families: innovation and loss, párrafo 1 (sec[@id='s2-3']/p[1]); Introduction, párrafo 3 (sec[@id='s1']/p[3], límite de alcance)",
+            "Aceptación": "no evaluado",
+            "Fuerza": "alta",
+            "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:Metazoa. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Fuerza alta para la presencia de Hedgehog en el repertorio de Metazoa: S435 lo identifica expresamente como vía de señalización animal y como familia génica del linaje animal. No significa presencia en todos los animales: el propio trabajo registra su pérdida en C. elegans. No acredita función experimental en cada especie ni ausencia en todos los no metazoos; no toma fuerza ni evidencia de C-1581.",
+            "Resolución": "resuelta",
+            "Vigencia": "vigente"
+          }
+        }
+      ],
+      "naturaleza": "Reproducción técnica prospectiva, no edición ni dictamen científico de S435"
+    },
+    "vivo": {
+      "identico": true,
+      "ids": 816,
+      "claims_sha256": "5bd963e56c626ab30684f11a1f0e0048f7b0a3ad9b2f5fe3baf33910e98d7e0f",
+      "manifest_sha256": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3"
+    },
+    "huellas_despues": {
+      "scripts/build_atomic_cell_claims.py": "84d60b0fbbe3882bb5159510fa2b6eba37c5760f700a791d83044dbb52cb255c",
+      "tests/test_build_atomic_cell_claims.py": "32046f8226b81e815a0d3fa429c751d3f8fd40b8cdaa78a231ef06b75832c19d",
+      "scripts/check_claim_successions.py": "e2ebc93da039cacca0ce23be4a444ae1e8c84abd3289119991cb1050593b8e80",
+      "data/auditoria/celdas_no_conformes_trazabilidad_v1.csv": "30cd2599d1af58479a8e3e6448ca4323d366be5487d28866561e3d0063583630",
+      "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+      "data/auditoria/correcciones_celdas_semanticas_v1.csv": "5cfad5a16210d698f42d5a850e325ec9a441724ee8e9909741ec5928a180a270",
+      "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+      "data/auditoria/sucesiones_afirmaciones.csv": "0844073c7b8750d3def69eb9ef8acf8e79dbc2ec1c44dcfb073200abfab0d0fa",
+      "data/afirmaciones/00.csv": "f50b35b608ae2fc64719c64c83a5bac8c07b0ab4e0aed44a69e2aef326f53ebf",
+      "data/afirmaciones/01.csv": "38de749941d4f51521128aeda668bf763cee96cdb513fd3a6636e2c95bc6cd81",
+      "data/afirmaciones/02.csv": "d3cb5e24eb9f17b98e2e9ee2c3f1b2cb01b816fa9eb2568041c342a16b2fb751",
+      "data/afirmaciones/03.csv": "505032b2984240f59946c1c9fdbd1f2e7c73608a6bce1ff9d79d02a25630302a",
+      "data/afirmaciones/04.csv": "d7a20a2ef232c72fc8ad30a48b4f32db74d70ffd0c055a4518f9fff5b2a4aa70",
+      "data/afirmaciones/05.csv": "9e729fabdb7357cf6af1089b70f0887563d32c44ff3df933aba9fdd5ad91b29d",
+      "data/afirmaciones/06.csv": "864b16d4e79c51d8a9df1d29fb91de585aeb0ae902a0a7faf85582cae065e902",
+      "data/afirmaciones/07.csv": "8c129adcd24e778637936a7f8f7f10f941120ce3a109363b2b071033dc2bdea7",
+      "data/afirmaciones/08.csv": "1a23e72fcc1061e9a7cfe28c68f8d922e8f7d852e220852e882e0e4db064f306",
+      "data/afirmaciones/09.csv": "dc7294444975e529f52bb9142cb13d061c768964ed0525d4a040ecd8538aabbf",
+      "data/afirmaciones/10.csv": "2293d4e86dba99c1374537ba31b7579e0b26a2979fc42e11c39a2f0c55202585",
+      "data/afirmaciones/11.csv": "d9c744bd6293f9c5128d5667e79dbc49ff645bcdd78202ba7a9fe2a31aa2ee02",
+      "data/afirmaciones/12.csv": "709d603806f38ef18d909665a1e277bd5c45d88330793f4c33994f3056f575b8",
+      "data/afirmaciones/13.csv": "bd73c68d1a6d8302e952708479b8cc3de6e321f47c59aa89cd6edcb11f18a7e9",
+      "data/afirmaciones/14.csv": "251b70fc87f3a748113c5edef2360e7cad06bef8c34f3ebb0515b4e7d586b207",
+      "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac"
+    },
+    "canon_historia_codigo_intactos": true,
+    "utc_fin": "2026-09-27T18:05:15Z"
+  },
+  "vivo": {
+    "dos_builds_identicos": true,
+    "ids": 816,
+    "delta": [
+      {
+        "claim_id": "C-2472",
+        "campos": [
+          "Fuente",
+          "Motivo"
+        ],
+        "sha256_antes_con_lf": "f06faa6e8ae298b2b30920ae443c60b4987bec03cef3ccf71f8623b0780d0d19",
+        "sha256_despues_con_lf": "67679f8f6659f654b02d5bd26501bb15c4c992905995b158b9b48f1a8b524052"
+      },
+      {
+        "claim_id": "C-2705",
+        "campos": [
+          "Atribución",
+          "Fuente",
+          "Fuerza",
+          "Motivo",
+          "Resolución"
+        ],
+        "sha256_antes_con_lf": "fce6fb4c535d494a379dbd17f842961f604e2a2d7fa239e2009726230f93bb12",
+        "sha256_despues_con_lf": "d7356c3a0de456880a89850a81ab3ff95c81c061635c2efd61139298233d949c"
+      },
+      {
+        "claim_id": "C-2706",
+        "campos": [
+          "Atribución",
+          "Fuente",
+          "Fuerza",
+          "Motivo",
+          "Resolución"
+        ],
+        "sha256_antes_con_lf": "8cf4f9bb5bbb498ac1285fd033df63673970723fa22b8a0daf40860ac9208621",
+        "sha256_despues_con_lf": "709beaa5d5e882a80d332afced2ab5d87cec0c3a47ef3cd3579f8b84e12ca645"
+      },
+      {
+        "claim_id": "C-2707",
+        "campos": [
+          "Atribución",
+          "Fuente",
+          "Fuerza",
+          "Motivo",
+          "Resolución"
+        ],
+        "sha256_antes_con_lf": "a12d9e00db343d1ce08328ba9f0e199c39c0776de8f86bfd78d63dfdcc3bef3e",
+        "sha256_despues_con_lf": "60c5dea1fd728504c910de1601a6977a0ef4eb9ba3ce6add833e98962ee607b0"
+      }
+    ],
+    "mapa_intacto": true,
+    "payload_sha256": "5bd963e56c626ab30684f11a1f0e0048f7b0a3ad9b2f5fe3baf33910e98d7e0f"
+  },
+  "huellas_despues": {
+    "scripts/build_atomic_cell_claims.py": "84d60b0fbbe3882bb5159510fa2b6eba37c5760f700a791d83044dbb52cb255c",
+    "tests/test_build_atomic_cell_claims.py": "32046f8226b81e815a0d3fa429c751d3f8fd40b8cdaa78a231ef06b75832c19d",
+    "scripts/remediate_trace_residuals.py": "87ec861f175946c51bea6f3cde9b9cf9e3ddf3ede5dfe0aaed57df612dd2f037",
+    "scripts/residual_semantic_dispositions.py": "222a9dd383dc904a08ccb881fd8122abd9b337e24a062e0b5c84cc32b3a593d4",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v1.csv": "30cd2599d1af58479a8e3e6448ca4323d366be5487d28866561e3d0063583630",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+    "data/auditoria/correcciones_celdas_semanticas_v1.csv": "5cfad5a16210d698f42d5a850e325ec9a441724ee8e9909741ec5928a180a270",
+    "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+    "data/auditoria/sucesiones_afirmaciones.csv": "0844073c7b8750d3def69eb9ef8acf8e79dbc2ec1c44dcfb073200abfab0d0fa",
+    "data/afirmaciones/00.csv": "f50b35b608ae2fc64719c64c83a5bac8c07b0ab4e0aed44a69e2aef326f53ebf",
+    "data/afirmaciones/01.csv": "38de749941d4f51521128aeda668bf763cee96cdb513fd3a6636e2c95bc6cd81",
+    "data/afirmaciones/02.csv": "d3cb5e24eb9f17b98e2e9ee2c3f1b2cb01b816fa9eb2568041c342a16b2fb751",
+    "data/afirmaciones/03.csv": "505032b2984240f59946c1c9fdbd1f2e7c73608a6bce1ff9d79d02a25630302a",
+    "data/afirmaciones/04.csv": "d7a20a2ef232c72fc8ad30a48b4f32db74d70ffd0c055a4518f9fff5b2a4aa70",
+    "data/afirmaciones/05.csv": "9e729fabdb7357cf6af1089b70f0887563d32c44ff3df933aba9fdd5ad91b29d",
+    "data/afirmaciones/06.csv": "864b16d4e79c51d8a9df1d29fb91de585aeb0ae902a0a7faf85582cae065e902",
+    "data/afirmaciones/07.csv": "8c129adcd24e778637936a7f8f7f10f941120ce3a109363b2b071033dc2bdea7",
+    "data/afirmaciones/08.csv": "1a23e72fcc1061e9a7cfe28c68f8d922e8f7d852e220852e882e0e4db064f306",
+    "data/afirmaciones/09.csv": "dc7294444975e529f52bb9142cb13d061c768964ed0525d4a040ecd8538aabbf",
+    "data/afirmaciones/10.csv": "2293d4e86dba99c1374537ba31b7579e0b26a2979fc42e11c39a2f0c55202585",
+    "data/afirmaciones/11.csv": "d9c744bd6293f9c5128d5667e79dbc49ff645bcdd78202ba7a9fe2a31aa2ee02",
+    "data/afirmaciones/12.csv": "709d603806f38ef18d909665a1e277bd5c45d88330793f4c33994f3056f575b8",
+    "data/afirmaciones/13.csv": "bd73c68d1a6d8302e952708479b8cc3de6e321f47c59aa89cd6edcb11f18a7e9",
+    "data/afirmaciones/14.csv": "251b70fc87f3a748113c5edef2360e7cad06bef8c34f3ebb0515b4e7d586b207",
+    "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+    "docs/auditorias/PROPUESTA_AUTOR_TRES_GLOSAS_PERKINSELA_2026-09-27.json": "7315db1c3e597af0052bb7c83872825ae54af6a73df0c3bfa66cee4afbc8f28f",
+    "docs/auditorias/revision_independiente_tres_glosas_perkinsela_2026-09-27.json": "76459421e684f2fa9a98eb18fa3ce97ee7430510d80d124399c4d93be5a30e7c",
+    "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv": "24fa1c7c386343177c0bfdccef64f990ae7c3af0d5172375982d96b4bb3ee2cd"
+  },
+  "canon_codigo_historia_intactos": true,
+  "fin_utc": "2026-09-27T18:05:15Z",
+  "dictamen": "CONFORME_TECNICO_LIMITADO_TRES_GLOSAS",
+  "fecha_dictamen_utc": "2026-09-27T18:05:49Z",
+  "probe": {
+    "ruta": "docs/auditorias/probe_independiente_builder_tres_glosas_2026-09-27.py",
+    "sha256": "1f7d73d234a4063fc28e29875f8be419a9f8ba62aa3b122ca5cacd85d9038c23"
+  },
+  "ensayo_suplementario": {
+    "comando": "python3 -m unittest tests.test_build_atomic_cell_claims tests.test_residual_semantic_dispositions tests.test_remediate_trace_residuals",
+    "tests": 93,
+    "duracion_segundos": 13.321,
+    "exit_code": 0,
+    "nota": "Tests disponibles suplementarios; la revisión independiente se basa también en las pruebas propias registradas."
+  },
+  "limites": [
+    "No confirma ciencia positiva ni agota los campos sustantivos de las tres glosas.",
+    "No reejecuta búsquedas BN ni altera registro de fechas o firmas.",
+    "Los pipelines son ficción temporal explícita; no falsifican dictámenes reales.",
+    "No demuestra integración conjunta de todos los lotes, censo global ni make verify aislado.",
+    "El helper no vuelve a inspeccionar búsquedas/fuentes: fija tres objetos documentales previamente adjudicados, sujetos al censo de vigencia pertinente.",
+    "Las versiones provisionales 15f685 y tests4cd45 no fueron aprobadas ni ejecutadas por este revisor; se conserva su relato de fallos autoral por separado."
+  ]
+}

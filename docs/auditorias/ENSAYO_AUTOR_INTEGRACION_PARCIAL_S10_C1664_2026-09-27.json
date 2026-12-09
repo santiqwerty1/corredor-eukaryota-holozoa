@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "autor": "/root",
+  "fecha_ensayo_utc": "2026-09-27T17:26:54Z",
+  "fecha_observacion_fin_utc": "2026-09-27T17:26:59Z",
+  "alcance": "Ensayo parcial en copia temporal S10/C1664/DTL/C2472; no incluye lote S240/S352, no escribe canon y no ejecuta make verify",
+  "fixture": "docs/auditorias/fixtures/ensayo_integracion_nominal_20260927.py",
+  "plan": "docs/auditorias/fixtures/plan_integracion_s10_c1664_dtl_20260927.py",
+  "evaluador": "docs/auditorias/fixtures/evaluar_plan_integracion_20260927.py",
+  "comando": "python3 docs/auditorias/fixtures/ensayo_integracion_nominal_20260927.py",
+  "exit_code": 0,
+  "resultado": {
+    "ids": 816,
+    "C_cambiadas_por_builder": [],
+    "mapeos_cambiados_por_builder": [],
+    "C_exactas": true,
+    "mapa_exacto": true,
+    "segunda_ejecucion_identica": true
+  },
+  "directorio_temporal_descartado": "/tmp/ensayo-nominal-parcial-56kax534",
+  "regresion_adicional": {
+    "comando": "python3 -m unittest discover -s tests",
+    "pruebas": 423,
+    "segundos": 34.694,
+    "exit_code": 0,
+    "alcance": "Regresión sobre canon vivo anterior a integración, con constructor 760892; no sobre el corpus científico prospectivo completo"
+  },
+  "limitaciones": [
+    "No dictamen científico ni técnico independiente.",
+    "Los temporales contenían copia de data/scripts/docs y sólo los artefactos de fuente requeridos por las ocho disposiciones S10; no es el ensayo aislado completo del repositorio exigido por make verify.",
+    "La fecha del ensayo no es fecha de inscripción canónica de sucesiones; el plan se recalculará con UTC real al aplicar.",
+    "No se omiten del objetivo global el censo, las segundas revisiones, controles, derivados ni aislamiento determinista."
+  ]
+}

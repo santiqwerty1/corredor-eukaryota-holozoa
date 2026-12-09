@@ -1,0 +1,16 @@
+{
+  "fecha_inicio_utc": "2026-09-27T17:40:51Z",
+  "fecha_fin_utc": "2026-09-27T17:44:15Z",
+  "operaciones": 1607,
+  "archivos_prospectivos": 48,
+  "alcance": "Copia temporal data/scripts/docs/fuentes; no Git ni make verify aislado completo",
+  "exit_code": 1,
+  "stdout": "{\"fase\": \"atomic\", \"resultado\": {\"ids\": 816, \"C_cambiadas\": [\"C-2705\", \"C-2706\", \"C-2707\"], \"mapas_cambiados\": [], \"C_exactas\": false, \"mapa_exacto\": true, \"segunda_igual\": true}, \"C\": 2910, \"DAG_issues\": []}\n{\"fase\": \"remediator\", \"payloads\": 30, \"probes\": 408, \"diferencias\": []}\n{\"fase\": \"remediator_segunda\", \"identica\": true}\n",
+  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 15, in <module>\nAssertionError\n",
+  "temporales_autodescartados": "/tmp/ensayo-ciencia-conjunto-xzpyabry",
+  "autor": "/root",
+  "aprobacion": false,
+  "codigo_remediador": "6b266f63aa4c275e120fee4d4fe5571ded5fe531b83b96bf8082cc2f945601b2",
+  "constructor_atomico": "760892c34f00ff582223fcf08e48a6cf46adf2dbd2a3cb65f9da6aa459bbe066",
+  "limite_adicional": "La comparación falla por C2705/C2706/C2707; no aplicar ciegamente. Remediador y mapas coinciden; no certifica el parche V2 posterior ni make verify."
+}

@@ -1,0 +1,222 @@
+{
+  "revisor": "/root/revision_residuales/candidatos_editoriales",
+  "fecha_utc": "2026-09-27T16:55:51Z",
+  "propuesta_sha256": "a63d3847456e23d107a037e97bd7f25bdb9e4b09686cf59f1cc350b1dd2a6b23",
+  "snapshot_constructor": {
+    "ruta": "/home/santi/code/corredor-eukaryota-holozoa/docs/auditorias/snapshot_build_atomic_cell_claims_f0aca797_2026-09-27.txt",
+    "sha256": "f0aca797c4fa2ae0f9deaa374ac55b3e45cb8326f9fa478e23a68132f1c71ba3"
+  },
+  "deltas_C": [
+    {
+      "id": "C-2473",
+      "sha256_antes": "ebb5d44c68f0d1297a8684a503de4698a86b8d5a2a8b485903cf4701832ce072",
+      "sha256_despues": "bd896efcac49ea14a1c53fe5461130cf90f12e104004635df62c6ba9a148b545",
+      "campos_cambiados": [
+        "Afirmación",
+        "Objeto",
+        "Fuente",
+        "Fuerza",
+        "Motivo",
+        "Resolución"
+      ],
+      "fila_despues": {
+        "#": "C-2473",
+        "Afirmación": "Para familia o sistema «Hedgehog», el campo «límite» tiene el valor literal «las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes [C-2843; C-2844; C-2903; C-2904]».",
+        "Sujeto": "familia o sistema «Hedgehog»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite: las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes [C-2843; C-2844; C-2903; C-2904]",
+        "Atribución": "sintesis(C-2843, C-2844, C-2903, C-2904)",
+        "Fuente": "n/a; dependencias canónicas C-2843; C-2844; C-2903; C-2904",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:límite. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "id": "C-2852",
+      "sha256_antes": "633d0f0e22555a7fe44ce73de8de1eeab2b6c3027f97f3fc72a53dc9da6b9a92",
+      "sha256_despues": "b6a29c681d4275c498316bddb9508b44c95f04e63fc6dbd3cae02bfcc4cdd694",
+      "campos_cambiados": [
+        "Fuente",
+        "Motivo"
+      ],
+      "fila_despues": {
+        "#": "C-2852",
+        "Afirmación": "La descripción de dominios Hedge y Hog en proteínas distintas de C-2849 no equivale documentalmente a la identificación de un ligando Hedgehog completo.",
+        "Sujeto": "C-2849",
+        "Predicado": "no_equivale_documentalmente_a*",
+        "Objeto": "identificación documental de un ligando Hedgehog completo",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "no_equivale_documentalmente_a* Distingue el contenido explícito de una descripción documental de otra identificación que esa descripción no enuncia; no establece una ausencia biológica ni refuta una afirmación diferente. C-2847 y C-2848 describen similitud de partes/dominios; C-2849 documenta su distribución en proteínas distintas. Esta glosa delimita lo que esas filas dicen, no la existencia, inexistencia ni función de un ligando. La formulación original de C-1581 conservada íntegra en data/auditoria/historial_afirmaciones/C-1581_2026-09-27.csv sólo atribuye falta de receptores y ligandos, no falta de cualquier componente semejante: esta fila no constituye contraevidencia a esa formulación ni la aprueba; C-1581 activa es ahora una glosa de sucesión. Las tres filas de dominio conservan su contenido y su evidencia primaria. Contraste documental acotado de C-2847, C-2848 y C-2849, con sus huellas fijadas en el expediente; la referencia a S352 describe la procedencia de esas filas, no una atribución bibliográfica de esta glosa.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "id": "C-2850",
+      "sha256_antes": "3891cdaedefd8c956de1355dbb470be682f26d2ddfde589950db7f694a8cf2a5",
+      "sha256_despues": "14d38098ad130c5982430901a5f6da6801d9930116ed23818a208a092c0aa0fc",
+      "campos_cambiados": [
+        "Objeto"
+      ],
+      "fila_despues": {
+        "#": "C-2850",
+        "Afirmación": "La posición sobre ausencia de receptores de Monosiga en C-2843 queda cuestionada por la representación de Patched en C-2845.",
+        "Sujeto": "C-2843",
+        "Predicado": "cuestionado_por",
+        "Objeto": "representación de Patched como componente presente en Monosiga brevicollis en Fig. 4",
+        "Atribución": "sintesis(C-2843, C-2845)",
+        "Fuente": "S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Contraevidencia contextual explícita: impide usar la generalización como negación genómica indiferenciada. El componente representado no prueba por sí mismo función receptora canónica. Se conserva C-2843 sin suavizarla.",
+        "Resolución": "sin resolver",
+        "Vigencia": "vigente"
+      }
+    }
+  ],
+  "C2473_generada_exacta": {
+    "#": "C-2473",
+    "Afirmación": "Para familia o sistema «Hedgehog», el campo «límite» tiene el valor literal «las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes [C-2843; C-2844; C-2903; C-2904]».",
+    "Sujeto": "familia o sistema «Hedgehog»",
+    "Predicado": "tiene_valor_literal_de_campo*",
+    "Objeto": "límite: las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes [C-2843; C-2844; C-2903; C-2904]",
+    "Atribución": "sintesis(C-2843, C-2844, C-2903, C-2904)",
+    "Fuente": "n/a; dependencias canónicas C-2843; C-2844; C-2903; C-2904",
+    "Aceptación": "no evaluado",
+    "Fuerza": "baja",
+    "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:límite. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+    "Resolución": "resuelta",
+    "Vigencia": "vigente"
+  },
+  "correccion_sha256": "293a512d337a79bb8cd57d3c941221f0973b6d0789c86f109be46fbded3a3a87",
+  "auditor_glosa_V2": [],
+  "audit_claims_nominal_V2": [],
+  "mapeos": [
+    {
+      "objeto": "criterio de presencia/ausencia",
+      "fila_pendiente": {
+        "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+        "fila": "7",
+        "columna": "criterio de presencia/ausencia",
+        "contenido_sha256": "8f219542ad900c419771ad58db50b85ab0cc9e9f5dbeb830a883c5bf65cf3650",
+        "contenido": "Posiciones textuales separadas por organismo y objeto [C-2843; C-2844; C-2903; C-2904]; contraevidencia contextual de Patched preservada [C-2850].",
+        "afirmaciones": "C-2843; C-2844; C-2903; C-2904; C-2850",
+        "base_semantica": "propuesta_cotejo_nominal_sucesion_C1581",
+        "estado_revision": "PENDIENTE_REVISION_INDEPENDIENTE",
+        "nota_adjudicacion": "Propuesta autoral no operativa; el revisor debe adjudicar el mapeo exacto. No heredar REVISADA del contenido anterior."
+      },
+      "sha256_pendiente": "126909ad322f97a185078b38ceca5ae22d0c58642fefad8422e3f3657bdd7833",
+      "errores_pendiente": [
+        "Estado inválido en manifiesto: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:criterio de presencia/ausencia: 'PENDIENTE_REVISION_INDEPENDIENTE'",
+        "Celda con C explícita sin base cita_en_celda: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:criterio de presencia/ausencia"
+      ],
+      "fila_adjudicada": {
+        "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+        "fila": "7",
+        "columna": "criterio de presencia/ausencia",
+        "contenido_sha256": "8f219542ad900c419771ad58db50b85ab0cc9e9f5dbeb830a883c5bf65cf3650",
+        "contenido": "Posiciones textuales separadas por organismo y objeto [C-2843; C-2844; C-2903; C-2904]; contraevidencia contextual de Patched preservada [C-2850].",
+        "afirmaciones": "C-2843; C-2844; C-2903; C-2904; C-2850",
+        "base_semantica": "cita_en_celda",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Cotejo independiente nominal: alcance de cuatro posiciones y contraevidencia preservada; véase ADDENDUM_INDEPENDIENTE_PARTICION_C1581_B_V2_2026-09-27.md. No aprobación global."
+      },
+      "sha256_adjudicada": "b3127cc1e9f44c7331285e7f9cbbeda234ad2e465bed864d2e51b1468fc9be7a",
+      "errores_adjudicada": []
+    },
+    {
+      "objeto": "límite",
+      "fila_pendiente": {
+        "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+        "fila": "7",
+        "columna": "límite",
+        "contenido_sha256": "9e01e2abc6f2cf613ad48f5439e34008d9b89f26d363bcb5d31bc58de399a7b9",
+        "contenido": "las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes [C-2843; C-2844; C-2903; C-2904]",
+        "afirmaciones": "C-2473",
+        "base_semantica": "propuesta_cotejo_nominal_sucesion_C1581",
+        "estado_revision": "PENDIENTE_REVISION_INDEPENDIENTE",
+        "nota_adjudicacion": "Propuesta autoral no operativa; el revisor debe adjudicar el mapeo exacto. No heredar REVISADA del contenido anterior."
+      },
+      "sha256_pendiente": "59c36e8e1caa504ab997afe8a7246ac0f58722f355c1428ded11fe24fbc0eaaa",
+      "errores_pendiente": [
+        "Estado inválido en manifiesto: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:límite: 'PENDIENTE_REVISION_INDEPENDIENTE'",
+        "La C escrita en la celda falta en el manifiesto: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:límite; celda=('C-2843', 'C-2844', 'C-2903', 'C-2904'), manifiesto=('C-2473',)",
+        "Celda con C explícita sin base cita_en_celda: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:límite"
+      ],
+      "fila_adjudicada": {
+        "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+        "fila": "7",
+        "columna": "límite",
+        "contenido_sha256": "9e01e2abc6f2cf613ad48f5439e34008d9b89f26d363bcb5d31bc58de399a7b9",
+        "contenido": "las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes [C-2843; C-2844; C-2903; C-2904]",
+        "afirmaciones": "C-2843; C-2844; C-2903; C-2904; C-2473",
+        "base_semantica": "cita_en_celda+manifiesto_explicito",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+      },
+      "sha256_adjudicada": "c4c0972a3ce209a1aea66229ae4e0e5096335abe2a0a5dec453c9ebf74860883",
+      "errores_adjudicada": []
+    }
+  ],
+  "disposiciones_preservadas": [
+    {
+      "claim_id": "C-2708",
+      "sha256_sin_revision": "8a9c2ddde587874adca4ed2e9e6fa139e53a913ae0790174425b2977d2704512",
+      "soportes_iguales": true
+    },
+    {
+      "claim_id": "C-2468",
+      "sha256_sin_revision": "775775003059623ba0f1c2e817624a94d4f3d041148afefb0e995d000b2a6fda",
+      "soportes_iguales": true
+    }
+  ],
+  "fuentes": {
+    "S240": {
+      "ruta": "/home/santi/code/corredor-eukaryota-holozoa/fuentes/S240 [2017] Genome sequencing reveals metabolic and cellular interdependence in an.xml",
+      "sha256": "f48e9fa6e660c47322028ce349c68cc77429c9a45e18269023ab033a00068ad7",
+      "igual_cotejo_primario_anterior": true
+    },
+    "S352": {
+      "ruta": "/home/santi/code/corredor-eukaryota-holozoa/fuentes/S352 [2013] The Capsaspora genome reveals a complex unicellular prehistory of anim.xml",
+      "sha256": "7c62b5db6668fc64d252e5e0621fbb0831be592eda21d90895594c6eb8e23f6c",
+      "igual_cotejo_primario_anterior": true
+    },
+    "S352_PDF": {
+      "ruta": "/home/santi/code/corredor-eukaryota-holozoa/fuentes/S352 [2013] The Capsaspora genome reveals a complex unicellular prehistory of anim.pdf",
+      "sha256": "4aa789fa55f7df7872eca7df96b7536408ceb5e4a4af315eb1cf98bb158f857d",
+      "igual_cotejo_primario_anterior": true
+    },
+    "S352_SI": {
+      "ruta": "/tmp/S352-supplement-preparacion-v2-20260927.pdf",
+      "sha256": "d0f556e6436a6bb67ac99f65f645fbd0995491e27ebce0eaef9585050c388c23",
+      "igual_cotejo_primario_anterior": true
+    },
+    "S563": {
+      "ruta": "/tmp/S240-ref25-Jackson2016-preparacion-v2-20260927.xml",
+      "sha256": "bef0178c91ff7ad19da896857bb861fc1dc2bf60ce02da5a99b7febc2df29094",
+      "igual_cotejo_primario_anterior": true
+    }
+  },
+  "limite": "Overlay y función pura del snapshot; no ejecución del builder completo ni canon modificado. Adjudicación propia de mapeos en expediente separado; no se cambian propuestas autorales pendientes.",
+  "fecha_dictamen_utc": "2026-09-27T16:57:21Z",
+  "dictamen": "CONFORME",
+  "alcance": "Sólo deltas V2 y adjudicación nominal de dos mapeos; no integración ni firma global.",
+  "independencia": "REVISION_INDEPENDIENTE_SIN_PARTICIPACION_EN_CORRECCION",
+  "probe_sha256": "12cb2ca71b02db1067445fbef576a98559a5e5446f56b25f7eba36bd5ef7444d",
+  "funcion_constructor": {
+    "docs/auditorias/snapshot_build_atomic_cell_claims_f0aca797_2026-09-27.txt": {
+      "archivo_sha256": "f0aca797c4fa2ae0f9deaa374ac55b3e45cb8326f9fa478e23a68132f1c71ba3",
+      "funcion_sha256": "a500863ed706b2bcaceb0a7cfb4d6ae5c35d25feaa13351d9d9c6a85be39ccb2"
+    },
+    "scripts/build_atomic_cell_claims.py": {
+      "archivo_sha256": "d2cab0f00e523301130121e5842489c7fc2f0b3451d7734482f4677136ed6393",
+      "funcion_sha256": "a500863ed706b2bcaceb0a7cfb4d6ae5c35d25feaa13351d9d9c6a85be39ccb2"
+    }
+  }
+}

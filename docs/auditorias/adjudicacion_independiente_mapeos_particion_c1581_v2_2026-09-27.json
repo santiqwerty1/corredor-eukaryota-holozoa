@@ -1,0 +1,91 @@
+{
+  "tipo": "ADJUDICACION_INDEPENDIENTE_MAPEOS_PARTICION_C1581_V2",
+  "version": 1,
+  "propuesta_sha256": "a63d3847456e23d107a037e97bd7f25bdb9e4b09686cf59f1cc350b1dd2a6b23",
+  "revisor": "/root/revision_residuales/candidatos_editoriales",
+  "fecha_utc": "2026-09-27T16:57:21Z",
+  "independencia": "REVISION_INDEPENDIENTE_SIN_PARTICIPACION_EN_CORRECCION",
+  "dictamen": "CONFORME",
+  "mapeos": [
+    {
+      "objeto": "criterio de presencia/ausencia",
+      "fila_pendiente": {
+        "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+        "fila": "7",
+        "columna": "criterio de presencia/ausencia",
+        "contenido_sha256": "8f219542ad900c419771ad58db50b85ab0cc9e9f5dbeb830a883c5bf65cf3650",
+        "contenido": "Posiciones textuales separadas por organismo y objeto [C-2843; C-2844; C-2903; C-2904]; contraevidencia contextual de Patched preservada [C-2850].",
+        "afirmaciones": "C-2843; C-2844; C-2903; C-2904; C-2850",
+        "base_semantica": "propuesta_cotejo_nominal_sucesion_C1581",
+        "estado_revision": "PENDIENTE_REVISION_INDEPENDIENTE",
+        "nota_adjudicacion": "Propuesta autoral no operativa; el revisor debe adjudicar el mapeo exacto. No heredar REVISADA del contenido anterior."
+      },
+      "sha256_pendiente": "126909ad322f97a185078b38ceca5ae22d0c58642fefad8422e3f3657bdd7833",
+      "errores_pendiente": [
+        "Estado inválido en manifiesto: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:criterio de presencia/ausencia: 'PENDIENTE_REVISION_INDEPENDIENTE'",
+        "Celda con C explícita sin base cita_en_celda: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:criterio de presencia/ausencia"
+      ],
+      "fila_adjudicada": {
+        "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+        "fila": "7",
+        "columna": "criterio de presencia/ausencia",
+        "contenido_sha256": "8f219542ad900c419771ad58db50b85ab0cc9e9f5dbeb830a883c5bf65cf3650",
+        "contenido": "Posiciones textuales separadas por organismo y objeto [C-2843; C-2844; C-2903; C-2904]; contraevidencia contextual de Patched preservada [C-2850].",
+        "afirmaciones": "C-2843; C-2844; C-2903; C-2904; C-2850",
+        "base_semantica": "cita_en_celda",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Cotejo independiente nominal: alcance de cuatro posiciones y contraevidencia preservada; véase ADDENDUM_INDEPENDIENTE_PARTICION_C1581_B_V2_2026-09-27.md. No aprobación global."
+      },
+      "sha256_adjudicada": "b3127cc1e9f44c7331285e7f9cbbeda234ad2e465bed864d2e51b1468fc9be7a",
+      "errores_adjudicada": [],
+      "soportes_sha256": {
+        "C-2843": "cbccb5de575df180dfa0909e26a36322ca8fc753839db01bafe6a6170fc604b1",
+        "C-2844": "da6b0c4e0c04e5cc6c10a7e1e3f9718d6fcbca51baaf908250509616684af376",
+        "C-2903": "47e8ac3bb5ca6ef1aa7b5b4a0c622a2db184e7cd5c92bf611882feca2394ef15",
+        "C-2904": "55836a1df37132aa995dcf5dc4298c3e3b9f9290bf00d59259451dd428eb7df7",
+        "C-2850": "14d38098ad130c5982430901a5f6da6801d9930116ed23818a208a092c0aa0fc"
+      }
+    },
+    {
+      "objeto": "límite",
+      "fila_pendiente": {
+        "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+        "fila": "7",
+        "columna": "límite",
+        "contenido_sha256": "9e01e2abc6f2cf613ad48f5439e34008d9b89f26d363bcb5d31bc58de399a7b9",
+        "contenido": "las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes [C-2843; C-2844; C-2903; C-2904]",
+        "afirmaciones": "C-2473",
+        "base_semantica": "propuesta_cotejo_nominal_sucesion_C1581",
+        "estado_revision": "PENDIENTE_REVISION_INDEPENDIENTE",
+        "nota_adjudicacion": "Propuesta autoral no operativa; el revisor debe adjudicar el mapeo exacto. No heredar REVISADA del contenido anterior."
+      },
+      "sha256_pendiente": "59c36e8e1caa504ab997afe8a7246ac0f58722f355c1428ded11fe24fbc0eaaa",
+      "errores_pendiente": [
+        "Estado inválido en manifiesto: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:límite: 'PENDIENTE_REVISION_INDEPENDIENTE'",
+        "La C escrita en la celda falta en el manifiesto: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:límite; celda=('C-2843', 'C-2844', 'C-2903', 'C-2904'), manifiesto=('C-2473',)",
+        "Celda con C explícita sin base cita_en_celda: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:límite"
+      ],
+      "fila_adjudicada": {
+        "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+        "fila": "7",
+        "columna": "límite",
+        "contenido_sha256": "9e01e2abc6f2cf613ad48f5439e34008d9b89f26d363bcb5d31bc58de399a7b9",
+        "contenido": "las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes [C-2843; C-2844; C-2903; C-2904]",
+        "afirmaciones": "C-2843; C-2844; C-2903; C-2904; C-2473",
+        "base_semantica": "cita_en_celda+manifiesto_explicito",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+      },
+      "sha256_adjudicada": "c4c0972a3ce209a1aea66229ae4e0e5096335abe2a0a5dec453c9ebf74860883",
+      "errores_adjudicada": [],
+      "soportes_sha256": {
+        "C-2843": "cbccb5de575df180dfa0909e26a36322ca8fc753839db01bafe6a6170fc604b1",
+        "C-2844": "da6b0c4e0c04e5cc6c10a7e1e3f9718d6fcbca51baaf908250509616684af376",
+        "C-2903": "47e8ac3bb5ca6ef1aa7b5b4a0c622a2db184e7cd5c92bf611882feca2394ef15",
+        "C-2904": "55836a1df37132aa995dcf5dc4298c3e3b9f9290bf00d59259451dd428eb7df7",
+        "C-2473": "bd896efcac49ea14a1c53fe5461130cf90f12e104004635df62c6ba9a148b545"
+      }
+    }
+  ],
+  "limites": "Filas del expediente del revisor, NO editadas en canon. La fila criterio adjudica cuatro posiciones y C2850 contextual; la de límite incluye las C inline y su atómica C2473. La nota del límite conserva bytes mecánicos del constructor para idempotencia; la revisión independiente real se acredita aquí, no se infiere de REVISADA ni de esa nota histórica autoral. No sustituye revisión de destinos científicos ajenos ni materialización de historia/sucesión."
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "claim_id": "C-2609",
+  "disposicion_sha256": "5dfc73a4b18ffa260e4e44ac81965b46d2ffd2a99a8b001ba8cbcd39b99ac1fe",
+  "revisor": "/root/verificacion_fuentes_nuevas",
+  "fecha_utc": "2026-09-27T16:02:19Z",
+  "dictamen": "CONFORME",
+  "independencia": "REVISION_INDEPENDIENTE_SIN_PARTICIPACION_EN_CORRECCION",
+  "cobertura": {
+    "Alineamiento concatenado de 35 genes": [
+      0,
+      1
+    ],
+    "Recodificación con SR4": [
+      0,
+      1
+    ]
+  },
+  "pasajes": [
+    {
+      "artefacto": "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.xml",
+      "sha256_artefacto": "7e6d524b255fe17298149e1f0295b5350413ae68b5f6242f44f3014101cb5c98",
+      "localizador": "Results and Discussion → Analysis of core genes consistently supports two primary domains, not three; JATS P11, párrafo íntegro normalizado.",
+      "fragmento_control": "SR4",
+      "sha256_pasaje": "8c7ffcdcd315aa841291ef2911d01febc3c041d4fb7ba15524d4ef18d00bf7c3"
+    },
+    {
+      "artefacto": "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life - suplemento.pdf",
+      "sha256_artefacto": "dfe47e4d3e8a1fb086db29ae6f423cf92d55037ef411f77bc4fa84cb4d01d6c5",
+      "localizador": "Supplementary Table 11, página física PDF 12, fila Da Cunha et al. 35 genes/81 taxa/CAT+GTR+G4/SR4, columnas Dataset/Phylogenetic model/Support; inspección visual. SHA del texto normalizado de página completa.",
+      "fragmento_control": "35",
+      "sha256_pasaje": "bbc887ed692d067efb071e359bd43db6e0343c9f7e930977130fc6b1af60552c"
+    }
+  ],
+  "limitaciones": "Dictamen científico nominal y prospectivo sólo de esta disposición exacta y sus componentes; no aprueba el paquete S10, las otras C atómicas, BN-115, controles ni census global. La fuente suplementaria se leyó y se inspeccionó visualmente en /tmp/s10-figuras-cierre-20260927.pBwbOd/EMS84653-supplement-Supplementary_information.pdf con el SHA declarado; artefacto no integrado aún en la ruta futura fuentes/ indicada. No se ejecutó el consumidor real contra C o archivos futuros ausentes. La integración deberá preservar bytes y todos los hashes/dependencias, y comprobarse aparte. Las consultas negativas y el rechazo histórico no se reescriben ni se interpretan como ausencia biológica. No se adjudican posiciones del alineamiento, lista completa de especies ni otros análisis fuera de la proposición. Normalización de pasajes: XML concatenación exacta de itertext sin separador; PDF pdftotext -layout de la página; ambos colapsan espacios y añaden LF antes de SHA256."
+}

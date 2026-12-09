@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "fecha_utc": "2026-09-27T17:17:29Z",
+  "rol": "COTEJO_MECANICO_NO_ADJUDICACION_CIENTIFICA",
+  "inputs_before": {
+    "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v1.csv": "30cd2599d1af58479a8e3e6448ca4323d366be5487d28866561e3d0063583630",
+    "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+    "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv": "24357a3684598fb2597f02fb4859ca1df29f1245b2c3af273b7e35200ea04b61",
+    "docs/C01-PROMPT-INVESTIGACION.md": "5245393c50c7a1620ef81f42cdfd92c5632b9218a153a0e0ad2d560a3314ffb3",
+    "docs/auditorias/PROPUESTA_AUTOR_APOYO_PRIMARIO_C2472_2026-09-27.json": "a9a15bf4b2d1d59d5590d0e45e3e234929a9de49952e332a1fd01a9946da8ba3",
+    "docs/auditorias/fixtures/cotejo_independiente_c2472_20260927.py": "3f176fbb09958ada6f5505839a1dc4bd712df74929660493e785f14b8ab90f25",
+    "docs/auditorias/protocolo_censo_semantico_2026-08-13.md": "d312f22b287f94eac3a402af049977f69d56842c2d1638930d77df6ce3f32e15",
+    "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md": "d606bac814de1d2693ee877eb0f07304caaa23f77591243a5e83ec037b86c104",
+    "docs/secciones/013-12-12-multicelularidad-y-el-repertorio-preanimal.md": "78a806f8868d18191775e0a8a36ddb4cc0b281fb7ec11a84d0c4a73308276749",
+    "fuentes/S435 [2018] Gene family innovation conservation and loss on the animal stem lineag.xml": "195bca8cc8b4c253c8f7a78f2bb85b91fa0d65129e10dbec220dce78dc3d8bb2"
+  },
+  "inputs_after": {
+    "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v1.csv": "30cd2599d1af58479a8e3e6448ca4323d366be5487d28866561e3d0063583630",
+    "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+    "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv": "24357a3684598fb2597f02fb4859ca1df29f1245b2c3af273b7e35200ea04b61",
+    "docs/C01-PROMPT-INVESTIGACION.md": "5245393c50c7a1620ef81f42cdfd92c5632b9218a153a0e0ad2d560a3314ffb3",
+    "docs/auditorias/PROPUESTA_AUTOR_APOYO_PRIMARIO_C2472_2026-09-27.json": "a9a15bf4b2d1d59d5590d0e45e3e234929a9de49952e332a1fd01a9946da8ba3",
+    "docs/auditorias/fixtures/cotejo_independiente_c2472_20260927.py": "3f176fbb09958ada6f5505839a1dc4bd712df74929660493e785f14b8ab90f25",
+    "docs/auditorias/protocolo_censo_semantico_2026-08-13.md": "d312f22b287f94eac3a402af049977f69d56842c2d1638930d77df6ce3f32e15",
+    "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md": "d606bac814de1d2693ee877eb0f07304caaa23f77591243a5e83ec037b86c104",
+    "docs/secciones/013-12-12-multicelularidad-y-el-repertorio-preanimal.md": "78a806f8868d18191775e0a8a36ddb4cc0b281fb7ec11a84d0c4a73308276749",
+    "fuentes/S435 [2018] Gene family innovation conservation and loss on the animal stem lineag.xml": "195bca8cc8b4c253c8f7a78f2bb85b91fa0d65129e10dbec220dce78dc3d8bb2"
+  },
+  "inputs_stable": true,
+  "n_comprobaciones": 16,
+  "fallos": [
+    {
+      "tipo": "antes_vivo",
+      "id": "C-2472",
+      "pass": false
+    },
+    {
+      "tipo": "pasaje",
+      "id": ".//sec[@id='s1']/p[3]",
+      "pass": false
+    },
+    {
+      "tipo": "pasaje",
+      "id": ".//sec[@id='s2-3']/p[1]",
+      "pass": false
+    },
+    {
+      "tipo": "pasaje",
+      "id": ".//sec[@id='s2-4']/p[3]",
+      "pass": false
+    }
+  ],
+  "comprobaciones": [
+    {
+      "tipo": "propuesta_fija",
+      "id": "docs/auditorias/PROPUESTA_AUTOR_APOYO_PRIMARIO_C2472_2026-09-27.json",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C-2472",
+      "pass": false
+    },
+    {
+      "tipo": "solo_fuente_motivo",
+      "id": "C-2472",
+      "pass": true
+    },
+    {
+      "tipo": "target_historico_exacto",
+      "id": "C-2472",
+      "pass": true
+    },
+    {
+      "tipo": "identidad_fila",
+      "id": "Hedgehog",
+      "pass": true
+    },
+    {
+      "tipo": "celda_y_huella",
+      "id": "Metazoa",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_exacto",
+      "id": "C-2472",
+      "pass": true
+    },
+    {
+      "tipo": "artefacto",
+      "id": ".//sec[@id='s1']/p[3]",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": ".//sec[@id='s1']/p[3]",
+      "pass": false
+    },
+    {
+      "tipo": "fragmento",
+      "id": ".//sec[@id='s1']/p[3]",
+      "pass": true
+    },
+    {
+      "tipo": "artefacto",
+      "id": ".//sec[@id='s2-3']/p[1]",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": ".//sec[@id='s2-3']/p[1]",
+      "pass": false
+    },
+    {
+      "tipo": "fragmento",
+      "id": ".//sec[@id='s2-3']/p[1]",
+      "pass": true
+    },
+    {
+      "tipo": "artefacto",
+      "id": ".//sec[@id='s2-4']/p[3]",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": ".//sec[@id='s2-4']/p[3]",
+      "pass": false
+    },
+    {
+      "tipo": "fragmento",
+      "id": ".//sec[@id='s2-4']/p[3]",
+      "pass": true
+    }
+  ],
+  "sha256_objeto_despues": "67679f8f6659f654b02d5bd26501bb15c4c992905995b158b9b48f1a8b524052",
+  "sha256_target_historico": "30009654c2380c1b39bc3130d5d19cf02b388b599a34995011896d785b857613",
+  "sha256_fila_tabla": "12cf9c8dd03be0bfe569271c71230056d1deeb4182cb7cea59c10cb5bd83ef8c",
+  "sha256_mapeo": "ff4806912138c1d19e0c396663e8b2cdbfe3ac83ba5d8045ab1315a8759c60f3",
+  "pasajes": [
+    {
+      "ruta": "fuentes/S435 [2018] Gene family innovation conservation and loss on the animal stem lineag.xml",
+      "sha256_artefacto": "195bca8cc8b4c253c8f7a78f2bb85b91fa0d65129e10dbec220dce78dc3d8bb2",
+      "xpath": ".//sec[@id='s1']/p[3]",
+      "sha256_pasaje": "e779255ee99cb0291ffdbe34e658e110ebe384edaa03a88d8a1eb5be931ad912"
+    },
+    {
+      "ruta": "fuentes/S435 [2018] Gene family innovation conservation and loss on the animal stem lineag.xml",
+      "sha256_artefacto": "195bca8cc8b4c253c8f7a78f2bb85b91fa0d65129e10dbec220dce78dc3d8bb2",
+      "xpath": ".//sec[@id='s2-3']/p[1]",
+      "sha256_pasaje": "8d45a498b8f3513c192a64fa6c700707dd1b10c02d9d49f474c579ece9cea9d1"
+    },
+    {
+      "ruta": "fuentes/S435 [2018] Gene family innovation conservation and loss on the animal stem lineag.xml",
+      "sha256_artefacto": "195bca8cc8b4c253c8f7a78f2bb85b91fa0d65129e10dbec220dce78dc3d8bb2",
+      "xpath": ".//sec[@id='s2-4']/p[3]",
+      "sha256_pasaje": "5c015a53b3c0cb7a7711b46edc6b9eac0cf8ae0b56adf9615ee2ede564af07f4"
+    }
+  ],
+  "constructor_ejecutado": false
+}

@@ -9,6 +9,11 @@ import re
 import sys
 from pathlib import Path
 
+try:
+    from .claim_dependency_graph import dependency_issues
+except ImportError:
+    from claim_dependency_graph import dependency_issues
+
 from corpus_io import (
     CLAIM_COLUMNS,
     ROOT,
@@ -17,6 +22,7 @@ from corpus_io import (
     combined_export_payloads,
     control_csv_payload,
     csv_text,
+    expand_source_refs,
     load_index,
     negative_entries,
     read_csv,
@@ -57,6 +63,25 @@ def read_all_text(paths: list[Path]) -> str:
 
 def canonical_claim_id(number: int) -> str:
     return f"C-{number:03d}" if number < 1000 else f"C-{number}"
+
+
+def source_reference_errors(text: str, source_ids: set[str]) -> list[str]:
+    """Comprueba también el interior de rangos, conservando el control previo.
+
+    Una cita S177–S181 no queda validada solo porque existan sus extremos.
+    Se reutiliza la expansión canónica de H, sin retirar las comprobaciones
+    de claves literales que ya realizaba este validador.
+    """
+    found = set(re.findall(r"\bS\d{2,3}\b", text))
+    errors: list[str] = []
+    try:
+        found.update(expand_source_refs(text))
+    except ValueError as exc:
+        errors.append(f"Referencias S inválidas: {exc}")
+    undefined = sorted(found - source_ids)
+    if undefined:
+        errors.append(f"Referencias S indefinidas: {undefined[:20]}")
+    return errors
 
 
 def main() -> int:
@@ -132,7 +157,6 @@ def main() -> int:
             errors.append("Longitud inesperada de la secuencia C.")
 
     claim_id_set = set(claim_ids)
-    claim_num = {cid: int(cid.split("-")[1]) for cid in claim_ids}
     col = {name: pos for pos, name in enumerate(CLAIM_COLUMNS)}
     synthesis_re = re.compile(r"^sintesis\((.+)\)$")
     claim_ref_re = re.compile(r"\bC-\d{3,4}\b")
@@ -150,16 +174,18 @@ def main() -> int:
                 for ref in refs:
                     if ref not in claim_id_set:
                         errors.append(f"{cid} sintetiza una fila inexistente: {ref}")
-                    elif claim_num[ref] >= claim_num[cid]:
-                        errors.append(
-                            f"{cid} sintetiza una fila no anterior: {ref}"
-                        )
         for name in ("Aceptación", "Fuerza", "Resolución", "Vigencia"):
             value = row[col[name]]
             if value not in ALLOWED[name]:
                 errors.append(f"{name} inválida en {cid}: {value}")
         if not row[col["Motivo"]].strip():
             errors.append(f"Motivo vacío en {cid}")
+
+    # Las claves son estables: una corrección puede apoyarse en una C nueva.
+    # La prueba de no circularidad es el grafo completo, no el orden numérico.
+    # Esto no sustituye fuentes, huellas ni las dos revisiones semánticas.
+    for issue in dependency_issues(dict(zip(CLAIM_COLUMNS, row)) for row in claims):
+        errors.append(f"{issue.claim_id}: {issue.detail}")
 
     # Claves de apéndices y búsquedas.
     appendix_paths = {
@@ -240,7 +266,6 @@ def main() -> int:
     corpus_text = read_all_text(reference_paths)
     reference_specs = [
         (r"\bC-\d{3,4}\b", claim_id_set, "C"),
-        (r"\bS\d{2,3}\b", source_ids, "S"),
         (r"\bE\d{2,3}\b", event_ids, "E"),
         (r"\bH\d{2,3}\b", hypothesis_ids, "H"),
         (r"\bBN-\d{3}\b", negative_ids, "BN"),
@@ -250,6 +275,7 @@ def main() -> int:
         undefined = sorted(found - valid)
         if undefined:
             errors.append(f"Referencias {label} indefinidas: {undefined[:20]}")
+    errors.extend(source_reference_errors(corpus_text, source_ids))
 
     # Salidas generadas.
     expected_reports = {

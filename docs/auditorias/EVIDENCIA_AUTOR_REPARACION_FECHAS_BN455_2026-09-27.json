@@ -1,0 +1,71 @@
+{
+  "tipo": "ENSAYO_AUTORAL_NO_REVISION_INDEPENDIENTE",
+  "autor": "/root/revision_residuales/candidatos_editoriales",
+  "inicio_utc": "2026-09-27T18:24:31Z",
+  "fin_utc": "2026-09-27T18:24:41Z",
+  "registro_vivo_sha256": "ce3d5777ad85dcc134ffb4f67b1edb9dec030b5c61b832dca75e34cce52b15b3",
+  "registro_vivo_filas": 2881,
+  "duplicados": 408,
+  "errores_vivos": {
+    "cantidad": 408,
+    "primero": "data/auditoria/fechas_ejecuciones_bn.csv:2475: metadato temporal duplicado para objeto y huella",
+    "ultimo": "data/auditoria/fechas_ejecuciones_bn.csv:2882: metadato temporal duplicado para objeto y huella"
+  },
+  "snapshot": {
+    "ruta": "docs/auditorias/historial_fechas_bn_2881_antes_reparacion_2026-09-27.csv",
+    "sha256": "ce3d5777ad85dcc134ffb4f67b1edb9dec030b5c61b832dca75e34cce52b15b3",
+    "bytes": 1121176
+  },
+  "candidato": {
+    "filas": 2473,
+    "bytes": 957266,
+    "sha256": "8caa116a397914959d962796d02d2ebe74118c1db0ea50232316e32120843763",
+    "prefijo_2065_y_cabecera_sha256": "089cd9b1a227238a9574084d649a77070a41a72d48143133835623b391873b57",
+    "filas_eliminadas_solo_operativo": 408,
+    "conservadas_anteriores": 2065,
+    "conservadas_BN455_independientes": 408
+  },
+  "eleccion": "Las ejecuciones independientes posteriores de la misma versión se eligen explícitamente como única referencia operativa. No es preferencia automática dictada por el contrato ni prueba científica.",
+  "pares_cotejados": {
+    "cantidad": 408,
+    "sha256_json_compacto_con_lf": "8f8bf35af697e9e91e2f2d352358af477de3d3f0ef6151aa89e60673d4179eeb",
+    "primero": {
+      "clave_bn": "BN-147",
+      "huella_bn": "01a8611aaa5d12ef5df9c6dcf787b5b46e5200a5f1ed56441d20cca15e6bda38",
+      "fila_evidencias_csv": 2,
+      "registro_retirar_fila_csv": 2067,
+      "registro_conservar_fila_csv": 2475,
+      "retirar_fila_sha256_con_lf": "ca3195760741cc5f1835b1ed58619ba3a4862218f3c0e4d5491857e67adb7142",
+      "conservar_fila_sha256_con_lf": "b42b0401127e6b32cb8d95a1ec7548e9b7f63c4209df014fee551663ec8f4916"
+    },
+    "ultimo": {
+      "clave_bn": "BN-556",
+      "huella_bn": "cd651aad401d377515235a7d96e7ecae89cee9b6a5eae0d3a275325c9732ac57",
+      "fila_evidencias_csv": 409,
+      "registro_retirar_fila_csv": 2474,
+      "registro_conservar_fila_csv": 2882,
+      "retirar_fila_sha256_con_lf": "2b98ec054ae743afcfd71f234785c068d9abb30ba43666a981ace1b679bb323d",
+      "conservar_fila_sha256_con_lf": "a44659029fd57d3d5223847b79bfbfdd8b6583e4d1ee31275261378b01eac977"
+    }
+  },
+  "ensayos_temporales": {
+    "candidato": {
+      "errores": [],
+      "identidades": 2473
+    },
+    "duplicado_reintroducido": {
+      "errores": [
+        "data/auditoria/fechas_ejecuciones_bn.csv:2475: metadato temporal duplicado para objeto y huella"
+      ],
+      "identidades": 0
+    },
+    "evidencia_independiente_alterada": {
+      "cantidad_errores": 408,
+      "primero": "data/auditoria/fechas_ejecuciones_bn.csv:2067: huella de evidencia local inválida o desactualizada",
+      "identidades": 0
+    }
+  },
+  "canon_y_archivo_intactos": true,
+  "cronologia_script_sha256": "7d977bae7c206eb61f20bae52035a133f31983fc05ae58c3f890f96b5ec7dba0",
+  "contrato_sha256": "e3307c9807f0ed8718b034af8092e2bf030c426f5ebb7012d16e4984797f73a9"
+}

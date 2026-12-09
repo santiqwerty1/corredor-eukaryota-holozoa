@@ -1,0 +1,2942 @@
+{
+  "version": 3,
+  "revisor": "/root/verificacion_fuentes_nuevas",
+  "autor_propuesta": "/root",
+  "independencia": "REVISION_INDEPENDIENTE_SIN_PARTICIPACION_EN_CORRECCION",
+  "fecha_revision_utc": "2026-09-27T16:37:13Z",
+  "fecha_chequeo_emision_utc": "2026-09-27T16:39:05Z",
+  "rama": "codex/cierre-plan-pendiente",
+  "dictamen_paquete": "NO_CONFORME",
+  "propuesta": {
+    "ruta": "docs/auditorias/PROPUESTA_AUTOR_S10_C028_C036_V3_2026-09-27.json",
+    "sha256": "1de85ffcd16f8c9b1a1664a59cdd3275a3bd1349a8716ce7e2ad1201ffc38c10"
+  },
+  "evidencia_autor": {
+    "ruta": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json",
+    "sha256": "f9a96146662a8550dc619c23ef08a46563dbfabecb1073c84bc371071bee392f"
+  },
+  "historial_originales": {
+    "ruta": "docs/auditorias/HISTORIAL_FILAS_COMPUESTAS_S10_2026-09-27.json",
+    "sha256": "8adb6ff5edc4fde92eb2ccd995ad7d2260e095f140155c5d0f173da815ed19b3"
+  },
+  "alcance": "Revisión nominal de74objetos, C031conservada,54celdas,42mapeos,18proyeccionesC,18correcciones y8disposiciones/22componentes. No se adjudica el censo global ni método integral§16.",
+  "fuentes_leidas": {
+    "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.xml": {
+      "sha256": "7e6d524b255fe17298149e1f0295b5350413ae68b5f6242f44f3014101cb5c98",
+      "bytes": 151030
+    },
+    "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.pdf": {
+      "sha256": "6591a788679345020c30c61533273fa385e72d19f1297d6115f85ec3d3455768",
+      "bytes": 374804
+    },
+    "/tmp/s10-figuras-cierre-20260927.pBwbOd/EMS84653-supplement-Supplementary_information.pdf": {
+      "sha256": "dfe47e4d3e8a1fb086db29ae6f423cf92d55037ef411f77bc4fa84cb4d01d6c5",
+      "bytes": 10820718
+    }
+  },
+  "normalizacion_pasajes": "JATS: join(itertext), blancos colapsados mediante split/join, LF final. Suplemento: página PDF extraída con pdftotext -layout y blancos colapsados, LF final; localizador identifica tabla/fila/columna y se comprobó visualmente.",
+  "pasajes_sha256": {
+    "P6": {
+      "sha256": "4e8cb50ef0ae8c50e0bdfc39b74bb27586b8b5a7a2d688da29333a528174e99e"
+    },
+    "P7": {
+      "sha256": "5146af1752ac73b59e1ee9eb6bdcec35d47da724303f7000548e7bdaae5b0981"
+    },
+    "P8": {
+      "sha256": "d21acb03a15235ad15f6120112223baabb8705c05764858b4041f035285933f8"
+    },
+    "P10": {
+      "sha256": "84cc93e813b02087fee2abec06592f5015abfdd458ee5cacfe67ac6de6faef87"
+    },
+    "P11": {
+      "sha256": "8c7ffcdcd315aa841291ef2911d01febc3c041d4fb7ba15524d4ef18d00bf7c3"
+    },
+    "P17": {
+      "sha256": "9834c0c59bef0ccf9f92225ea6257901accdbbfdca9bef3ac82c91b40416ca93"
+    },
+    "P18": {
+      "sha256": "d31b89de8a0969c11aee082b175aa13520dd4b0499d37125546a17cc01f8fa66"
+    },
+    "P19": {
+      "sha256": "bba06ced61b2824d934f597557bcc0a1bf369acd8412c810c34a0a1398b37203"
+    },
+    "P30": {
+      "sha256": "833dae4983b7f185e4fbb9763514ed98a1d17defafaae7cec59f0ec7bcd5febf"
+    },
+    "P31": {
+      "sha256": "b09dce5a96c86240ea0e72cfe5d481bbef2b35a7c873279c3345619891c3d268"
+    },
+    "F1": {
+      "sha256": "d5eda8711cb3b1d28cb2d6e0b3bc1aab2c3253a0c8dda2be3175530e9f75c0de"
+    },
+    "F3": {
+      "sha256": "4c296222944ee435ef50ce13f0bf15482786c51c4388f098a9fbafca7e3baa71"
+    },
+    "supl_pdf_3": {
+      "sha256": "b679af4389679af100b93e7744a53c1d40bff824c9da096d3eaae392624d416c"
+    },
+    "supl_pdf_12": {
+      "sha256": "bbc887ed692d067efb071e359bd43db6e0343c9f7e930977130fc6b1af60552c"
+    },
+    "supl_pdf_13": {
+      "sha256": "cf2f6039ae71e5bdec64451bc5482abf255e951783670e2eea38d88edee9e847"
+    },
+    "supl_pdf_42": {
+      "sha256": "f30e62c5f45843031214ee141d2f8059c98349892a3776d65e518dc145765f2b"
+    }
+  },
+  "lectura_visual": {
+    "acto": "Reinspección visual propia en esta V3 de Fig1, Fig3a/b y detalleLC3, ST2p3, ST11p12/13; imágenes renderizadas de fuentes identificadas. No OCRsolo ni inspección humana atribuida.",
+    "antecedente": "docs/auditorias/lectura_primaria_independiente_s10_c028_c036_2026-09-27.json"
+  },
+  "objetos": [
+    {
+      "indice_propuesta": 0,
+      "tipo": "C",
+      "identidad": "C-028",
+      "ruta": "data/afirmaciones/02.csv",
+      "sha256_antes": "b3f6c1753468b42e4ddcec6029892f5c1cb8e9230e6fa0159f66bb2999de2a62",
+      "sha256_despues": "25336fe1ee00cd7bfbf884d5b667d1fbea65d21da8ec7a1c648538794139ef9f",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P8/P30: concatenación35genes del reanálisisDaCunha, no36Spang ni35/125ampliada.",
+      "pasajes": [
+        "P8",
+        "P30"
+      ]
+    },
+    {
+      "indice_propuesta": 1,
+      "tipo": "C",
+      "identidad": "C-029",
+      "ruta": "data/afirmaciones/02.csv",
+      "sha256_antes": "86458ff1374498cedbaf96b0bde0c5f33d2f55d0fc8b90fef48a51ebaed1076e",
+      "sha256_despues": "4629384c1a2dc6319670d45029af727e4bbb56d579ca4ded448d52bfe6a2f88b",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Glosa superada; original íntegro/SHA preservados, ambas lnL enC2905/C2884 y fecha materialización nula; no sirve de premisa.",
+      "pasajes": [
+        "historial_integro_original",
+        "autorizacion_usuario_2026-09-27"
+      ]
+    },
+    {
+      "indice_propuesta": 2,
+      "tipo": "C",
+      "identidad": "C-030",
+      "ruta": "data/afirmaciones/02.csv",
+      "sha256_antes": "2b3a39b0e4565d670f9a635773ea757e775ed85cd4bdb73fff27aa6557293095",
+      "sha256_despues": "5d6b40f15754cd2becf7f439fdf8f1e560fa22759dc182f80cca13c398ae62dd",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Glosa superada; original íntegro/SHA preservados, ambosAU enC2906/C2885 y discrepanciasST2 explícitas; no premisa.",
+      "pasajes": [
+        "historial_integro_original",
+        "autorizacion_usuario_2026-09-27"
+      ]
+    },
+    {
+      "indice_propuesta": 3,
+      "tipo": "C",
+      "identidad": "C-032",
+      "ruta": "data/afirmaciones/02.csv",
+      "sha256_antes": "1d7d3d1634a8668b35e8bd6e10033372165898e86d9b36608d87626fdf46aab3",
+      "sha256_despues": "5eb5f13e18324f45bebd2dd18948a72c4e2a48c57b5da9261560ec545705cf2e",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P10/F1/ST11p12 y Fig1 visual: PP1 del nodo eucariotas+Heimdallarchaeota muestreados+GC14_75,35genes/CAT, no del árbol completo; nombresP7.",
+      "pasajes": [
+        "P10",
+        "F1",
+        "supl_pdf_12"
+      ]
+    },
+    {
+      "indice_propuesta": 4,
+      "tipo": "C",
+      "identidad": "C-033",
+      "ruta": "data/afirmaciones/02.csv",
+      "sha256_antes": "e014842905ebeac80507b7b7f03b5654d4a9b05032ef268616c86f227726a12e",
+      "sha256_despues": "0162c5cfb954d78db9bb0a6f497b75a8fb782f67ff9d2d5552c8e8bd37ed928f",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P11/ST11p12: PP.98 nodoEuk+Heim,35genes/SR4/CAT. Literal, condición y nodo correctos.",
+      "pasajes": [
+        "P11",
+        "supl_pdf_12"
+      ]
+    },
+    {
+      "indice_propuesta": 5,
+      "tipo": "C",
+      "identidad": "C-034",
+      "ruta": "data/afirmaciones/02.csv",
+      "sha256_antes": "38c775230855d8423cf793f8ce6e6a859e741c53d9614a5b4c8c14566fdfc0c8",
+      "sha256_despues": "591f47127cb849a479b07bb389cabbaf5876b961c2ed8ebb17600c223985fe20",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Glosa superada; preserva íntegro el error125común como historia; C2907/2886/2887/2889 distinguen21genes/43genes/125species/92taxa. No deduce125−33.",
+      "pasajes": [
+        "historial_integro_original",
+        "autorizacion_usuario_2026-09-27"
+      ]
+    },
+    {
+      "indice_propuesta": 6,
+      "tipo": "C",
+      "identidad": "C-035",
+      "ruta": "data/afirmaciones/02.csv",
+      "sha256_antes": "dceba51b2ad544f4e9049ad839daba8fa9da3ce3330b804f5430275f52d14230",
+      "sha256_despues": "820e53114cc9d7166991382c61917de1ec0cae542a09d03cf6e65e61c51b49dc",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P19/F3b visual/ST11p13:43genes/SR4/CAT, PP1 nodoEuk+Heim; literal maximal posterior support añadido exacto. No hermandad conHeim excluyentes.",
+      "pasajes": [
+        "P19",
+        "F3",
+        "supl_pdf_13"
+      ]
+    },
+    {
+      "indice_propuesta": 7,
+      "tipo": "C",
+      "identidad": "C-036",
+      "ruta": "data/afirmaciones/02.csv",
+      "sha256_antes": "9937c016e6fc0b3d68ac8baef9154a44a024e97dbe37351422a6478313af2da4",
+      "sha256_despues": "5fd4dd9797a600befa4e5088059c98575cfd784426885ccc4d95c30a8e781a64",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P19/F3b y detalle visual: PP.95 nodoEuk+LC_3 interno,43genes/SR4/CAT. No soporte deLC_3solo.",
+      "pasajes": [
+        "P19",
+        "F3",
+        "supl_pdf_13"
+      ]
+    },
+    {
+      "indice_propuesta": 8,
+      "tipo": "C_ALTA",
+      "identidad": "C-2884",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "499f3ea729cd40a6745fdb2007e2a91d5e0059f3d85e41e81f2110b0ba53249e",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P8: lnL3D≈−684716.1 bajoLG/35genes, aproximación expresa; no sustituye cifras específicas por programaST2.",
+      "pasajes": [
+        "P8"
+      ]
+    },
+    {
+      "indice_propuesta": 9,
+      "tipo": "C_ALTA",
+      "identidad": "C-2885",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "4efc9e362e2ff072348f5f5f55b669cd2cc5de34266788c9bfc0f96207a1dc20",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P8: AU3D.229, distingue.233ST2 con contraste nominal; no promedio ni errata.",
+      "pasajes": [
+        "P8"
+      ]
+    },
+    {
+      "indice_propuesta": 10,
+      "tipo": "C_ALTA",
+      "identidad": "C-2886",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "fa4ce0a8b3b612f48061402b5168becde6156f2823bd2df60a336def139bcb6b",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P18/P30:43genes arqueano-eucariotas,OMA+filtrado manual y concatenación; dimensión concreta.",
+      "pasajes": [
+        "P18",
+        "P30"
+      ]
+    },
+    {
+      "indice_propuesta": 11,
+      "tipo": "C_ALTA",
+      "identidad": "C-2887",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "8f8adc4123bd68c00ffedd46fc79fada94f2178f326dd2da5f4b8603940c3b92",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P17:125species conservadas como especies del muestreo ampliado, no125genomas en ambas matrices.",
+      "pasajes": [
+        "P17"
+      ]
+    },
+    {
+      "indice_propuesta": 12,
+      "tipo": "C_ALTA",
+      "identidad": "C-2888",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "41847dde5c1c3534114f1c3b377be5a27d53a4e0a84ceb8a4b21b326a98b396e",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "ST11p12 visual:35genes/81taxa, reanálisisDaCunha; no35/125p13 ni resta inferida.",
+      "pasajes": [
+        "supl_pdf_12"
+      ]
+    },
+    {
+      "indice_propuesta": 13,
+      "tipo": "C_ALTA",
+      "identidad": "C-2889",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "b2018355daca6c65968632005558cfc1376e1c943bb8da0dae15c915819805c3",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "ST11p13 visual:43genes/92taxa, subconjunto arqueano-eucariota; no identidad supuesta con92genomasMethods.",
+      "pasajes": [
+        "supl_pdf_13"
+      ]
+    },
+    {
+      "indice_propuesta": 14,
+      "tipo": "C_ALTA",
+      "identidad": "C-2890",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "3f4fa680dc1f334c939791504619cdf3968a0c3345eae156709e8ae033aa0211",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P18/F3a visual/ST11p13:21genes/125taxa/SR4/CAT, PP.79Euk+Heim; noPP1Euk+Asgard ni.81sinSR4. Literalmodest preservado.",
+      "pasajes": [
+        "P18",
+        "F3",
+        "supl_pdf_13"
+      ]
+    },
+    {
+      "indice_propuesta": 15,
+      "tipo": "C_ALTA",
+      "identidad": "C-2891",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "96b490bcd4e841c5b03f2fe735421aa44ed29f56e9d12970fb57d9ffa2b04f2e",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "ST2p3 visual:AU2D.767, transcripción distinta de.771P8.",
+      "pasajes": [
+        "supl_pdf_3"
+      ]
+    },
+    {
+      "indice_propuesta": 16,
+      "tipo": "C_ALTA",
+      "identidad": "C-2892",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "aefb694708ffa5955e9c00f5969d12ff463c74c0bba9d7f2dae6892e202894b9",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "ST2p3 visual:AU3D.233, transcripción distinta de.229P8.",
+      "pasajes": [
+        "supl_pdf_3"
+      ]
+    },
+    {
+      "indice_propuesta": 17,
+      "tipo": "C_ALTA",
+      "identidad": "C-2893",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "8c480a94fd409cd9c3c0a538661d814ca4c2182dde3d4f43ac45a9ffe4420257",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "ST11p12 visual:rechazo3D AU.0036C60/35genes/81taxa; fragmento inglés añadido exacto, no se llamaerrata.",
+      "pasajes": [
+        "supl_pdf_12"
+      ]
+    },
+    {
+      "indice_propuesta": 18,
+      "tipo": "C_ALTA",
+      "identidad": "C-2894",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "1c2156cd86bea8e78d74ad300645289ddf84c720bf6d93288cf845007ab1f6e0",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Comparación editorial2D C2906(.771P8)/C2891(.767ST2), una relación entre transcripciones fieles; no refutación y no dependeC030retirada.",
+      "pasajes": [
+        "P8",
+        "supl_pdf_3"
+      ]
+    },
+    {
+      "indice_propuesta": 19,
+      "tipo": "C_ALTA",
+      "identidad": "C-2895",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "878684a4fda78bc6b62b58220e90c78b3a23842087617f9f4856d8ca2b40ddba",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Comparación editorial3D C2885(.229P8)/C2892(.233ST2); una relación documental, no prueba estadística nueva.",
+      "pasajes": [
+        "P8",
+        "supl_pdf_3"
+      ]
+    },
+    {
+      "indice_propuesta": 20,
+      "tipo": "C_ALTA",
+      "identidad": "C-2896",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "33878dc4967ef3b9943e1ca459b5770aca712a25bc50e51bbc97b381b565f5d9",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Comparación editorialC031(.036P10)/C2893(.0036ST11); conserva rechazo condicionado deC031, no declara falsa su transcripción.",
+      "pasajes": [
+        "P10",
+        "supl_pdf_12"
+      ]
+    },
+    {
+      "indice_propuesta": 21,
+      "tipo": "C_ALTA",
+      "identidad": "C-2897",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "45e60e93c711944e8cd060333c3a230d7dbf9fb066e6b6cbefba628cb12e5082",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "F3 publica formalmente no enraizado por ausencia deoutgroupbacteriano; literal añadido exacto. No raíz observada inferida.",
+      "pasajes": [
+        "F3"
+      ]
+    },
+    {
+      "indice_propuesta": 22,
+      "tipo": "C_ALTA",
+      "identidad": "C-2898",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "0ab7e9ed7708532664050f086b0128a5500d1ba299378dad2dd725e2b4e640ba",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P30describe92genomas eucariotas,arqueanos,bacterianos/OMA2.1.1; atribuciónMethods con discrepancia abierta, no equiparación92taxa43genes.",
+      "pasajes": [
+        "P30"
+      ]
+    },
+    {
+      "indice_propuesta": 23,
+      "tipo": "F",
+      "identidad": "genes de la matriz original de Williams et al.|C-028",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": "e003c7c5a10e9d6f2a9366efb6de8d03e1687b49c35cd32230c3eaf6198d776a",
+      "sha256_despues": "5a7e31fcb6b2a745465f10b8f575fbac1f9adc82caf56923b744b32de59c6711",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «35», unidad «genes», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-028.",
+      "pasajes": [
+        "P8",
+        "P30"
+      ]
+    },
+    {
+      "indice_propuesta": 24,
+      "tipo": "F",
+      "identidad": "log-verosimilitud de dos dominios bajo LG+G4+F|C-029",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": "ad8284e2f82d3397063241e01ba7ae6700270f2077f41e5e5507227ad1d0725b",
+      "sha256_despues": "46540d6b69eb4999dfbaf00f3c1f5f3f78f53a6811eab6408644c284d6c56b97",
+      "dictamen": "NO_CONFORME",
+      "motivo": "Valor «≈ −684701.2», unidad «log-verosimilitud», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-029. El destino pasa a glosa/tiene_estado*/superada: no sostiene la magnitud aunque el valor sea fiel.",
+      "pasajes": [
+        "P8"
+      ]
+    },
+    {
+      "indice_propuesta": 25,
+      "tipo": "F",
+      "identidad": "log-verosimilitud de tres dominios bajo LG+G4+F|C-029",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": "73cc4e2fd980e96d90236b03d8407ba680cfe46e0333eb5e749cd74e5a04e02d",
+      "sha256_despues": "bb2cc7053a33b35bb3ac1053eecaa86855ac223d4cfd6bc387853dae289561a1",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «≈ −684716.1», unidad «log-verosimilitud», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-2884.",
+      "pasajes": [
+        "P8"
+      ]
+    },
+    {
+      "indice_propuesta": 26,
+      "tipo": "F",
+      "identidad": "p de prueba AU para dos dominios bajo LG+G4+F|C-030",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": "a89191e4e368112eda24405a3d835305a6fc5a73a8e491809bbcde0453226bf2",
+      "sha256_despues": "9099ace24220503fd44972aa7db65f09e2d0e9c2ade75d07e5dd8d246217b510",
+      "dictamen": "NO_CONFORME",
+      "motivo": "Valor «0.771», unidad «p AU», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-030. El destino pasa a glosa/tiene_estado*/superada: no sostiene la magnitud aunque el valor sea fiel.",
+      "pasajes": [
+        "P8"
+      ]
+    },
+    {
+      "indice_propuesta": 27,
+      "tipo": "F",
+      "identidad": "p de prueba AU para tres dominios bajo LG+G4+F|C-030",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": "76d4e116705c4f2be636943709f71547c820d7996d5877bb8ff686b4d6f993d0",
+      "sha256_despues": "f68af6b58f81586929a13d85c36b426b0573a2374f90a44b576f7a3411fce8fd",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «0.229», unidad «p AU», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-2885.",
+      "pasajes": [
+        "P8"
+      ]
+    },
+    {
+      "indice_propuesta": 28,
+      "tipo": "F",
+      "identidad": "p de prueba AU para tres dominios bajo LG+C60+G4+F|C-031",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": "8d9d1c62d5dfec55af5bcece47efc9f3d36d1b9e9e3f500af4758faa4c3d1051",
+      "sha256_despues": "b2e969a60d9dab1b394c8ffc505ad32f88dce66a33dffa41a937f318ebdf08d5",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «0.036», unidad «p AU», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-031.",
+      "pasajes": [
+        "P10",
+        "supl_pdf_12"
+      ]
+    },
+    {
+      "indice_propuesta": 29,
+      "tipo": "F",
+      "identidad": "probabilidad posterior de dos dominios bajo CAT y SR4|C-033",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": "3288a31b69cbdc52655b9e1c4bf8e5293e35bcbd669c85e012f4a273592c9141",
+      "sha256_despues": "efb0c4c916d70e18dae08ffddba86322507fe2933f91129183eea91603a47f9c",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «0.98», unidad «probabilidad posterior», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-033.",
+      "pasajes": [
+        "P11",
+        "supl_pdf_12"
+      ]
+    },
+    {
+      "indice_propuesta": 30,
+      "tipo": "F",
+      "identidad": "proteínas universales en matriz ampliada|C-034",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": "824e4a37902347502eb1ed93ee8dbbc7349726ff344a64edaef230ba45585ac9",
+      "sha256_despues": "ef10efe04cee5ec557381d6f0e94cd1ea2240e37363028ebe20b12d3f98b2e72",
+      "dictamen": "NO_CONFORME",
+      "motivo": "Valor «21», unidad «genes», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-034. El destino pasa a glosa/tiene_estado*/superada: no sostiene la magnitud aunque el valor sea fiel.",
+      "pasajes": [
+        "P18",
+        "P30"
+      ]
+    },
+    {
+      "indice_propuesta": 31,
+      "tipo": "F",
+      "identidad": "proteínas arqueano-eucariotas en matriz ampliada|C-034",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": "12b6fc531d8174c30f37b54c7d29fa4eadacb9e0ba7ed15f862fbbd30a0c71d7",
+      "sha256_despues": "e3fce4500af41ea732a2ba8db7d2ddc8c45d7157c072693f23629c98889e20a1",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «43», unidad «genes», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-2886.",
+      "pasajes": [
+        "P18",
+        "P30"
+      ]
+    },
+    {
+      "indice_propuesta": 32,
+      "tipo": "F",
+      "identidad": "genomas en matrices ampliadas|C-034",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": "502c6830cf7f75d8f61e1dfa340e642d4a3558275f486316646870f3980e0924",
+      "sha256_despues": "b0511babdc87abc5a13f9b915bf560eacfb489021392335e81ae89884771aeda",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «125», unidad «especies», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-2887.",
+      "pasajes": [
+        "P17"
+      ]
+    },
+    {
+      "indice_propuesta": 33,
+      "tipo": "F",
+      "identidad": "probabilidad posterior del clado LC3|C-036",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": "6037fa674be9b13f1f1fdf267e62fa7c29e664793bf903b311ead7a5b1a0ccef",
+      "sha256_despues": "77eef1a23c7ae85029c983ccd3b0920d3853e88872e95047a208d3d26a61fb56",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «0.95», unidad «probabilidad posterior», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-036.",
+      "pasajes": [
+        "P19",
+        "F3",
+        "supl_pdf_13"
+      ]
+    },
+    {
+      "indice_propuesta": 34,
+      "tipo": "F_ALTA",
+      "identidad": "probabilidad posterior de eucariotas + Heimdallarchaeota + Lokiarchaeum, 35 genes|C-032",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": null,
+      "sha256_despues": "1a092a577d1df4e8aae796d5d6c0a6d6f31828bec48a360f3d9629fb2632d540",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «1», unidad «probabilidad posterior», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-032.",
+      "pasajes": [
+        "P10",
+        "F1",
+        "supl_pdf_12"
+      ]
+    },
+    {
+      "indice_propuesta": 35,
+      "tipo": "F_ALTA",
+      "identidad": "probabilidad posterior de eucariotas + Heimdallarchaeota, 43 genes SR4|C-035",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": null,
+      "sha256_despues": "7b7f754bf6c879170f626a6fe914876a663d489e52c5fe73a2c32da2884a2ac2",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «1», unidad «probabilidad posterior», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-035.",
+      "pasajes": [
+        "P19",
+        "F3",
+        "supl_pdf_13"
+      ]
+    },
+    {
+      "indice_propuesta": 36,
+      "tipo": "F_ALTA",
+      "identidad": "taxones de la matriz de 35 genes reanalizada|C-2888",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": null,
+      "sha256_despues": "6d8dd591340a38676318e442562ff5c5aa0d2c0eb39fe4715e078bdefa368199",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «81», unidad «taxones», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-2888.",
+      "pasajes": [
+        "supl_pdf_12"
+      ]
+    },
+    {
+      "indice_propuesta": 37,
+      "tipo": "F_ALTA",
+      "identidad": "taxones de la matriz arqueano-eucariota de 43 genes|C-2889",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": null,
+      "sha256_despues": "579dc6cbe7acdd37c06f04aaec48d9c24768a1e3f6a314fe27c6322e1d0a7bd9",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «92», unidad «taxones», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-2889.",
+      "pasajes": [
+        "supl_pdf_13"
+      ]
+    },
+    {
+      "indice_propuesta": 38,
+      "tipo": "F_ALTA",
+      "identidad": "probabilidad posterior de eucariotas + Heimdallarchaeota, 21 genes SR4|C-2890",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": null,
+      "sha256_despues": "4beb1e9beaf13cf97ffe589b47ad3a10fe8208edd8ca918b2f6b9a750a0ae63f",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «0.79», unidad «probabilidad posterior», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-2890.",
+      "pasajes": [
+        "P18",
+        "F3",
+        "supl_pdf_13"
+      ]
+    },
+    {
+      "indice_propuesta": 39,
+      "tipo": "F_ALTA",
+      "identidad": "p de prueba AU para dos dominios bajo LG+G4+F, suplemento tabla 2|C-2891",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": null,
+      "sha256_despues": "ad5bad3733357ffca06152ab6ad0465afda654b268983f54d4babde797346c1e",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «0.767», unidad «p AU», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-2891.",
+      "pasajes": [
+        "supl_pdf_3"
+      ]
+    },
+    {
+      "indice_propuesta": 40,
+      "tipo": "F_ALTA",
+      "identidad": "p de prueba AU para tres dominios bajo LG+G4+F, suplemento tabla 2|C-2892",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": null,
+      "sha256_despues": "fb48b21813a7ed2c9a0aae045039da9907e454d7252c4210d8a8db830548a64d",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «0.233», unidad «p AU», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-2892.",
+      "pasajes": [
+        "supl_pdf_3"
+      ]
+    },
+    {
+      "indice_propuesta": 41,
+      "tipo": "F_ALTA",
+      "identidad": "p de prueba AU para tres dominios bajo LG+C60+G4+F, suplemento tabla 11|C-2893",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": null,
+      "sha256_despues": "6fc5d480c5f0e39464d9f847272fcf31907dde5e3a9bc0afd4c72579159985b7",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «0.0036», unidad «p AU», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-2893.",
+      "pasajes": [
+        "supl_pdf_12"
+      ]
+    },
+    {
+      "indice_propuesta": 42,
+      "tipo": "F_ALTA",
+      "identidad": "genomas del conjunto descrito en Methods para OMA|C-2898",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": null,
+      "sha256_despues": "7315a0625085a94f4eaf523791a369a6a4aa6e338050d1e9efe02ad70ee6c72f",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «92», unidad «genomas», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-2898.",
+      "pasajes": [
+        "P30"
+      ]
+    },
+    {
+      "indice_propuesta": 43,
+      "tipo": "TABLA_PROPUESTA_CON_DISPOSICIONES",
+      "identidad": "fila CSV 7",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "sha256_antes": "7e14b8553d9850c1eabe681b20cf921790631acd65a57b0ab7a5790d7480a592",
+      "sha256_despues": "6619ce846d688f801aa61143c76d637f0aecf94aae74912660de11f4257abdca",
+      "dictamen": "CONFORME_CIENCIA_CELDAS_NO_FILA_INTEGRAL",
+      "motivo": "Ocho celdas descriptivas/científicas fieles aP8/ST11; referencias propias. BN115 y bibliografía de fila no reciben aprobación integral.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 44,
+      "tipo": "TABLA_PROPUESTA_CON_DISPOSICIONES",
+      "identidad": "fila CSV 8",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "sha256_antes": "f8ebe4e23449a9fff95a34dc64fdb0011cb46880e4ec44f7a154be5e7c24e991",
+      "sha256_despues": "fac9c4c7f5c4fe7133e00c074a7467c6ae852c20e0a3430c5352439f0b212ee1",
+      "dictamen": "NO_CONFORME",
+      "motivo": "Celdas científicamente fieles aP8/ST2/ST11, pero C2598 derivada reúne dos contrastes independientes. BN115 no se cierra.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 45,
+      "tipo": "TABLA_PROPUESTA_CON_DISPOSICIONES",
+      "identidad": "fila CSV 9",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "sha256_antes": "a597c1474b8ec44ec90b02709e7809e138ef150a8ad36ee0cb4e1e890e69a824",
+      "sha256_despues": "bccfcda8d1fb9208484f03200c72debb022f66cc591df3cae10146d56efa7d0f",
+      "dictamen": "NO_CONFORME",
+      "motivo": "Celdas fieles aP10/ST11; C2601 derivada reúne discrepancia y rechazo independientes. BN115 no se cierra.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 46,
+      "tipo": "TABLA_PROPUESTA_CON_DISPOSICIONES",
+      "identidad": "fila CSV 10",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "sha256_antes": "945f63b97e42217496a0e4eb9173bff14cb058a50472bf20ce8e454e56c82c8c",
+      "sha256_despues": "5ce1bd573ecccf1af7d6ba807888d13aba44ab616d6f47fcc9347a3bfe6ae205",
+      "dictamen": "CONFORME_CIENCIA_CELDAS_NO_FILA_INTEGRAL",
+      "motivo": "P10/F1visual/ST11 yP31: nodoPP1 y2D separados medianteC032/C2901, dependencias propias. BN115 no se cierra.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 47,
+      "tipo": "TABLA_PROPUESTA_CON_DISPOSICIONES",
+      "identidad": "fila CSV 11",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "sha256_antes": "f594f56feb4ba719fb5b1aeaa3ef55946f2306266edbeceb72c99b9d929b8cc4",
+      "sha256_despues": "0788f743049469653274aa60f05122909b570992232b85c86c017d20d523cf06",
+      "dictamen": "CONFORME_CIENCIA_CELDAS_NO_FILA_INTEGRAL",
+      "motivo": "P11/ST11:35/SR4/CAT nodoPP.98 separado de2DporC2902, sinBNprestada en derivadas. BN115 no se cierra.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 48,
+      "tipo": "TABLA_PROPUESTA_CON_DISPOSICIONES",
+      "identidad": "fila CSV 12",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "sha256_antes": "c50f9ab1294eeef985d13ab914cf0ddf1cfa8abf1cbaabfd53c56e2890f12402",
+      "sha256_despues": "09764cdfd551e925ad83d42df68e4a4ecf5d4e33e59975213b2439b1e4b117c2",
+      "dictamen": "NO_CONFORME",
+      "motivo": "21/125/.79 y43/92/1/.95 y limitaciónraíz son fieles; C2612 combina dos aplicaciones del modelo; mapa12/análisis no expresaBayes enC2890/C035. BN115 no se cierra.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 49,
+      "tipo": "B_ALTA_PROPUESTA",
+      "identidad": "LG+G4+F",
+      "ruta": "data/apendices/B_entidades.csv",
+      "sha256_antes": null,
+      "sha256_despues": "e83b9d39a7f3256caa68112b0e642f8b870d3e0a939b6ab20ccb0604af6d41e9",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "ModeloLG+G4+F nominalP8; primeraapariciónprospectivaC2884, comprobada catálogo completo trasretiros.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 50,
+      "tipo": "B_ALTA_PROPUESTA",
+      "identidad": "LG+C60+G4+F",
+      "ruta": "data/apendices/B_entidades.csv",
+      "sha256_antes": null,
+      "sha256_despues": "9c064a72ac190f8ffca147d94684dca544f1c4cabc90e4055c42ee6a8533a984",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "ModeloC60P10, primeraC031.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 51,
+      "tipo": "B_ALTA_PROPUESTA",
+      "identidad": "CAT+GTR+G4",
+      "ruta": "data/apendices/B_entidades.csv",
+      "sha256_antes": null,
+      "sha256_despues": "0e1a344d4f6cf5ce5d3888e6c388d06955b481d0c716cc856942cdd242eaab47",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "ModeloCATP10/P31, primeraC032.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 52,
+      "tipo": "B_ALTA_PROPUESTA",
+      "identidad": "OMA",
+      "ruta": "data/apendices/B_entidades.csv",
+      "sha256_antes": null,
+      "sha256_despues": "d99898dbd26794ae16966088e3187b4d6ae41f11955596c665756f0135c31552",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "OMA expansiónP18 y versión2.1.1P30; primeraC2886prospectiva.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 53,
+      "tipo": "B_ALTA_PROPUESTA",
+      "identidad": "log-verosimilitud",
+      "ruta": "data/apendices/B_entidades.csv",
+      "sha256_antes": null,
+      "sha256_despues": "bd7073353a63c1d200347a5df9ceb0e126d3d9c4f568e30be6b88e109f89f610",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "log likelihood/lnLestadísticoP8; primeraC2884prospectiva.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 54,
+      "tipo": "B_ALTA_PROPUESTA",
+      "identidad": "probabilidad posterior",
+      "ruta": "data/apendices/B_entidades.csv",
+      "sha256_antes": null,
+      "sha256_despues": "6e10aab002db89546f3e8426635e0463e4b8eb845d65240bdcd9243b3ffa63aa",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "PP/posteriorprobabilityP10/F3; primeraC032. No convierte PPnodal en probabilidadárbol.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 55,
+      "tipo": "B_ALTA_PROPUESTA",
+      "identidad": "Lokiarchaeum sp. GC14_75",
+      "ruta": "data/apendices/B_entidades.csv",
+      "sha256_antes": null,
+      "sha256_despues": "4d9e28469c70306ec2931d6aedee30ec0991af9928cdd9114fe85e864861aa46",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P7denominaGC14_75 antiguoLoki1; MAG nominalF1primeraC032.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 56,
+      "tipo": "B_ALTA_PROPUESTA",
+      "identidad": "Heimdallarchaeota archaeon LC_3",
+      "ruta": "data/apendices/B_entidades.csv",
+      "sha256_antes": null,
+      "sha256_despues": "9c4635775075876acee20bc1e2fd86a4c4f7f65d2720b2e63e85c97ede068a53",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P7LC_3 eraLoki3; F3b/LC3P19, primeraC036. No confundeGC14_75.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 57,
+      "tipo": "B_ANCLA",
+      "identidad": "Heimdallarchaeia",
+      "ruta": "data/apendices/B_entidades.csv",
+      "sha256_antes": "e3fb891e86f1d0db415f64b1a05d3a459da3e605fca078bbe5365f8333554816",
+      "sha256_despues": "9b0fa93f8a33233cca1f267595687ad4313c6e0859c6c109dcfcde7acfe99573",
+      "dictamen": "CONFORME_SOLO_CAMBIO_ANCLA",
+      "motivo": "Heimdallarchaeota apareceC032, alias existente permiteancla; no aprueba de nuevo equivalencia taxonómica/clase/circunscripción de B.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 58,
+      "tipo": "F_ALTA",
+      "identidad": "taxones de la matriz ampliada de 21 genes|C-2890",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "sha256_antes": null,
+      "sha256_despues": "cb4a93e750dba399f69a4c994e30e6b98dc2eeb3f549a12fa77b7acdb31bb44f",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "Valor «125», unidad «taxones», sujeto, método, incertidumbre y observado/inferido cotejados contra pasajes nominales. Destino C-2890.",
+      "pasajes": [
+        "P18",
+        "F3",
+        "supl_pdf_13"
+      ]
+    },
+    {
+      "indice_propuesta": 59,
+      "tipo": "PROSA",
+      "identidad": "párrafo Williams de §2.1.2",
+      "ruta": "docs/secciones/003-02-2-el-punto-de-partida-dos-dominios-o-tres.md",
+      "sha256_antes": "299b5249ff44994f5083b8f0bc4a7a30250e5b4e874d1966cd499d34b63acef8",
+      "sha256_despues": "5f7a9c841cfedcbd08a8b6e71415547e87aaf681d862a6ba84b9bface1661ab3",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "13oraciones con C y S/localizadores propios. Distingue21/125/.79 de43/92/1/LC3.95,125speciesResults de92genomesMethods y todosAUdiscordantes. No localizadores prestados ni discrepancia resuelta.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 60,
+      "tipo": "PROSA",
+      "identidad": "cita posterior a tabla 01",
+      "ruta": "docs/secciones/003-02-2-el-punto-de-partida-dos-dominios-o-tres.md",
+      "sha256_antes": "744455f7f83cba4900b7e00b789e5ad7287b5ae9a99b029998a6219ce3936d5d",
+      "sha256_despues": "746784877e6beabad0c8cf63203fb5b3d0ef51d2185d873589e39a7c2c79bca5",
+      "dictamen": "CONFORME_COBERTURA_NO_FIRMA_GLOBAL",
+      "motivo": "Cita de cobertura elimina3glosas retiradas y agrega posiciones nuevas. No suple mapa12/análisis ni anula NC de proyeccionescompuestas.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 61,
+      "tipo": "A_NOTAS",
+      "identidad": "S10",
+      "ruta": "data/apendices/A_fuentes.csv",
+      "sha256_antes": "969e145f87bfe49e9fb71027ece1f25f5f020d9c48bc3462d6f395f69b72d553",
+      "sha256_despues": "9be0c07ce3bc378a25a55ffb93b834930357eaf4beb36f5d19a569521df051bb",
+      "dictamen": "CONFORME_SOLO_NOTA_NUEVA_Y_FECHA",
+      "motivo": "CotejoAAM/Bristol/PMC+EMS84653 y discrepancias verificadas. Conserva íntegros notaAuthorCorrection2026-08-08 y9soportesúnicosiniciales: no los certifica de nuevo ni los trata como recuento actual.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 62,
+      "tipo": "DEFINICION_PREDICADO",
+      "identidad": "difiere_documentalmente_de*",
+      "ruta": "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md",
+      "sha256_antes": "43f7f3d7a86836e6bdb8d2e2cf8dd649f772b477fca2b4500e4337bbc0c41dd3",
+      "sha256_despues": "556da8888cad2e752f9fc7e40a7a72448db668f1e7e8261eed05abb99cda0c06",
+      "dictamen": "CONFORME_DEFINICION_Y_TRES_USOS",
+      "motivo": "Predicado* declara contraste documental, no falsea transcripción ni borra rechazoC031/contraevidencia real. Los tres pares examinados difieren realmente y quedan atribuidos.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 63,
+      "tipo": "C_ALTA",
+      "identidad": "C-2899",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "86a8583bffc4719f01dad24f4eaab183823639453a91594b2f494c8789f1d655",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P8ordena mayorlnL2Dvs3D bajo misma matriz/modelo; literal exacto, comparación cualitativa no significación.",
+      "pasajes": [
+        "P8"
+      ]
+    },
+    {
+      "indice_propuesta": 64,
+      "tipo": "C_ALTA",
+      "identidad": "C-2900",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "798f6055e12e2aa936c82e232e2a067718ddce2b26c75d5d69ad7a4874a6212f",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P8/ST2: diferencia no significativa/equivocal bajoLG; literal inglés y negativa fieles. No acuerdo numérico supuesto.",
+      "pasajes": [
+        "P8",
+        "supl_pdf_3"
+      ]
+    },
+    {
+      "indice_propuesta": 65,
+      "tipo": "C_ALTA",
+      "identidad": "C-2901",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "941d6119f1a5be66b83ffb1798d7778c25762e39721ec35417e7b9b73d9ddf35",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P10produced2Dtree,P31BayesCAT,ST11p12: resultado2D explícito propio, separado dePPnodalC032.",
+      "pasajes": [
+        "P10",
+        "P31",
+        "supl_pdf_12"
+      ]
+    },
+    {
+      "indice_propuesta": 66,
+      "tipo": "C_ALTA",
+      "identidad": "C-2902",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "ef4ffe4a4450da3a6953a3db23aa0aa499571bc35b7463628102ab79753641a9",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P11recupera2DtrasSR4,P31BayesCAT,ST11p12: resultado2D propio separado dePP.98C033.",
+      "pasajes": [
+        "P11",
+        "P31",
+        "supl_pdf_12"
+      ]
+    },
+    {
+      "indice_propuesta": 67,
+      "tipo": "C_ALTA",
+      "identidad": "C-2905",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "d437d337385d6d88fde883ee5875552737556d083d71df0257a71fdf46ee4e28",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P8 lnL2D≈−684701.2; nuevoID para mitad deC029 con modelo35genes y aproximación literal, sin reutilizar antiguo.",
+      "pasajes": [
+        "P8"
+      ]
+    },
+    {
+      "indice_propuesta": 68,
+      "tipo": "C_ALTA",
+      "identidad": "C-2906",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "a21bcb3a2f4a3f579e8bea8512309c2169165ed08af8f5a0386716c07c056c57",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P8AU2D.771; nuevoID para mitadC030, contrasteC2894 con.767ST2 conserva discrepancia.",
+      "pasajes": [
+        "P8"
+      ]
+    },
+    {
+      "indice_propuesta": 69,
+      "tipo": "C_ALTA",
+      "identidad": "C-2907",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_antes": null,
+      "sha256_despues": "5362ddb4c66b2d0337f1b4bb064f088730d88ee6851920b2dba71a370933b0fc",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "P18/P30:21genesmarcadores seleccionados porOMA/manual y concatenados con3dominios. No falsa universalidad taxonómica ni125común.",
+      "pasajes": [
+        "P18",
+        "P30"
+      ]
+    },
+    {
+      "indice_propuesta": 70,
+      "tipo": "B_CAMBIO_ANCLA",
+      "identidad": "prueba AU",
+      "ruta": "data/apendices/B_entidades.csv",
+      "sha256_antes": "85e91b2992c9ac654c61d2e2c796423bfed0eed910b7a9b5c3e471b6f25fb532",
+      "sha256_despues": "2a404c4063d1a0e3c3542274da9b2beb5ca2c56d8e784cdd111bfdb8ed03ba38",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "motivo": "C031 primeraAU; P8expandeapproximately-unbiasedtest yP10AUtest. Alias explícitos justifican ancla semántica; no trasladaC030porconveniencia.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 71,
+      "tipo": "E_CAMBIO_REFERENCIAS",
+      "identidad": "H02",
+      "ruta": "data/apendices/E_hipotesis.csv",
+      "sha256_antes": "b1c35d369f8bdf2ad8560dd66a227b9cc6d14827fb8412c41b4bb1d95c751c19",
+      "sha256_despues": "6310a8b0c2f4348050db4a75deb2113a412dfed6f80f7c89b0333d2dde53c86c",
+      "dictamen": "CONFORME_SOLO_DELTA_COBERTURA",
+      "motivo": "H02elimina3glosas y conserva18componentespreviosmás22nuevos. Métodos/discrepancias/limitaciones son contexto del conjunto, no22pruebas positivas de2D. No aprueba hipótesis/resto de campos/fuentes rivales.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 72,
+      "tipo": "CONTROL_COBERTURA",
+      "identidad": "R-0052",
+      "ruta": "data/auditoria/requisitos_disposiciones.csv",
+      "sha256_antes": "ee10ebcb52f5189e4e43c262d5bcd6405611826571160cbea8d6107ff36d85c4",
+      "sha256_despues": "64ebcf3717e337d0ba18dbf5e23b65440aa3d3b5f3d06bda654f2073baae42b9",
+      "dictamen": "CONFORME_SOLO_DELTA_COBERTURA",
+      "motivo": "R0052conservaoriginalescomoobjetosdeauditorañade22altas;CONTROL_DEFINIDO/PENDIENTEintactos. No usa glosas como mediciones ni cierra control.",
+      "pasajes": []
+    },
+    {
+      "indice_propuesta": 73,
+      "tipo": "MREQ_TERMINALES",
+      "identidad": "MREQ-0001",
+      "ruta": "data/auditoria/especificacion_magnitudes_por_requisito_v1.csv",
+      "sha256_antes": "5923d06a0f598c672ca8b5418f8e0e66fd234088ae05dd7f7d300fa9fb0adc02",
+      "sha256_despues": "1c8094d3871b4e33948a244025d57aff0ee344030a68fdc58d7297014c6e392d",
+      "dictamen": "CONFORME_SOLO_TERMINALES_S10",
+      "motivo": "MREQ0001elimina3glosas; valores expresos incluyen nodos/muestreos/versionesAU, sin contrastes sintéticos como valores. No aprueba otrasCpreexistentes ni derivadoMREQ pendiente.",
+      "pasajes": []
+    }
+  ],
+  "conservados": [
+    {
+      "identidad": "C-031",
+      "sha256_despues": "d602733bd48a4264d736d216d28750994bd6b9e7d6e616a378176c7e0f5d96c0",
+      "dictamen": "CONFORME_POSICION_PUBLICADA_CONDICIONAL",
+      "pasajes": [
+        "P10",
+        "supl_pdf_12"
+      ],
+      "motivo": "Objeto íntegro revisado, no sólo localizadores: el test bajoLG+C60+G4+F/35genes rechaza3D AU.036 segúnP10; C018 representa la topología3Dcuestionada. C2893/.0036ST11 yC2896 conservan discrepancia; no universaliza el rechazo ni niega una transcripción. Aceptaciónnoevaluado; estado conserva posiciónpublicada, sin cerrar controversia de las cifras."
+    }
+  ],
+  "celdas": [
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 7,
+      "columna": "estudio",
+      "contenido": "Williams et al. 2020",
+      "sha256_fila": "6619ce846d688f801aa61143c76d637f0aecf94aae74912660de11f4257abdca",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "FUERA_MAPEO_SUSTANTIVO",
+      "motivo": "Identidad del trabajoWilliams etal2020, manuscrito aceptado/AAM; no se presenta comoVoRcorregida."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 7,
+      "columna": "matriz",
+      "contenido": "35 genes",
+      "sha256_fila": "6619ce846d688f801aa61143c76d637f0aecf94aae74912660de11f4257abdca",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «matriz» en fila7 está expresado por C-028 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 7,
+      "columna": "muestreo taxonómico",
+      "contenido": "81 taxones en el reanálisis de la matriz de 35 genes de Da Cunha et al. [C-2888]",
+      "sha256_fila": "6619ce846d688f801aa61143c76d637f0aecf94aae74912660de11f4257abdca",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «muestreo taxonómico» en fila7 está expresado por C-2888, C-2595 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 7,
+      "columna": "análisis",
+      "contenido": "comparación de log-verosimilitud",
+      "sha256_fila": "6619ce846d688f801aa61143c76d637f0aecf94aae74912660de11f4257abdca",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «análisis» en fila7 está expresado por C-2899 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 7,
+      "columna": "modelo",
+      "contenido": "LG+G4+F",
+      "sha256_fila": "6619ce846d688f801aa61143c76d637f0aecf94aae74912660de11f4257abdca",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «modelo» en fila7 está expresado por C-2905 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 7,
+      "columna": "resultado publicado",
+      "contenido": "dos dominios tuvo mejor log-verosimilitud que tres dominios",
+      "sha256_fila": "6619ce846d688f801aa61143c76d637f0aecf94aae74912660de11f4257abdca",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «resultado publicado» en fila7 está expresado por C-2899 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 7,
+      "columna": "soporte cuantitativo tal cual",
+      "contenido": "≈ −684701.2 para dos dominios; ≈ −684716.1 para tres dominios",
+      "sha256_fila": "6619ce846d688f801aa61143c76d637f0aecf94aae74912660de11f4257abdca",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «soporte cuantitativo tal cual» en fila7 está expresado por C-2905, C-2884 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 7,
+      "columna": "límite o campo no publicado/localizado",
+      "contenido": "Valores aproximados del texto principal.",
+      "sha256_fila": "6619ce846d688f801aa61143c76d637f0aecf94aae74912660de11f4257abdca",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «límite o campo no publicado/localizado» en fila7 está expresado por C-2905, C-2884 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 7,
+      "columna": "filas y fuentes",
+      "contenido": "C-028; C-2905; C-2884; C-2899; S10 Results and Discussion → Analysis of core genes consistently supports two primary domains, not three, párrafo 3 (JATS P8); BN-115; C-2888",
+      "sha256_fila": "6619ce846d688f801aa61143c76d637f0aecf94aae74912660de11f4257abdca",
+      "dictamen_ciencia": "NO_VERIFICABLE_INTEGRALMENTE_EN_ESTE_LOTE",
+      "dictamen_cobertura": "FUERA_MAPEO_SUSTANTIVO",
+      "motivo": "S10 y sus localizadores cotejados; BN115 se conserva como relación histórica, no revisada integralmente ni cerrada. Metadatos de fila no prestan referencias a celdas."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 8,
+      "columna": "estudio",
+      "contenido": "Williams et al. 2020",
+      "sha256_fila": "fac9c4c7f5c4fe7133e00c074a7467c6ae852c20e0a3430c5352439f0b212ee1",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "FUERA_MAPEO_SUSTANTIVO",
+      "motivo": "Identidad del trabajoWilliams etal2020, manuscrito aceptado/AAM; no se presenta comoVoRcorregida."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 8,
+      "columna": "matriz",
+      "contenido": "35 genes",
+      "sha256_fila": "fac9c4c7f5c4fe7133e00c074a7467c6ae852c20e0a3430c5352439f0b212ee1",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «matriz» en fila8 está expresado por C-028 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 8,
+      "columna": "muestreo taxonómico",
+      "contenido": "81 taxones en el reanálisis de la matriz de 35 genes de Da Cunha et al. [C-2888]",
+      "sha256_fila": "fac9c4c7f5c4fe7133e00c074a7467c6ae852c20e0a3430c5352439f0b212ee1",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «muestreo taxonómico» en fila8 está expresado por C-2888, C-2596 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 8,
+      "columna": "análisis",
+      "contenido": "prueba AU [C-2906; C-2885; C-2891; C-2892]",
+      "sha256_fila": "fac9c4c7f5c4fe7133e00c074a7467c6ae852c20e0a3430c5352439f0b212ee1",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «análisis» en fila8 está expresado por C-2906, C-2885, C-2891, C-2892, C-2597 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 8,
+      "columna": "modelo",
+      "contenido": "LG+G4+F",
+      "sha256_fila": "fac9c4c7f5c4fe7133e00c074a7467c6ae852c20e0a3430c5352439f0b212ee1",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «modelo» en fila8 está expresado por C-2906 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 8,
+      "columna": "resultado publicado",
+      "contenido": "comparación equívoca entre dos y tres dominios según la prueba AU",
+      "sha256_fila": "fac9c4c7f5c4fe7133e00c074a7467c6ae852c20e0a3430c5352439f0b212ee1",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «resultado publicado» en fila8 está expresado por C-2900 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 8,
+      "columna": "soporte cuantitativo tal cual",
+      "contenido": "Texto principal: AU = 0.771 (dos dominios) y 0.229 (tres dominios); pie de tabla suplementaria 2: AU = 0.767 y 0.233, respectivamente",
+      "sha256_fila": "fac9c4c7f5c4fe7133e00c074a7467c6ae852c20e0a3430c5352439f0b212ee1",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «soporte cuantitativo tal cual» en fila8 está expresado por C-2906, C-2885, C-2891, C-2892 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 8,
+      "columna": "límite o campo no publicado/localizado",
+      "contenido": "Discrepancia numérica entre texto principal y pie de tabla suplementaria 2; no se adjudica un valor único [C-2894; C-2895]",
+      "sha256_fila": "fac9c4c7f5c4fe7133e00c074a7467c6ae852c20e0a3430c5352439f0b212ee1",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "NO_CONFORME",
+      "motivo": "La cobertura de componentes es fiel, pero incluye C-2598 no atómica; no se firma como cadena completamente conforme."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 8,
+      "columna": "filas y fuentes",
+      "contenido": "C-2906; C-2885; C-2891; C-2892; C-2894; C-2895; C-2900; S10 Results and Discussion → Analysis of core genes consistently supports two primary domains, not three, párrafo 3 (JATS P8); S10 Supplementary information → Supplementary Table 2, PDF p. 3; BN-115; C-2888",
+      "sha256_fila": "fac9c4c7f5c4fe7133e00c074a7467c6ae852c20e0a3430c5352439f0b212ee1",
+      "dictamen_ciencia": "NO_VERIFICABLE_INTEGRALMENTE_EN_ESTE_LOTE",
+      "dictamen_cobertura": "FUERA_MAPEO_SUSTANTIVO",
+      "motivo": "S10 y sus localizadores cotejados; BN115 se conserva como relación histórica, no revisada integralmente ni cerrada. Metadatos de fila no prestan referencias a celdas."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 9,
+      "columna": "estudio",
+      "contenido": "Williams et al. 2020",
+      "sha256_fila": "bccfcda8d1fb9208484f03200c72debb022f66cc591df3cae10146d56efa7d0f",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "FUERA_MAPEO_SUSTANTIVO",
+      "motivo": "Identidad del trabajoWilliams etal2020, manuscrito aceptado/AAM; no se presenta comoVoRcorregida."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 9,
+      "columna": "matriz",
+      "contenido": "35 genes",
+      "sha256_fila": "bccfcda8d1fb9208484f03200c72debb022f66cc591df3cae10146d56efa7d0f",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «matriz» en fila9 está expresado por C-028 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 9,
+      "columna": "muestreo taxonómico",
+      "contenido": "81 taxones en el reanálisis de la matriz de 35 genes de Da Cunha et al. [C-2888]",
+      "sha256_fila": "bccfcda8d1fb9208484f03200c72debb022f66cc591df3cae10146d56efa7d0f",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «muestreo taxonómico» en fila9 está expresado por C-2888, C-2599 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 9,
+      "columna": "análisis",
+      "contenido": "prueba AU [C-031; C-2893]",
+      "sha256_fila": "bccfcda8d1fb9208484f03200c72debb022f66cc591df3cae10146d56efa7d0f",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «análisis» en fila9 está expresado por C-031, C-2893, C-2600 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 9,
+      "columna": "modelo",
+      "contenido": "LG+C60+G4+F",
+      "sha256_fila": "bccfcda8d1fb9208484f03200c72debb022f66cc591df3cae10146d56efa7d0f",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «modelo» en fila9 está expresado por C-031 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 9,
+      "columna": "resultado publicado",
+      "contenido": "rechazo de tres dominios",
+      "sha256_fila": "bccfcda8d1fb9208484f03200c72debb022f66cc591df3cae10146d56efa7d0f",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «resultado publicado» en fila9 está expresado por C-031 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 9,
+      "columna": "soporte cuantitativo tal cual",
+      "contenido": "Texto principal: AU = 0.036; tabla suplementaria 11: AU = 0.0036",
+      "sha256_fila": "bccfcda8d1fb9208484f03200c72debb022f66cc591df3cae10146d56efa7d0f",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «soporte cuantitativo tal cual» en fila9 está expresado por C-031, C-2893 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 9,
+      "columna": "límite o campo no publicado/localizado",
+      "contenido": "Discrepancia numérica entre P10 y tabla suplementaria 11; el rechazo queda condicionado al modelo y no se adjudica un valor AU único [C-031; C-2893; C-2896]",
+      "sha256_fila": "bccfcda8d1fb9208484f03200c72debb022f66cc591df3cae10146d56efa7d0f",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "NO_CONFORME",
+      "motivo": "La cobertura de componentes es fiel, pero incluye C-2601 no atómica; no se firma como cadena completamente conforme."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 9,
+      "columna": "filas y fuentes",
+      "contenido": "C-031; C-2893; C-2896; S10 Results and Discussion → Analysis of core genes consistently supports two primary domains, not three, párrafo 5 (JATS P10); S10 Supplementary information → Supplementary Table 11, PDF p. 12; BN-115; C-2888",
+      "sha256_fila": "bccfcda8d1fb9208484f03200c72debb022f66cc591df3cae10146d56efa7d0f",
+      "dictamen_ciencia": "NO_VERIFICABLE_INTEGRALMENTE_EN_ESTE_LOTE",
+      "dictamen_cobertura": "FUERA_MAPEO_SUSTANTIVO",
+      "motivo": "S10 y sus localizadores cotejados; BN115 se conserva como relación histórica, no revisada integralmente ni cerrada. Metadatos de fila no prestan referencias a celdas."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 10,
+      "columna": "estudio",
+      "contenido": "Williams et al. 2020",
+      "sha256_fila": "5ce1bd573ecccf1af7d6ba807888d13aba44ab616d6f47fcc9347a3bfe6ae205",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "FUERA_MAPEO_SUSTANTIVO",
+      "motivo": "Identidad del trabajoWilliams etal2020, manuscrito aceptado/AAM; no se presenta comoVoRcorregida."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 10,
+      "columna": "matriz",
+      "contenido": "35 genes",
+      "sha256_fila": "5ce1bd573ecccf1af7d6ba807888d13aba44ab616d6f47fcc9347a3bfe6ae205",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «matriz» en fila10 está expresado por C-028 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 10,
+      "columna": "muestreo taxonómico",
+      "contenido": "81 taxones en el reanálisis de la matriz de 35 genes de Da Cunha et al. [C-2888]",
+      "sha256_fila": "5ce1bd573ecccf1af7d6ba807888d13aba44ab616d6f47fcc9347a3bfe6ae205",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «muestreo taxonómico» en fila10 está expresado por C-2888, C-2602 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 10,
+      "columna": "análisis",
+      "contenido": "inferencia bayesiana [C-2901]",
+      "sha256_fila": "5ce1bd573ecccf1af7d6ba807888d13aba44ab616d6f47fcc9347a3bfe6ae205",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «análisis» en fila10 está expresado por C-2901, C-2603 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 10,
+      "columna": "modelo",
+      "contenido": "CAT+GTR+G4 [C-032]",
+      "sha256_fila": "5ce1bd573ecccf1af7d6ba807888d13aba44ab616d6f47fcc9347a3bfe6ae205",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «modelo» en fila10 está expresado por C-032, C-2604 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 10,
+      "columna": "resultado publicado",
+      "contenido": "clado de eucariotas, Heimdallarchaeota muestreados y MAG Lokiarchaeum sp. GC14_75 dentro del árbol de dos dominios [C-032; C-2901]",
+      "sha256_fila": "5ce1bd573ecccf1af7d6ba807888d13aba44ab616d6f47fcc9347a3bfe6ae205",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «resultado publicado» en fila10 está expresado por C-032, C-2901 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 10,
+      "columna": "soporte cuantitativo tal cual",
+      "contenido": "PP = 1 para el clado de eucariotas + Heimdallarchaeota muestreados + MAG Lokiarchaeum sp. GC14_75 [C-032]",
+      "sha256_fila": "5ce1bd573ecccf1af7d6ba807888d13aba44ab616d6f47fcc9347a3bfe6ae205",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «soporte cuantitativo tal cual» en fila10 está expresado por C-032, C-2605 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 10,
+      "columna": "límite o campo no publicado/localizado",
+      "contenido": "La probabilidad posterior corresponde al nodo indicado, no al árbol completo [C-032]",
+      "sha256_fila": "5ce1bd573ecccf1af7d6ba807888d13aba44ab616d6f47fcc9347a3bfe6ae205",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «límite o campo no publicado/localizado» en fila10 está expresado por C-032, C-2606 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 10,
+      "columna": "filas y fuentes",
+      "contenido": "C-032; S10 Results and Discussion → Analysis of core genes consistently supports two primary domains, not three, párrafo 5 (JATS P10); S10 figura 1 y leyenda (JATS F1); S10 Supplementary information → Supplementary Table 11, PDF p. 12; BN-115; C-2888; C-2901; S10 Methods → Phylogenetics (JATS P31)",
+      "sha256_fila": "5ce1bd573ecccf1af7d6ba807888d13aba44ab616d6f47fcc9347a3bfe6ae205",
+      "dictamen_ciencia": "NO_VERIFICABLE_INTEGRALMENTE_EN_ESTE_LOTE",
+      "dictamen_cobertura": "FUERA_MAPEO_SUSTANTIVO",
+      "motivo": "S10 y sus localizadores cotejados; BN115 se conserva como relación histórica, no revisada integralmente ni cerrada. Metadatos de fila no prestan referencias a celdas."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 11,
+      "columna": "estudio",
+      "contenido": "Williams et al. 2020",
+      "sha256_fila": "0788f743049469653274aa60f05122909b570992232b85c86c017d20d523cf06",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "FUERA_MAPEO_SUSTANTIVO",
+      "motivo": "Identidad del trabajoWilliams etal2020, manuscrito aceptado/AAM; no se presenta comoVoRcorregida."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 11,
+      "columna": "matriz",
+      "contenido": "35 genes con recodificación SR4 [C-033]",
+      "sha256_fila": "0788f743049469653274aa60f05122909b570992232b85c86c017d20d523cf06",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «matriz» en fila11 está expresado por C-033, C-2607 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 11,
+      "columna": "muestreo taxonómico",
+      "contenido": "81 taxones en el reanálisis de la matriz de 35 genes de Da Cunha et al. [C-2888]",
+      "sha256_fila": "0788f743049469653274aa60f05122909b570992232b85c86c017d20d523cf06",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «muestreo taxonómico» en fila11 está expresado por C-2888, C-2608 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 11,
+      "columna": "análisis",
+      "contenido": "Análisis del alineamiento concatenado de 35 genes recodificado con SR4 [C-033]",
+      "sha256_fila": "0788f743049469653274aa60f05122909b570992232b85c86c017d20d523cf06",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «análisis» en fila11 está expresado por C-033, C-2609 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 11,
+      "columna": "modelo",
+      "contenido": "CAT+GTR+G4 con recodificación SR4 [C-033]",
+      "sha256_fila": "0788f743049469653274aa60f05122909b570992232b85c86c017d20d523cf06",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «modelo» en fila11 está expresado por C-033, C-2610 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 11,
+      "columna": "resultado publicado",
+      "contenido": "clado de eucariotas y Heimdallarchaeota dentro del árbol de dos dominios [C-033; C-2902]",
+      "sha256_fila": "0788f743049469653274aa60f05122909b570992232b85c86c017d20d523cf06",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «resultado publicado» en fila11 está expresado por C-033, C-2902 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 11,
+      "columna": "soporte cuantitativo tal cual",
+      "contenido": "PP = 0.98 para eucariotas + Heimdallarchaeota",
+      "sha256_fila": "0788f743049469653274aa60f05122909b570992232b85c86c017d20d523cf06",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «soporte cuantitativo tal cual» en fila11 está expresado por C-033 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 11,
+      "columna": "límite o campo no publicado/localizado",
+      "contenido": "PP = 0.98 corresponde al clado eucariotas + Heimdallarchaeota tras recodificar los 35 genes con SR4 bajo CAT+GTR+G4 [C-033]",
+      "sha256_fila": "0788f743049469653274aa60f05122909b570992232b85c86c017d20d523cf06",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «límite o campo no publicado/localizado» en fila11 está expresado por C-033, C-2611 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 11,
+      "columna": "filas y fuentes",
+      "contenido": "C-033; S10 Results and Discussion → Analysis of core genes consistently supports two primary domains, not three, párrafo 6 (JATS P11); S10 Supplementary information → Supplementary Table 11, PDF p. 12; BN-115; C-2888; C-2902; S10 Methods → Phylogenetics (JATS P31)",
+      "sha256_fila": "0788f743049469653274aa60f05122909b570992232b85c86c017d20d523cf06",
+      "dictamen_ciencia": "NO_VERIFICABLE_INTEGRALMENTE_EN_ESTE_LOTE",
+      "dictamen_cobertura": "FUERA_MAPEO_SUSTANTIVO",
+      "motivo": "S10 y sus localizadores cotejados; BN115 se conserva como relación histórica, no revisada integralmente ni cerrada. Metadatos de fila no prestan referencias a celdas."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 12,
+      "columna": "estudio",
+      "contenido": "Williams et al. 2020",
+      "sha256_fila": "09764cdfd551e925ad83d42df68e4a4ecf5d4e33e59975213b2439b1e4b117c2",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "FUERA_MAPEO_SUSTANTIVO",
+      "motivo": "Identidad del trabajoWilliams etal2020, manuscrito aceptado/AAM; no se presenta comoVoRcorregida."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 12,
+      "columna": "matriz",
+      "contenido": "21 genes con bacterias, arqueas y eucariotas; 43 genes arqueano-eucariotas",
+      "sha256_fila": "09764cdfd551e925ad83d42df68e4a4ecf5d4e33e59975213b2439b1e4b117c2",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «matriz» en fila12 está expresado por C-2907, C-2886 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 12,
+      "columna": "muestreo taxonómico",
+      "contenido": "21 genes: 125 taxones; 43 genes: 92 taxones",
+      "sha256_fila": "09764cdfd551e925ad83d42df68e4a4ecf5d4e33e59975213b2439b1e4b117c2",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «muestreo taxonómico» en fila12 está expresado por C-2890, C-2889 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 12,
+      "columna": "análisis",
+      "contenido": "inferencia bayesiana de matrices concatenadas recodificadas con SR4, figura 3a y 3b",
+      "sha256_fila": "09764cdfd551e925ad83d42df68e4a4ecf5d4e33e59975213b2439b1e4b117c2",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "NO_CONFORME",
+      "motivo": "Afirmación+Objeto+Motivo deC2890 yC035 no expresa «inferencia bayesiana»; aparece enF3/P31fuente, insuficiente para esa base de mapeo. Ciencia primaria fiel, registro incompleto."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 12,
+      "columna": "modelo",
+      "contenido": "CAT+GTR+G4 con recodificación SR4 en las matrices de 21 y 43 genes [C-2890; C-035]",
+      "sha256_fila": "09764cdfd551e925ad83d42df68e4a4ecf5d4e33e59975213b2439b1e4b117c2",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "NO_CONFORME",
+      "motivo": "La cobertura de componentes es fiel, pero incluye C-2612 no atómica; no se firma como cadena completamente conforme."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 12,
+      "columna": "resultado publicado",
+      "contenido": "agrupación de eucariotas y Heimdallarchaeota; en la matriz de 43 genes, agrupación interna de eucariotas con el MAG LC_3",
+      "sha256_fila": "09764cdfd551e925ad83d42df68e4a4ecf5d4e33e59975213b2439b1e4b117c2",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «resultado publicado» en fila12 está expresado por C-2890, C-035, C-036 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 12,
+      "columna": "soporte cuantitativo tal cual",
+      "contenido": "21 genes/SR4: PP = 0.79 para eucariotas + Heimdallarchaeota; 43 genes/SR4: PP = 1 para ese clado y PP = 0.95 para eucariotas + MAG LC_3",
+      "sha256_fila": "09764cdfd551e925ad83d42df68e4a4ecf5d4e33e59975213b2439b1e4b117c2",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «soporte cuantitativo tal cual» en fila12 está expresado por C-2890, C-035, C-036 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 12,
+      "columna": "límite o campo no publicado/localizado",
+      "contenido": "El árbol de 43 genes de la figura 3b es formalmente no enraizado por no incluir grupo externo bacteriano.",
+      "sha256_fila": "09764cdfd551e925ad83d42df68e4a4ecf5d4e33e59975213b2439b1e4b117c2",
+      "dictamen_ciencia": "CONFORME_CONTENIDO_PRIMARIO",
+      "dictamen_cobertura": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «límite o campo no publicado/localizado» en fila12 está expresado por C-2897 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": 12,
+      "columna": "filas y fuentes",
+      "contenido": "C-2907; C-035; C-036; C-2886; C-2889; C-2890; C-2897; S10 Results and Discussion → Expanded gene and taxon sampling supports a clade of eukaryotes and Asgard archaea, párrafos 2–3 (JATS P18–P19); S10 figura 3 y leyenda (JATS F3); S10 Supplementary information → Supplementary Table 11, PDF p. 13; BN-115; C-035",
+      "sha256_fila": "09764cdfd551e925ad83d42df68e4a4ecf5d4e33e59975213b2439b1e4b117c2",
+      "dictamen_ciencia": "NO_VERIFICABLE_INTEGRALMENTE_EN_ESTE_LOTE",
+      "dictamen_cobertura": "FUERA_MAPEO_SUSTANTIVO",
+      "motivo": "S10 y sus localizadores cotejados; BN115 se conserva como relación histórica, no revisada integralmente ni cerrada. Metadatos de fila no prestan referencias a celdas."
+    }
+  ],
+  "mapeos": [
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|matriz",
+      "sha256_contenido": "fafcb7578d93a6ee71632c13a00b7d4a5996cd6cad8ee22389d86d9b183b0ccb",
+      "afirmaciones": [
+        "C-028"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «matriz» en fila7 está expresado por C-028 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|muestreo taxonómico",
+      "sha256_contenido": "731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1",
+      "afirmaciones": [
+        "C-2888",
+        "C-2595"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «muestreo taxonómico» en fila7 está expresado por C-2888, C-2595 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|análisis",
+      "sha256_contenido": "64ce6f9a8ecf78240ff18e112c44c3428cf63302e7ed72e22a4a8e6016fb94b8",
+      "afirmaciones": [
+        "C-2899"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «análisis» en fila7 está expresado por C-2899 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|modelo",
+      "sha256_contenido": "e103ae7a326c0b8800e02feb88788542a5ffbbe15566a453d45fa0b6645d68f2",
+      "afirmaciones": [
+        "C-2905"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «modelo» en fila7 está expresado por C-2905 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|resultado publicado",
+      "sha256_contenido": "8114587b34f1d1ad0e180082a53d6adc863e95c2a2cbbbff38d7af57d3be0cd2",
+      "afirmaciones": [
+        "C-2899"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «resultado publicado» en fila7 está expresado por C-2899 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|soporte cuantitativo tal cual",
+      "sha256_contenido": "520b1ce4152e4dee3ae0c10906fcf77e58271268d8eb19ac6dc06d8a0bfaf8b0",
+      "afirmaciones": [
+        "C-2905",
+        "C-2884"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «soporte cuantitativo tal cual» en fila7 está expresado por C-2905, C-2884 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|límite o campo no publicado/localizado",
+      "sha256_contenido": "af5a7646b59e3f9fcf4b06919180a03895e6390a6d6881d949faaf303081af64",
+      "afirmaciones": [
+        "C-2905",
+        "C-2884"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «límite o campo no publicado/localizado» en fila7 está expresado por C-2905, C-2884 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|matriz",
+      "sha256_contenido": "fafcb7578d93a6ee71632c13a00b7d4a5996cd6cad8ee22389d86d9b183b0ccb",
+      "afirmaciones": [
+        "C-028"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «matriz» en fila8 está expresado por C-028 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|muestreo taxonómico",
+      "sha256_contenido": "731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1",
+      "afirmaciones": [
+        "C-2888",
+        "C-2596"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «muestreo taxonómico» en fila8 está expresado por C-2888, C-2596 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|análisis",
+      "sha256_contenido": "2b13256ee671ac4edc2de312f47513a6081248f09856f8989d7e66d3509aa18b",
+      "afirmaciones": [
+        "C-2906",
+        "C-2885",
+        "C-2891",
+        "C-2892",
+        "C-2597"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «análisis» en fila8 está expresado por C-2906, C-2885, C-2891, C-2892, C-2597 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|modelo",
+      "sha256_contenido": "e103ae7a326c0b8800e02feb88788542a5ffbbe15566a453d45fa0b6645d68f2",
+      "afirmaciones": [
+        "C-2906"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «modelo» en fila8 está expresado por C-2906 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|resultado publicado",
+      "sha256_contenido": "8cd5b13d770be9718b3aa8ad91e2eba59410c51ebc7a5471239cd23d62932bf6",
+      "afirmaciones": [
+        "C-2900"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «resultado publicado» en fila8 está expresado por C-2900 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|soporte cuantitativo tal cual",
+      "sha256_contenido": "7a4417842bdb96a4eb08c8b14025a9a0c8b735573900029e94b6b7cbdf8e51fb",
+      "afirmaciones": [
+        "C-2906",
+        "C-2885",
+        "C-2891",
+        "C-2892"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «soporte cuantitativo tal cual» en fila8 está expresado por C-2906, C-2885, C-2891, C-2892 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|límite o campo no publicado/localizado",
+      "sha256_contenido": "5d741b3cb4678e2f3e4e8233d13426d83341e2fee68f1c6656680f27bcb7e773",
+      "afirmaciones": [
+        "C-2894",
+        "C-2895",
+        "C-2598"
+      ],
+      "dictamen": "NO_CONFORME",
+      "motivo": "La cobertura de componentes es fiel, pero incluye C-2598 no atómica; no se firma como cadena completamente conforme."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|matriz",
+      "sha256_contenido": "fafcb7578d93a6ee71632c13a00b7d4a5996cd6cad8ee22389d86d9b183b0ccb",
+      "afirmaciones": [
+        "C-028"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «matriz» en fila9 está expresado por C-028 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|muestreo taxonómico",
+      "sha256_contenido": "731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1",
+      "afirmaciones": [
+        "C-2888",
+        "C-2599"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «muestreo taxonómico» en fila9 está expresado por C-2888, C-2599 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|análisis",
+      "sha256_contenido": "5f5452b91817bbf109d444f2298983406a5ef3ebb7692fb06fd92f9338a5e7a6",
+      "afirmaciones": [
+        "C-031",
+        "C-2893",
+        "C-2600"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «análisis» en fila9 está expresado por C-031, C-2893, C-2600 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|modelo",
+      "sha256_contenido": "98710ca45520c393ed81279b7e3a4f74727732c22598848040a2ea0d324d5095",
+      "afirmaciones": [
+        "C-031"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «modelo» en fila9 está expresado por C-031 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|resultado publicado",
+      "sha256_contenido": "0d308323dab172c7a8c12de9f95988b3fb14effc3059bc36c88a059146c7a590",
+      "afirmaciones": [
+        "C-031"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «resultado publicado» en fila9 está expresado por C-031 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|soporte cuantitativo tal cual",
+      "sha256_contenido": "3c1f6366da62d58ab815a12b1fdd0424542c59c208c122ef24e425c73cd401ac",
+      "afirmaciones": [
+        "C-031",
+        "C-2893"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «soporte cuantitativo tal cual» en fila9 está expresado por C-031, C-2893 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|límite o campo no publicado/localizado",
+      "sha256_contenido": "848485a0a304359d2e79cdc56d2526aa929c5d506e55c496221a8c4c3b2ec596",
+      "afirmaciones": [
+        "C-031",
+        "C-2893",
+        "C-2896",
+        "C-2601"
+      ],
+      "dictamen": "NO_CONFORME",
+      "motivo": "La cobertura de componentes es fiel, pero incluye C-2601 no atómica; no se firma como cadena completamente conforme."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|matriz",
+      "sha256_contenido": "fafcb7578d93a6ee71632c13a00b7d4a5996cd6cad8ee22389d86d9b183b0ccb",
+      "afirmaciones": [
+        "C-028"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «matriz» en fila10 está expresado por C-028 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|muestreo taxonómico",
+      "sha256_contenido": "731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1",
+      "afirmaciones": [
+        "C-2888",
+        "C-2602"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «muestreo taxonómico» en fila10 está expresado por C-2888, C-2602 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|análisis",
+      "sha256_contenido": "47b6ff30a5f8fc6fd735a5ae3b2e181b5095f910c9bfc225df1f910d8455540a",
+      "afirmaciones": [
+        "C-2901",
+        "C-2603"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «análisis» en fila10 está expresado por C-2901, C-2603 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|modelo",
+      "sha256_contenido": "08b842708e4c2999065f592a31d607b318d821f5137999bd5836f48f0ea12288",
+      "afirmaciones": [
+        "C-032",
+        "C-2604"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «modelo» en fila10 está expresado por C-032, C-2604 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|resultado publicado",
+      "sha256_contenido": "8d948d8fd7797bf4aed210af9a5fea8b16e14e3b9a7fb544be77b3269b5e2054",
+      "afirmaciones": [
+        "C-032",
+        "C-2901"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «resultado publicado» en fila10 está expresado por C-032, C-2901 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|soporte cuantitativo tal cual",
+      "sha256_contenido": "a2d8b3d82697f9bbd71779c9071b3aad3317382628ceba890a19d29bfd193ee1",
+      "afirmaciones": [
+        "C-032",
+        "C-2605"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «soporte cuantitativo tal cual» en fila10 está expresado por C-032, C-2605 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|límite o campo no publicado/localizado",
+      "sha256_contenido": "f119d8520762de5a0b678972e6ab2104fe8b0e28d1be36cec94a928e012e6ef2",
+      "afirmaciones": [
+        "C-032",
+        "C-2606"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «límite o campo no publicado/localizado» en fila10 está expresado por C-032, C-2606 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|matriz",
+      "sha256_contenido": "b06d161738ea1e361bf5ef143a68c42e3773cdb848cfa6dd11e33ccbde984052",
+      "afirmaciones": [
+        "C-033",
+        "C-2607"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «matriz» en fila11 está expresado por C-033, C-2607 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|muestreo taxonómico",
+      "sha256_contenido": "731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1",
+      "afirmaciones": [
+        "C-2888",
+        "C-2608"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «muestreo taxonómico» en fila11 está expresado por C-2888, C-2608 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|análisis",
+      "sha256_contenido": "117b922d744a30e4c17a8c0a70c0385448df51713398540008201b41902cc2cf",
+      "afirmaciones": [
+        "C-033",
+        "C-2609"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «análisis» en fila11 está expresado por C-033, C-2609 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|modelo",
+      "sha256_contenido": "5de568b8582537a90da187e6338adf8a70d1e987d96194b1529e54ca11b6ee0e",
+      "afirmaciones": [
+        "C-033",
+        "C-2610"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «modelo» en fila11 está expresado por C-033, C-2610 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|resultado publicado",
+      "sha256_contenido": "4c785132c2fe490845d935097dd726ff0eae30e5335165a3d8f861ecb2436bf4",
+      "afirmaciones": [
+        "C-033",
+        "C-2902"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «resultado publicado» en fila11 está expresado por C-033, C-2902 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|soporte cuantitativo tal cual",
+      "sha256_contenido": "7c76af79fffd1cda65fbd523bb57db47f06bab26ec7eb3bc8ecab7d5bcb3d69e",
+      "afirmaciones": [
+        "C-033"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «soporte cuantitativo tal cual» en fila11 está expresado por C-033 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|límite o campo no publicado/localizado",
+      "sha256_contenido": "b2efae9572cc14b9645e9172bcc123addc6ccc30d6bc29ca064a31e5013a8483",
+      "afirmaciones": [
+        "C-033",
+        "C-2611"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «límite o campo no publicado/localizado» en fila11 está expresado por C-033, C-2611 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|matriz",
+      "sha256_contenido": "2b878e397b83fb062efe76d3c5d6542ab87c26ed286f361805003675219e3c3e",
+      "afirmaciones": [
+        "C-2907",
+        "C-2886"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «matriz» en fila12 está expresado por C-2907, C-2886 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|muestreo taxonómico",
+      "sha256_contenido": "5301e51f60c88a64490bdd8bdae452c8688b96ce858c6022a958be0e0074c874",
+      "afirmaciones": [
+        "C-2890",
+        "C-2889"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «muestreo taxonómico» en fila12 está expresado por C-2890, C-2889 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|análisis",
+      "sha256_contenido": "7da77ce395a36a29b5a4464c1c8d9f5fb0be18d9c8bf877ee54742d61da4afc2",
+      "afirmaciones": [
+        "C-2890",
+        "C-035"
+      ],
+      "dictamen": "NO_CONFORME",
+      "motivo": "Afirmación+Objeto+Motivo deC2890 yC035 no expresa «inferencia bayesiana»; aparece enF3/P31fuente, insuficiente para esa base de mapeo. Ciencia primaria fiel, registro incompleto."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|modelo",
+      "sha256_contenido": "8de02bb07657b9455fcb01cdc2c016db1d7741ca3b72ce75ee3acb4df7f05ae8",
+      "afirmaciones": [
+        "C-2890",
+        "C-035",
+        "C-2612"
+      ],
+      "dictamen": "NO_CONFORME",
+      "motivo": "La cobertura de componentes es fiel, pero incluye C-2612 no atómica; no se firma como cadena completamente conforme."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|resultado publicado",
+      "sha256_contenido": "cf37493a5cb4cfecdd3c04e9b4a4022d63256ecd211cfb4dc98aa7ea694d770e",
+      "afirmaciones": [
+        "C-2890",
+        "C-035",
+        "C-036"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «resultado publicado» en fila12 está expresado por C-2890, C-035, C-036 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|soporte cuantitativo tal cual",
+      "sha256_contenido": "547e906fb6fce01668c7524bbd8f3b81c8298c74df7bd93629e3c126948e0281",
+      "afirmaciones": [
+        "C-2890",
+        "C-035",
+        "C-036"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «soporte cuantitativo tal cual» en fila12 está expresado por C-2890, C-035, C-036 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    },
+    {
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|límite o campo no publicado/localizado",
+      "sha256_contenido": "05a243a3cea4278c90c38aedb13aa8752c0b5387b8aa4594734f99e568950275",
+      "afirmaciones": [
+        "C-2897"
+      ],
+      "dictamen": "CONFORME_COBERTURA_NOMINAL",
+      "motivo": "El contenido exacto de «límite o campo no publicado/localizado» en fila12 está expresado por C-2897 bajo la matriz/modelo/nodo revisados. No se usa la etiqueta REVISADA previa como prueba."
+    }
+  ],
+  "proyecciones_C": [
+    {
+      "identidad": "C-2595",
+      "sha256_despues": "fc3af481c10bfb53fc89d362e7171cb4d003f9406846a7a15bc4df46f23c2f27",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Una sola magnitud de muestreo81taxa de35genesDaCunha. C2888 expresa identidad y tamaño.",
+      "fila_prospectiva": {
+        "#": "C-2595",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «muestreo taxonómico» tiene el valor literal «81 taxones en el reanálisis de la matriz de 35 genes de Da Cunha et al. [C-2888]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "muestreo taxonómico: 81 taxones en el reanálisis de la matriz de 35 genes de Da Cunha et al. [C-2888]",
+        "Atribución": "sintesis(C-2888)",
+        "Fuente": "n/a; dependencias canónicas C-2888",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 7:muestreo taxonómico. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "identidad": "C-2596",
+      "sha256_despues": "2b0ef92b2391c4ba0c58993fb3bb998e4371b74edfdf42dcc13588cb52dd0b4b",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Misma magnitud81taxa para filaAU/LG, soporte propioC2888; no incluye resultadoAU como premisa.",
+      "fila_prospectiva": {
+        "#": "C-2596",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «muestreo taxonómico» tiene el valor literal «81 taxones en el reanálisis de la matriz de 35 genes de Da Cunha et al. [C-2888]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "muestreo taxonómico: 81 taxones en el reanálisis de la matriz de 35 genes de Da Cunha et al. [C-2888]",
+        "Atribución": "sintesis(C-2888)",
+        "Fuente": "n/a; dependencias canónicas C-2888",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 8:muestreo taxonómico. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "identidad": "C-2597",
+      "sha256_despues": "8e237b8f669ef05bf5813ad064881f7cb8d31131cb5a99bc41a89b9b38f138fa",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Una designación de análisis comoAU; C2906/C2885/C2891/C2892 expresan esa prueba en las dos transcripciones. No atribuyeC60 niBN115.",
+      "fila_prospectiva": {
+        "#": "C-2597",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «análisis» tiene el valor literal «prueba AU [C-2906; C-2885; C-2891; C-2892]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "análisis: prueba AU [C-2906; C-2885; C-2891; C-2892]",
+        "Atribución": "sintesis(C-2906, C-2885, C-2891, C-2892)",
+        "Fuente": "n/a; dependencias canónicas C-2906; C-2885; C-2891; C-2892",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 8:análisis. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "identidad": "C-2598",
+      "sha256_despues": "322624ad4472ccc392912874794ead341b68fc17fcd72cf1dd12d6ed62fc0a30",
+      "dictamen": "NO_CONFORME_ATOMICIDAD",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Dos relaciones separables: discrepancia2D C2894 y discrepancia3D C2895. Una podría existir sin la otra. Literal de una celda no satisface atomicidad §16.",
+      "fila_prospectiva": {
+        "#": "C-2598",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «límite o campo no publicado/localizado» tiene el valor literal «Discrepancia numérica entre texto principal y pie de tabla suplementaria 2; no se adjudica un valor único [C-2894; C-2895]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite o campo no publicado/localizado: Discrepancia numérica entre texto principal y pie de tabla suplementaria 2; no se adjudica un valor único [C-2894; C-2895]",
+        "Atribución": "sintesis(C-2894, C-2895)",
+        "Fuente": "n/a; dependencias canónicas C-2894; C-2895",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 8:límite o campo no publicado/localizado. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "identidad": "C-2599",
+      "sha256_despues": "c009916b66b71b8f0a09ab3fab63bea25b4246e5458b5ef646a5c854cfb116b0",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Una magnitud81taxa para filaC60, soporteC2888; no heredaLG niBN.",
+      "fila_prospectiva": {
+        "#": "C-2599",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «muestreo taxonómico» tiene el valor literal «81 taxones en el reanálisis de la matriz de 35 genes de Da Cunha et al. [C-2888]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "muestreo taxonómico: 81 taxones en el reanálisis de la matriz de 35 genes de Da Cunha et al. [C-2888]",
+        "Atribución": "sintesis(C-2888)",
+        "Fuente": "n/a; dependencias canónicas C-2888",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 9:muestreo taxonómico. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "identidad": "C-2600",
+      "sha256_despues": "f3318adc61740bc22613444a1780ff629c799f675178a409fadf3770aef57250",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Una designación de la pruebaAU/C60 expresada enC031/C2893; no dependeLG.",
+      "fila_prospectiva": {
+        "#": "C-2600",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «análisis» tiene el valor literal «prueba AU [C-031; C-2893]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "análisis: prueba AU [C-031; C-2893]",
+        "Atribución": "sintesis(C-031, C-2893)",
+        "Fuente": "n/a; dependencias canónicas C-031; C-2893",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 9:análisis. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "identidad": "C-2601",
+      "sha256_despues": "be54fcf9a9b5f748b09f2aa7f0b326d94f26c6381e1145fd8d08a050316b0f7c",
+      "dictamen": "NO_CONFORME_ATOMICIDAD",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Discrepancia documentalC2896 y rechazo condicionadoC031/C2893 son proposiciones independientes: puede haber rechazo sin discrepancia. No se vuelven una proposición por citarlas literalmente.",
+      "fila_prospectiva": {
+        "#": "C-2601",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «límite o campo no publicado/localizado» tiene el valor literal «Discrepancia numérica entre P10 y tabla suplementaria 11; el rechazo queda condicionado al modelo y no se adjudica un valor AU único [C-031; C-2893; C-2896]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite o campo no publicado/localizado: Discrepancia numérica entre P10 y tabla suplementaria 11; el rechazo queda condicionado al modelo y no se adjudica un valor AU único [C-031; C-2893; C-2896]",
+        "Atribución": "sintesis(C-031, C-2893, C-2896)",
+        "Fuente": "n/a; dependencias canónicas C-031; C-2893; C-2896",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 9:límite o campo no publicado/localizado. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "identidad": "C-2602",
+      "sha256_despues": "70d2ed85a9e2caa5c233eb69e69f4e0515b8e0eba77d773eb5e792eed0faf130",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Una magnitud81taxa enreanálisisCAT, sóloC2888.",
+      "fila_prospectiva": {
+        "#": "C-2602",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «muestreo taxonómico» tiene el valor literal «81 taxones en el reanálisis de la matriz de 35 genes de Da Cunha et al. [C-2888]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "muestreo taxonómico: 81 taxones en el reanálisis de la matriz de 35 genes de Da Cunha et al. [C-2888]",
+        "Atribución": "sintesis(C-2888)",
+        "Fuente": "n/a; dependencias canónicas C-2888",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 10:muestreo taxonómico. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "identidad": "C-2603",
+      "sha256_despues": "7de246363602f0004b8351e68c8d9ddd17e995ebbca39211caa6f6bd9a007d5c",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Una designaciónBayes expresada ahora enC2901, sin antiguaC029prestada.",
+      "fila_prospectiva": {
+        "#": "C-2603",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «análisis» tiene el valor literal «inferencia bayesiana [C-2901]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "análisis: inferencia bayesiana [C-2901]",
+        "Atribución": "sintesis(C-2901)",
+        "Fuente": "n/a; dependencias canónicas C-2901",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 10:análisis. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "identidad": "C-2604",
+      "sha256_despues": "548faece71379d55dc1285a2b7240aeae82aaf480110b0ebd66f2d8215bbaff3",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Un modeloCAT bajo la condición científicaC032; sóloC032.",
+      "fila_prospectiva": {
+        "#": "C-2604",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «modelo» tiene el valor literal «CAT+GTR+G4 [C-032]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "modelo: CAT+GTR+G4 [C-032]",
+        "Atribución": "sintesis(C-032)",
+        "Fuente": "n/a; dependencias canónicas C-032",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 10:modelo. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "identidad": "C-2605",
+      "sha256_despues": "2b2a3b3edcba2be666707b01cd32e3bc7996ce01745a4f4f04b76f893c6d9622",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Una estimaciónPP1delnodoEuk+Heim+GC14_75 enC032, no una PPpara cada taxón.",
+      "fila_prospectiva": {
+        "#": "C-2605",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «soporte cuantitativo tal cual» tiene el valor literal «PP = 1 para el clado de eucariotas + Heimdallarchaeota muestreados + MAG Lokiarchaeum sp. GC14_75 [C-032]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "soporte cuantitativo tal cual: PP = 1 para el clado de eucariotas + Heimdallarchaeota muestreados + MAG Lokiarchaeum sp. GC14_75 [C-032]",
+        "Atribución": "sintesis(C-032)",
+        "Fuente": "n/a; dependencias canónicas C-032",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 10:soporte cuantitativo tal cual. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "identidad": "C-2606",
+      "sha256_despues": "18e188483f95be0eb80dae0d57220e25b1a3b917e1c677f6202d17dc2f0fbb4f",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Una delimitación del referente dePP(C032): nodo, noárbolcompleto; no afirma ausencia deotrosresultados niheredaC1983.",
+      "fila_prospectiva": {
+        "#": "C-2606",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «límite o campo no publicado/localizado» tiene el valor literal «La probabilidad posterior corresponde al nodo indicado, no al árbol completo [C-032]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite o campo no publicado/localizado: La probabilidad posterior corresponde al nodo indicado, no al árbol completo [C-032]",
+        "Atribución": "sintesis(C-032)",
+        "Fuente": "n/a; dependencias canónicas C-032",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 10:límite o campo no publicado/localizado. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "identidad": "C-2607",
+      "sha256_despues": "54c883cc22856b7e6dd212339a15e37351785dbf516beabc141b26f8c1efbf9f",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Identificación de la matriz35genes recodificadaSR4 que condicionaC033; no dos resultadosindependientes.",
+      "fila_prospectiva": {
+        "#": "C-2607",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «matriz» tiene el valor literal «35 genes con recodificación SR4 [C-033]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "matriz: 35 genes con recodificación SR4 [C-033]",
+        "Atribución": "sintesis(C-033)",
+        "Fuente": "n/a; dependencias canónicas C-033",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 11:matriz. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "identidad": "C-2608",
+      "sha256_despues": "0dd406c79e6bd00ad602b6873455ae60575e3d69e8686351c09fc87abae86c0c",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Una magnitud81taxa delreanálisisDaCunha tambiénSR4; sóloC2888.",
+      "fila_prospectiva": {
+        "#": "C-2608",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «muestreo taxonómico» tiene el valor literal «81 taxones en el reanálisis de la matriz de 35 genes de Da Cunha et al. [C-2888]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "muestreo taxonómico: 81 taxones en el reanálisis de la matriz de 35 genes de Da Cunha et al. [C-2888]",
+        "Atribución": "sintesis(C-2888)",
+        "Fuente": "n/a; dependencias canónicas C-2888",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 11:muestreo taxonómico. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "identidad": "C-2609",
+      "sha256_despues": "9490df23671e3ea98af43f69b734ce6e5657bad14e91cc2e9d724327262d59a2",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Una designación de la operación sobre el alineamiento35genes/SR4 que condicionaC033; no afirma independencia entre matrices.",
+      "fila_prospectiva": {
+        "#": "C-2609",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «análisis» tiene el valor literal «Análisis del alineamiento concatenado de 35 genes recodificado con SR4 [C-033]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "análisis: Análisis del alineamiento concatenado de 35 genes recodificado con SR4 [C-033]",
+        "Atribución": "sintesis(C-033)",
+        "Fuente": "n/a; dependencias canónicas C-033",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 11:análisis. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "identidad": "C-2610",
+      "sha256_despues": "af6106dc176b2b999beab8bd844f089ccd8fb6c83160310503fa4793a0fc2c38",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Un modeloCAT aplicado a la corridaSR4 deC033, sin bibliografía deotra fila.",
+      "fila_prospectiva": {
+        "#": "C-2610",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «modelo» tiene el valor literal «CAT+GTR+G4 con recodificación SR4 [C-033]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "modelo: CAT+GTR+G4 con recodificación SR4 [C-033]",
+        "Atribución": "sintesis(C-033)",
+        "Fuente": "n/a; dependencias canónicas C-033",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 11:modelo. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "identidad": "C-2611",
+      "sha256_despues": "dba5840cf9af41b57a0e61830bb7b55272ef8a6b21690b4c36f0fb7d88725aad",
+      "dictamen": "CONFORME_EN_ALCANCE_DECLARADO",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Una estimaciónPP.98 con nodo y condición35genes/SR4/CAT enC033; no atribuyePPalárbol.",
+      "fila_prospectiva": {
+        "#": "C-2611",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «límite o campo no publicado/localizado» tiene el valor literal «PP = 0.98 corresponde al clado eucariotas + Heimdallarchaeota tras recodificar los 35 genes con SR4 bajo CAT+GTR+G4 [C-033]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite o campo no publicado/localizado: PP = 0.98 corresponde al clado eucariotas + Heimdallarchaeota tras recodificar los 35 genes con SR4 bajo CAT+GTR+G4 [C-033]",
+        "Atribución": "sintesis(C-033)",
+        "Fuente": "n/a; dependencias canónicas C-033",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 11:límite o campo no publicado/localizado. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "identidad": "C-2612",
+      "sha256_despues": "9db1de01f5f9821400442c6f09148173f4d64f94ba50820e90c237de847cc5eb",
+      "dictamen": "NO_CONFORME_ATOMICIDAD",
+      "fidelidad_componentes": "CONFORME",
+      "dependencias_propias": "CONFORME",
+      "motivo": "Dos aplicaciones separables del modelo:21genes y43genes. F3/ST11 respaldanambas, pero una podría serverdadera yotra falsa. Requiere registros científicos separados; sinfirma cerrada de disposición.",
+      "fila_prospectiva": {
+        "#": "C-2612",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «modelo» tiene el valor literal «CAT+GTR+G4 con recodificación SR4 en las matrices de 21 y 43 genes [C-2890; C-035]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "modelo: CAT+GTR+G4 con recodificación SR4 en las matrices de 21 y 43 genes [C-2890; C-035]",
+        "Atribución": "sintesis(C-2890, C-035)",
+        "Fuente": "n/a; dependencias canónicas C-2890; C-035",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 12:modelo. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    }
+  ],
+  "correcciones": [
+    {
+      "identidad": "C-2595",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "7",
+      "columna": "muestreo taxonómico",
+      "sha256_antes": "3c0bce50203866678f4b44f93a2647f3f7d19073f3350532b975b4c9500c2d9c",
+      "sha256_despues": "731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1",
+      "dictamen": "CONFORME_DELTA_NOMINAL",
+      "motivo": "Una sola magnitud de muestreo81taxa de35genesDaCunha. C2888 expresa identidad y tamaño.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    },
+    {
+      "identidad": "C-2596",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "8",
+      "columna": "muestreo taxonómico",
+      "sha256_antes": "1a03616645acef661ec2e38b9ececba7431216a555301fb6d84a1a0322dc5a35",
+      "sha256_despues": "731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1",
+      "dictamen": "CONFORME_DELTA_NOMINAL",
+      "motivo": "Misma magnitud81taxa para filaAU/LG, soporte propioC2888; no incluye resultadoAU como premisa.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    },
+    {
+      "identidad": "C-2597",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "8",
+      "columna": "análisis",
+      "sha256_antes": "b785088e57ba1bba9626c8d23cd99911d927bc829c538e137eecd6b4923889ac",
+      "sha256_despues": "2b13256ee671ac4edc2de312f47513a6081248f09856f8989d7e66d3509aa18b",
+      "dictamen": "CONFORME_DELTA_NOMINAL",
+      "motivo": "Una designación de análisis comoAU; C2906/C2885/C2891/C2892 expresan esa prueba en las dos transcripciones. No atribuyeC60 niBN115.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    },
+    {
+      "identidad": "C-2598",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "8",
+      "columna": "límite o campo no publicado/localizado",
+      "sha256_antes": "4456ede8b944c8ea53ff07579dc686b31d593c4274b13eb8e8306ae6102dc500",
+      "sha256_despues": "5d741b3cb4678e2f3e4e8233d13426d83341e2fee68f1c6656680f27bcb7e773",
+      "dictamen": "NO_CONFORME_COMO_C_ATOMICA",
+      "motivo": "Dos relaciones separables: discrepancia2D C2894 y discrepancia3D C2895. Una podría existir sin la otra. Literal de una celda no satisface atomicidad §16.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    },
+    {
+      "identidad": "C-2599",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "9",
+      "columna": "muestreo taxonómico",
+      "sha256_antes": "7446919575074ccb3c46b5ea5d05bb50efdf37fb93fdf5323cfe3c6f5ec436eb",
+      "sha256_despues": "731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1",
+      "dictamen": "CONFORME_DELTA_NOMINAL",
+      "motivo": "Una magnitud81taxa para filaC60, soporteC2888; no heredaLG niBN.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    },
+    {
+      "identidad": "C-2600",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "9",
+      "columna": "análisis",
+      "sha256_antes": "b785088e57ba1bba9626c8d23cd99911d927bc829c538e137eecd6b4923889ac",
+      "sha256_despues": "5f5452b91817bbf109d444f2298983406a5ef3ebb7692fb06fd92f9338a5e7a6",
+      "dictamen": "CONFORME_DELTA_NOMINAL",
+      "motivo": "Una designación de la pruebaAU/C60 expresada enC031/C2893; no dependeLG.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    },
+    {
+      "identidad": "C-2601",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "9",
+      "columna": "límite o campo no publicado/localizado",
+      "sha256_antes": "fd7afc3e4c4582e0650ae3347d7d7707a8092bfe3ad1edc2c74843c705d19f20",
+      "sha256_despues": "848485a0a304359d2e79cdc56d2526aa929c5d506e55c496221a8c4c3b2ec596",
+      "dictamen": "NO_CONFORME_COMO_C_ATOMICA",
+      "motivo": "Discrepancia documentalC2896 y rechazo condicionadoC031/C2893 son proposiciones independientes: puede haber rechazo sin discrepancia. No se vuelven una proposición por citarlas literalmente.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    },
+    {
+      "identidad": "C-2602",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "10",
+      "columna": "muestreo taxonómico",
+      "sha256_antes": "e613e87af689bb006a73151d47c1791c60d6bcabc74b1b0ebeef2b97ebab27a2",
+      "sha256_despues": "731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1",
+      "dictamen": "CONFORME_DELTA_NOMINAL",
+      "motivo": "Una magnitud81taxa enreanálisisCAT, sóloC2888.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    },
+    {
+      "identidad": "C-2603",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "10",
+      "columna": "análisis",
+      "sha256_antes": "04f93944b137c6a970e2ab460cd3299f970d89df70a20df236599147da8463f4",
+      "sha256_despues": "47b6ff30a5f8fc6fd735a5ae3b2e181b5095f910c9bfc225df1f910d8455540a",
+      "dictamen": "CONFORME_DELTA_NOMINAL",
+      "motivo": "Una designaciónBayes expresada ahora enC2901, sin antiguaC029prestada.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    },
+    {
+      "identidad": "C-2604",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "10",
+      "columna": "modelo",
+      "sha256_antes": "d2c307458a8f8e8c34e11ede8f31e6d319b3b664f76343e000e0a33b8355a852",
+      "sha256_despues": "08b842708e4c2999065f592a31d607b318d821f5137999bd5836f48f0ea12288",
+      "dictamen": "CONFORME_DELTA_NOMINAL",
+      "motivo": "Un modeloCAT bajo la condición científicaC032; sóloC032.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    },
+    {
+      "identidad": "C-2605",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "10",
+      "columna": "soporte cuantitativo tal cual",
+      "sha256_antes": "2e3e7cf3620267fa39b107d1e0e4dd63243ba0d44b36549b605c5adac7b6d92c",
+      "sha256_despues": "a2d8b3d82697f9bbd71779c9071b3aad3317382628ceba890a19d29bfd193ee1",
+      "dictamen": "CONFORME_DELTA_NOMINAL",
+      "motivo": "Una estimaciónPP1delnodoEuk+Heim+GC14_75 enC032, no una PPpara cada taxón.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    },
+    {
+      "identidad": "C-2606",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "10",
+      "columna": "límite o campo no publicado/localizado",
+      "sha256_antes": "668ffdb302c004ee3e02c932ffe8803b22a6c731d8dcc22bb4f95196ec31e65d",
+      "sha256_despues": "f119d8520762de5a0b678972e6ab2104fe8b0e28d1be36cec94a928e012e6ef2",
+      "dictamen": "CONFORME_DELTA_NOMINAL",
+      "motivo": "Una delimitación del referente dePP(C032): nodo, noárbolcompleto; no afirma ausencia deotrosresultados niheredaC1983.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    },
+    {
+      "identidad": "C-2607",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "11",
+      "columna": "matriz",
+      "sha256_antes": "f7503cec443a6d069f018859d7c400b97e8317a59669fb31837072a79eb18801",
+      "sha256_despues": "b06d161738ea1e361bf5ef143a68c42e3773cdb848cfa6dd11e33ccbde984052",
+      "dictamen": "CONFORME_DELTA_NOMINAL",
+      "motivo": "Identificación de la matriz35genes recodificadaSR4 que condicionaC033; no dos resultadosindependientes.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    },
+    {
+      "identidad": "C-2608",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "11",
+      "columna": "muestreo taxonómico",
+      "sha256_antes": "b96becb05180c3220a786450180dff81d9c053935b0507fcf4743c76450b01d0",
+      "sha256_despues": "731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1",
+      "dictamen": "CONFORME_DELTA_NOMINAL",
+      "motivo": "Una magnitud81taxa delreanálisisDaCunha tambiénSR4; sóloC2888.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    },
+    {
+      "identidad": "C-2609",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "11",
+      "columna": "análisis",
+      "sha256_antes": "3479e03261041237e9f740870f7a5bed03e0379efb8057809ff8088d9c75b79a",
+      "sha256_despues": "117b922d744a30e4c17a8c0a70c0385448df51713398540008201b41902cc2cf",
+      "dictamen": "CONFORME_DELTA_NOMINAL",
+      "motivo": "Una designación de la operación sobre el alineamiento35genes/SR4 que condicionaC033; no afirma independencia entre matrices.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    },
+    {
+      "identidad": "C-2610",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "11",
+      "columna": "modelo",
+      "sha256_antes": "8260344f3b5774a386b30a7691dc0e11129d8b860087b6189e1b94401ae79238",
+      "sha256_despues": "5de568b8582537a90da187e6338adf8a70d1e987d96194b1529e54ca11b6ee0e",
+      "dictamen": "CONFORME_DELTA_NOMINAL",
+      "motivo": "Un modeloCAT aplicado a la corridaSR4 deC033, sin bibliografía deotra fila.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    },
+    {
+      "identidad": "C-2611",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "11",
+      "columna": "límite o campo no publicado/localizado",
+      "sha256_antes": "1c100508821c786a508a1876f8adcdd277bc85accd2d4d635f5a65642f3e1439",
+      "sha256_despues": "b2efae9572cc14b9645e9172bcc123addc6ccc30d6bc29ca064a31e5013a8483",
+      "dictamen": "CONFORME_DELTA_NOMINAL",
+      "motivo": "Una estimaciónPP.98 con nodo y condición35genes/SR4/CAT enC033; no atribuyePPalárbol.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    },
+    {
+      "identidad": "C-2612",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "fila": "12",
+      "columna": "modelo",
+      "sha256_antes": "6c9826c9ff3ac0e7e396e06c0fd6e414fc8c62ff3e68f7e397c7a3f811b94be9",
+      "sha256_despues": "8de02bb07657b9455fcb01cdc2c016db1d7741ca3b72ce75ee3acb4df7f05ae8",
+      "dictamen": "NO_CONFORME_COMO_C_ATOMICA",
+      "motivo": "Dos aplicaciones separables del modelo:21genes y43genes. F3/ST11 respaldanambas, pero una podría serverdadera yotra falsa. Requiere registros científicos separados; sinfirma cerrada de disposición.",
+      "evidencia_autor": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+    }
+  ],
+  "disposiciones": [
+    {
+      "identidad": "C-2595",
+      "sha256_disposicion": "97d3a1414a8136e30512afe991b63bb414ac9c0532cb94eda711f9c6b136adfe",
+      "dictamen": "CONFORME_NOMINAL_FIRMA_NUEVA",
+      "componentes": [
+        {
+          "texto": "Estudio: reanálisis de Williams et al. de la matriz de Da Cunha et al.",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        },
+        {
+          "texto": "Matriz: 35 genes",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        },
+        {
+          "texto": "Muestreo: 81 taxones",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        }
+      ],
+      "firma": {
+        "ruta": "docs/auditorias/revision_disposicion_s10_v3_C2595_2026-09-27.json",
+        "sha256": "bae968c4284d0b7f428f49977de0d44bf2286584eed4a39d1d39ebb66d413157"
+      },
+      "motivo": "Los componentes y la unidad científica de la proposición se cotejaron de nuevo, sin importar firmaV2. Ligadura exacta a evidenciaautorV3 y fuentes leídas."
+    },
+    {
+      "identidad": "C-2596",
+      "sha256_disposicion": "c223861f7fe1820a18c30f63f9c3e99887e8decc1e0b1cf5d26ef4e179f00d36",
+      "dictamen": "CONFORME_NOMINAL_FIRMA_NUEVA",
+      "componentes": [
+        {
+          "texto": "Estudio: reanálisis de Williams et al. de la matriz de Da Cunha et al.",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        },
+        {
+          "texto": "Matriz: 35 genes",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        },
+        {
+          "texto": "Muestreo: 81 taxones",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        }
+      ],
+      "firma": {
+        "ruta": "docs/auditorias/revision_disposicion_s10_v3_C2596_2026-09-27.json",
+        "sha256": "4f30bb2b19afecd063e9c921a126369dd9bdf92f5021cb7a3031d737288d391b"
+      },
+      "motivo": "Los componentes y la unidad científica de la proposición se cotejaron de nuevo, sin importar firmaV2. Ligadura exacta a evidenciaautorV3 y fuentes leídas."
+    },
+    {
+      "identidad": "C-2599",
+      "sha256_disposicion": "95cdf9d5833ef7708443aadbd5f09e99100dc3cae787b5ed7ccfd3dab3995af2",
+      "dictamen": "CONFORME_NOMINAL_FIRMA_NUEVA",
+      "componentes": [
+        {
+          "texto": "Estudio: reanálisis de Williams et al. de la matriz de Da Cunha et al.",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        },
+        {
+          "texto": "Matriz: 35 genes",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        },
+        {
+          "texto": "Muestreo: 81 taxones",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        }
+      ],
+      "firma": {
+        "ruta": "docs/auditorias/revision_disposicion_s10_v3_C2599_2026-09-27.json",
+        "sha256": "11666506012c9b3514388ce84d273f7bcb8ad1eb16dc877aee037a600b20391f"
+      },
+      "motivo": "Los componentes y la unidad científica de la proposición se cotejaron de nuevo, sin importar firmaV2. Ligadura exacta a evidenciaautorV3 y fuentes leídas."
+    },
+    {
+      "identidad": "C-2602",
+      "sha256_disposicion": "afe0c00e864c155191b8bf6e067e1e46b561a120bd7dfad1b21cf8de7d4b6810",
+      "dictamen": "CONFORME_NOMINAL_FIRMA_NUEVA",
+      "componentes": [
+        {
+          "texto": "Estudio: reanálisis de Williams et al. de la matriz de Da Cunha et al.",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        },
+        {
+          "texto": "Matriz: 35 genes",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        },
+        {
+          "texto": "Muestreo: 81 taxones",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        }
+      ],
+      "firma": {
+        "ruta": "docs/auditorias/revision_disposicion_s10_v3_C2602_2026-09-27.json",
+        "sha256": "f286ddf131cda6314db7ed28cdd90e852ad2348400dd9ee2fce5f35c0bd9ed47"
+      },
+      "motivo": "Los componentes y la unidad científica de la proposición se cotejaron de nuevo, sin importar firmaV2. Ligadura exacta a evidenciaautorV3 y fuentes leídas."
+    },
+    {
+      "identidad": "C-2608",
+      "sha256_disposicion": "7e7c5819e6b0f0086972b9a82babc1dbd8a6a0d21befdef822ae08e56def700b",
+      "dictamen": "CONFORME_NOMINAL_FIRMA_NUEVA",
+      "componentes": [
+        {
+          "texto": "Estudio: reanálisis de Williams et al. de la matriz de Da Cunha et al.",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        },
+        {
+          "texto": "Matriz: 35 genes",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        },
+        {
+          "texto": "Muestreo: 81 taxones",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        }
+      ],
+      "firma": {
+        "ruta": "docs/auditorias/revision_disposicion_s10_v3_C2608_2026-09-27.json",
+        "sha256": "aec03440deadcc086b7c32f297bb511a7f763eefef17bd8f1c5c063d0ce54cd1"
+      },
+      "motivo": "Los componentes y la unidad científica de la proposición se cotejaron de nuevo, sin importar firmaV2. Ligadura exacta a evidenciaautorV3 y fuentes leídas."
+    },
+    {
+      "identidad": "C-2609",
+      "sha256_disposicion": "501d30a5fda582f004338afeba4f7131692a4db45e97ccf28368b906c3ce802c",
+      "dictamen": "CONFORME_NOMINAL_FIRMA_NUEVA",
+      "componentes": [
+        {
+          "texto": "Alineamiento concatenado de 35 genes",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        },
+        {
+          "texto": "Recodificación con SR4",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        }
+      ],
+      "firma": {
+        "ruta": "docs/auditorias/revision_disposicion_s10_v3_C2609_2026-09-27.json",
+        "sha256": "aac3067fa85bd5a9aac9e5c2cb0fb11761274933891f370f17d1f6778d172aba"
+      },
+      "motivo": "Los componentes y la unidad científica de la proposición se cotejaron de nuevo, sin importar firmaV2. Ligadura exacta a evidenciaautorV3 y fuentes leídas."
+    },
+    {
+      "identidad": "C-2611",
+      "sha256_disposicion": "1735554efa64bfaaa849d2dc1e88fdf0563df7c951b5228d0b816fcb62e472ed",
+      "dictamen": "CONFORME_NOMINAL_FIRMA_NUEVA",
+      "componentes": [
+        {
+          "texto": "Soporte PP = 0.98",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        },
+        {
+          "texto": "Nodo: eucariotas + Heimdallarchaeota",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        },
+        {
+          "texto": "Condición: 35 genes recodificados con SR4 bajo CAT+GTR+G4",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        }
+      ],
+      "firma": {
+        "ruta": "docs/auditorias/revision_disposicion_s10_v3_C2611_2026-09-27.json",
+        "sha256": "91b12634a6c550760028deb7b041677060a65c528beae2c9c35b3e2abbfb06f4"
+      },
+      "motivo": "Los componentes y la unidad científica de la proposición se cotejaron de nuevo, sin importar firmaV2. Ligadura exacta a evidenciaautorV3 y fuentes leídas."
+    },
+    {
+      "identidad": "C-2612",
+      "sha256_disposicion": "27fcaf1be692281b7d93b8116144bc21ae8184bebb2bb8ae16f28503b07dfe74",
+      "dictamen": "NO_CONFORME_ATOMICIDAD_SIN_FIRMA",
+      "componentes": [
+        {
+          "texto": "Modelo CAT+GTR+G4 con SR4 para la matriz de 21 genes",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        },
+        {
+          "texto": "Modelo CAT+GTR+G4 con SR4 para la matriz de 43 genes",
+          "dictamen_fidelidad": "CONFORME_CONTENIDO_PRIMARIO"
+        }
+      ],
+      "firma": null,
+      "motivo": "F3/ST11p13 respaldan ambos modelosSR4/CAT de21y43genes; no pueden cerrarse como una única proposición científica. LiteralC035 reparado no elimina esta NC de atomicidad."
+    }
+  ],
+  "no_conformidades": [
+    {
+      "id": "NC-S10V3-F-01",
+      "severidad": "P1",
+      "objeto": "F lnL2D",
+      "indice": 24,
+      "hecho": "destino #C-029 es glosa superada",
+      "reparacion_minima": "Retarget nominal a soporte expreso de lnL2D; revisar huella final. No autoriza sustitución textual general."
+    },
+    {
+      "id": "NC-S10V3-F-02",
+      "severidad": "P1",
+      "objeto": "F AU2D",
+      "indice": 26,
+      "hecho": "destino #C-030 es glosa superada",
+      "reparacion_minima": "Retarget nominal a soporte expreso delAU2D texto principal."
+    },
+    {
+      "id": "NC-S10V3-F-03",
+      "severidad": "P1",
+      "objeto": "F21genes",
+      "indice": 30,
+      "hecho": "destino #C-034 es glosa superada",
+      "reparacion_minima": "Retarget nominal a soporte expreso de21genes."
+    },
+    {
+      "id": "NC-S10V3-MAP-01",
+      "severidad": "P1",
+      "objeto": "tablaCSV12/análisis",
+      "hecho": "Bayes no está expresado por Afirmación+Objeto+Motivo de C2890/C035 designadas; S10F3/P31 sí lo publica",
+      "reparacion_minima": "Registrar proposiciones metodológicas propias de21/43genes o reducir sólo a alcance expresamente registrado, sin quitar ciencia de la fuente ni debilitar base de mapeo."
+    },
+    {
+      "id": "NC-S10V3-ATOM-01",
+      "severidad": "P1",
+      "objeto": "C-2598",
+      "hecho": "Dos relaciones separables: discrepancia2D C2894 y discrepancia3D C2895. Una podría existir sin la otra. Literal de una celda no satisface atomicidad §16.",
+      "reparacion_minima": "Preservar original canónico y propuesta nunca integrada como versiones distintas; aplicar política de sucesión sin renumerar ni resucitar C retirada; proposiciones científicas separadas y cobertura nominal nueva. No se implementa ni se aprueba aquí."
+    },
+    {
+      "id": "NC-S10V3-ATOM-02",
+      "severidad": "P1",
+      "objeto": "C-2601",
+      "hecho": "Discrepancia documentalC2896 y rechazo condicionadoC031/C2893 son proposiciones independientes: puede haber rechazo sin discrepancia. No se vuelven una proposición por citarlas literalmente.",
+      "reparacion_minima": "Preservar original canónico y propuesta nunca integrada como versiones distintas; aplicar política de sucesión sin renumerar ni resucitar C retirada; proposiciones científicas separadas y cobertura nominal nueva. No se implementa ni se aprueba aquí."
+    },
+    {
+      "id": "NC-S10V3-ATOM-03",
+      "severidad": "P1",
+      "objeto": "C-2612",
+      "hecho": "Dos aplicaciones separables del modelo:21genes y43genes. F3/ST11 respaldanambas, pero una podría serverdadera yotra falsa. Requiere registros científicos separados; sinfirma cerrada de disposición.",
+      "reparacion_minima": "Preservar original canónico y propuesta nunca integrada como versiones distintas; aplicar política de sucesión sin renumerar ni resucitar C retirada; proposiciones científicas separadas y cobertura nominal nueva. No se implementa ni se aprueba aquí."
+    }
+  ],
+  "observaciones": [
+    {
+      "id": "OBS-S10V3-01",
+      "hecho": "Texto alcance en propuesta/evidencia dice diecisiete altas aunque población real enumera22. No modifica el censo revisado; corregir descriptivo por adenda, no reescribir expediente firmado."
+    }
+  ],
+  "sucesiones": {
+    "dictamen": "CONFORME_COMO_PROPUESTAS_HISTORICAS_NO_MATERIALIZADAS",
+    "originales": [
+      "C-029",
+      "C-030",
+      "C-034"
+    ],
+    "comprobacion": "Tres originales íntegros exactos contra canon y SHA; destinos nuevos expresos; fechas de materialización nulas. La transición de C034 no legitima125común ni oculta el error."
+  },
+  "consumidores": {
+    "inventario": "docs/auditorias/inventario_consumidores_s10_sucesiones_2026-09-27.json",
+    "sha256": "e3eb9206114b722ddc4a6e2d7fad94d7b9f741c32456053329ab1695d596817a",
+    "delta": "B/H02/MREQ/R0052 examinados nominalmente. F todavía3NC. HistoriaA/BN/mapa inicial se conserva. Derivados/matrices/segundas revisiones/freeze/censo y controles afectados requieren regeneración/invalidación y revisión nueva después de integrar; no se firman por esta propuesta.",
+    "alias_obligatorios": "Claves inicialesC023/C024/C028→canónicasC029/C030/C034; REV00019/20/24 afectadas. No cambiar homónimas inicialesC029/30/34 niREV00025/26/30.",
+    "G": "SinretargetGporestas3retiradas; regeneración de trazasG debe cotejar prosa final; compartir ruta no equivale a dependencia semántica."
+  },
+  "chequeo_mecanico": {
+    "ruta": "docs/auditorias/cotejo_mecanico_s10_v3_2026-09-27.json",
+    "n_comprobaciones": 3455,
+    "fallos": [
+      {
+        "tipo": "F_no_remite_a_glosa_superada",
+        "id": "log-verosimilitud de dos dominios bajo LG+G4+F|C-029",
+        "pass": false
+      },
+      {
+        "tipo": "F_no_remite_a_glosa_superada",
+        "id": "p de prueba AU para dos dominios bajo LG+G4+F|C-030",
+        "pass": false
+      },
+      {
+        "tipo": "F_no_remite_a_glosa_superada",
+        "id": "proteínas universales en matriz ampliada|C-034",
+        "pass": false
+      }
+    ],
+    "inputs_stable": true,
+    "significado": "Sólo integridad/deltas/ligaduras; no reemplaza adjudicación científica."
+  },
+  "firmas_emitidas": {
+    "C-2595": {
+      "ruta": "docs/auditorias/revision_disposicion_s10_v3_C2595_2026-09-27.json",
+      "sha256": "bae968c4284d0b7f428f49977de0d44bf2286584eed4a39d1d39ebb66d413157"
+    },
+    "C-2596": {
+      "ruta": "docs/auditorias/revision_disposicion_s10_v3_C2596_2026-09-27.json",
+      "sha256": "4f30bb2b19afecd063e9c921a126369dd9bdf92f5021cb7a3031d737288d391b"
+    },
+    "C-2599": {
+      "ruta": "docs/auditorias/revision_disposicion_s10_v3_C2599_2026-09-27.json",
+      "sha256": "11666506012c9b3514388ce84d273f7bcb8ad1eb16dc877aee037a600b20391f"
+    },
+    "C-2602": {
+      "ruta": "docs/auditorias/revision_disposicion_s10_v3_C2602_2026-09-27.json",
+      "sha256": "f286ddf131cda6314db7ed28cdd90e852ad2348400dd9ee2fce5f35c0bd9ed47"
+    },
+    "C-2608": {
+      "ruta": "docs/auditorias/revision_disposicion_s10_v3_C2608_2026-09-27.json",
+      "sha256": "aec03440deadcc086b7c32f297bb511a7f763eefef17bd8f1c5c063d0ce54cd1"
+    },
+    "C-2609": {
+      "ruta": "docs/auditorias/revision_disposicion_s10_v3_C2609_2026-09-27.json",
+      "sha256": "aac3067fa85bd5a9aac9e5c2cb0fb11761274933891f370f17d1f6778d172aba"
+    },
+    "C-2611": {
+      "ruta": "docs/auditorias/revision_disposicion_s10_v3_C2611_2026-09-27.json",
+      "sha256": "91b12634a6c550760028deb7b041677060a65c528beae2c9c35b3e2abbfb06f4"
+    }
+  },
+  "limites": [
+    "No se ejecutó consumidorreal contra C/fuente aún ausentes ni se integró canon/suplemento.",
+    "Siete firmas nuevas20componentes; C2612doscomponentesfieles pero sinfirma poratomicidad. FirmasV2intactas e históricas.",
+    "No aprueba BN115/otrasBN, controles, censo primario/segunda científica, cierre global ni makeverify.",
+    "Posicionesdelalineamiento/listaespecies/métodointegral siguen pendientes; la aprobación de una proposición concreta no es la de todos los análisis deS10.",
+    "NotaAuthorCorrectionantigua no reinspeccionada en este lote; AAM no esVoRcorregida. Sin evidencia deerrata paraAU, no se decide cuál cifra es correcta.",
+    "La identidad documental S09Williams2013 es distinta deS10Williams2020; reemplazoS09→S10 de estas seisfilas es nominalmentejustificado.",
+    "No se heredó aprobación de los702chequeosdelautor, ni de conformidadtécnica delconstructor, ni delestadoREVISADA en mapas."
+  ]
+}

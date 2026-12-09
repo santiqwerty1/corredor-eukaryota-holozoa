@@ -1,0 +1,1389 @@
+{
+  "tipo": "REVISION_INDEPENDIENTE_NUCLEO_C1030_FASE2",
+  "revisor": "/root",
+  "fecha_captura_utc": "2026-09-27T19:07:51Z",
+  "snapshot": {
+    "docs/auditorias/PROPUESTA_AUTOR_CONSUMIDORES_C1030_FASE2_2026-09-27.json": "7118316febd8575887fa98609996fafa4e3757a38c452b70f7ee97be6d354fc3",
+    "data/afirmaciones/00.csv": "f50b35b608ae2fc64719c64c83a5bac8c07b0ab4e0aed44a69e2aef326f53ebf",
+    "data/afirmaciones/01.csv": "38de749941d4f51521128aeda668bf763cee96cdb513fd3a6636e2c95bc6cd81",
+    "data/afirmaciones/02.csv": "123e3d0fab797c360f3dd42acaeaf13e13d04303e133aa865a9ded6930161e96",
+    "data/afirmaciones/03.csv": "505032b2984240f59946c1c9fdbd1f2e7c73608a6bce1ff9d79d02a25630302a",
+    "data/afirmaciones/04.csv": "d7a20a2ef232c72fc8ad30a48b4f32db74d70ffd0c055a4518f9fff5b2a4aa70",
+    "data/afirmaciones/05.csv": "9e729fabdb7357cf6af1089b70f0887563d32c44ff3df933aba9fdd5ad91b29d",
+    "data/afirmaciones/06.csv": "864b16d4e79c51d8a9df1d29fb91de585aeb0ae902a0a7faf85582cae065e902",
+    "data/afirmaciones/07.csv": "8c129adcd24e778637936a7f8f7f10f941120ce3a109363b2b071033dc2bdea7",
+    "data/afirmaciones/08.csv": "1a23e72fcc1061e9a7cfe28c68f8d922e8f7d852e220852e882e0e4db064f306",
+    "data/afirmaciones/09.csv": "7ec957bfd4da870da206afd0b92374608e9b83de2502a2406eec642706f27029",
+    "data/afirmaciones/10.csv": "2293d4e86dba99c1374537ba31b7579e0b26a2979fc42e11c39a2f0c55202585",
+    "data/afirmaciones/11.csv": "d9c744bd6293f9c5128d5667e79dbc49ff645bcdd78202ba7a9fe2a31aa2ee02",
+    "data/afirmaciones/12.csv": "36d732a921fb49df6485e6881c4a53f6636a55f728db9cef2a10ede755018781",
+    "data/afirmaciones/13.csv": "e20339ab8c8120d8b3a179790ee5008f0d2786a9685ffe14a7e5b9ec0e8862eb",
+    "data/afirmaciones/14.csv": "251b70fc87f3a748113c5edef2360e7cad06bef8c34f3ebb0515b4e7d586b207",
+    "data/afirmaciones/15.csv": "5a1f0e29b6c3eb3bcc0ee524728336cf1df157e1b814304e101222c2ed69f25b",
+    "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml": "de1bae161ed09fc8e1930bc529114213272d7513fea484c3b9869305f8620021",
+    "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f"
+  },
+  "filas_propuestas": [
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2911",
+        "Afirmación": "Alves y colaboradores publicaron longitudes de 810–833 kbp para los cinco genomas de Kinetoplastibacterium secuenciados en su estudio.",
+        "Sujeto": "conjunto de cinco genomas de Kinetoplastibacterium secuenciados por Alves et al. 2013",
+        "Predicado": "tiene_longitud_ensamblada*",
+        "Objeto": "810–833 kbp en el conjunto de cinco genomas",
+        "Atribución": "expresa",
+        "Fuente": "S237 §Results and Discussion → Overall Genomic Content, segundo párrafo: «being between 810 and 833 kbp in length»; S237 §Materials and Methods → Genome Sequencing and Analysis, and Gene Calling and Annotation, primer párrafo",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "tiene_longitud_ensamblada* relaciona ensamblajes identificados con su longitud publicada; aquí el intervalo corresponde al conjunto de cinco, no a una medida individual. Roche 454, Newbler 2.3 y cierre mediante PCR de largo alcance, secuenciación capilar y cierre manual reconstruyeron las secuencias. No se convierte la unidad publicada ni se identifica longitud ensamblada con una medición citométrica.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "a6002bb800c654e82fa0c99a4c69856352a79c9cae973ac644c8a95a01251958"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2912",
+        "Afirmación": "Maurya y colaboradores interpretan una pérdida de casi todo el divisoma en los Kinetoplastibacteria de su análisis.",
+        "Sujeto": "Kinetoplastibacteria incluidos en el análisis genómico de Maurya et al. 2025",
+        "Predicado": "pierde_rasgo",
+        "Objeto": "casi todo el divisoma según la interpretación comparativa de Maurya et al. 2025",
+        "Atribución": "expresa",
+        "Fuente": "S239 §DISCUSSION → Gene losses in Kinetoplastibacteria imply loss of autonomous division capacity, primer párrafo: «the divisome is nearly completely lost in the Kinetoplastibacteria» y «loss of the nearly entire core divisome appears to have occurred»; S239 §RESULTS → Kinetoplastibacteria lack most essential bacterial cell division genes, quinto párrafo: «almost all core divisome proteins besides FtsZ are missing»",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Interpretación de pérdida a partir de la comparación genómica; no observación temporal directa. Conserva los calificadores «nearly», «almost all» y «appears» y las excepciones del párrafo de resultados; no equivale a desaparición de todos los componentes ni registra aquí pérdida de autonomía funcional o una fecha de pérdida.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "6f43038fcb05af916e71684333bfe640106c422bf052656d8fafa63915b2451d"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2913",
+        "Afirmación": "S237 identifica a Candidatus Kinetoplastibacterium crithidii como endosimbionte de Angomonas deanei en el muestreo de Alves y colaboradores.",
+        "Sujeto": "Angomonas deanei del muestreo de Alves et al. 2013",
+        "Predicado": "es_huesped_de",
+        "Objeto": "Candidatus Kinetoplastibacterium crithidii",
+        "Atribución": "expresa",
+        "Fuente": "S237 §Introduction, cuarto párrafo, lista de cinco simbiontes y hospedadores terminada en «respectively»; S237 §Materials and Methods → Organisms and Growth Conditions, primer párrafo",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "La correspondencia está enumerada explícitamente por los autores; el cultivo del hospedador se identifica como TCC036E. Se limita al par muestreado, sin asignar a esta especie el intervalo completo como valor individual.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "5acbd7a3a3ee6414d3590fa45b2204da239ecc4aa5b58dcdc1a5d94cb703123f"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2914",
+        "Afirmación": "Alves y colaboradores seleccionaron Achromobacter xylosoxidans como representante de vida libre de Alcaligenaceae para la comparación genómica.",
+        "Sujeto": "Achromobacter xylosoxidans en el estudio de Alves et al. 2013",
+        "Predicado": "seleccionado_como_comparando*",
+        "Objeto": "representante de vida libre de Alcaligenaceae",
+        "Atribución": "expresa",
+        "Fuente": "S237 §Introduction, cuarto párrafo: «a free-living representative in the family»",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "seleccionado_como_comparando* relaciona un organismo con el papel que los autores le asignan en una comparación publicada; ejemplo: Achromobacter xylosoxidans como representante de vida libre. El papel no equivale a pariente más próximo ni excluye otros modos de vida; no se extrapola a una reconstrucción del estado ancestral.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "3d80ed062546d0fceb8e7077f7e816099cb041378522a8e0eb29e90c0881e4bf"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2915",
+        "Afirmación": "Alves y colaboradores publicaron un tamaño genómico de 7.36 Mbp para Achromobacter xylosoxidans en su comparación.",
+        "Sujeto": "genoma de Achromobacter xylosoxidans comparado por Alves et al. 2013",
+        "Predicado": "tiene_longitud_ensamblada*",
+        "Objeto": "7.36 Mbp",
+        "Atribución": "expresa",
+        "Fuente": "S237 §Results and Discussion → Overall Genomic Content, tercer párrafo: «a 7.36 Mbp genome»; S237 Table 1, nota a: «numbers include plasmid-located sequences»; requiere inspección humana",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Valor de secuencia genómica incorporado a la comparación, incluidas secuencias plasmídicas según la nota a. No es una nueva secuenciación de este comparando declarada en este registro ni una medida citométrica. Se conserva la precisión original; el protocolo específico de ensamblaje del comparando no se ha cotejado aquí.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "56eea0e81ce8a9117bc1854c3461f4728b8920f4c1047267d7608f074d416228"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2916",
+        "Afirmación": "Alves y colaboradores sitúan probablemente en el Cretácico tardío la asociación ancestral entre tripanosomátidos y Betaproteobacteria, según trabajos previos.",
+        "Sujeto": "evento ancestral de asociación entre tripanosomátidos y Betaproteobacteria recogido por Alves et al. 2013",
+        "Predicado": "tiene_edad_estimada",
+        "Objeto": "Cretácico tardío, según la posición atribuida en S237",
+        "Atribución": "expresa",
+        "Fuente": "S237 §Results and Discussion → Overall Genomic Content, primer párrafo: «As previously suggested» y «was probably the result of a single event that occurred in the late Cretaceous Period», con citas a Du et al. 1994 y Teixeira et al. 2011",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Se registra sólo la ubicación temporal atribuida, no un recuento de orígenes ni un reloj nuevo realizado por S237. Tampoco es fecha directa de captura de la pareja individual. Los originales citados y sus calibraciones no se han inspeccionado en este lote. Se conserva «probably» y el intervalo temporal nominal sin convertirlo en Ma.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "13306ecf4eb144802e636929da6cb1a717a48a51f901141e6af942ad8ea512ae"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2917",
+        "Afirmación": "La fila Genome length de la Table 1 de S237 consigna el literal «821,932» en la columna CKcri, correspondiente a Candidatus Kinetoplastibacterium crithidii.",
+        "Sujeto": "columna CKcri de la Table 1 de S237",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "Genome length: «821,932»",
+        "Atribución": "expresa",
+        "Fuente": "S237 §Results and Discussion → Overall Genomic Content, Table 1 Comparative Genome Statistics, fila Genome length, columna CKcri y nota de abreviaturas; requiere inspección humana",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "tiene_valor_literal_de_campo* registra el contenido literal de esta celda identificada. La cabecera y la fila no imprimen unidad; se conserva en F como «no consta en la fuente recuperada» y no se añade bp. El método del conjunto es reconstrucción de genomas secuenciados, no lectura citométrica. La unidad del valor individual sigue sin adjudicarse; la constancia documental no cierra ese límite.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "4506ac7ecd3a16f2c8b1f302405e04375b08066eb4f672f23ca3bc38a14330db"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2918",
+        "Afirmación": "Maurya y colaboradores recogen una edad aproximada de 40 a 120 millones de años para el origen de la endosimbiosis de Kinetoplastibacteria.",
+        "Sujeto": "origen de la endosimbiosis de Kinetoplastibacteria según Maurya et al. 2025",
+        "Predicado": "tiene_edad_estimada",
+        "Objeto": "alrededor de 40 a 120 millones de años",
+        "Atribución": "expresa",
+        "Fuente": "S239 §INTRODUCTION, párrafo 4: «likely originated from a single endosymbiosis event around 40 to 120 million years ago», con cita a Du et al. 1994",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Se conserva la edad atribuida y los calificadores «likely» y «around»; no se registra aquí un recuento de orígenes ni una nueva datación propia. Du et al. 1994 no se ha inspeccionado directamente en este lote; método y calibración no constan en el pasaje recuperado. No se identifica la edad ancestral con la captura de la pareja experimental ni se combina con la ubicación nominal de C-2916.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "f86951cc251e3e35d1ab6c826c1653769e747e58a089dca0e5c1980e935141cc"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2919",
+        "Afirmación": "Maurya y colaboradores atribuyen a Kinetoplastibacteria el aporte de hemo al hospedador flagelado.",
+        "Sujeto": "Kinetoplastibacteria asociados a Strigomonadinae según la introducción de Maurya et al. 2025",
+        "Predicado": "aporta_metabolito*",
+        "Objeto": "hemo",
+        "Atribución": "expresa",
+        "Fuente": "S239 §INTRODUCTION, párrafo 3: «supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids», referencias 21–24",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "aporta_metabolito* relaciona el participante donante con un metabolito o una clase de metabolitos cuyo aporte al receptor declara una fuente; ejemplo: el aporte de hemo (heme) al flagelado. Es la posición introductoria atribuida a estudios previos, no un nuevo ensayo de flujo de metabolitos realizado en S239 ni una medición individual de TCC036E o PRA-265. Los ensayos originales de cada clase no se han cotejado aquí.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "88788d1e2abf8c1f440af33c1f0c3bd86ee6e3bbe716acc62dbacfb22cc3144e"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2920",
+        "Afirmación": "Maurya y colaboradores atribuyen a Kinetoplastibacteria el aporte de purinas al hospedador flagelado.",
+        "Sujeto": "Kinetoplastibacteria asociados a Strigomonadinae según la introducción de Maurya et al. 2025",
+        "Predicado": "aporta_metabolito*",
+        "Objeto": "purinas",
+        "Atribución": "expresa",
+        "Fuente": "S239 §INTRODUCTION, párrafo 3: «supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids», referencias 21–24",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "aporta_metabolito* relaciona el participante donante con un metabolito o una clase de metabolitos cuyo aporte al receptor declara una fuente; ejemplo: el aporte de purinas (purines) al flagelado. Es la posición introductoria atribuida a estudios previos, no un nuevo ensayo de flujo de metabolitos realizado en S239 ni una medición individual de TCC036E o PRA-265. Los ensayos originales de cada clase no se han cotejado aquí.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "d99a0539bb0ae9cddfdb0486664c26474935820b45ba2dc7d574975689f20a5c"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2921",
+        "Afirmación": "Maurya y colaboradores atribuyen a Kinetoplastibacteria el aporte de vitaminas al hospedador flagelado.",
+        "Sujeto": "Kinetoplastibacteria asociados a Strigomonadinae según la introducción de Maurya et al. 2025",
+        "Predicado": "aporta_metabolito*",
+        "Objeto": "vitaminas",
+        "Atribución": "expresa",
+        "Fuente": "S239 §INTRODUCTION, párrafo 3: «supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids», referencias 21–24",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "aporta_metabolito* relaciona el participante donante con un metabolito o una clase de metabolitos cuyo aporte al receptor declara una fuente; ejemplo: el aporte de vitaminas (vitamins) al flagelado. Es la posición introductoria atribuida a estudios previos, no un nuevo ensayo de flujo de metabolitos realizado en S239 ni una medición individual de TCC036E o PRA-265. Los ensayos originales de cada clase no se han cotejado aquí.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "be2de728f4bf294a18ee26c28b56e78e7aec116e3a9f011383edd7bf197be7c4"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2922",
+        "Afirmación": "Maurya y colaboradores atribuyen a Kinetoplastibacteria el aporte de aminoácidos al hospedador flagelado.",
+        "Sujeto": "Kinetoplastibacteria asociados a Strigomonadinae según la introducción de Maurya et al. 2025",
+        "Predicado": "aporta_metabolito*",
+        "Objeto": "aminoácidos",
+        "Atribución": "expresa",
+        "Fuente": "S239 §INTRODUCTION, párrafo 3: «supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids», referencias 21–24",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "aporta_metabolito* relaciona el participante donante con un metabolito o una clase de metabolitos cuyo aporte al receptor declara una fuente; ejemplo: el aporte de aminoácidos (amino acids) al flagelado. Es la posición introductoria atribuida a estudios previos, no un nuevo ensayo de flujo de metabolitos realizado en S239 ni una medición individual de TCC036E o PRA-265. Los ensayos originales de cada clase no se han cotejado aquí.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "a3974a7919c625bc422a2030d95d066fe00ad8ffa1fdc7046fbd1003aabeedde"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2923",
+        "Afirmación": "Maurya y colaboradores recogen una transferencia documentada de un gen de ornitina ciclodeaminasa desde el endosimbionte al núcleo de Angomonas deanei.",
+        "Sujeto": "gen de ornitina ciclodeaminasa (OCD) del endosimbionte de Angomonas deanei",
+        "Predicado": "transfiere_gen_a",
+        "Objeto": "núcleo de Angomonas deanei",
+        "Atribución": "expresa",
+        "Fuente": "S239 §INTRODUCTION, párrafo 3: «a single transfer of an endosymbiont gene to the nucleus has been documented» y «the gene product, an ornithine cyclodeaminase», referencia 22",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Posición bibliográfica explícita de la introducción, no una inferencia filogenética propia de S239. Se conserva el recuento documentado de una transferencia; no se equipara con prueba de que no haya otras transferencias. El trabajo original citado en la referencia 22 no se ha cotejado directamente en este lote.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "a813284cfb5a7c6daaa1bd42b92b8a8b1a84ace831fc9a1f55eed45641557d9d"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2924",
+        "Afirmación": "Maurya y colaboradores recogen la localización glicosomal de la proteína OCD de origen endosimbiótico en Angomonas deanei.",
+        "Sujeto": "proteína OCD de origen endosimbiótico de Angomonas deanei",
+        "Predicado": "posee_rasgo",
+        "Objeto": "localización glicosomal",
+        "Atribución": "expresa",
+        "Fuente": "S239 §INTRODUCTION, párrafo 3: «has acquired glycosomal localization», referencia 25 (Morales et al. 2023)",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Posición publicada y atribuida al estudio previo de localización. El resumen recuperado de Morales et al. concuerda, pero no se obtuvo su texto completo: no se afirman aquí los límites de detección ni se presenta ese experimento como releído. Esta fila conserva la localización, separada de la no importación registrada en C-2925.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "bfaf91d778a5ce50442b7d0238691fd09149635227ffb477fb2d22f92c1f53cc"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2925",
+        "Afirmación": "Maurya y colaboradores indican que la proteína OCD de origen endosimbiótico no se importa de vuelta al endosimbionte de Angomonas deanei.",
+        "Sujeto": "proteína OCD de origen endosimbiótico de Angomonas deanei",
+        "Predicado": "no_importado_segun_fuente*",
+        "Objeto": "endosimbionte de Angomonas deanei",
+        "Atribución": "expresa",
+        "Fuente": "S239 §INTRODUCTION, párrafo 3: «is not imported back into the endosymbiont», referencia 25 (Morales et al. 2023)",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "no_importado_segun_fuente* registra una negación explícita de importación para la proteína y el sistema que delimita una fuente; ejemplo: la posición de S239 sobre OCD. Se atribuye la negación a esta formulación publicada, sin convertirla en ausencia universal ni inventar sensibilidad experimental. El original íntegro de C-1034 conserva su formulación distinta «no fue detectada»; no se atribuye esa expresión a este pasaje. El texto completo del estudio de localización citado no se recuperó.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "2e94c0fc0791bac4c188207d80d7827075b0d19aae74da260f9ac15048730eb8"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2926",
+        "Afirmación": "Maurya y colaboradores declaran desconocido si los componentes nucleares de la maquinaria de división penetran en el periplasma del endosimbionte.",
+        "Sujeto": "penetración de componentes nucleares de división en el periplasma de Kinetoplastibacteria, evaluada por Maurya et al. 2025",
+        "Predicado": "tiene_limite_de_resolucion*",
+        "Objeto": "penetración al periplasma bacteriano desconocida",
+        "Atribución": "expresa",
+        "Fuente": "S239 §DISCUSSION → Kinetoplastibacteria are in the gray zone between endosymbiont and organelle, párrafo 1: «Whether the nucleus-encoded components interact with the endosymbiont exclusively from the outside, as assumed for ETP9, or penetrate also into the periplasm (possibly the predicted PG hydrolase ETP7) or the bacterial cytosol is currently unknown»",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Límite declarado por los autores; «as assumed for ETP9» conserva el carácter supuesto de la acción exclusivamente externa. No es una ausencia deducida de una búsqueda ni una negación de toda importación. Un anillo de localización no demuestra por sí mismo penetración de membrana; no se reparte el límite entre proteínas no ensayadas.",
+        "Resolución": "sin resolver",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "b3249675ed845223bd0ec932a2aa4fdd02911660483fbe195f3dc5949276e839"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2927",
+        "Afirmación": "En la reconstrucción del ciclo celular de Angomonas deanei de Maurya y colaboradores, cada célula hija contiene un endosimbionte al finalizar la citocinesis.",
+        "Sujeto": "células hijas de Angomonas deanei ATCC PRA-265 en la reconstrucción microscópica de Maurya et al. 2025",
+        "Predicado": "es_huesped_de",
+        "Objeto": "un endosimbionte por célula hija al final de la citocinesis",
+        "Atribución": "expresa",
+        "Fuente": "S239 §RESULTS → FtsZ and ETP9 show cell cycle–dependent localization at the ESDS, párrafos 1–2: «reconstructed from epifluorescence microscopic analysis of >1000 fixed cells» y «At the end of this process, both protist cells contain one nucleus, one kinetoplast, and one endosymbiont again»; S239 §MATERIALS AND METHODS → Microbial strains and growth conditions, párrafo 1",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Reconstrucción de etapas mediante epifluorescencia de >1000 células fijadas de cultivo en crecimiento que expresa el marcador mS-ETP1. No es seguimiento de una misma célula viva ni ensayo de transmisión horizontal o entre hospedadores. Se conserva la cepa simbiótica PRA-265; no se la identifica con TCC036E del muestreo genómico de Alves et al. ni con la aposimbiótica ATCC 30969.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "79034a754cea11400381f94e97100db243dd0f452ae0f2cab5b69771cfdafad8"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2928",
+        "Afirmación": "Maurya y colaboradores mantuvieron la cepa aposimbiótica Angomonas deanei ATCC 30969 en medio BHI suplementado con hemina y suero de caballo.",
+        "Sujeto": "Angomonas deanei ATCC 30969 aposimbiótica",
+        "Predicado": "posee_rasgo",
+        "Objeto": "mantenimiento en medio BHI suplementado con hemina y suero de caballo",
+        "Atribución": "expresa",
+        "Fuente": "S239 §RESULTS → Symbiotic cells with reduced ETP9 levels show a weak division phenotype, párrafo 2: «it can be maintained in brain heart infusion (BHI) medium containing hemin and horse serum»; S239 §MATERIALS AND METHODS → Microbial strains and growth conditions, párrafo 1",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Cultivo de la cepa aposimbiótica obtenida de ATCC; BHI significa brain heart infusion. No representa una eliminación del simbionte realizada con éxito en PRA-265 por este estudio, ni un estado facultativo universal de la especie, ni demuestra reversibilidad mediante readquisición. Se conserva por separado el resultado de la cepa simbiótica.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "90c9362566425f7134abbb283509f52d26f085d4b5a27ed130e01848a082d01e"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2929",
+        "Afirmación": "Los intentos de Maurya y colaboradores de aislar y cultivar mutantes heterocigotos etp9 de Angomonas deanei ATCC PRA-265 que habían perdido el endosimbionte fallaron en los medios ensayados.",
+        "Sujeto": "mutantes heterocigotos etp9 de Angomonas deanei ATCC PRA-265 que perdieron el endosimbionte",
+        "Predicado": "no_cultivado_en_ensayo*",
+        "Objeto": "aislamiento y cultivo por diluciones límite en los medios ensayados",
+        "Atribución": "expresa",
+        "Fuente": "S239 §RESULTS → Symbiotic cells with reduced ETP9 levels show a weak division phenotype, párrafo 6: «All attempts to isolate and cultivate heterozygous etp9 deletion mutants that lost the endosymbiont by limiting dilutions» y «failed»; S239 §MATERIALS AND METHODS → Microbial strains and growth conditions, párrafo 1",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "no_cultivado_en_ensayo* registra el fallo de cultivo declarado para una población y un procedimiento identificados; ejemplo: estos mutantes en diluciones límite. Se ensayó BHI con hemina y suero de caballo, una mezcla 1:1 de ese medio y medio condicionado, y medio condicionado solo obtenido del cultivo simbiótico silvestre. No se generaliza a condiciones no ensayadas, a todas las cepas ni a imposibilidad biológica absoluta. El mantenimiento de ATCC 30969 se conserva como caso distinto.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "30af639deecbed99a6db261a64b835598da85db87dfaa009217bf895a94df1ba"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2930",
+        "Afirmación": "Maurya y colaboradores interpretan sus ensayos como apoyo adicional al carácter obligado del endosimbionte en Angomonas deanei ATCC PRA-265.",
+        "Sujeto": "endosimbionte de Angomonas deanei ATCC PRA-265 en los ensayos de Maurya et al. 2025",
+        "Predicado": "tiene_estado_de_dependencia*",
+        "Objeto": "carácter obligado apoyado por los ensayos delimitados",
+        "Atribución": "expresa",
+        "Fuente": "S239 §RESULTS → Symbiotic cells with reduced ETP9 levels show a weak division phenotype, párrafo 6: «further supporting the obligate nature of the endosymbiont in A. deanei strain ATCC-PRA 265»; párrafos 1–2",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "tiene_estado_de_dependencia* relaciona una asociación identificada con el estado de dependencia que una fuente le atribuye y su alcance; ejemplo: la interpretación restringida a PRA-265. Se conserva «supporting» y la base de fallos de cultivo, sin llamarlo demostración de imposibilidad bajo cualquier condición. El cultivo aposimbiótico ATCC 30969 es una cepa diferente y limita cualquier extrapolación a toda la especie.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "ec87bf229fbd5894998a994086ae880892d21e4efd55ee97711d484b4d9d5030"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2931",
+        "Afirmación": "Maurya y colaboradores declaran desconocido si los componentes nucleares de la maquinaria de división penetran en el citosol del endosimbionte.",
+        "Sujeto": "penetración de componentes nucleares de división en el citosol de Kinetoplastibacteria, evaluada por Maurya et al. 2025",
+        "Predicado": "tiene_limite_de_resolucion*",
+        "Objeto": "penetración al citosol bacteriano desconocida",
+        "Atribución": "expresa",
+        "Fuente": "S239 §DISCUSSION → Kinetoplastibacteria are in the gray zone between endosymbiont and organelle, párrafo 1: «Whether the nucleus-encoded components interact with the endosymbiont exclusively from the outside, as assumed for ETP9, or penetrate also into the periplasm (possibly the predicted PG hydrolase ETP7) or the bacterial cytosol is currently unknown»",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Límite declarado por los autores; «as assumed for ETP9» conserva el carácter supuesto de la acción exclusivamente externa. No es una ausencia deducida de una búsqueda ni una negación de toda importación. Un anillo de localización no demuestra por sí mismo penetración de membrana; no se reparte el límite entre proteínas no ensayadas.",
+        "Resolución": "sin resolver",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "e1aae955baf90075f7cf866534d760f8bda7f42688d2e1de674b62d829038edf"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "antes": {
+        "#": "C-1032",
+        "Afirmación": "Una proteína nuclear denominada ETP9 controla la división del endosimbionte de Angomonas deanei.",
+        "Sujeto": "ETP9",
+        "Predicado": "controla*",
+        "Objeto": "división de Kinetoplastibacterium",
+        "Atribución": "expresa",
+        "Fuente": "S239 resumen y resultados",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "La función se probó mediante perturbación genética.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "despues": {
+        "#": "C-1032",
+        "Afirmación": "Una proteína nuclear denominada ETP9 controla la división del endosimbionte de Angomonas deanei.",
+        "Sujeto": "ETP9",
+        "Predicado": "controla*",
+        "Objeto": "división de Kinetoplastibacterium",
+        "Atribución": "expresa",
+        "Fuente": "S239 §DISCUSSION → ETP9 is a nucleus-encoded effector essential for endosymbiont division, párrafos 1–2: «ETP9 as a nuclear effector protein that is essential for endosymbiont division»; §RESULTS → ETP9 knockdowns resulted in filamentous endosymbionts in distorted host cells, párrafos 1–3",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Intervención por oligonucleótidos antisentido morfolino (morpholino antisense oligonucleotides, MAOs) y localización/perturbaciones genéticas en Angomonas deanei, con comparación de cepas simbiótica ATCC PRA-265 y aposimbiótica ATCC 30969. S239 interpreta ETP9 como efector necesario de división; el control de división no equivale a demostrar importación de ETP9 al interior bacteriano.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": "e3326da3b151bb0ab99b590aad4ae712424879159a86a799f9a9ec62373e7a62",
+      "sha256_despues_json_lf": "b6dc818b3c60673cb3428399db90fbc9834f18ed93695912cb97ddcc15f2c98c"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "antes": {
+        "#": "C-1035",
+        "Afirmación": "La transferencia de un gen no implica que su producto regrese al compartimento donante.",
+        "Sujeto": "transferencia génica endosimbiótica en Angomonas",
+        "Predicado": "no_implica*",
+        "Objeto": "importación de la proteína al endosimbionte",
+        "Atribución": "sintesis(C-1033, C-1034)",
+        "Fuente": "S238",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "OCD proporciona un contraejemplo directo.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "despues": {
+        "#": "C-1035",
+        "Afirmación": "La transferencia de un gen no implica que su producto regrese al compartimento donante.",
+        "Sujeto": "transferencia génica endosimbiótica en Angomonas",
+        "Predicado": "no_implica*",
+        "Objeto": "importación de la proteína al endosimbionte",
+        "Atribución": "sintesis(C-2923, C-2925)",
+        "Fuente": "n/a; dependencias canónicas C-2923; C-2925",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "El contraste entre las posiciones publicadas de transferencia de OCD y de no importación de su producto impide deducir automáticamente retorno desde la mera transferencia. No se presenta como un experimento nuevo ni como ausencia general de importación; el texto completo del ensayo de localización citado por la fuente permanece sin cotejar.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": "5673becfce3d015a8b7a289868af6bab1755ccce9ccfc8b2d07c8fb2899d0ec9",
+      "sha256_despues_json_lf": "9044fbae0082f78e2e2d4ca1ecfcb6aa21c26d433a38d061927ae605c1122126"
+    }
+  ],
+  "pasajes_primarios": [
+    {
+      "fuente": "S237",
+      "apartado": "Introduction",
+      "parrafo_directo_1based": 3,
+      "texto": "Chang and coworkers (Chang and Trager 1974; Chang 1975a, 1975b; Chang et al. 1975) characterized the presence of endosymbionts in S. culicis and demonstrated the ability of this flagellate to synthesize heme. The latter ability was absent in flagellates artificially cured of their symbionts by chloramphenicol treatment, showing that the bacterium was responsible for this biosynthetic capability. The details of this biochemical collaboration have been recently published, showing that heme biosynthesis is performed partly by the endosymbiont and partly by host enzymes (which were laterally transferred from a Gammaproteobacteria), with neither organism capable of completing synthesis on its own (Alves et al. 2011). It is interesting to note that, while the flagellate can live in culture without the endosymbiont if the medium is supplemented with compounds the bacterium supplies, the opposite has not been possible, that is, the bacterial endosymbiont has not been successfully cultured outside its host to date (de Souza and Motta 1999).",
+      "sha256_texto_utf8": "d929f16d2c09c43665f6e42f7addcd16ca204ccc514aa2365c54589c0837a9b5"
+    },
+    {
+      "fuente": "S237",
+      "apartado": "Introduction",
+      "parrafo_directo_1based": 4,
+      "texto": "Presently, six trypanosomatid species are known to harbor symbionts (Teixeira et al. 2011). They are referred to as SHTs (symbiont-harboring trypanosomatids) in contrast to regular trypanosomatids lacking symbionts. In this work, we sequenced and analyzed the entire genomes of the betaproteobacterial endosymbionts Candidatus Kinetoplastibacterium oncopeltii, Ca. K. blastocrithidii, Ca. K. galatii, Ca. K. desouzaii, and Ca. K. crithidii, which are referred to as TPEs (trypanosomatid proteobacterial endosymbionts) (Teixeira et al. 2011), and found in association with five SHTs: S. oncopelti, S. culicis, S. galati, Angomonas desouzai, and A. deanei, respectively. We have extensively annotated and analyzed the completed genome sequences of the five TPEs above, performing phylogenomic analyses with all sequenced betaproteobacterial genomes available to date (including two highly reduced and fast evolving genomes of endosymbionts from insects (McCutcheon and Moran 2010; Lopez-Madrigal et al. 2011), and three organisms each from the Alpha- and Gammaproteobacteria as outgroups. We also report the comparison of the TPE genomes with those of two of their relatives from the Alcaligenaceae family, that is, Taylorella equigenitalis, which is a pathogen of the equine genital tract (Hebert et al. 2011), and Achromobacter xylosoxidans, a free-living bacterium that is commonly found on human skin and gut, but can also be an opportunistic pathogen (Holmes et al. 1977; Strnad et al. 2011). These latter bacteria were chosen for being, respectively, the closest known relative of the TPEs and a free-living representative in the family.",
+      "sha256_texto_utf8": "fcb152b9eeb0ba094bcfcb22fc0f1e6bc52860e247b0187e56e5b8e70bf94eba"
+    },
+    {
+      "fuente": "S237",
+      "apartado": "Organisms and Growth Conditions",
+      "parrafo_directo_1based": 1,
+      "texto": "As the endosymbionts cannot be grown outside of their trypanosomatid host, we proceeded to shotgun sequence the mixture of host and bacterial DNA directly from the cultures, without any enrichment or separation of cells or DNA. The genomes of the following organisms and their endosymbionts were sequenced (numbers are culture identifiers from the Trypanosomatid Culture Collection of the University of São Paulo): A. deanei (TCC036E), A. desouzai (TCC079E), S. culicis (TCC012E), S. galati (TCC219), S. oncopelti (TCC290E). Organisms were grown in LIT media (Camargo 1964) supplemented with 2% fetal bovine serum.",
+      "sha256_texto_utf8": "3dec2016e70a27fc5d5827133ef8b770f700d261a8cb9a414e50178cd71cf670"
+    },
+    {
+      "fuente": "S237",
+      "apartado": "Genome Sequencing and Analysis, and Gene Calling and Annotation",
+      "parrafo_directo_1based": 1,
+      "texto": "Five micrograms of total kDNA-depleted genomic DNA was sequenced using standard pyrosequencing shotgun methodology according to Roche 454 protocols. Reads were assembled using Newbler software (Roche, version 2.3). Resulting contigs were initially segregated into endosymbiont- or host-derived sets by similarity of their sequences to currently available betaproteobacterial genomes. Bacterial chromosome sequence closing was performed by multiplex long-range polymerase chain reaction using primers designed based on contig ends, followed by capillary sequencing of the resulting products and manual gap closing. Genome atlases were drawn using DNAplotter (Carver et al. 2009). Dot plot comparisons were performed using the mummerplot program from MUMmer3 (Kurtz et al. 2004). Genes from TPEs were called using Glimmer (Delcher et al. 1999), and manually checked for completeness and adequate translation start and stop sites in comparison with previously characterized bacterial genes. Genes missed by Glimmer but identified by BLAST similarity searches were also added when shown to be complete. Ribosomal clusters were identified by similarity compared with their homologs from other Betaproteobacteria. Transfer RNAs were predicted using tRNAscan (Lowe and Eddy 1997) and predictions were refined using TFAM (Ardell and Andersson 2006) and its bacterial tRNA models and two of three previously described methodologies (Silva et al. 2006), namely the phenogram analysis and the comparison with the three precompiled fMet (X), Met (M), and Ile (I) tRNA profiles. For the phenogram method, the PHYLIP (Felsenstein 2005) package was used to calculate Jukes–Cantor distances and build the neighbor-joining tree. Prediction of cellular localization for proteins was done by SecretomeP (Bendtsen et al. 2005). Metabolic reconstruction and functional classification were performed by running ASGARD (Alves and Buck 2007), using as general databases both KEGG (Ogata et al. 1999) and UniRef100 (Suzek et al. 2007). Further Clusters of Orthologous Genes (COG) comparisons with other Alcaligenaceae bacteria were done using RPSBLAST (Altschul et al. 1997) against the COG database (Tatusov et al. 1997), and significant P values were calculated using Ca. K. blastocrithidii as the representative TPE. All searches were performed using an E value cutoff of 1E−6.",
+      "sha256_texto_utf8": "5ed6a9c2f00c249102c1fcbd7c18ed8bfc4d8bace54ec677c9f1e11cd71eadae"
+    },
+    {
+      "fuente": "S237",
+      "apartado": "Overall Genomic Content",
+      "parrafo_directo_1based": 1,
+      "texto": "In this work, we sequence and characterize the genomes of five endosymbionts from trypanosomatid hosts. As previously suggested, the symbiotic association between ancestral trypanosomatids and Betaproteobacteria was probably the result of a single event that occurred in the late Cretaceous Period (Du et al. 1994; Teixeira et al. 2011), leading to tens of millions of years of symbiont and host co-evolution. Figure 1 presents the genome maps of Ca. K. crithidii and Ca. K. blastocrithidii, showing the typical bacterial features of GC skew and differential distribution of the protein-coding genes in the two chromosomal strands. As determined by comparing the 652 genes used for natural selection pressure analysis (discussed later), the genomes of the TPEs from Strigomonas hosts are quite similar and exhibit overall approximately 83% base sequence identity (with the highest similarity being ∼85%, between Ca. K. oncopeltii and Ca. K. galatii). The genomes of TPEs from Angomonas species exhibit lower, approximately 73% base sequence identity. However, the base sequences of the Strigomonas TPEs exhibit only approximately 65% identity to those of the Angomonas TPEs. All these findings are concordant with these organisms’ positioning and branch lengths in the phylogeny (fig. 2).\nFig. 1.—Genomic atlas of Candidatus Kinetoplastibacterium crithidii (A) and Ca. K. blastocrithidii (B). Tracks represent, from the outside to inside: genomic coordinates, in kbp; genes in the plus strand (defined as the strand where dnaA is located, blue); genes in the minus strand (red); rRNA genes in the plus strand; rRNA genes in the minus strand; tRNA genes in the plus strand; tRNA genes in the minus strand; GC content above or below average; GC skew.\nFig. 2.—Maximum likelihood supermatrix phylogeny (233 concatenated orthologs) of the Betaproteobacteria class, with Alpha- and Gammaproteobacteria as outgroups. For the Betaproteobacteria, families are indicated on the right of each clade. Numbers on branches represent bootstrap support (only support of 50 or greater shown). Black circles with white numbers mark the different betaproteobacterial orders: 1, Neisseriales; 2, Nitrosomonadales; 3, Gallionellales; 4, Methylophilales; 5, Hydrogenophilales; 6, Burkholderiales; 7, Rhodocyclales. The five endosymbionts sequenced in this work are represented in bold.",
+      "sha256_texto_utf8": "4e7b98bd7ef68d26d58ab8114793da50f992f175104d8ad508b3f26889a732dd"
+    },
+    {
+      "fuente": "S237",
+      "apartado": "Overall Genomic Content",
+      "parrafo_directo_1based": 2,
+      "texto": "The genomes of the TPEs are markedly reduced in size compared with their closest nonendosymbiotic relatives, being between 810 and 833 kbp in length and presenting 693–742 protein-coding genes, 43 (or 44, in Ca. K. crithidii) tRNA genes, 9 ribosomal RNA genes and 4, 7, and 20 pseudogenes in Ca. K. galatii, Ca. K. blastocrithidii, and Ca. K. oncopeltii, respectively; only one pseudogene was identified in each of the endosymbionts from Angomonas (table 1). In comparison, the genome of T. equigenitalis, the closest known relative of Ca. Kinetoplastibacterium (fig. 2), is over twice the size and bears over twice as many protein-coding genes as the TPE genomes. However, the number of structural RNA genes in the endosymbionts and T. equigenitalis is similar (∼40 tRNA genes and 3 rRNA clusters). The three CAT anti-codon tRNAs identified by tRNAscan could be confidently annotated as the initiator (fMet or X) tRNA, the elongator (Met or M), and a modified tRNA that is charged with isoleucine (Ile) instead of methionine, by using previously described methods (Silva et al. 2006). The presence of this modified tRNA is consistent with the presence in the genome of TilS (tRNA(Ile)-lysidine synthase), the enzyme responsible for the modification of a cytidine to lysidine. This modification is important because it allows the decoding of the AUA codon, for which no other tRNA was found in our predictions. These results were achieved unambiguously by the phenogram method, where the three different CAT tRNAs from the TPEs cluster deep within each of the three sequence types (data not shown); comparison of the TPE sequences with the three profiles available from Silva et al. were not as definitive when it came to the distinction of the Ile and Met CAT tRNAs, although the distinction of fMet was very clear, as already observed by those authors for other organisms. Besides these three cases, all other tRNAscan predictions have been confirmed by matches to the corresponding bacterial TFAM profiles, which could also more easily distinguish the Ile and Met CAT tRNAs. Other noncoding RNAs were also found, that is, transfer-messenger, RNAse P class A, CspA thermoregulator, small signal recognition particle, SucA motif, and alpha operon ribosome-binding site RNA. The CspA thermoregulator RNA was found in two copies, associated with the corresponding CspA family beta-ribbon cold shock proteins (two different orthologs), except in Ca. K. desouzaii where only the second CspA thermoregulator was predicted. Given that this species also presents both CspA protein orthologs, it is likely that the prediction failed—some of the other CspA-associated RNAs had scores very close to the minimum cutoff for prediction.\nTable 1Comparative Genome StatisticsCKblaCKcriCKdesCKgalCKoncTequiAxyloaGenome length820,029821,932833,125822,140810,1721,695,8607,359,146Overall GC %32.5530.9630.1732.3631.2337.4265.78Protein-coding genes7237307427266931,5566,815% of genome in genesb92.0391.9091.6891.8590.9293.4591.57rRNA genesc99999910tRNA genes43444343433860Other noncoding RNAs77677NDNDPseudogenes71142000Average gene lengthd1,0041,0101,0071,0121,0171,008986Average intergenic lengthb84858786968294Note.—CKbla, Candidatus Kinetoplastibacterium blastocrithidii; CKcri, Ca. K. crithidii; CKdes, Ca. K. desouzaii; CKonc, Ca. K. oncopeltii; Tequi, Taylorella equigenitalis; Axylo, Achromobacter xylosoxidans; ND, not determined.aAchromobacter xylosoxidans numbers include plasmid-located sequences.bIncludes protein-coding and RNA genes, and pseudogenes.cArranged in three identical clusters of the 16S, 23S, and 5S rRNA genes (except for A. xylosoxidans, where one of the clusters has a duplicated 5S gene).dOnly protein-coding genes.",
+      "sha256_texto_utf8": "56f587377be5b1e07e281b5edd86f5c7981723ab00e903d64b554dfd742cf74b"
+    },
+    {
+      "fuente": "S237",
+      "apartado": "Overall Genomic Content",
+      "parrafo_directo_1based": 3,
+      "texto": "The difference in genome size is much more marked in comparison with the free-living A. xylosoxidans, which presents a 7.36 Mbp genome with 6,815 protein-coding genes (both ∼9 times larger than the respective endosymbiont numbers), 10 rRNA (distributed in three clusters), and 60 tRNA genes. In contrast to many other bacteria, for example, Xu et al. (2007), the tRNA genes of the TPEs are not concentrated in large clusters. The distribution of the tRNA genes in the TPE genomes is nearly identical, with only one additional tRNA for proline present in Ca. K. crithidii, located isolated and starting at position 328,161 (fig. 1). Average gene and intergenic region lengths (∼1,000 and 82–96 bases, respectively) and amount of gene overlap are similar in all organisms analyzed, regardless of life-style. Almost all TPE protein-coding genes are single-copy. The exception—the EF-Tu gene—is duplicated in the TPE genomes. In Ca. K. galatii one of the copies (ST1E_0192) is present as a pseudogene, whereas both copies seem functional in the remaining four TPE genomes. It is not clear why the endosymbionts, in all other genomic aspects so reduced, would maintain two identical copies of this gene—although it would be tempting to speculate that these bacteria, which have also maintained the three ribosomal cluster copies customary in Betaproteobacteria and a high proportion of translation genes, still need to maintain high protein synthesis efficiency during at least part of their life cycle. The fact that one of them, the pseudogene in Ca. K. galatii, seems to be in the process of being lost suggests that this redundancy might not be essential.",
+      "sha256_texto_utf8": "b6855eeed38ae8ac8361c8cbc027649cde041757f3b387cfee0149c887a9860f"
+    },
+    {
+      "fuente": "S237",
+      "apartado": "Table 1 Comparative Genome Statistics",
+      "texto": "Table 1 Comparative Genome Statistics CKbla CKcri CKdes CKgal CKonc Tequi Axylo a Genome length 820,029 821,932 833,125 822,140 810,172 1,695,860 7,359,146 Overall GC % 32.55 30.96 30.17 32.36 31.23 37.42 65.78 Protein-coding genes 723 730 742 726 693 1,556 6,815 % of genome in genes b 92.03 91.90 91.68 91.85 90.92 93.45 91.57 rRNA genes c 9 9 9 9 9 9 10 tRNA genes 43 44 43 43 43 38 60 Other noncoding RNAs 7 7 6 7 7 ND ND Pseudogenes 7 1 1 4 20 0 0 Average gene length d 1,004 1,010 1,007 1,012 1,017 1,008 986 Average intergenic length b 84 85 87 86 96 82 94 N ote .—CKbla,  Candidatus  Kinetoplastibacterium blastocrithidii; CKcri,  Ca.  K. crithidii; CKdes,  Ca.  K. desouzaii; CKonc,  Ca.  K. oncopeltii; Tequi,  Taylorella equigenitalis ; Axylo,  Achromobacter xylosoxidans ; ND, not determined. a Achromobacter xylosoxidans  numbers include plasmid-located sequences. b Includes protein-coding and RNA genes, and pseudogenes. c Arranged in three identical clusters of the 16S, 23S, and 5S rRNA genes (except for  A. xylosoxidans , where one of the clusters has a duplicated 5S gene). d Only protein-coding genes.",
+      "sha256_texto_utf8": "5ab1f43ff4bcf76cb1a22fc9532529d44864c4421f68fd79cc969f20714e548a"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "INTRODUCTION",
+      "parrafo_directo_1based": 3,
+      "texto": "Angomonas deanei is a monoxenous trypanosomatid that lives throughout its life cycle as a commensal in the digestive tract of insects. Within the trypanosomatids, A. deanei belongs to the subfamily Strigomonadinae that contains besides Angomonas, the genera Strigomonas and Kentomonas (19, 20). All members of this subfamily contain a genomically reduced, β-proteobacterial endosymbiont of the Alcaligenaceae, called Candidatus Kinetoplastibacterium spp. (hereafter collectively referred to as Kinetoplastibacteria), that supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids (21–24). In A. deanei, a single transfer of an endosymbiont gene to the nucleus has been documented (22). However, the gene product, an ornithine cyclodeaminase, is not imported back into the endosymbiont but has acquired glycosomal localization (25). Large-scale import of nucleus-encoded proteins is not observed although a few proteins might be imported into the endosymbiont (25).",
+      "sha256_texto_utf8": "f1324e9e0290e5a2eb0aad0e4e9e358ba500e6de1f96df92f7930b1b2ebc9fd9"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "INTRODUCTION",
+      "parrafo_directo_1based": 4,
+      "texto": "Kinetoplastibacteria likely originated from a single endosymbiosis event around 40 to 120 million years ago (26). The symbiont lies free in the host cytosol surrounded by a bacterial inner and outer membrane but no additional host-derived membrane (27, 28). Neither a peptidoglycan (PG) layer surrounding the cell nor a division septum is visible by transmission electron microscopy (TEM); however, treatment of different members of the Strigomonadinae, including A. deanei, with β-lactam antibiotics that interfere with PG cross-linking, results in heavily distorted endosymbionts (27, 29). These findings suggest that a reduced PG layer can be formed. Similar to the plastid in monoplastidic algae and nitroplasts in B. bigelowii (6), there is strictly one endosymbiont per Strigomonadinae host cell that duplicates just before host cell division, indicating an advanced level of cellular integration (28, 30). However, for some strains within the Strigomonadinae, artificially aposymbiotic cells can be generated by antibiotics treatment if metabolites otherwise produced by the endosymbiont are externally provided (21, 29).",
+      "sha256_texto_utf8": "96915a95a12633de5ccd884dfcaa046259713af0a214e71f394fc57dc18ebf9c"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "INTRODUCTION",
+      "parrafo_directo_1based": 6,
+      "texto": "How the strict coordination of host and endosymbiont cell cycles in the Strigomonadinae is achieved is unknown. In Ca. K. crithidii, the endosymbiont of A. deanei, a number of bacterial division genes have been lost during reductive genome evolution (33) and FtsZ has been reported to distribute evenly throughout the endosymbiont based on immunofluorescence assay (IFA) and immunogold TEM analyses using antibodies raised against Escherichia coli FtsZ (34). The finding suggested that in A. deanei, FtsZ does not form the characteristic Z-ring, and instead an alternative, unknown mechanism for division is used. Recently, we identified a nucleus-encoded DLP, named ETP9 (short for endosymbiont-targeted protein 9) that localizes at the endosymbiont division site (ESDS) (25). ETP9 likely evolved in the Strigomonadinae via duplication of the common trypanosomatid DLP (referred to as AdDLP in A. deanei) that is probably involved in mitochondrial fission and endocytosis as its (recently duplicated) orthologs in Trypanosoma brucei (25, 35–37). However, attempts to generate ETP9 null mutants in A. deanei to study its function remained futile, suggesting an essential function of this protein (25).",
+      "sha256_texto_utf8": "5cb46dc357c2466badfda36a85a13b2a92b3d7196e01409445c71bbe4f10b222"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "INTRODUCTION",
+      "parrafo_directo_1based": 7,
+      "texto": "To test the hypothesis that ETP9 is a nuclear effector involved in endosymbiont division, we evaluated the capacity of Kinetoplastibacteria to divide autonomously by comparative genomics. We characterized the subcellular localization of ETP9 throughout the cell cycle and re-evaluated subcellular localization of the endosymbiont-encoded FtsZ using antibodies specifically raised against epitopes from A. deanei FtsZ. Furthermore, we studied the phenotype induced by ETP9 knockdowns. The results obtained unambiguously demonstrate that Kinetoplastibacteria lost their capacity to divide autonomously and characterize ETP9 as a nucleus-encoded effector that directly controls endosymbiont division.",
+      "sha256_texto_utf8": "7a0700d31675d2f6babeaf83592e6769234487dd8fea35eede7198eac239b083"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Kinetoplastibacteria lack most essential bacterial cell division genes",
+      "parrafo_directo_1based": 1,
+      "texto": "Since the ability of Kinetoplastibacteria to synthesize PG and form a division septum is uncertain, we analyzed the presence/absence of genes involved in these processes throughout the Kinetoplastibacteria and 25 other β-proteobacteria, including Ca. P. novymonadis, the endosymbiont of N. esmeraldas, plus an outgroup containing E. coli, Pseudomonas aeruginosa, Caulobacter vibrioides, and Myxococcus xanthus (Fig. 1 and table S1).",
+      "sha256_texto_utf8": "b2631fe3c568649342247c596f8ac54ab1aa7aa078865f3953d7d66bcd8ec901"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Kinetoplastibacteria lack most essential bacterial cell division genes",
+      "parrafo_directo_1based": 2,
+      "texto": "All enzymes required to (i) synthesize the soluble PG precursors, uridine 5′-diphosphate (UDP)–N-acetylglucosamine and UDP-N-acetylmuramyl pentapeptide (MurA, MurB, MurC, MurD, MurE, MurF, and DdlA), (ii) attach them to undecaprenyl phosphate at the inner leaflet of the cytoplasmic membrane resulting in the PG precursor lipid II (MraY and MurG), and (iii) flip lipid II to the periplasmic side [MurJ (38)], were found to be highly conserved throughout all bacteria analyzed including the Kinetoplastibacteria.",
+      "sha256_texto_utf8": "c8e712662d98fe1bcabced60524607b7b5d3bc7104a71e26391c3591c8a88285"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Kinetoplastibacteria lack most essential bacterial cell division genes",
+      "parrafo_directo_1based": 3,
+      "texto": "In rod-shaped bacteria, two distinct machineries exist to synthesize PG from lipid II during cell elongation and division, called the “elongasome” and the “divisome,” respectively (39, 40). During elongation, the dynamic filaments of the actin-like MreB serve as guides for PG synthesis at the sidewalls, locally guiding a complex of the glycosyltransferase RodA and the transpeptidase peptidoglycan-binding protein 2 (PBP2), that synthesize the glucan backbone and cross-link the peptide side chains of PG, respectively. MreC and MreD apparently regulate PG synthesis by affecting the activity of the RodA-PBP2 complex (41). RodZ helps to tether MreB filaments to the inner membrane. However, in E. coli, MreB also binds directly to the inner membrane and loss of RodZ is not lethal but results in adoption of a more spherical cell shape (42). In the Kinetoplastibacteria, all essential components of the elongasome are encoded and only RodZ is missing. The same pattern is observed for the closely related human pathogen Bordetella parapertussis. Together, the data suggest that Kinetoplastibacteria are autonomous for PG biosynthesis during cell elongation.",
+      "sha256_texto_utf8": "b00798aa8080ff58425c9a1892ae71d4f3ad94adfefe7d8f974a172bed5fbc0b"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Kinetoplastibacteria lack most essential bacterial cell division genes",
+      "parrafo_directo_1based": 4,
+      "texto": "During cell division, the divisome orchestrates the coordinated invagination of the inner and outer membrane and the generation of an ingrowing annulus of septal PG that represents an integral component of the constricting septal ring. The Z-ring formed by FtsZ serves as the primary guide for divisome assembly (13–15). The position of the Z-ring is determined by the Min system, composed of the proteins MinC, MinD, and MinE (43). Both, the Min system and FtsZ are conserved throughout the Kinetoplastibacteria. However, FtsZ cannot attach to the membrane by itself and needs to bind to membrane-associated proteins to organize into the Z-ring. In E. coli, these membrane tethers include FtsA and ZipA (44). Although FtsA is present in all bacteria analyzed, it is missing in five of six Kinetoplastibacteria and is only present in Ca. K. sorsogonicusi, the endosymbiont of Kentomonas sorsogonicus (Fig. 1). ZipA is in general poorly conserved and missing in all bacteria analyzed outside of the γ-proteobacteria (table S1).",
+      "sha256_texto_utf8": "dd4c015539dca8e55eaffb2f2a84776bedb91c45f72850d742588bff2d05ee1d"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Kinetoplastibacteria lack most essential bacterial cell division genes",
+      "parrafo_directo_1based": 5,
+      "texto": "In E. coli, the divisome consists of over 30 proteins. In addition to FtsZ, FtsA, and ZipA, seven of these proteins form the core division machinery (40, 44). Cells lacking any one of these core proteins form long filaments with several nucleoids before dying. These essential proteins are (i) the glycosyltransferase FtsW and the transpeptidase PBP3 that form a PG synthesizing complex (45); (ii) the proteins FtsQ, FtsL, and FtsB that form the FtsBLQ subcomplex, which recruits FtsW-PBP3 to the division septum and likely regulates its activity (46); (iii) FtsK, a multispanning transmembrane protein that coordinates chromosome segregation with cell division (47); and (iv), FtsN, the last core protein to arrive at the division septum, which helps to trigger cell constriction (48). Outside of the Kinetoplastibacteria, these essential divisome components are highly conserved throughout the β-proteobacteria with only FtsL missing in three of the analyzed free-living species. Although not well conserved in sequence, FtsN-like proteins that are structural and functional homologs of FtsN are conserved throughout proteobacteria (49). In the Kinetoplastibacteria, however, almost all core divisome proteins besides FtsZ are missing. FtsK is present in five of six Kinetoplastibacteria, missing only in Ca. K. sorsogonicusi, which, in turn, encodes copies of FtsA and an FtsN-like protein that are both missing in all other Kinetoplastibacteria. PBP1B, which is an additional PG synthase found in E. coli at the division septum (40) is missing in all bacteria analyzed outside of the γ-proteobacteria (table S1). None of the divisome genes missing in the Kinetoplastibacteria appears to be transferred into the nucleus. Blastp analyses using the Taylorella equigenitalis orthologs against proteins predicted from the A. deanei nuclear genome chromosome-level assembly (50) (E value cutoff of 1.0 × 10−6) resulted in no hits. The endosymbiont of N. esmeraldas, Ca. P. novymonadis, that divides more autonomously, has a complete set of core divisome components (Fig. 1).",
+      "sha256_texto_utf8": "cf72553157852cae1b46819ee6eb91a69a1133c5ae0cc74ee6ec79c676c81426"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Kinetoplastibacteria lack most essential bacterial cell division genes",
+      "parrafo_directo_1based": 6,
+      "texto": "The division septum is finally split into two layers that become part of the two newly formed cell poles by the action of PG hydrolases. In E. coli, the most prominent proteins with this function are the N-acetylmuramyl-l-alanine amidases AmiA, AmiB, and AmiC (51). One or several amidases are conserved throughout all bacteria analyzed including the Kinetoplastibacteria.",
+      "sha256_texto_utf8": "1b168705598a5988d1adb8eb2c7001e12c44a897d8759253779e28c3d3b57c01"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Gene losses in Kinetoplastibacteria imply loss of autonomous division capacity",
+      "parrafo_directo_1based": 1,
+      "texto": "In contrast to the elongasome, the divisome is nearly completely lost in the Kinetoplastibacteria (Fig. 1). Gene losses included ftsW and ftsI, which encode the PG synthase complex responsible for septal PG biosynthesis. Thus, a division septum cannot be formed by endosymbiont-encoded enzymes, strongly suggesting a loss of division autonomy. Similar genome reduction patterns are not observed in any of the remaining β-proteobacterial genomes analyzed including the genome of the endosymbiont Ca. P. novymonadis that contains a reduced, yet slightly larger genome than the Kinetoplastibacteria [~1.2 Mbp versus 0.83 to 0.74 Mbp (24, 72)] and shows a more independent division behavior inside of its trypanosomatid host. Also, the closest known relatives of the Kinetoplastibacteria, bacteria of the genus Taylorella, encode an almost complete set of core divisome components, lacking only FtsL, which does not seem to interfere with their ability to divide. Both species in this genus are pathogens populating the urogenital tract of Equidae, at least T. equigenitalis has a facultative intracellular lifestyle, and both feature relatively small genomes of ~1.6 Mbp, encoding ~1.500 proteins (73). Thus, loss of the nearly entire core divisome appears to have occurred specifically in the Strigomonadinae-associated common ancestor of the Kinetoplastibacteria with a little variation between the species. Together, these findings suggest that the host evolved nuclear factors that compensate for the loss of bacterial division genes, restoring the ability of the endosymbiont to divide inside the host cell.",
+      "sha256_texto_utf8": "9315d69fb80ba3bacec7f73b98443c59bec6057fd69ce881f8336f1816161e56"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "FtsZ and ETP9 show cell cycle–dependent localization at the ESDS",
+      "parrafo_directo_1based": 1,
+      "texto": "To test whether the localization of recombinant ETP9 at the ESDS depends on the cell cycle stage, we first characterized the A. deanei cell cycle by microscopic analysis of cells expressing the endosymbiont marker mS-ETP1 (25, 52). As no methods are available yet to synchronize the culture or immobilize division-competent cells allowing for live-cell imaging, the typical cell cycle stages were reconstructed from epifluorescence microscopic analysis of >1000 fixed cells from an actively growing culture (Fig. 3, A and B).",
+      "sha256_texto_utf8": "1d4001d6307b9b38808b0e4db3d19a85be3d97fb5ebf80b106923e8c04a23324"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "FtsZ and ETP9 show cell cycle–dependent localization at the ESDS",
+      "parrafo_directo_1based": 2,
+      "texto": "Almost 90% of these cells showed the “normal state” containing one nucleus, one kinetoplast, and one endosymbiont (1N1K1S). Initially, the endosymbiont appears compact and peanut shaped (stage 1). Then, it becomes slightly elongated (stage 2). Next, the endosymbiont divides (1N1K2S; stage 3). Although the two endosymbionts still touch each other, this stage can be identified by a very strong apparent constriction between the two symbionts and/or a slightly tilted position of two symbionts toward each other. In stage 4, the kinetoplast divides and the nucleus increases in size. Cells with two completely separated kinetoplasts were never observed in this stage; however, its shape changes from spherical to two overlapping spheres or a rod. In stage 5, the nucleus divides. When cells reach stage 6, they take on a “heart shape” and complete separation of the two kinetoplasts starts, concomitantly moving to the posterior end of the cell through the gap between the two nuclei. In stage 7, the cells elongate again and cytokinesis proceeds from the anterior end of the cell where a second flagellum formed to the posterior end (stages 7 to 9). At the end of this process, both protist cells contain one nucleus, one kinetoplast, and one endosymbiont again.",
+      "sha256_texto_utf8": "701c3466471e45e03fd9d859454a59ec8d19dcd0dcf57a5c99d9dcd31125afe4"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "FtsZ and ETP9 show cell cycle–dependent localization at the ESDS",
+      "parrafo_directo_1based": 3,
+      "texto": "Next, we characterized the subcellular localization of recombinant ETP9 and the conserved endosymbiont-encoded FtsZ over the cell cycle. To this end, we generated antibodies against two nonoverlapping peptides of A. deanei FtsZ (α-FtsZpepC and α-FtsZpepInt) and established that they show avid and specific binding to FtsZ in Western blots on A. deanei lysate (fig. S2). IFA using α-FtsZpepC and autofluorescence of A. deanei cells coexpressing eGFP-ETP9 with the endosymbiont marker mS-ETP1 (Fig. 3C) demonstrated that initially neither FtsZ nor ETP9 localizes at the ESDS (stage 1a). Then, FtsZ arrives at the ESDS (stage 1b; 13.5% of the cells). At the end of stage 1 (stage 1c), a very weak eGFP-ETP9 signal can be observed that colocalizes with FtsZ (white arrow in the magnified micrograph of the green channel). During stage 2 (4% of the cells), the eGFP-ETP9 signal becomes stronger and still colocalizes with FtsZ at the ESDS of the elongated bacterium. The same pattern is observed when using cells endogenously expressing V5-ETP9 instead of overexpressing eGFP-ETP9 (Fig. 3D).",
+      "sha256_texto_utf8": "096c7a325f3efcdad5315330b31b25b91dc5b0ff050af941826a1df5d739b945"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "FtsZ and ETP9 show cell cycle–dependent localization at the ESDS",
+      "parrafo_directo_1based": 4,
+      "texto": "In later stages (3 to 7), FtsZ and also eGFP-ETP9 migrate to the new constriction sites of the freshly divided endosymbionts, but largely disappear in stages 8 to 9 (fig. S2C). However, this behavior can only be detected in the eGFP-ETP9–overexpressing line, but not the endogenously v5-tagged cell line (Δetp9v5-etp9/Δetp9v5-etp9). It is not entirely clear if this difference represents an artifact from ETP9 overexpression or the eGFP tag or is owing to a reduced detectability of proteins in IFA with two different primary antibodies.",
+      "sha256_texto_utf8": "1490782ea6da4c04b43aa256431cde60c29ff2d2bfec40e16b0c1bba5396c8c9"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Symbiotic cells with reduced ETP9 levels show a weak division phenotype",
+      "parrafo_directo_1based": 1,
+      "texto": "To test the hypothesis that ETP9 is functionally involved in endosymbiont division, we tried earlier to generate ETP9 null mutants. However, although heterozygous etp9 deletion mutants (Δetp9/etp9) could be obtained, generation of homozygous null mutants (Δetp9/Δetp9) failed (25). Also changing the strategy using the gene sequence of the remaining etp9 copy instead of its flanking regions (fr) for homologous recombination (resulting in premature stop codons after amino acid position 372 or 357 of the 680–amino acid protein; see maps in Fig. 4A and fig. S3) did not result in homozygous null mutants. We have shown before that the endosymbiont appears essential for A. deanei strain ATCC PRA-265 and generation of aposymbiotic cells by antibiotics treatment failed under all growth conditions tested. Together, these data suggest that ETP9 is essential for endosymbiont maintenance and hence, for survival of the protist.",
+      "sha256_texto_utf8": "255837fd9716f58e08004402d9243138d78bf8c1d579acf102e20d9553757d05"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Symbiotic cells with reduced ETP9 levels show a weak division phenotype",
+      "parrafo_directo_1based": 2,
+      "texto": "However, previously an aposymbiotic A. deanei strain has been generated from a parental strain apparently less dependent on the endosymbiont (21). We obtained this aposymbiotic strain, ATCC 30969, from the American Type Culture Collection (ATCC). Although it grows slower than the symbiotic strain, it can be maintained in brain heart infusion (BHI) medium containing hemin and horse serum (fig. S3). We argued that if loss of ETP9 is lethal because it is essential for endosymbiont maintenance, it should be dispensable in the aposymbiotic strain. Using the same transfection strategy that remained futile for the symbiotic strain readily yielded homozygous etp9 null mutants (Δetp9hyg/Δetp9neo) for the aposymbiotic strain (Fig. 4, A and B), which appeared by light microscopy identical to the aposymbiotic Wt (fig. S3).",
+      "sha256_texto_utf8": "2db04cfd941a3131128a8d6607542f322989c773369464ecc442c77992e11610"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Symbiotic cells with reduced ETP9 levels show a weak division phenotype",
+      "parrafo_directo_1based": 3,
+      "texto": "Microscopic quantification of cells that are in division versus the normal state (1N1K) did not show clear differences between aposymbiotic Wt and heterozygous or homozygous etp9 deletion mutants (Fig. 4C, left graph and micrographs). We attribute the relatively high number of cells in which only one Hoechst 33342–stained structure can be seen in both, Wt and mutant cells (category “unclear”), to the smaller cell size of the aposymbiotic compared to symbiotic cells resulting in frequent overlapping of nucleus and kinetoplast and thus loss of optical resolution of the two structures.",
+      "sha256_texto_utf8": "696da38046cc4ef3ce50413a81b1e5327edfbc96766a3b7418a29b743046c5d5"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Symbiotic cells with reduced ETP9 levels show a weak division phenotype",
+      "parrafo_directo_1based": 4,
+      "texto": "When the same quantitative microscopic analysis was performed for two independently generated symbiotic heterozygous etp9 deletion strains (Δetp9neo/etp9), a slight difference was observed between Wt and mutant cells (Fig. 4C, middle graph). Although in both, Wt and etp9 deletion strains, >90% of the cells showed either the “normal” 1N1K1S arrangement or one of the described division stages (1N1K2S, 1N2K2S, or 2N2K2S), a low percentage of mutant cells had either no symbiont (4.3 and 6.1%) or more than two endosymbionts often not properly separated or with a filamentous or distorted shape (1.5 and 1.2% in the two mutant cell lines). In the Wt, cells without endosymbiont or more than two/filamentous endosymbionts were virtually not observed [only in 0.2% of >400 cells analyzed no endosymbiont was detected by fluorescence in situ hybridization (FISH)]. The phenotype was more pronounced in the Δetp9egfp-etp9/Δetp9egfp-etp9 cell line with 12.5 and 10% of the cells showing no endosymbiont or elevated numbers of endosymbionts, respectively, and the phenotype was almost back to Wt in the Δetp9v5-etp9/Δetp9v5-etp9 cell line (Fig. 4C, right graph).",
+      "sha256_texto_utf8": "b887e03fe47e44bb34229bd01b77a4e477551f67f0d4c83be18d9328ea508c0e"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Symbiotic cells with reduced ETP9 levels show a weak division phenotype",
+      "parrafo_directo_1based": 5,
+      "texto": "Also, with the help of TEM, Δetp9neo/etp9 cells with aberrant shapes and possibly numbers of endosymbionts could be clearly seen, which was never observed in the Wt; however, since only a single plane was analyzed, endosymbiont number per cell cannot be clearly inferred with this method (Fig. 4D and fig. S4). Together, these results suggested that the reduced etp9 gene dosage in the Δetp9neo/etp9 mutant results in a protein level reduction that affects proper endosymbiont division in a low percentage of cells. In line with this interpretation, quantitative polymerase chain reaction (qPCR) analysis revealed a 0.7- and 0.8-fold reduction of etp9 mRNA levels in the heterozygous etp9 deletion mutants of the symbiotic and aposymbiotic strain, respectively, although this reduction did not reach the P = 0.05 significance level (Fig. 4E). As expected, complete absence of etp9 mRNA was found for homozygous etp9 null mutants (aposymbiotic cell line).",
+      "sha256_texto_utf8": "ce6222545276552ced5f25e8797cd181327e84006cf95d35366d9947bb941432"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Symbiotic cells with reduced ETP9 levels show a weak division phenotype",
+      "parrafo_directo_1based": 6,
+      "texto": "All attempts to isolate and cultivate heterozygous etp9 deletion mutants that lost the endosymbiont by limiting dilutions in BHI medium supplemented with hemin and horse serum or a 1:1 mixture of the same medium with spent medium or spent medium only (produced using symbiotic Wt culture) failed, further supporting the obligate nature of the endosymbiont in A. deanei strain ATCC-PRA 265.",
+      "sha256_texto_utf8": "dfda25256dae23945a83a263bc1ee97dd1a5ec8499c63e70e89f2eb59d31e293"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "ETP9 knockdowns resulted in filamentous endosymbionts in distorted host cells",
+      "parrafo_directo_1based": 1,
+      "texto": "To directly observe the effect of ETP9 depletion in A. deanei, we transfected morpholino antisense oligonucleotides (MAOs) specific against etp9 into the symbiotic and aposymbiotic Wt cells to block etp9 mRNA translation. This approach has not been used before in A. deanei but has been used successfully to generate specific gene knockdowns in diverse protists including trypanosomes (55–57). Twenty-four hours after independent transfections with two nonoverlapping MAOs against etp9, MAOetp9-1, and MAOetp9-2 (Fig. 5A), symbiotic cells showed a clear growth inhibition accompanied by an impairment in endosymbiont division resulting in filamentous endosymbionts in strongly distorted protist cells as well as protists without endosymbionts (Fig. 5, B and C, upper rows). No effect on growth or morphology of the aposymbiotic cells was found following the same treatment (Fig. 5, B and C, lower rows).",
+      "sha256_texto_utf8": "38f940d0c92180945e9448aa171cd73d828497a4409d93a54946a3238a14aa87"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "ETP9 knockdowns resulted in filamentous endosymbionts in distorted host cells",
+      "parrafo_directo_1based": 2,
+      "texto": "Knockdown of α-tubulin using the same protocol with the α-tubulin–specific MAOtub (Fig. 5A), which was performed as a positive control, resulted in symbiotic and aposymbiotic cells in a clear growth inhibition and enlarged, roundish protists (Fig. 5, B and C). A similar phenotype described as “FAT cells” has been observed in T. brucei following α-tubulin ablation by RNAi (58). Both, symbiotic and aposymbiotic A. deanei Wt cells that were mock treated with water replacing MAOs in the transfection protocol, recovered fast from transfection and showed no obvious phenotype (Fig. 5, B and C). The experiment was repeated twice with virtually the same results.",
+      "sha256_texto_utf8": "6ee7ef0722d18c0af3e13d273b48af8c930298f5159eda5a7af43871b5ee5c2c"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "ETP9 knockdowns resulted in filamentous endosymbionts in distorted host cells",
+      "parrafo_directo_1based": 3,
+      "texto": "Next, we repeated the ETP9 knockdowns using MAOetp9-1 and MAOetp9-2 in a strain expressing the endosymbiont marker mS-ETP1 for better visualization of the endosymbiont. Twenty-four hours post-transfection, the same phenotype as in the ETP9 knockdowns in Wt background was observed. For both MAOs, the vast majority of protist cells were heavily distorted in shape and contained filamentous endosymbionts or lost the endosymbiont (Fig. 5D and fig. S5). In addition, we used IFA to investigate the subcellular localization of the endosymbiont-encoded FtsZ following ETP9 knockdown and found FtsZ localized in several distinct foci along the filamentous endosymbionts (Fig. 5D), suggesting that several Z-rings form in these cells.",
+      "sha256_texto_utf8": "60a42f90dc88c8aea5f6ed8d3f8dbed4bc53c1555765113bd822f78ca60fc9eb"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "ETP9 is a nucleus-encoded effector essential for endosymbiont division",
+      "parrafo_directo_1based": 1,
+      "texto": "In a previous study, we identified the Strigomonadinae-specific DLP, ETP9, as a candidate protein to be involved in endosymbiont division (25). Here, we present several lines of evidence that unambiguously characterize ETP9 as a nuclear effector protein that is essential for endosymbiont division. This claim is based on the following findings.",
+      "sha256_texto_utf8": "148f3f5449cbb2484ca33bc93b068e3c97ecf769d2f8ba5955d5685144073775"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "ETP9 is a nucleus-encoded effector essential for endosymbiont division",
+      "parrafo_directo_1based": 2,
+      "texto": "(i) Recombinant ETP9 is recruited to the ESDS in a cell cycle–dependent manner (Fig. 3C) and appears to form a ring that constricts as endosymbiont division progresses (Fig. 2B). (ii) Homozygous etp9 deletion mutants can be readily obtained in aposymbiotic, but, using the same transfection strategy, not in symbiotic A. deanei cell lines where ETP9 appears essential (Fig. 4, A and B). (iii) In heterozygous etp9 deletion mutants in the symbiotic cell line, which contain reduced etp9 mRNA levels, a low percentage of cells shows aberrant endosymbiont numbers and/or shapes (Fig. 4, C to E). (iv) MAO-induced ETP9 depletions of symbiotic A. deanei cells result in the majority of protists in either filamentous endosymbionts or complete loss of the endosymbiont (Fig. 5, C and D, and fig. S5).",
+      "sha256_texto_utf8": "3f6b2118d3c8b033c3c6f4e0bb4ba718b38bad46ed7d6fa81a06fe113e734bc9"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "ETP9 is a nucleus-encoded effector essential for endosymbiont division",
+      "parrafo_directo_1based": 3,
+      "texto": "Furthermore, we found that endosymbiont division is a precondition for proper cytokinesis of the protist cell. A. deanei cells in which the endosymbiont cannot divide are heavily distorted and can be several times the size of Wt cells (Fig. 5C and fig. S5). Aposymbiotic daughter cells that eventually form from a mother cell with a division-impaired endosymbiont show abnormal shapes and sizes and sometimes appear to lack genetic compartments. Nevertheless, successful endosymbiont division does not seem to represent a strict checkpoint for host cytokinesis as described for some algae with primary plastids. In the glaucophyte Cyanophora paradoxa and the red alga Cyanidioschyzon merolae, mitosis is only initiated after successful division of the plastid (74).",
+      "sha256_texto_utf8": "d6f4b39fd3889ef914f7c425c4c597196f4579f0721c36ab6d5853eb0e101ad3"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "ETP9 is a nucleus-encoded effector essential for endosymbiont division",
+      "parrafo_directo_1based": 4,
+      "texto": "Last, our data suggest that endosymbiont division is the primary and likely only function of ETP9. ETP9 evolved in the Strigomonadinae and is not found in trypanosomatids without endosymbiont (25). In the aposymbiotic strain, etp9 null mutants could be readily obtained and neither these nor MAO-induced ETP9 knockdowns showed any obvious phenotypes by light microscopy here (Figs. 4, A to C, and 5, B and C; and fig. S3). Whether etp9 deletion is associated with any ultrastructural changes in the aposymbiotic cell has not been analyzed in detail yet. However, recombinant ETP9 shows a very specific localization at the ESDS plus dilute cytosolic signals but is never observed in secondary foci on other membranes. This localization pattern is very different from the one observed for the common trypanosomatid ETP9 paralog, AdDLP. AdDLP is observed mostly next to the kinetoplast (Fig. 2A, micrograph 4), resembling the strong signal in IFA studies of its ortholog, TbDLP, next to the kinetoplast reported for T. brucei (36).",
+      "sha256_texto_utf8": "bb1f8920c1f3b0e2b6fcd7bf7987b3752bc0a39994bfdcd1b8a4a6778657e4fe"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Kinetoplastibacteria are in the gray zone between endosymbiont and organelle",
+      "parrafo_directo_1based": 1,
+      "texto": "Together, our data characterize the Kinetoplastibacteria as an intriguing intermediate between a genetically autonomous bacterial endosymbiont and a genetically integrated organelle. Although a dedicated import system for nucleus-encoded proteins apparently has not evolved (25), Kinetoplastibacteria lost essential components of the bacterial cell division machinery that are vital for their ability to propagate. These losses are functionally compensated by at least one nucleus-encoded protein, ETP9, that became specialized for endosymbiont division and likely forms part of a more complex endosymbiont division machinery comprising endosymbiont-encoded and further nucleus-encoded components. Whether the nucleus-encoded components interact with the endosymbiont exclusively from the outside, as assumed for ETP9, or penetrate also into the periplasm (possibly the predicted PG hydrolase ETP7) or the bacterial cytosol is currently unknown.",
+      "sha256_texto_utf8": "f88030452b205122993912066f7b5688b44d89c9e55daecc6fb86fd7400a84ce"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Kinetoplastibacteria are in the gray zone between endosymbiont and organelle",
+      "parrafo_directo_1based": 2,
+      "texto": "The chimeric endosymbiont division machinery of dual genetic origin that evolved evinces some remarkable similarities with plastid and mitochondrial division machineries (e.g., the use of a combination of the bacterial FtsZ and a eukaryote-derived DLP). However, it also shows that no endosymbiotic gene transfer of division-related genes is required to establish nuclear control over endosymbiont division, but it suffices that functions essential for cell division are lost from the endosymbiont genome and compensated for by neo-functionalized host genes.",
+      "sha256_texto_utf8": "5c7ccc29fcca329d7d0f6291dcedd0737339ed055fd96b78fdddaae0b3778542"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Microbial strains and growth conditions",
+      "parrafo_directo_1based": 1,
+      "texto": "A. deanei ATCC PRA-265 (symbiotic strain) and A. deanei ATCC 30969 (aposymbiotic strain) were obtained from the ATCC (https://atcc.org/). Both strains were grown in BHI (Sigma-Aldrich) medium supplemented with hemin (10 μg/ml; Sigma-Aldrich) at 28°C. For aposymbiotic strains, the medium was additionally supplemented with 10% (v/v) horse serum (Sigma-Aldrich). Cultures were passaged twice a week, once they reached a cell density of 1 × 108 cells/ml for the symbiotic strain and 1 × 107 cells/ml for the aposymbiotic strain. Cell counting was performed with a Multisizer 4e cell counter (Beckman Coulter). For plasmid amplification, E. coli TOP10 cells were used, grown in lysogeny broth (LB) medium containing ampicillin (100 μg/ml).",
+      "sha256_texto_utf8": "fcd626e800584f37ed6deb0cda629eef13e7d82c8d27cca2ae81e93d52860388"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Generation of specific gene knockdowns",
+      "parrafo_directo_1based": 1,
+      "texto": "A. deanei cells (1 × 107) were harvested and transfected with 2 μl (final concentration, 100 μM) of MAOs (MAOetp9-1: 5′-ATGTGGAATATCTAT-GAGGATTTGT-3′; MAOetp9-2: 5′-GTTTTGTGCTGTTTTTCAGGC-GATT-3′; and MAOtub: 5′-TGAATGCAGATAGCCTCACGCATGG-3′ synthesized by Gene Tools, LLC, Philomath, Oregon and dissolved in autoclaved MilliQ water) or as a negative control, with 2 μl of autoclaved MilliQ water alone according to the transfection protocol described above. After transfection, cells were transferred to 5-ml BHI medium supplemented with hemin and horse serum (for all strains) and incubated at 28°C. Eight hundred microliters of samples were collected at 6, 12, and 24 hours post-transfection and fixed with 4% (w/v) PFA (final concentration). Hoechst 33342 staining and fluorescence microscopy was performed as described before. Cells were also counted at each time point using the Multisizer 4e cell counter (Beckman Coulter).",
+      "sha256_texto_utf8": "64d7cec2398e4defc02255d7fc0df78dafa74d2ef1d0bf82613707bbd5739868"
+    },
+    {
+      "fuente": "S239",
+      "apartado": "Divisome gene analysis",
+      "parrafo_directo_1based": 1,
+      "texto": "To analyze presence/absence patterns of genes involved in PG biosynthesis, cell elongation, and division, all six available genomes from the Kinetoplastibacteria, plus the genome sequences of further 25 β-proteobacteria along with the genomes of E. coli, P. aeruginosa, C. vibrioides, and M. xanthus (as outgroup) were downloaded from National Center for Biotechnology Information (www.ncbi.nlm.nih.gov/datasets/genome; for species names, strains, and accession numbers, see table S1). Clusters of orthologous proteins (orthogroups) were generated using the OrthoFinder software version 2.5.5 (86). OrthoFinder assigned 113,750 genes (91.1% of total) to 9355 orthogroups. Orthogroups were inspected manually for the annotations of the included genes and the corresponding resolved tree. When an orthogroup contained functionally divergent paralogs, affiliation of the various members to the functionally divergent subgroups was determined on the basis of the tree morphology.",
+      "sha256_texto_utf8": "9a8e9e4817552c4658847e0feda8e606b3e441d8d430861c071c40c4ab13202c"
+    }
+  ],
+  "comprobaciones_mecanicas": [
+    {
+      "comprobacion": "C-2911: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2911: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2911: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2912: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2912: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2912: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2913: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2913: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2913: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2914: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2914: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2914: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2915: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2915: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2915: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2916: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2916: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2916: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2917: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2917: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2917: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2918: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2918: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2918: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2919: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2919: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2919: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2920: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2920: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2920: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2921: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2921: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2921: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2922: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2922: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2922: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2923: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2923: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2923: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2924: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2924: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2924: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2925: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2925: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2925: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2926: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2926: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2926: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2927: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2927: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2927: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2928: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2928: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2928: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2929: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2929: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2929: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2930: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2930: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2930: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2931: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2931: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-2931: ID no existe en canon",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-1032: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-1032: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-1032: preimagen canónica íntegra",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-1035: hash nuevo exacto",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-1035: doce campos",
+      "resultado": true
+    },
+    {
+      "comprobacion": "C-1035: preimagen canónica íntegra",
+      "resultado": true
+    },
+    {
+      "comprobacion": "docs/auditorias/PROPUESTA_AUTOR_CONSUMIDORES_C1030_FASE2_2026-09-27.json: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/00.csv: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/01.csv: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/02.csv: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/03.csv: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/04.csv: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/05.csv: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/06.csv: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/07.csv: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/08.csv: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/09.csv: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/10.csv: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/11.csv: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/12.csv: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/13.csv: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/14.csv: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/15.csv: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml: bytes e identidad finales",
+      "resultado": true
+    },
+    {
+      "comprobacion": "docs/auditorias/PROPUESTA_AUTOR_CONSUMIDORES_C1030_FASE2_2026-09-27.json: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/00.csv: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/01.csv: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/02.csv: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/03.csv: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/04.csv: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/05.csv: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/06.csv: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/07.csv: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/08.csv: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/09.csv: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/10.csv: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/11.csv: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/12.csv: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/13.csv: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/14.csv: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "data/afirmaciones/15.csv: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml: barrido final de identidad",
+      "resultado": true
+    },
+    {
+      "comprobacion": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml: barrido final de identidad",
+      "resultado": true
+    }
+  ],
+  "fallos": 0,
+  "limite": "La fixture captura identidades y transcripciones. No confunde coincidencia/hash con soporte científico ni firma consumidores o censo global.",
+  "autor_propuesta": "/root/inspeccion_relojes",
+  "fixture": "docs/auditorias/fixtures/captura_raiz_nucleo_c1030_fase2_20260927.py",
+  "adjudicaciones_nominales": [
+    {
+      "fila": "C-2911",
+      "dictamen": "CONFORME_NOMINAL",
+      "localizadores": "S237, Overall Genomic Content P2 y Genome Sequencing… P1",
+      "razon": "El intervalo 810–833 kbp corresponde a cinco genomas, no al individuo CKcri. Ensamblaje/cierre es reconstrucción de secuencia, no citometría; la unidad y el alcance se conservan."
+    },
+    {
+      "fila": "C-2912",
+      "dictamen": "CONFORME_NOMINAL",
+      "localizadores": "S239, Results Kinetoplastibacteria… P4–5 y Discussion Gene losses… P1",
+      "razon": "La pérdida de casi todo el divisoma es una interpretación expresa del análisis comparativo. Conserva calificadores y excepciones FtsZ/FtsK/FtsA/FtsN-like; no equivale a pérdida de todos los componentes ni a una fecha observada."
+    },
+    {
+      "fila": "C-2913",
+      "dictamen": "CONFORME_NOMINAL",
+      "localizadores": "S237, Introduction P4 y Organisms and Growth Conditions P1",
+      "razon": "La lista terminada en respectively enlaza A. deanei con Ca. K. crithidii y Methods identifica TCC036E. No se extrapola ese identificador a PRA-265 o ATCC 30969."
+    },
+    {
+      "fila": "C-2914",
+      "dictamen": "CONFORME_NOMINAL",
+      "localizadores": "S237, Introduction P4",
+      "razon": "El autor elige A. xylosoxidans como representante de vida libre; señala además vida asociada a humanos y oportunismo. La fila registra el papel comparativo, no exclusividad ecológica ni parentesco más próximo."
+    },
+    {
+      "fila": "C-2915",
+      "dictamen": "CONFORME_NOMINAL",
+      "localizadores": "S237, Overall Genomic Content P3 y Table 1 nota a",
+      "razon": "7.36 Mbp figura en el párrafo y la nota incluye secuencias plasmídicas. La nueva redacción limita el método a secuencia incorporada a la comparación, sin afirmar que Alves secuenció el comparando."
+    },
+    {
+      "fila": "C-2916",
+      "dictamen": "CONFORME_ATRIBUCION_LIMITADA",
+      "localizadores": "S237, Overall Genomic Content P1",
+      "razon": "Registra probablemente Cretácico tardío y atribución a Du/Teixeira, sin convertirlo en Ma ni fingir lectura de calibraciones originales. La otra edad de S239 permanece separada."
+    },
+    {
+      "fila": "C-2917",
+      "dictamen": "CONFORME_DOCUMENTAL_LIMITADO",
+      "localizadores": "S237, Table 1 Genome length/CKcri y abreviaturas, dentro de Overall Genomic Content",
+      "razon": "821,932 consta literalmente en la columna correcta. No aparece unidad impresa en cabecera/fila; no se aprueba como bp. El apartado añadido es correcto y el límite de adjudicación permanece explícito."
+    },
+    {
+      "fila": "C-2918",
+      "dictamen": "CONFORME_ATRIBUCION_LIMITADA",
+      "localizadores": "S239, Introduction P4",
+      "razon": "Alrededor de 40 a 120 millones de años es la posición introducida con likely y around y referencia 26. La fila no afirma reloj propio, recuento de orígenes ni equivalencia con la pareja experimental."
+    },
+    {
+      "fila": "C-2919",
+      "dictamen": "CONFORME_ATRIBUCION_LIMITADA",
+      "localizadores": "S239, Introduction P3",
+      "razon": "La fuente atribuye aporte de heme a Kinetoplastibacteria asociados a Strigomonadinae. Se conserva como posición introductoria, no un ensayo nuevo, flujo medido ni propiedad experimental adjudicada a una cepa individual."
+    },
+    {
+      "fila": "C-2920",
+      "dictamen": "CONFORME_ATRIBUCION_LIMITADA",
+      "localizadores": "S239, Introduction P3",
+      "razon": "Purines se encuentra expresamente en la lista de aportes; el ámbito y la dependencia de trabajos previos se explicitan. La palabra no se sustituye por purina concreta no identificada."
+    },
+    {
+      "fila": "C-2921",
+      "dictamen": "CONFORME_ATRIBUCION_LIMITADA",
+      "localizadores": "S239, Introduction P3",
+      "razon": "Vitamins es la clase expresamente mencionada; la proposición no inventa especies moleculares ni cantidades, y no declara releído el ensayo original."
+    },
+    {
+      "fila": "C-2922",
+      "dictamen": "CONFORME_ATRIBUCION_LIMITADA",
+      "localizadores": "S239, Introduction P3",
+      "razon": "Amino acids está en la lista expresa. Mantiene la clase publicada sin asignar un flujo o un experimento propio de S239."
+    },
+    {
+      "fila": "C-2923",
+      "dictamen": "CONFORME_ATRIBUCION_LIMITADA",
+      "localizadores": "S239, Introduction P3",
+      "razon": "La referencia a una transferencia documentada se enlaza explícitamente con el producto OCD. Una documentada no es un límite superior de EGT; la fila no finge haber repetido el análisis del trabajo citado."
+    },
+    {
+      "fila": "C-2924",
+      "dictamen": "CONFORME_ATRIBUCION_LIMITADA",
+      "localizadores": "S239, Introduction P3",
+      "razon": "Has acquired glycosomal localization respalda la posición atribuida. No se aprueba el ensayo completo S238 ni sus límites de detección. La localización se distingue de la proposición negativa siguiente."
+    },
+    {
+      "fila": "C-2925",
+      "dictamen": "CONFORME_ATRIBUCION_LIMITADA",
+      "localizadores": "S239, Introduction P3",
+      "razon": "Is not imported back es una negación textual de S239, no una inferencia desde falta de hallazgos. El campo Motivo distingue la formulación histórica no fue detectada y el acceso incompleto al estudio citado; no se certifica aquel experimento."
+    },
+    {
+      "fila": "C-2926",
+      "dictamen": "NO_CONFORME_PRECISION_NOMINAL",
+      "localizadores": "S239, Discussion Kinetoplastibacteria are in the gray zone… P1",
+      "razon": "La incertidumbre de penetración al periplasma sí es textual. Afirmación y Sujeto dicen componentes nucleares, que debe precisarse como componentes codificados en el núcleo: el origen de codificación no es localización nuclear. NC-C1030-F2-01."
+    },
+    {
+      "fila": "C-2927",
+      "dictamen": "CONFORME_NOMINAL",
+      "localizadores": "S239, Results FtsZ and ETP9… P1–2 y Methods Microbial strains… P1",
+      "razon": "Una bacteria en cada hija es el resultado de la reconstrucción de etapas a partir de más de mil células fijadas con marcador; se conserva que no es seguimiento live-cell ni transmisión horizontal. La cepa experimental se identifica correctamente."
+    },
+    {
+      "fila": "C-2928",
+      "dictamen": "CONFORME_NOMINAL",
+      "localizadores": "S239, Results Symbiotic cells… P2 y Methods Microbial strains… P1",
+      "razon": "ATCC 30969 se obtuvo como aposimbiótica y se mantuvo en BHI/hemina/suero. No se confunde con un éxito de eliminación del simbionte en PRA-265 ni con readquisición o facultatividad general."
+    },
+    {
+      "fila": "C-2929",
+      "dictamen": "CONFORME_NOMINAL",
+      "localizadores": "S239, Results Symbiotic cells… P6 y Methods Microbial strains… P1",
+      "razon": "El fallo de aislar/cultivar por diluciones límite se publica para esos mutantes y tres composiciones de medio. La negación queda acotada al ensayo; no se deduce imposibilidad bajo cualquier condición."
+    },
+    {
+      "fila": "C-2930",
+      "dictamen": "CONFORME_INTERPRETACION_LIMITADA",
+      "localizadores": "S239, Results Symbiotic cells… P1–2 y P6",
+      "razon": "Further supporting explicita una interpretación de dependencia para PRA-265. Se conserva supporting y se distingue la cepa aposimbiótica 30969; no es demostración universal de obligatoriedad."
+    },
+    {
+      "fila": "C-2931",
+      "dictamen": "NO_CONFORME_PRECISION_NOMINAL",
+      "localizadores": "S239, Discussion Kinetoplastibacteria are in the gray zone… P1",
+      "razon": "La incertidumbre de penetración al citosol es explícita y está separada del periplasma. Falta la misma precisión de nucleus-encoded en Afirmación y Sujeto que en C2926. NC-C1030-F2-01."
+    },
+    {
+      "fila": "C-1032",
+      "dictamen": "NO_CONFORME_PRECISION_NOMINAL",
+      "localizadores": "S239, Results ETP9 knockdowns… P1–3, Discussion ETP9 is… P1–4 y Methods Generation of specific gene knockdowns P1",
+      "razon": "Perturbaciones y comparación simbiótica/aposimbiótica respaldan la función de división. Afirmación conserva proteína nuclear, pero la fuente demuestra proteína codificada en el núcleo y localizada en ESDS/citosol, no localización nuclear. Precisar sin alterar función. NC-C1030-F2-01."
+    },
+    {
+      "fila": "C-1035",
+      "dictamen": "CONFORME_SINTESIS_LIMITADA",
+      "localizadores": "C-2923 y C-2925, ambas cotejadas contra S239 Introduction P3",
+      "razon": "Las dos posiciones publicadas dan un contraejemplo a deducir retorno de proteína desde la mera transferencia del gen. La síntesis disminuye fuerza y declara no releído el ensayo original; no extiende a ausencia general de importación."
+    }
+  ],
+  "resumen": {
+    "filas": 23,
+    "conformes_con_alcance_delimitado": 20,
+    "pendientes_precision_nominal": 3,
+    "no_conformidad": "NC-C1030-F2-01",
+    "integrable": false
+  },
+  "limites": [
+    "La comprobación mecánica captura bytes y población, no constituye el dictamen científico. Los 23 motivos anteriores son cotejos semánticos nominales del revisor.",
+    "No se releen aquí trabajos originales citados por S237/S239 cuando no están recuperados; se revisa fiel atribución, no los experimentos ajenos.",
+    "Consumidores/celdas/mapas/disposiciones de este paquete reciben otra revisión independiente separada; no se firman por extensión.",
+    "No se cambia canon ni inventario455, ni se adjudica el censo semántico global o make verify."
+  ]
+}

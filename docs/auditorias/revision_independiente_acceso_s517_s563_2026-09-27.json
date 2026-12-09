@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "revisor": "/root/verificacion_fuentes_nuevas",
+  "fecha_revision_utc": "2026-09-27T17:37:42Z",
+  "independencia": "REVISION_INDEPENDIENTE_DE_PROPUESTA_DE_ACCESO_SIN_AUTORIA_DE_LA_PROPUESTA_NI_PARTICIPACION_EN_SU_DESCARGA",
+  "propuesta": {
+    "ruta": "docs/auditorias/PROPUESTA_AUTOR_ACCESO_S517_S563_2026-09-27.json",
+    "sha256": "1e0e49844322d23d3fa7ad1749177fdf5d8a08d990c6c62012ceeaa16893fd4d"
+  },
+  "dictamen": "CONFORME_IDENTIDAD_Y_PROCEDENCIA_DOCUMENTAL_DEL_DELTA_PROPUESTO",
+  "cotejo": {
+    "ruta": "docs/auditorias/cotejo_independiente_acceso_s517_s563_2026-09-27.json",
+    "sha256": "ad6e9fdc8e200bfa0ac131535d3c6225c16f1684ab3f469e0ad9bdbd85241f35",
+    "comprobaciones": 31,
+    "fallos": 0
+  },
+  "normalizacion_huellas": "JSON claves ordenadas, Unicode, separadores compactos y LF final.",
+  "campos_fuera_adjudicacion": [
+    "afirmaciones_que_la_citan",
+    "de_las_cuales_fuente_unica"
+  ],
+  "objetos": [
+    {
+      "clave": "S517",
+      "dictamen": "CONFORME",
+      "sha256_fila_propuesta_incluye_placeholders": "e1e498060485e5e5f2bacad390cc89d8330c928ca5126862957f5b521a292673",
+      "sha256_campos_acceso_sin_impactos": "b7db22e33c89e35258a57fabfa10c98267ec861d1d7b1fd737b19d749726106d",
+      "huella_A_canonica": "c9d474307debf37ae0a59ab95907e5ced2d598749af0f0fa0b8eadb6904d8c78",
+      "artefacto": "fuentes/S517 [2016] Independent origins of parasitism in Animalia - copia de autores.pdf",
+      "evidencia": {
+        "localizador": "PDF p.1, título/byline/cita/marca de descarga y pie; inspección visual de agente complementaria",
+        "sha256_texto_extraido_p1": "145a14338f36c365e262704aff1fc55357557759f479047181b945691ed7cdf9",
+        "paginas": 5,
+        "autores": [
+          "Sara B. Weinstein",
+          "Armand M. Kuris"
+        ],
+        "doi": "10.1098/rsbl.2016.0324",
+        "anyo": "2016",
+        "marca_descarga_historica": "2016-08-30",
+        "limite": "No consulta nueva al editor ni comprobación universal de correcciones; fecha local no se obtiene de PDF metadata."
+      },
+      "motivo": "La p.1 del PDF leída en texto y visualmente por agente acredita título, dos autores, DOI y año bibliográfico; pdfinfo acredita 5 páginas. URL/hash documentados en V4 y en integración coinciden con la copia local. El antes conserva íntegramente el error HTTP 403; la nueva fila se limita a la copia alojada por el grupo de autores y no declara desbloqueado el editor. Fecha 2026-09-27 apoyada en preparación de esta sesión, no en la marca histórica 2016 del PDF."
+    },
+    {
+      "clave": "S563",
+      "dictamen": "CONFORME",
+      "sha256_fila_propuesta_incluye_placeholders": "3fb83661dff70cf4b8cf70bebeb1b41a9ee22fe2d9966f6cf527c60a286a5351",
+      "sha256_campos_acceso_sin_impactos": "8994127a8f106c4bd67b0251b013f5bc898533d162e97f5c216a26e35a2143c4",
+      "huella_A_prospectiva": "a4dbf70df8748f1363d8a771710b630e74507146b17e1c18f897fb66ee394638",
+      "artefacto": "fuentes/S563 [2016] Kinetoplastid Phylogenomics Reveals the Evolutionary Innovations Associated with the Origins of Parasitism.xml",
+      "evidencia": {
+        "localizador": "JATS front/article-meta: title-group, contrib-group, article-id, pub-date, permissions/license; body/ref-list presentes (no hay elemento back separado)",
+        "sha256_article_meta_ET_unicode": "5369c34e43fe7d1a58d383d021f9f0e5f832fe30aa120bdc1ac3e1dbd5dd9f08",
+        "autores": [
+          "Jackson, Andrew P",
+          "Otto, Thomas D",
+          "Aslett, Martin",
+          "Armstrong, Stuart D",
+          "Bringaud, Frederic",
+          "Schlacht, Alexander",
+          "Hartley, Catherine",
+          "Sanders, Mandy",
+          "Wastling, Jonathan M",
+          "Dacks, Joel B",
+          "Acosta-Serrano, Alvaro",
+          "Field, Mark C",
+          "Ginger, Michael L",
+          "Berriman, Matthew"
+        ],
+        "doi": "10.1016/j.cub.2015.11.055",
+        "fecha_publicacion": "2016-01-25",
+        "licencia": "This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+        "limite": "Metadatos de estado locales no demuestran ausencia universal de correcciones; no se reconsulta Europe PMC."
+      },
+      "motivo": "El front JATS local explicita título, 14 autores, DOI, PMC4728078, fecha 2016-01-25 y licencia CC BY 4.0; no se deduce el año del DOI. Tiene cuerpo, métodos y 56 referencias dentro de body, no un back separado. El archivo es XML aunque la columna histórica se llame url_pdf; propuesta/ruta/detalle lo dicen expresamente. Identidad compatible con el alta A prospectiva, no aún canónica."
+    }
+  ],
+  "controles_de_integracion_pendientes": [
+    "Los cuatro null de impacto son placeholders prospectivos: no deben llegar como null, vacío ni texto al CSV final.",
+    "Calcular ambos impactos desde todas las C canónicas finales, con expansión compartida de rangos y deduplicación por C; esta revisión no los ha calculado ni aprobado.",
+    "Cotejar tras integración que las otras 526 filas preservan todos sus campos no derivados, aunque sus dos impactos deban recalcularse.",
+    "Preservar el antes íntegro S517 y distinguir fecha de obtención documentada de fecha de copia durable; no afirmar que la vía editorial ya responde.",
+    "Verificar identidad A/S563 y regeneración de listado/informe con canon final. No importar esta revisión como conformidad de toda A o C."
+  ],
+  "limites": [
+    "Sin red ni nueva descarga: procedencia/fecha cotejadas contra expedientes locales anteriores, no nueva prueba del servidor remoto.",
+    "No se comprueba universalmente correcciones, retractaciones ni estado editorial actual. Metadatos JATS locales no lo sustituyen.",
+    "Conformidad nominal de identidad/acceso, no soporte científico, extracción semántica de C, revisión de los suplementos, censo ni cierre global.",
+    "No se escribió exports/acceso_fuentes.csv, canon, fuentes, cronología ni los otros expedientes.",
+    "El primer fixture impuso indebidamente un elemento back separado; su salida 30/31 se conserva en cotejo_acceso_s517_s563_FIXTURE_INICIAL_2026-09-27.json. El fallo era del fixture, no una falta del artículo: la ref-list existe dentro de body. Sólo se corrigió el fixture propio."
+  ],
+  "artefactos": {
+    "fuentes/S517 [2016] Independent origins of parasitism in Animalia - copia de autores.pdf": {
+      "sha256": "61955ee69452e0303df9d90382515529529cefeb3513141d485f926711d5a247",
+      "bytes": 363273
+    },
+    "fuentes/S563 [2016] Kinetoplastid Phylogenomics Reveals the Evolutionary Innovations Associated with the Origins of Parasitism.xml": {
+      "sha256": "bef0178c91ff7ad19da896857bb861fc1dc2bf60ce02da5a99b7febc2df29094",
+      "bytes": 132768
+    }
+  },
+  "aprobacion_cientifica": false,
+  "integracion_verificada": false
+}

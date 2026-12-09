@@ -1,0 +1,2183 @@
+{
+  "version": 1,
+  "fecha_utc": "2026-09-27T16:48:13Z",
+  "objetivos": [
+    "C-2598",
+    "C-2601",
+    "C-2612"
+  ],
+  "regla": "Rangos C completos/abreviados ASCII/en/em-dash; offsets Python Unicode. Las coincidencias son inventario, no decisiones de retarget.",
+  "scope": "data/**/*.csv, data/**/*.json, docs/secciones/*.md, nueve matrices operativas explícitas si existen, y controles_requisitos/*.csv. No archive/, exports/ ni expedientes históricos/propuestas sueltas de docs/auditorias.",
+  "archivos": 415,
+  "huellas_antes": {
+    "data/afirmaciones/00.csv": "f50b35b608ae2fc64719c64c83a5bac8c07b0ab4e0aed44a69e2aef326f53ebf",
+    "data/afirmaciones/01.csv": "38de749941d4f51521128aeda668bf763cee96cdb513fd3a6636e2c95bc6cd81",
+    "data/afirmaciones/02.csv": "d3cb5e24eb9f17b98e2e9ee2c3f1b2cb01b816fa9eb2568041c342a16b2fb751",
+    "data/afirmaciones/03.csv": "505032b2984240f59946c1c9fdbd1f2e7c73608a6bce1ff9d79d02a25630302a",
+    "data/afirmaciones/04.csv": "d7a20a2ef232c72fc8ad30a48b4f32db74d70ffd0c055a4518f9fff5b2a4aa70",
+    "data/afirmaciones/05.csv": "9e729fabdb7357cf6af1089b70f0887563d32c44ff3df933aba9fdd5ad91b29d",
+    "data/afirmaciones/06.csv": "864b16d4e79c51d8a9df1d29fb91de585aeb0ae902a0a7faf85582cae065e902",
+    "data/afirmaciones/07.csv": "8c129adcd24e778637936a7f8f7f10f941120ce3a109363b2b071033dc2bdea7",
+    "data/afirmaciones/08.csv": "1a23e72fcc1061e9a7cfe28c68f8d922e8f7d852e220852e882e0e4db064f306",
+    "data/afirmaciones/09.csv": "dc7294444975e529f52bb9142cb13d061c768964ed0525d4a040ecd8538aabbf",
+    "data/afirmaciones/10.csv": "2293d4e86dba99c1374537ba31b7579e0b26a2979fc42e11c39a2f0c55202585",
+    "data/afirmaciones/11.csv": "d9c744bd6293f9c5128d5667e79dbc49ff645bcdd78202ba7a9fe2a31aa2ee02",
+    "data/afirmaciones/12.csv": "709d603806f38ef18d909665a1e277bd5c45d88330793f4c33994f3056f575b8",
+    "data/afirmaciones/13.csv": "bd73c68d1a6d8302e952708479b8cc3de6e321f47c59aa89cd6edcb11f18a7e9",
+    "data/afirmaciones/14.csv": "251b70fc87f3a748113c5edef2360e7cad06bef8c34f3ebb0515b4e7d586b207",
+    "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+    "data/apendices/A_fuentes.csv": "3ca7177ccf58befcce10dbcf208da1385c4d53e5af130925e2788f9ecdabb6d8",
+    "data/apendices/B_entidades.csv": "7fd8a5fd97320a5b30d80f9f553d87cf6d3c552bc498c37d4909e947567d4a2f",
+    "data/apendices/C_eventos.csv": "18a99c58b691248347ae5218e74393a736eade54a93b7ee3888f15a643caf34b",
+    "data/apendices/D_fechas.csv": "b665a6731127fa11fde0eec87be6c9285cfd56f35bff8ef18a12be5ba5bfab17",
+    "data/apendices/E_hipotesis.csv": "e27f802bb37e4adafb84d097acbadb78f2de108e8eb1378ee6067777240694b1",
+    "data/apendices/F_magnitudes.csv": "5cd817e3ddda5dfba34b45e8a0ce7ecd1f1202ab1e2eaa9282a01808a54b3c77",
+    "data/apendices/G_material_no_encajado.csv": "069e0291bbd48caefb8cc2d69ca909bf5a3b04540428760037d3694a8e90c26b",
+    "data/apendices/H_recuento_control.csv": "68e589a1a428748780c6269a74146d7fc1edaeefce39fe65afaaf35b4c5f890e",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v1.csv": "30cd2599d1af58479a8e3e6448ca4323d366be5487d28866561e3d0063583630",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+    "data/auditoria/censo_campos_topologias_fosiles.csv": "58fa731f083fa3f1968bc68db030365b518ac050011fbb9f3097ce26a82fba05",
+    "data/auditoria/clasificacion_literales_cuantitativos_v1.csv": "1bdc0a7f9b0599b7413600ba5fba773df9315821b4654fe4688776c1de19b89f",
+    "data/auditoria/congelacion_censo_semantico_v1.json": "b177fab6468f0ccd7bd68cc25554676e69d4457f84ec77209f0b5a55e1bb6f9f",
+    "data/auditoria/conservacion_filas_cuestionadas.csv": "3bf9690569f076bafb50f2856b522ed12a0ee0c307671879a904070c6dd51a25",
+    "data/auditoria/contratos_semanticos_magnitudes_v1.csv": "3f49c4c5f63fc90fe824b0eca6ddd042cfd1366a138960a0bd99c48fd66988aa",
+    "data/auditoria/correcciones_celdas_semanticas_v1.csv": "5cfad5a16210d698f42d5a850e325ec9a441724ee8e9909741ec5928a180a270",
+    "data/auditoria/densidad_referencia.csv": "c303d5e9c2ea76f38b6cfe7ceaac1d17e52a33b3a04960c9f56b1283e12f0a86",
+    "data/auditoria/disposiciones_residuales_semanticas_v1.json": "3e8c22675e0d075ccf15897066b8e11dd1209b97c455a6bb13dcbabdd7616ed1",
+    "data/auditoria/entradas_congeladas_reconstruidas/afirmaciones_iniciales.csv": "d439d63751f5f1c7ce9c03695c0622e95b169d33538e2a4dc64759e0cb5b7297",
+    "data/auditoria/entradas_congeladas_reconstruidas/busquedas_iniciales.csv": "df6e5af6a874a04761ad146bcece70be02a8e5d27c7f3b0c8ab1dc6b7ce9a9fa",
+    "data/auditoria/entradas_congeladas_reconstruidas/delta_apendices_base.csv": "122c73c9579eb2c4531e4e564c17b71d530b2db36f2a2c71649ba8fe52430a23",
+    "data/auditoria/entradas_congeladas_reconstruidas/fuentes_iniciales.csv": "b4ae2f3733af6616e4c168ca6db58761e82e689c52e366db749e7d3431d212a5",
+    "data/auditoria/entradas_congeladas_reconstruidas/fuentes_retiradas.csv": "8df882ca35bd3d3bfdcb1da069c72ece0f5fe38553b66b3071763d502070995f",
+    "data/auditoria/entradas_congeladas_reconstruidas/historia_bn_inicial.csv": "ecc116edd1ee195cc18ef11554f0ac5ff5034ebf01f2831cae41bf7f5a671460",
+    "data/auditoria/entradas_congeladas_reconstruidas/origenes_afirmaciones_temporales.csv": "81d976188462179e5d6744600bcd70b7652c0e5dcc619c9ebee354658485b8df",
+    "data/auditoria/entradas_congeladas_reconstruidas/proveniencia.json": "f3c68e1c2410cefac0509ec4491683ef96958642ab9f0c7dd56dcf847e14c2a0",
+    "data/auditoria/entradas_congeladas_reconstruidas/requisitos_iniciales.csv": "2db831cdf9d6a4439a05f55c41ca7f9360a4a4da29abcd9f1420fe14142b5ece",
+    "data/auditoria/especificacion_magnitudes_por_requisito_v1.csv": "b5e8635babacf2da9b7c774c91f2b75a88d91f8dc1119068f450af2c9445fd03",
+    "data/auditoria/fechas_ejecuciones_bn.csv": "089cd9b1a227238a9574084d649a77070a41a72d48143133835623b391873b57",
+    "data/auditoria/fechas_objetos_revision.csv": "e1624c83c7e6975d090ebb15b2f931dcb1b78d2d96c820a346ae8957a3d07f94",
+    "data/auditoria/integracion_material_g.csv": "f8f3fb95032a176e7a8c07929a0f12781897237b603b8b12b08e7657c2387672",
+    "data/auditoria/magnitudes_por_requisito_v1.csv": "f89a31d6ad023e6b6c1097753acf4c1c7f5e92dd6da6ae155d295e0ff1bc0815",
+    "data/auditoria/magnitudes_requeridas_v1.csv": "bf44dc553c00809d9d9ef80c96606b59a7c334fa1c662c95a89b1be06da02b92",
+    "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+    "data/auditoria/procedencia_afirmaciones_v1.csv": "a9accb5170124cee2980f013d517f88b8fc587f6d8ad9b58d6a2ca0e31a95f45",
+    "data/auditoria/requisitos_disposiciones.csv": "1a4bb9ecbbd31e1ecf38999a4b0f3c759185767f7777191915084db2a5d19053",
+    "data/auditoria/residuales_trazabilidad_no_conformes_v3.csv": "8a33be0a189a42fe8a6c4b14ae5e36aa8df9da89aa312c045c6fd99de3c3f355",
+    "data/auditoria/sucesiones_afirmaciones.csv": "0844073c7b8750d3def69eb9ef8acf8e79dbc2ec1c44dcfb073200abfab0d0fa",
+    "data/busquedas_negativas/15_1_15-1-punto-de-partida-y-participantes-celulares.csv": "b231cc8c3cce4c78829d23492dd78d45387a807c063b98bccb724435b8427e10",
+    "data/busquedas_negativas/15_2_15-2-eucariogenesis.csv": "cf7afdddb7eb8dda9b88143a3b93c2cfa46fa8f959ed042d2ceb83a448f539be",
+    "data/busquedas_negativas/15_3_15-3-raiz-eucariota-y-corredor-filogenetico.csv": "f990acefac882a05ca20af9122e332d9e8c17956aa61280b30cfd122e4ea7245",
+    "data/busquedas_negativas/15_4_15-4-registro-material-tiempo-ambiente-y-ecologia.csv": "42730121255c5c3d1a373a12ed2325d69b92a7658544f52b87d348ebd23f76ee",
+    "data/busquedas_negativas/15_5_15-5-asociacion-integracion-y-transferencia.csv": "ea3c87cb0214712c7d059fd15e7b79dad9a09f3830ce5bf353c9fb09bb6afff7",
+    "data/busquedas_negativas/15_6_15-6-rasgos-con-costo-y-controversia-energetica.csv": "7b79889035b93066313fb1bd08fa3eb4841e6a7da1fbb353eb9b95c0c8ed73fd",
+    "data/busquedas_negativas/15_7_15-7-sexo-meiosis-y-ciclo-vital.csv": "5f6a4cde193f78fb592603a77c91c6bfc941ccd6ccdfc163b4d6b66d9f265dc4",
+    "data/busquedas_negativas/15_8_15-8-nombres-y-nomenclatura.csv": "7a4237d8f0f3e3fd3e8b4de87ec9f49641e2c46543bd0c43dfb993d2ff7cab01",
+    "data/busquedas_negativas/15_9_15-9-multicelularidad-y-repertorio-preanimal.csv": "e24c74f4e24e57305b60a1206751b5bdd0586203929ec8192f1cd90ca39177d4",
+    "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv": "5937b27066a0afd96d847776740cf7f3baf94604744571208d4d83e24d27524b",
+    "data/tablas/02/table-02-2-2-1-quimica-de-membrana.csv": "f8de46365f433628a8f06549a8eab962d368e74f997bae1b80c02a10c6c5a4fb",
+    "data/tablas/02/table-03-2-2-3-soluciones-propuestas-y-estado-del-problema.csv": "bd4d8019b022666709d3eb3a8b654cb5cd19d01ffb86c641c975bccdff9a6fd5",
+    "data/tablas/02/table-04-2-4-2-divisiones-nombradas-y-clase-de-evidencia-localizada.csv": "81a4d83c70cab7cdb5616effa769195cb90f16c66278b94a92ad697330c276ab",
+    "data/tablas/02/table-05-2-7-proteinas-de-firma-eucariota-deteccion-y-funcion.csv": "40c506d943d956d2e3128f2d1e616154d19912c228b7024c4db8f43dfdde85d4",
+    "data/tablas/02/table-06-2-8-2-el-grupo-vivo-mas-proximo-no-esta-resuelto.csv": "d3122401cde57c55d5c22bc0bff150b41b0475100f5d60c32382fc18912c78ed",
+    "data/tablas/02/table-06a-2-8-2-diversidad-ecologia-metabolismo-posicion-alphaproteobacteria.csv": "ee6e10444e767681add2cce2707ad0bcac6d47c930c331ee55541d313668bab8",
+    "data/tablas/03/table-08-3-1-1-etiquetas-y-alcance.csv": "34a58dd97367f72e3ca9ebeb4d50f3669c8c8bd4ef553f7b678032cbf731beb4",
+    "data/tablas/03/table-09-3-2-7-matriz-de-caracteres-y-metodo-de-inferencia.csv": "98f0fc76f55b3e5d3f04ec57937ee7bdddeed0457a1884c0d0ff45705fffddde",
+    "data/tablas/03/table-10-3-3-orden-de-los-eventos-mitocondria-y-fagotrofia.csv": "6340f011df02bb6cb9cdac97646f92f130befabaf753940e231a910bd65216f3",
+    "data/tablas/03/table-11-3-4-7-comparacion-del-montaje-inicial.csv": "6f8feaeb4b40c41acb45134318cfceae4ca62808661b0932e31409af012ca25f",
+    "data/tablas/03/table-12-3-5-5-comparacion-de-los-modelos-nucleares.csv": "aed22d8643fcce0e8bd8bc84781f35faa351d2d1c6fd0ec2e3fd78cd0e34c4da",
+    "data/tablas/03/table-13-3-7-matriz-de-compatibilidad.csv": "dccfdf8d0bc7bb11ef569a69e3ec2333a34a790e238c740060e80b817a2f3e15",
+    "data/tablas/04/table-15-4-2-8-comparacion-de-las-raices.csv": "c3abb5e5fbd432dbaafd2a611e5a751848b8e87426ed70b38cc26cd9bddedb13",
+    "data/tablas/04/table-16-4-6-1-eukaryota.csv": "519d2f9be2cd548cc8fb50d264841851d99bef109f6ffa760890661ac23190d8",
+    "data/tablas/04/table-17-4-6-2-amorphea.csv": "280795fd5a776f2837c7a175fcd7bac8a82e6562aadb346fc46a9f02ad99470e",
+    "data/tablas/04/table-18-4-6-3-amoebozoa.csv": "983263ff6e951914af0ecebc75aa03c0136e30e230728fd2de22514bca2e286c",
+    "data/tablas/04/table-19-4-6-4-obazoa.csv": "2649ce944deeaf9c0251ce6ca962b1822af788656b1b66d945c4e1a279cba220",
+    "data/tablas/04/table-20-4-6-5-apusomonadida.csv": "72f2e0db1f34a38cfabece0f26e0bfa1cd17fbe4e50ffb92b7d25e476a9e18ec",
+    "data/tablas/04/table-21-4-6-6-breviatea.csv": "e897e771d7aa593e1e4a0cb4c4f826643d7f31905fe40029866e7e5d017c28b8",
+    "data/tablas/04/table-22-4-6-7-opisthokonta.csv": "57cb5cecee509b435e577df22b49b9be11b8d5365d95d2c8e8e9182141436301",
+    "data/tablas/04/table-23-4-6-8-holomycota.csv": "fbe027fed7524e848d9fd19e129fc9f7c81402151e07ab40107c27b1450782eb",
+    "data/tablas/04/table-24-4-6-9-holozoa.csv": "a27ef84fedf4d2cbfe465685708f3a55966e7caf83cf614b9ca7e58a043d0062",
+    "data/tablas/04/table-25-4-6-10-ichthyosporea.csv": "f3c526eecbb29ce33cb3ad9e269880c6f68a7e83c0af89101464d861121daa60",
+    "data/tablas/04/table-26-4-6-11-pluriformea-sensu-hehenberger-et-al-2017.csv": "37fe5de28cb31625c4affa36105bb8cdc072e65d9242afb9664abbf8a1900502",
+    "data/tablas/04/table-27-4-6-12-corallochytrea.csv": "8e491fea4b05f9336726a4e3523dc8e13a82e731636b05ed29d6af8eed03cf08",
+    "data/tablas/04/table-28-4-6-13-filasterea.csv": "e8e52e593fb41c7ca200f8c9940b9b546568f99bb6c0a7a2aca71e390d2ab857",
+    "data/tablas/04/table-29-4-6-14-filozoa.csv": "e38bb0bbe5b6a8743c902dea8135573c5e4b91fb3017a96b341ea148a2204ff7",
+    "data/tablas/04/table-30-4-6-15-choanozoa-sensu-stricto-apoikozoa.csv": "771b7f937be51451f58e3575f3308813d1e5808727730713d4841fdc0e0ba9eb",
+    "data/tablas/04/table-31-4-6-16-choanoflagellata.csv": "6b401c213c81e60c8876e8aa7ade561adc37512c13b911e30716e23601b7f992",
+    "data/tablas/04/table-32-4-6-17-metazoa.csv": "60e7ce0349b1d24527582dd93d01d940f3137642cb3cd2fcdc548962cbc00edb",
+    "data/tablas/05/table-33-5-4-evidencia-de-interaccion-en-perforaciones-del-grupo-chuar.csv": "18741e574bfb9d0be6ac8f37cbc34f5e1fd39d48ab7de0618720054e9f742219",
+    "data/tablas/05/table-34-5-8-asignacion-fosil-mas-antigua-localizada-por-nodo.csv": "4288753b87a9ce1f654e213447ef8fb76a1947225d7140fa2ba967c8f9aaee03",
+    "data/tablas/05/table-34a-5-8-inventario-fosiles-proterozoicos.csv": "360e2346c291c7d0b8819ee1c748fa9319494cede5959ad2d14e7aec126487d6",
+    "data/tablas/06/table-36-6-1-estimaciones-publicadas.csv": "89a45f7dd7c7688b504e25453c834ea02e4e23ae2c800ad72a962c22a6595795",
+    "data/tablas/07/table-38-7-1-oxigeno-cronologia-proxies-y-discrepancias-cuantitativas.csv": "db6778a96b270d70e7f5cc290195c975ed9ae2d9525704fc31324550868175e9",
+    "data/tablas/07/table-38b-7-2-redox-y-aceptores.csv": "1af62b0f3195319c5881b6ef15fa450278c02852c26fa3ca5933ca4bd7ce42c4",
+    "data/tablas/07/table-38c-7-4-episodios-globales.csv": "2449b411827ce0a5edf5843811bd73fc9048f3f3352d1d4547a63913adbdc317",
+    "data/tablas/08/table-40-8-3-depredadores-holozoos-obazoa-holomycota-y-amoebozoa.csv": "31895894afafa7623fe06fb8303e44dc6fc24718a51b9eda453f09575ffcca60",
+    "data/tablas/08/table-40a-8-3-censo-morfologia-genoma-cultivo.csv": "a805209f180ae752f145c9242730c3ad5af2b1b375f3c3ce5eb79ea1f445a7c0",
+    "data/tablas/08/table-40b-8-5-virus-gigantes.csv": "d2cbcb72f735533c198def3daef9500b2c8482a4f45cefdf10b448492fc1b88f",
+    "data/tablas/09/table-42-9-1-1-tipologia-cerrada.csv": "836d2ebcfb6d8006e38cf03415cf670ec7fdd47d5da754237ffe533ca991fedd",
+    "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv": "24fa1c7c386343177c0bfdccef64f990ae7c3af0d5172375982d96b4bb3ee2cd",
+    "data/tablas/09/table-44-9-7-1-correlatos-publicados.csv": "d3bc306ceb50f70ca63beeff2d30d35033644ae4843813b76b29ff8850b66071",
+    "data/tablas/09/table-45-9-8-1-gradiente-funcional-comparado.csv": "23fd21bf9f4987425cc942bb8c127eae23364656d8c34a4937a11db38b5439a2",
+    "data/tablas/10/table-47-10-1-tabla-consolidada-de-rasgos-con-coste.csv": "3cf22e32e07885f1b153e6143f774a86e5b28cb4a25994a0aa974423197ffcef",
+    "data/tablas/11/table-49-11-11-vista-comparativa-de-clases-de-evidencia.csv": "bea869a65a6fc72e9da47c4637d71935f51a14204b029d4c6cd21ce52bbe06f3",
+    "data/tablas/12/table-51-12-1-1-vista-comparativa-de-rutas.csv": "a4d8fbd8ef670fd14963b1994f09f9edf6edc38998015739dec009c5d49e4412",
+    "data/tablas/12/table-52-12-6-1-costes-y-compensaciones-cuantificados-o-no-localizado.csv": "e607f0160cb07b0cac9276056fb14a4a5975436bc61eb49fbd152afc4ba6ac1c",
+    "data/tablas/12/table-53-12-7-1-tabla-comparativa-de-genomas.csv": "51a3012e78be89d0a98d747f87f0d5027e55610bf1783266fa7251b177fd961c",
+    "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv": "24357a3684598fb2597f02fb4859ca1df29f1245b2c3af273b7e35200ea04b61",
+    "data/tablas/13/table-55a-13-3-escalas-de-division-y-ambiente.csv": "8841302d2d5d4998180a388ce7e81065e0a4b359d1b5bf2e70bcc56fe9807407",
+    "data/tablas/13/table-55b-13-4-tasas-de-mutacion-directas.csv": "c1a499776755c4688ec7672447c383d70be868b7ae1902e361d6b707db6b3750",
+    "data/tablas/13/table-55c-13-6-cronologia-de-endosimbiosis-e-integracion.csv": "7b1d4ed68ae4461dee7ce41af67cc5215624963cc219de7bfb47f238645cd34d",
+    "data/tablas/13/table-55d-13-9-recuentos-de-origenes-y-perdidas.csv": "c5f8af110ee16144ab8ba48a385602f2368ba66b8803a817622d1ded6b7aba4f",
+    "data/tablas/14/table-56-14-8-1-codigos.csv": "c3954e74f6c5a7dee6a1c727342daf86d51f739ed1940729a5d29b5e76880cf4",
+    "data/tablas/14/table-56a-14-8-1-codigos-por-nodo.csv": "bee3ce6238fe941da10336fcb676255364c477ae4105553b037f577b4d470d46",
+    "data/tablas/14/table-57-14-8-2-nombres-rivales-o-solapados.csv": "6e0dfbe49a476759fa0c1f12b056552c3856890b330b7ad8849b690b34e747b4",
+    "data/tablas/14/table-58-14-8-3-terminos-problematicos-y-reemplazos.csv": "84df36dca22d35da426856152dc116924463812c4f81602b22fbd75bc7597c71",
+    "data/tablas/15/table-59-15-1-mapa-del-terreno-probatorio.csv": "fa8cd12d1ea5c7df7773889faae326a152e7485da79f31fe312edee1e85ba52c",
+    "data/tablas/15/table-60-15-2-evidencia-retirada-refutada-o-reinterpretada.csv": "d5fca6136f428e0f35258c18a5a1be06d8c98888ad2613036a4cea31b17ef449",
+    "data/tablas/15/table-61-15-3-nodos-fechas-y-relaciones-debiles.csv": "78c0f7f5858e4b8ddf9b1884be615f6d12eaeb7fbdadd4e6ddac7a84132cd47f",
+    "data/tablas/19/claims-19.csv": "f1e741032e83bfdb0e352321216727cb60cc27a61f0439aa60bfca9267c16b51",
+    "data/tablas/19/table-77-19-respuestas-a-las-seis-preguntas-de-cierre.csv": "4bca8cfdf60e2923fd80d3fe92b4766edb7180da8ff881234d897da8edf64743",
+    "data/table_index.json": "c486a13ac38c42f843f6c390739cea21518c6af2e0ef28da260d866e6e337665",
+    "data/table_lineage.csv": "30c20a6b6d725b08146d9bd86738f714fe92a7d3d5e18d96ab337ed64cc3160d",
+    "docs/auditorias/controles_requisitos/R-0001.csv": "2e17c9eb30ba10c85e7a5b62459aba42143289da34fb5089a389f4b2096e5a01",
+    "docs/auditorias/controles_requisitos/R-0002.csv": "a291dcdf72b654f8719edd19438deb7ab145cbefbbac6e18bcba08e86325f2e8",
+    "docs/auditorias/controles_requisitos/R-0003.csv": "0a28f988e5fe0f9ba385cea2d59d3a2c362abea98013635254d14b3c9ed01636",
+    "docs/auditorias/controles_requisitos/R-0004.csv": "fcc39d1c5a31a89e6f08497fa6035166ab86cc53917fa15b5702faf49b7ad1f4",
+    "docs/auditorias/controles_requisitos/R-0005.csv": "d22e4f224edaa5d2174076a0de45e30243f9a3cf22d1fb226aa4b962bdbe2f7f",
+    "docs/auditorias/controles_requisitos/R-0006.csv": "5c78e3d80d1f10108b280b1a8280dbcfce41c7cb66ec593b0ea8460a95c69423",
+    "docs/auditorias/controles_requisitos/R-0007.csv": "72b070e1755d76f929e9757cee9f0e49cbc033ec3802e7e93a55edcf7e2c8daa",
+    "docs/auditorias/controles_requisitos/R-0008.csv": "61b7deceb4a710a57be206bb5c1e8d7b83ed70be537ff52a04dbb879610c9973",
+    "docs/auditorias/controles_requisitos/R-0009.csv": "7fc94d52fc07f89348bc40f9a25b8425552de8e6bf0e601a1a97430068dccb4c",
+    "docs/auditorias/controles_requisitos/R-0010.csv": "d312b0a4fb874ba0729bd1d3d9ca2d99ead3af84ba5455ea9e76789567cc065b",
+    "docs/auditorias/controles_requisitos/R-0011.csv": "bfa5f71f8b5c1625e79e31f8aad17a73a725c53351d8dbed4aef4cde9cf15876",
+    "docs/auditorias/controles_requisitos/R-0012.csv": "792d82c4deea22c057041347158d71c7226c7642acd2b052ff903b78d11e7986",
+    "docs/auditorias/controles_requisitos/R-0013.csv": "9644f8f88b0fefa1a4dc8eebc7dc5a811c47b5de7ac208aae6ffa02c35d1a996",
+    "docs/auditorias/controles_requisitos/R-0014.csv": "0904ac3507ec0635d5651bce529471d5c5b79731c7c8e62afb4599780ccd4531",
+    "docs/auditorias/controles_requisitos/R-0015.csv": "1e8980f068ae1de0613230bf334138ac0032e6567d58731a0d7432ab4d4500ff",
+    "docs/auditorias/controles_requisitos/R-0016.csv": "e778d44886fa0ae5cef450cf434033bf859b2a801619c3f9b34977867722d048",
+    "docs/auditorias/controles_requisitos/R-0017.csv": "333c96be69377a2c76a4e028e65fb1a6625f0011402896970f2a3dd340d8e43d",
+    "docs/auditorias/controles_requisitos/R-0018.csv": "fd2865f16a817e9e077a78a247ba260c7ec4fbb3cbd8f6808b54956c29340aac",
+    "docs/auditorias/controles_requisitos/R-0019.csv": "3eec5e74debc03f7ba0afa7edced21f4663fbfc509d2130a485818aaf483df9c",
+    "docs/auditorias/controles_requisitos/R-0021.csv": "4ea2be7c20d172f4703b306e5249245481b437a60f32667a727dd36bbed03b9d",
+    "docs/auditorias/controles_requisitos/R-0022.csv": "fdabcd21405e5f9105c858b58037b9cf9218e38ef67640cbdbd64671dd24f916",
+    "docs/auditorias/controles_requisitos/R-0023.csv": "e90436359ccb605fce0e2d2cea2ab20c64c3f7b572e6e5950a7ad18e2f5b8c20",
+    "docs/auditorias/controles_requisitos/R-0024.csv": "f88e8b165fd5d4ac8d85e97bdfcd0fc84c6d200d8670c06ed15fd00f916a7435",
+    "docs/auditorias/controles_requisitos/R-0025.csv": "f3eb798ebf476d9145a1d2f859b93e184759deabf5f5a3cd3a23144a833b3be4",
+    "docs/auditorias/controles_requisitos/R-0026.csv": "ec055c68d8f15f1efde355608e40a31d30b7f408d3d6fe8fabf18ce0bca91759",
+    "docs/auditorias/controles_requisitos/R-0028.csv": "874072ab82a0cf6d27eb97333a7d7d53a2abee2ff51ab4c12fa55531676add91",
+    "docs/auditorias/controles_requisitos/R-0029.csv": "cc9d484aa20f96b0a83980c5fedd3929ed971f9e7448591c14c509f87e8b62e9",
+    "docs/auditorias/controles_requisitos/R-0031.csv": "9ce94cbf07aa7003db63a5860df30ae70fbd443a4727528436476407fa59c480",
+    "docs/auditorias/controles_requisitos/R-0032.csv": "8d57bce1147a865a5766c8b9a3b5f95c2970431d9163844d33f9d5767fe4987e",
+    "docs/auditorias/controles_requisitos/R-0033.csv": "3d066e9b4c277867142d038eddbdf9122aa7800d54cc699c99ca7e1a7563cf86",
+    "docs/auditorias/controles_requisitos/R-0034.csv": "9a55edfac63523e23fa73f1dcf93efa487b2ad5bd8e3521b232901093630edc9",
+    "docs/auditorias/controles_requisitos/R-0036.csv": "12c1d48ec7ee0a7207e4e6bacc9c9174fdcd559b6a4bb1f795a2b31d19629741",
+    "docs/auditorias/controles_requisitos/R-0037.csv": "12bd224c7ca6b7892bd851f668ee1bce6104a179bf7568b6d0729f58aca5ed8f",
+    "docs/auditorias/controles_requisitos/R-0039.csv": "d5cb976cce7ac9277ca30cf21e13135d1807113997e00bbe485b09c2d1959550",
+    "docs/auditorias/controles_requisitos/R-0040.csv": "2784e7bcc625c6fd5b612af2e718d2e1dcd367dda8d97669df7fe13436ae1fa7",
+    "docs/auditorias/controles_requisitos/R-0041.csv": "d719ecf444ef5592c36dfea4eb1d9356a81bbed1551933b6b3a3a5af645a043c",
+    "docs/auditorias/controles_requisitos/R-0042.csv": "f94cc4c569940d9f75485ce5f6c020c61043d44ef250075d1f08be272a26bf8f",
+    "docs/auditorias/controles_requisitos/R-0043.csv": "43a8407ecc39ae74f7e020de480f485771ff9ad68513cc829f2ba2fe9811cabc",
+    "docs/auditorias/controles_requisitos/R-0044.csv": "7259538f9be81960731f8fea097f0df8412ed2735dfbc9a1d0a55e1e7c16a0a6",
+    "docs/auditorias/controles_requisitos/R-0045.csv": "068a7809a8fd2983efba4b0ea5bbb3c9695660f023a9cfa0a79c945813271d9e",
+    "docs/auditorias/controles_requisitos/R-0046.csv": "0d140e7fc41b563e09b8b2fd025929a93dbf49981e3569f311e9a6c746742eb6",
+    "docs/auditorias/controles_requisitos/R-0047.csv": "bfb5c9453c8973091257439cf36cff4e5481ef1f01acfafe2fda8c2d1c7715f2",
+    "docs/auditorias/controles_requisitos/R-0052.csv": "829b629953a563c9c18e3ef9b823fd594f81bc877a35a5d76ec665fd3d20f672",
+    "docs/auditorias/controles_requisitos/R-0062.csv": "bf9c1e8d591ced031bcf80676c7f4dd5dba391ba2d5eb99d35f5a454f6cb7ee1",
+    "docs/auditorias/controles_requisitos/R-0074.csv": "261c290011f4cad8cd84ee6e210b7359b519715b7c80e3ea91169ffbc68bfd33",
+    "docs/auditorias/controles_requisitos/R-0079.csv": "3647f06e76c87f8f49068d3532abd6428080a8428158fe9e633458e79ea648d4",
+    "docs/auditorias/controles_requisitos/R-0081.csv": "642f8823afae97b578e2be9784786e657ad5f6ccde016d7e77aefbe7b074c120",
+    "docs/auditorias/controles_requisitos/R-0083.csv": "b6f3e79f9386e21d738603099056ef701ee0c8595fadd42112ec6439da190ce4",
+    "docs/auditorias/controles_requisitos/R-0085.csv": "655d6f9fcd6487b9c59f80cc7dcfaa7d9d15d107305b1f56c4ab224b68cd30ec",
+    "docs/auditorias/controles_requisitos/R-0087.csv": "c8ebd399caf35a15e8b07c72f99267b554602b13cc6f64014ae2d3fd6f14fc7b",
+    "docs/auditorias/controles_requisitos/R-0088.csv": "550a0f61d3252db1e45bc6b37f1849e2e04715c0f90380354ae2b0c6b3b576b8",
+    "docs/auditorias/controles_requisitos/R-0090.csv": "22a8c51ed6e543c8b43e6abe487c183ece1441c7ab5c38621c8a6d13d0758bd9",
+    "docs/auditorias/controles_requisitos/R-0091.csv": "834632673ed9c46c54efde8ba88f35e790e9a124672a72618d7f9d8c3c8b71e0",
+    "docs/auditorias/controles_requisitos/R-0093.csv": "b60bc7b6bc48b0ad9504b62f0c33ffc1177e8f44f68f5c65b47798842916129d",
+    "docs/auditorias/controles_requisitos/R-0097.csv": "84d4bab0a0b98f15d22b42a388265193f17bf0553001eee849ae4e0ae3b94f45",
+    "docs/auditorias/controles_requisitos/R-0103.csv": "04239f8da604b418db61d5125795ccd3a6c24e80065ba80f4abb02ce3f26f4e4",
+    "docs/auditorias/controles_requisitos/R-0104.csv": "1f4560de8da544fb8439d1a7ad105c09bdea99f03980ec2c52fda000cf4acb51",
+    "docs/auditorias/controles_requisitos/R-0108.csv": "2f52a1d881c670860eb89cce51b6c501cd29b75b774ca314fecb516a66043bb9",
+    "docs/auditorias/controles_requisitos/R-0115.csv": "d7929184d88d3f78073c58df1f2fbb08935bc6eca41f58259f51ac6437755343",
+    "docs/auditorias/controles_requisitos/R-0118.csv": "4ee7cfa6139f512ae5821890b8461645f39c842c2a3abc57e1fba7b5307de844",
+    "docs/auditorias/controles_requisitos/R-0119.csv": "88edfe7244102797906135ff3ff7d85499911b8785e28a8db48c09bd7669c07b",
+    "docs/auditorias/controles_requisitos/R-0121.csv": "6fddacc553c1afca9c2bcfc80deabc5685ae107dbe6f63c449842c66ce995fc6",
+    "docs/auditorias/controles_requisitos/R-0122.csv": "0ae67e5f6eee0476dadf8c5499153a04063933cdaa8f54fb5a9eb60b3a9b3354",
+    "docs/auditorias/controles_requisitos/R-0126.csv": "49e6be10058e4968c8f5929973f4ed8cb0e1f3f95aaa4e2657dacdef61e744da",
+    "docs/auditorias/controles_requisitos/R-0128.csv": "1b640002c320f14eff2b876f4ca522ec0c842501afbc66d43560236382a5a535",
+    "docs/auditorias/controles_requisitos/R-0129.csv": "0b01ec1fc3bf223073cf9cbde8e956b715fe91b1c9f7c412741c5a9068724da9",
+    "docs/auditorias/controles_requisitos/R-0130.csv": "270755a99990bb968f86c3177c10ba18859908c7e127803968a6b0ead93f9046",
+    "docs/auditorias/controles_requisitos/R-0131.csv": "e6c0a411bc405b44bf2564b42a88b0c6924da8a17f39591d9e75c871a1f2203d",
+    "docs/auditorias/controles_requisitos/R-0133.csv": "a29013e9c9d980b0055675045d58b578f083b2a53fe9843d9b9422120ef2847b",
+    "docs/auditorias/controles_requisitos/R-0138.csv": "3e59ee64846bd67f0f9c53d2d4cb74f88c2d5731f267466d9441bf6f4c1de2d3",
+    "docs/auditorias/controles_requisitos/R-0139.csv": "afbc6ad505405b2c538fd96b1e11cdb3c625126a7df47b61eedabb3d3bb9f3e2",
+    "docs/auditorias/controles_requisitos/R-0153.csv": "16a3f5b6a8e1565094b244131e991419a1e0095357808673f0035a106258c383",
+    "docs/auditorias/controles_requisitos/R-0154.csv": "c80a6ad8f87ecb165bd759ee1a23bcd0e2bae62827563d7d7c698563c4eaf481",
+    "docs/auditorias/controles_requisitos/R-0157.csv": "b440b9b74bb70f0339da9a5dec153482e587db93fce5e6d07b870913cd6688cd",
+    "docs/auditorias/controles_requisitos/R-0160.csv": "b7645893948019505de1a4b8c258a9497c8fb2c176bb7eee13fc0f92c271457e",
+    "docs/auditorias/controles_requisitos/R-0162.csv": "98be8ac836f80d0effc9def4f3ba1dfd282dd428e2ee594aa77fa4e311860f79",
+    "docs/auditorias/controles_requisitos/R-0167.csv": "6fe636ef9a816d6850c567be45612fca2aa5438ef301d799f3f9ba1631ff6cc9",
+    "docs/auditorias/controles_requisitos/R-0170.csv": "6807c20c48c41b92e8369c00683b301ac59436cbe02679d754b25aeb61521175",
+    "docs/auditorias/controles_requisitos/R-0173.csv": "50435cbbc8efbc69b2d2d33c16936f4f854b139cce7a1d9864aacd5695a54a6d",
+    "docs/auditorias/controles_requisitos/R-0176.csv": "c48f55bd581a1236c2b91dbb89cb1416348fabd7f2ca71c6c4f1051c12ae79a0",
+    "docs/auditorias/controles_requisitos/R-0179.csv": "f2e616f5e3436d8d3b4fd1bc9e686721dae3c0312980d5eecf5033fab1f6d2fb",
+    "docs/auditorias/controles_requisitos/R-0188.csv": "98b2b6a7dbac04b897839b1a48a40c004bc1c8453a274569ed5e4e6fd204cdfa",
+    "docs/auditorias/controles_requisitos/R-0189.csv": "875d2a7650ea991913fe70adedd7bcc8ccb516f62040064f2ea8cdbcc0dc4d8d",
+    "docs/auditorias/controles_requisitos/R-0190.csv": "e27abfb5deb8b332872fa980767ffe3e166e13925129096eb44e47c55d4b0e33",
+    "docs/auditorias/controles_requisitos/R-0191.csv": "69d4f5c276d7927d8b7e6fc208b61a636418635af3cb2a2bb37b16e98ae7fcd5",
+    "docs/auditorias/controles_requisitos/R-0200.csv": "dc17a0ff4cfe517fa8755dd4d7b34fee67ada8e873bcc1ba8eda74d980f33035",
+    "docs/auditorias/controles_requisitos/R-0203.csv": "e49811af8f531fa8fb122c159eb090052c751b2f33e4d7a91e805a5474e2d5e3",
+    "docs/auditorias/controles_requisitos/R-0205.csv": "8de9512ed1cb513c9bbbc88400dfcd3d0e0ede84a32d359dc3a50ef3aa139c3e",
+    "docs/auditorias/controles_requisitos/R-0224.csv": "c96a834758a90cbbb5612dde6606c671ecc51dde96dcc91b1d584daff4f9a117",
+    "docs/auditorias/controles_requisitos/R-0225.csv": "7ad59e18cb49eadf1c72b372d75212cb20f7c91bb2315d8217cf3269c0fac068",
+    "docs/auditorias/controles_requisitos/R-0226.csv": "398ebb528537c7d7bd356b5dd596e6e9ed6444f75f34f7ecabdb4643cd9690b3",
+    "docs/auditorias/controles_requisitos/R-0227.csv": "f920c09b7edf8749ab60343b1ae2a3664c70e8f3159ae50b1bdcf5345a69d10c",
+    "docs/auditorias/controles_requisitos/R-0228.csv": "8f14e1d87b310112d6f9976ea8de79f30f2be3275d65cb993b358920c26ec318",
+    "docs/auditorias/controles_requisitos/R-0229.csv": "e1f9ad4f4b101e5b762370df0fb158a2ca8390916cc646f293a4245a006ff698",
+    "docs/auditorias/controles_requisitos/R-0239.csv": "63c1ad1b3ce0fe4bb042808b69f65d03666d9981c0b012241025d4267899f24d",
+    "docs/auditorias/controles_requisitos/R-0243.csv": "0f41a4cf8eca655d995b78c29b53e0d0628d1373051e180ba59bde65c78e510e",
+    "docs/auditorias/controles_requisitos/R-0257.csv": "8269d2732c3a410367fb80d13286c1d98052d0b908e2b16e0bf0b88881faca91",
+    "docs/auditorias/controles_requisitos/R-0259.csv": "b8f339bb26e6f24b65cacc6ddc939719e82abc309cbfedae50af1facca462759",
+    "docs/auditorias/controles_requisitos/R-0263.csv": "8a87788fb0e1f42c9468bf3d8dc4e94fbe972a02ad3c948aaac69166fe97de14",
+    "docs/auditorias/controles_requisitos/R-0266.csv": "9f7b042dda9ce7e59ec495601dbdbcae160e91c7b82d00422f7436523290db3f",
+    "docs/auditorias/controles_requisitos/R-0267.csv": "5d9545e015d7eed27e15c450c552b28ee9693a79426c6f0d753013baa571a7be",
+    "docs/auditorias/controles_requisitos/R-0271.csv": "8543db7ed93f08d27b3aee747e64671b15bc9456772334541053682df2a066f4",
+    "docs/auditorias/controles_requisitos/R-0272.csv": "be0722ab56bb5d849ff6d9eed5b3365310e9cc178f94ba60438432a814268bb0",
+    "docs/auditorias/controles_requisitos/R-0281.csv": "637033e8e42c3e4e75ff516fe8a8d83e11fafefec28b54c53edd1ddbb5969792",
+    "docs/auditorias/controles_requisitos/R-0287.csv": "d5855c647a5bc63c217466b37fe56f0edd4e11d574abf924b7b4c88967593be5",
+    "docs/auditorias/controles_requisitos/R-0288.csv": "f51730a5d79c9bf013e4a26a9a3f355a27739f0b86c0885eebeb4b042ab2365d",
+    "docs/auditorias/controles_requisitos/R-0289.csv": "b0e6002c91b5e03e1c464e14a198d4253655743700ada3ffa78adef09f9361e1",
+    "docs/auditorias/controles_requisitos/R-0290.csv": "5ee42cba25bb1c7b3f2fb1bd2081034ccab5e688f3e1402d64121e0bb5cb2661",
+    "docs/auditorias/controles_requisitos/R-0291.csv": "4a02935f1836c07bfc23407075dd1a4fa1ed1d1bf1edcd206f8dfbd28403eeae",
+    "docs/auditorias/controles_requisitos/R-0292.csv": "1a868257e2a7872e40c3ab819357b48b2205c761c2429ad9da866dcb6f866914",
+    "docs/auditorias/controles_requisitos/R-0293.csv": "27e19225e3834c1b56afdbe7c31481c0ce37c6118eacd6273424dc96a6a3c214",
+    "docs/auditorias/controles_requisitos/R-0294.csv": "e9c9ea9296ce88b80e8d368b67af02daeddb05635241388ac76d6e61efc6b0bc",
+    "docs/auditorias/controles_requisitos/R-0295.csv": "8e0c927808abaeb2851f20dd8c55b3a3c0b9f532ac4ee33c2a3c5e21fb2b36d2",
+    "docs/auditorias/controles_requisitos/R-0296.csv": "da1d50ea0069b092f6d07839e39b29e0d4bbf096bcdf8132e5a2e8529816126d",
+    "docs/auditorias/controles_requisitos/R-0297.csv": "17d1e91364457025ed13085f97b273bd67a026333f36775e978fc664275291db",
+    "docs/auditorias/controles_requisitos/R-0299.csv": "ad2f10e4a2b6868364889e1779ace40a271bdc17b91d7b8f21c19129c64d3ea1",
+    "docs/auditorias/controles_requisitos/R-0300.csv": "d816db169daacc0acb3e1044eddf3d7e4ddd8e1c93b2ab3c0b5ff49a5abdcfbf",
+    "docs/auditorias/controles_requisitos/R-0303.csv": "9c7ea51bb6c5065d5fcecddffb45e6ca5356beee673b45479eff0fd05765c11f",
+    "docs/auditorias/controles_requisitos/R-0304.csv": "36a3a5aac04464203702c40ca6f6b2cee9b34137462b3c7472af4ea2bf083cf1",
+    "docs/auditorias/controles_requisitos/R-0307.csv": "a0a5a105b5d257b50b036cad255547867c5ed34f08277e4465e939768b7f44a4",
+    "docs/auditorias/controles_requisitos/R-0308.csv": "106c179195822a31c342e08ff95f0ffff7af51f8c8c2b544f7b39645985a0078",
+    "docs/auditorias/controles_requisitos/R-0311.csv": "5f210d040ece76a641d7639b472abcce8cc56215b3d51cff7a440c239c34d3c5",
+    "docs/auditorias/controles_requisitos/R-0313.csv": "5c87e7d562df42fdec884066732b8de5d643fbc4d91a018bf80e8d874911cf86",
+    "docs/auditorias/controles_requisitos/R-0315.csv": "efb361e97b212619de2b82a13e727375c1a10f80d8b8f6949957a054616ad425",
+    "docs/auditorias/controles_requisitos/R-0317.csv": "7ec1e01b85f8211fdc16d0c1f3dbbfbec8735868b6422001d6bbabbb896c17d0",
+    "docs/auditorias/controles_requisitos/R-0319.csv": "af9c844112b27b3483fd87df95a95cdfb21f9ad61d8a7d50b75a7104523cdd98",
+    "docs/auditorias/controles_requisitos/R-0320.csv": "5b0ca0d47a58811ef395c8c0c75e999cba21f03b43286c675a8d8c184f200b7d",
+    "docs/auditorias/controles_requisitos/R-0322.csv": "e0be6cf9207e06232abfed6f6921b6d19314c68aae92000e7d9e652b3ac41ce4",
+    "docs/auditorias/controles_requisitos/R-0327.csv": "589c375c9ffa31d0f558c9a30a47bcd73cbac291670ad12a2b275bba484d3979",
+    "docs/auditorias/controles_requisitos/R-0329.csv": "36932199966480de8c2e301ecf6fbb9e4ebb25aa1885b448eafcb83173263851",
+    "docs/auditorias/controles_requisitos/R-0330.csv": "2adadea15477d81ed839bb85a63ccc6ce3d5784935096e679a2be2c65985fe4f",
+    "docs/auditorias/controles_requisitos/R-0331.csv": "96e0f303f96b7118180be6b0623eaf822624e86484a2b3053aca7ddd910d0d72",
+    "docs/auditorias/controles_requisitos/R-0332.csv": "bbfc05aa23b3e369afc39a194daf9d259ad961605ed0fa3e96b3b203326f243f",
+    "docs/auditorias/controles_requisitos/R-0336.csv": "14f07dcf6bd9f18d8bf2b8ea863600163f5398458ffbb65b8e440f0fc88fa093",
+    "docs/auditorias/controles_requisitos/R-0338.csv": "bd288470dcfa75b2fe85ff8b0fb0dbee7b322d4dba9716dc05ad0836b97b83de",
+    "docs/auditorias/controles_requisitos/R-0339.csv": "840eddaca1c35b7f747ba433b7e48916d3c9f6324f6fb692fbf2d12c2845e679",
+    "docs/auditorias/controles_requisitos/R-0340.csv": "2e407fdf17a79edd0cabb941d61d2e2708625099ce2db2ebd971cd2116570ee6",
+    "docs/auditorias/controles_requisitos/R-0342.csv": "8cdea0f516b3a11af8c27baebfc09f327b83a2b604648620aaae598eb5e54cc1",
+    "docs/auditorias/controles_requisitos/R-0343.csv": "a09b9e148f8c9b034a25966dc65bce744c98c3b4241434bac4f55724be984b90",
+    "docs/auditorias/controles_requisitos/R-0344.csv": "a9e700530af7a9a417af6ab9d9ee14a7249c214c029c8a3c9bc11e5086cfa8ff",
+    "docs/auditorias/controles_requisitos/R-0345.csv": "2cee057796c0becfb402789dd22b55765f01e13ddc71a572c71b24461af7bab6",
+    "docs/auditorias/controles_requisitos/R-0347.csv": "fcc80c2d47932ab0fe85a3abd8afa6916188e3b4e89f434a55502816a185869e",
+    "docs/auditorias/controles_requisitos/R-0348.csv": "44cfd4eb4bda9acd706cb9dfec88d5c8819197354da8b14f2114fce164f005e3",
+    "docs/auditorias/controles_requisitos/R-0349.csv": "47660807390c268b597af31daa5372d12863502aaae53e1eadd3f3f53b8713e9",
+    "docs/auditorias/controles_requisitos/R-0350.csv": "b05217ae95cca3207f5a329489b1ad5b0d354c5f4e7bb840cb26e9e47544d5a5",
+    "docs/auditorias/controles_requisitos/R-0351.csv": "0c95a972fcdceb3f7313fd2326c597b6d5a492fd5528d6c9d334f3e89e9779c5",
+    "docs/auditorias/controles_requisitos/R-0352.csv": "020f97708b20a3f6f174a3a3ff98d7c33aeb42fe71d40615946911e46dee9bf5",
+    "docs/auditorias/controles_requisitos/R-0353.csv": "c5283b9926148f983d6f083c98b3c698e067a2e11ca100bdb01f6683acec0bbe",
+    "docs/auditorias/controles_requisitos/R-0354.csv": "ec7e22cba2882f236d860e782f71f8b03518679f203ed3d309b175b77316f4f8",
+    "docs/auditorias/controles_requisitos/R-0355.csv": "1bb2f46754cefa4ee6f84d19e2406a435f2bc5bd5c447b3508c25a4102ea9511",
+    "docs/auditorias/controles_requisitos/R-0356.csv": "8e294091b308f474f56c1d0b4c9229246b17da6c13196ea61c6ee5ecc8a45de6",
+    "docs/auditorias/controles_requisitos/R-0358.csv": "ad36a7c1795d9c7921ddb9c5db10fa4741fceebc5da1c17c4c5337b15adf4b94",
+    "docs/auditorias/controles_requisitos/R-0359.csv": "22f307a12a285e07333af86e45f610ba57b4c0dcefd532f0f7f2070e198db176",
+    "docs/auditorias/controles_requisitos/R-0360.csv": "5422310532582606d221caf39c85f7b830a749295256feec5f59fff089d1af9b",
+    "docs/auditorias/controles_requisitos/R-0361.csv": "2f9e54b6386edcb8b7039bc9f0e0cacda635f9d9fb6bfc674269f3c2898f57cc",
+    "docs/auditorias/controles_requisitos/R-0362.csv": "c183a4465341e7ed99cfd9f8bfdd3438493274f3f1f1d49ca86872d5d4744029",
+    "docs/auditorias/controles_requisitos/R-0363.csv": "02cc6610ad6f13d4b409bebb9f32ffd51f04133e93453803340908e4452eb8ea",
+    "docs/auditorias/controles_requisitos/R-0364.csv": "6e1714e72edf210f251cbe93da54be51c456beb3bfcddf469db2ba8f676e207f",
+    "docs/auditorias/controles_requisitos/R-0365.csv": "c034a88425446e45c0b430b96772044eac71ef5c07405e44dc615c6587d6839a",
+    "docs/auditorias/controles_requisitos/R-0366.csv": "aa3ea86431cc624bcde911f4d9160689ffd945c5f182a128c5d41f55569117eb",
+    "docs/auditorias/controles_requisitos/R-0367.csv": "f3241d6929eb96f3aaa551a638db1702f7f34547223cccb8718fd149a567d8a7",
+    "docs/auditorias/controles_requisitos/R-0368.csv": "2df2082f9095a065a5b51edfc92dbc4147ff768873ba7f5a2c35197b95e18448",
+    "docs/auditorias/controles_requisitos/R-0369.csv": "4f8843a623e65d105cd2080e97f319626349d26b16703689b18039b4eb3855c1",
+    "docs/auditorias/controles_requisitos/R-0370.csv": "633c0ff1dd19751cdb2701a9ca4b93f3e355ae74791a3c870c2e2b9bf792a4dc",
+    "docs/auditorias/controles_requisitos/R-0371.csv": "e6857cba965f74d56c049480aa453a90dc6a0a44b2b714346f97175c51bf0442",
+    "docs/auditorias/controles_requisitos/R-0373.csv": "b307b4a179c4406cd35ca64408f18189848277f963a437528f41b925d66468d8",
+    "docs/auditorias/controles_requisitos/R-0374.csv": "4f5a120dafe7f1977a2e0932f916116060d7255d22338867c48703530fca5fe8",
+    "docs/auditorias/controles_requisitos/R-0376.csv": "949f6400cbc209da9ce24401e63a5beab6dae150a6d2a3b77adb6d99694f8ec3",
+    "docs/auditorias/controles_requisitos/R-0377.csv": "c4f49c0400b3f7cce632bb7742d4078c99e329b0da52c50f2a06493eccbdbba7",
+    "docs/auditorias/controles_requisitos/R-0378.csv": "1d885f90c64e052f5366f5f54b703e0905bf4e5f5e00216113db4a58e0ce70cf",
+    "docs/auditorias/controles_requisitos/R-0379.csv": "f608305b476df56295a2acd87ae3889b12d1b3946ae36f5e253f05baf43667c3",
+    "docs/auditorias/controles_requisitos/R-0380.csv": "f4285607c52b986e20864074a41214e0f67ec429c355585510cd9e3ce54fe8d4",
+    "docs/auditorias/controles_requisitos/R-0381.csv": "54b3300fed9d5f026a3611df833a0f18fca493ffd4561c04b0039021db3d2fb9",
+    "docs/auditorias/controles_requisitos/R-0382.csv": "1b105470f9eb25299f23310cb16f163caaea63e2f3e34bf747b612a7881647c4",
+    "docs/auditorias/controles_requisitos/R-0383.csv": "81b1b261e99454e451574c352596d6b68b5e6b03c9fb8f97c66dbdc01427c079",
+    "docs/auditorias/controles_requisitos/R-0384.csv": "57d8314bd7c17f3c93553ad6d1bfe9149c0ef17665f8e261e9e98f6ec859d6e3",
+    "docs/auditorias/controles_requisitos/R-0387.csv": "fdc3fa06a1d5b6658777fc43f9d37248f71bee43020ea62445470f3e1c3072e8",
+    "docs/auditorias/controles_requisitos/R-0388.csv": "42a0ea0aa7c58df06da4a8919263e0c4f9c9576ef9a9bb54e423f985b34003df",
+    "docs/auditorias/controles_requisitos/R-0389.csv": "e20f744a6ea3b425a33ced9389f4f14d7de6f9473291a5e28e269f99135cb676",
+    "docs/auditorias/controles_requisitos/R-0390.csv": "4edea5480776b25d1703597af58dc5cff1ad6ae8cdb8c32cfa9825062e588f8e",
+    "docs/auditorias/controles_requisitos/R-0391.csv": "78bed7c3253e09359c12b58fd97d01182f2626065b72832ab2d24eaabaacc93e",
+    "docs/auditorias/controles_requisitos/R-0393.csv": "6a8e8bc5c39ef29987d53eb8b898cfbd2a569b9fd830368f85ba0e7342d6aad5",
+    "docs/auditorias/controles_requisitos/R-0394.csv": "7b4740914766b420249543e646136c4a1f34f2938300f8f568b0331587a87831",
+    "docs/auditorias/controles_requisitos/R-0396.csv": "619680001b476486dda1e8e04cae948f47ef021823de0029a014774eb14714a8",
+    "docs/auditorias/controles_requisitos/R-0397.csv": "186119ec33921c0a50e9e38c3209dadf1833e1185a677f8e58201b4fa8379727",
+    "docs/auditorias/controles_requisitos/R-0398.csv": "27b45baf0da4b1956734d73837c04fdb0c223fee7f873fb4e3d33e86b6a3166e",
+    "docs/auditorias/controles_requisitos/R-0399.csv": "4d7b8d174ca8cd9383f722b1ae1bf6302fe9e51c4e8d1cb7057963a9e5a1895e",
+    "docs/auditorias/controles_requisitos/R-0400.csv": "daeb334256966e821d45d156b82540bcb5501b75393558d11f59e8017bf02c39",
+    "docs/auditorias/controles_requisitos/R-0401.csv": "556929dbd2be86fe1c2f8d3d63eeb2f4a34319910f449e25a4c11921f0d9885f",
+    "docs/auditorias/controles_requisitos/R-0402.csv": "873813fd22ab973df1d1af42e18e6d5d310059f9f062410a57b3fc20d13e6d47",
+    "docs/auditorias/controles_requisitos/R-0404.csv": "b0e3deb0222cdbc38a9e2c70d31d6460c9e573bfa78e3e701ad3cba085a976cc",
+    "docs/auditorias/controles_requisitos/R-0405.csv": "f7e84cd4b6fe246b74e54804027dcea4450499e9b4e30d1067d75f0aea83fa8d",
+    "docs/auditorias/controles_requisitos/R-0406.csv": "5873e97ce2135f7331e94f8c3dec24123e630a98d086b87650d0bbbecec9f4d3",
+    "docs/auditorias/controles_requisitos/R-0407.csv": "0a3ccdc2ad810cfffe73174c3af8672cc874684e875a5328ca952f170a279087",
+    "docs/auditorias/controles_requisitos/R-0408.csv": "24332bf92574a5fe7dc4b430888e2eec7ddd4dfbc032c72be6dd69c5aafd22aa",
+    "docs/auditorias/controles_requisitos/R-0409.csv": "663b5b69f63f3593976f5073c3713afb0ef3d23c8690664fb0884358a312a708",
+    "docs/auditorias/controles_requisitos/R-0410.csv": "c1ccb90a0707bdd17f54c3d131cc4bfea1b0d5a9a3b7ccf7fd04ae49b259eec8",
+    "docs/auditorias/controles_requisitos/R-0411.csv": "c1a255225cc8a766b0db587fb80ed6b78f1dfba2579bec2f3abe288475de4473",
+    "docs/auditorias/controles_requisitos/R-0413.csv": "102c6920e25d627f1b929d0a1fbf93db635540f5a27854dda506a17cd6b4e6bf",
+    "docs/auditorias/controles_requisitos/R-0414.csv": "487f74851790f699f27f42f243b07b9626708a42c07e480f98753cf335de2d90",
+    "docs/auditorias/controles_requisitos/R-0415.csv": "82dd5c09fba263a8e7a37cc690adc98bbc56a0f10e03348defe9678689dd4df2",
+    "docs/auditorias/controles_requisitos/R-0416.csv": "efea6142469ba3ac91b9a98d8798358c1e12f4f11f44808d109170cd42f86587",
+    "docs/auditorias/controles_requisitos/R-0417.csv": "5a722bd3ce47a669c472552d1f80737180129248686c429a53c441d65ec43626",
+    "docs/auditorias/controles_requisitos/R-0418.csv": "624b9c54269f789912b1df1b216818014b409f2cd859c71f7a756d07ff8d6a28",
+    "docs/auditorias/controles_requisitos/R-0419.csv": "afa578a1a2aaef1fe83b448edde8de86fb6d05d5a96f0cfdbebf17aca40b0a12",
+    "docs/auditorias/controles_requisitos/R-0420.csv": "ca80e4520badc6cddd1f2269fda9243bf0d2cb646af2c093df0ebd2426204886",
+    "docs/auditorias/controles_requisitos/R-0421.csv": "0ce12cc2cfe8b2208079b9f193cf6cccb65370bffd7e53cd06c9403c94d34f56",
+    "docs/auditorias/controles_requisitos/R-0422.csv": "279fd114e5d0c8a41442080bd9171801f08c54fc9e390441f6866539c5cf9938",
+    "docs/auditorias/controles_requisitos/R-0423.csv": "ca8a1f7471eaf0555fe1f006c2f3d687e4362592ab3a99ee3ff0d6ccaf95a009",
+    "docs/auditorias/controles_requisitos/R-0424.csv": "a641b56a52dfe9c266ef5311e3ef2dfe3bf5c989039d06f4fdf4b59f1ce62fe0",
+    "docs/auditorias/controles_requisitos/R-0425.csv": "57a30ffbddf8dd86ce039e2e9cfc90fabc62806d1adf5ffc0a2aa0468493b074",
+    "docs/auditorias/controles_requisitos/R-0426.csv": "c46b7331488131914775b5ee922dd087d05b7f3f6e58a201b0d1e7885a9f47f0",
+    "docs/auditorias/controles_requisitos/R-0427.csv": "dc1781651705c97ac03192186de9a7389eeaccc56d7dc15ffba85d39afe9c24c",
+    "docs/auditorias/controles_requisitos/R-0428.csv": "e980a783199a80d32f0f879bb867f997110229c25ce9fd86858dbd03b90f0259",
+    "docs/auditorias/controles_requisitos/R-0429.csv": "bf05ce79cb3be7f2cf96fab45d553e988a5fb41199e1be6f96867fd40f2d372e",
+    "docs/auditorias/controles_requisitos/R-0430.csv": "a6ee34e19930449bef18ddd25461448286ec91fc1051caebb7de89740a3a8958",
+    "docs/auditorias/controles_requisitos/R-0432.csv": "2930bb21719323da33730f7c48caa619b2a528949c3834e3d49c8f944c7a1456",
+    "docs/auditorias/controles_requisitos/R-0433.csv": "841f0e3220bac20d643a7d2c95c4c2b6bafe0b1e620abb148db1362de5f19c50",
+    "docs/auditorias/controles_requisitos/R-0434.csv": "bced89c39b74db2f35a5cd81397c556ed042362f570626a542aa5e3303b4c6ae",
+    "docs/auditorias/controles_requisitos/R-0435.csv": "f97e46b2fc53df45d7e8a29535502673dcada2b5c836f6a9a58cf90d1eec10ab",
+    "docs/auditorias/controles_requisitos/R-0436.csv": "9559c79093476048c10abf3379de3dabbe5bb62b229bc57ecc73becae84444f8",
+    "docs/auditorias/controles_requisitos/R-0437.csv": "5e0bb88130ac6b2bacad9dcdaef7dfa7f68f81d72a7d53651d75f085dbbfd1d8",
+    "docs/auditorias/controles_requisitos/R-0438.csv": "f52cf4666e01437244893741d69305cb4e1fcca554428e04985350bc80420065",
+    "docs/auditorias/controles_requisitos/R-0439.csv": "f8a96b59a3a9dd464821832c8cf1e62d70739e5231a50b079854c44234b2045f",
+    "docs/auditorias/controles_requisitos/R-0440.csv": "c26199a239c90157e3716db1e65ab339216c73b681deefce563c442bbc446438",
+    "docs/auditorias/controles_requisitos/R-0441.csv": "a19eca30878cb9b05d3cc4354b55e9d6f700bee6b340153828bc6ce487434c55",
+    "docs/auditorias/controles_requisitos/R-0443.csv": "ed3fcac70f23485eb25ad180693b50be5dd366781ec9c53c9bfa96bbf4718f4b",
+    "docs/auditorias/controles_requisitos/R-0444.csv": "03f72707a85fe90c42f45e070eb08e9de85195fce40aa4b405bb048ea9b35997",
+    "docs/auditorias/controles_requisitos/R-0446.csv": "01d91f533ce703949ac93bebbba58e9dcd891388a1799e040d130a4e50fceddb",
+    "docs/auditorias/controles_requisitos/R-0448.csv": "92c0388fa092b34a29b931460b8e55fba6ac200e19ffe301ec1adc53bca649e7",
+    "docs/auditorias/controles_requisitos/R-0449.csv": "1e2e30042cb3df57d203f32b8103625b0e8536acfe40f7ccd77a7951a7c831b8",
+    "docs/auditorias/controles_requisitos/R-0450.csv": "944c54e5cebe9c4672d041c1896855d8b96fd4384468dc67b64ae7b3d725fef8",
+    "docs/auditorias/controles_requisitos/R-0451.csv": "86b7fba31e8094d8c73942acab8581a735e2ae414d69565b6f1fb511abd1483e",
+    "docs/auditorias/controles_requisitos/R-0452.csv": "4cf3185772c9eaadbb24863286c8294e41505add3c24286d25ace58831c91a31",
+    "docs/auditorias/controles_requisitos/R-0453.csv": "c61e9295440cc1d9a1eadb0633977253e96729a06125b08c7e1db8d1a6ca2126",
+    "docs/auditorias/controles_requisitos/R-0454.csv": "d30f26965fab541a76d0f5084b6213d419144d9c18b3a43c4308f2d2e3e92399",
+    "docs/auditorias/controles_requisitos/R-0456.csv": "b81e5f136ebd175fc61dcdf4ef5a02fb92cf30330d960aa7b7b9f556bd926ef1",
+    "docs/auditorias/controles_requisitos/R-0457.csv": "2ec448de032506c30be7e6e1c7c011edcde9035b75a834defb2b800c9341cee3",
+    "docs/auditorias/controles_requisitos/R-0459.csv": "fc3d032b5e3b46fdb779db46e95e6eac1c09f9b56c0cf031c3747e2ee416946c",
+    "docs/auditorias/controles_requisitos/R-0460.csv": "b81238a89efc7c2b2419f0e9c78a26b7dec770b37fb43f7b7854b31bb4f101d9",
+    "docs/auditorias/controles_requisitos/R-0461.csv": "d406acbd73c97853dd7a097ca9f6b74d7add3b3bf204b2508c7439ec91deef57",
+    "docs/auditorias/controles_requisitos/R-0462.csv": "4d52fefa2d23f0646990339eabe12293b7192a62522ad808aecb0d6be261ead1",
+    "docs/auditorias/controles_requisitos/R-0463.csv": "3d97bb2dd91553b46edb3c7d3e4769aef4d49cb55f07a83d74a288a9a43cd9ba",
+    "docs/auditorias/controles_requisitos/R-0465.csv": "38850807cbb2fc12d2f54e79379bd2cded2d8b2748a151c2f7b1abaa5d598332",
+    "docs/auditorias/controles_requisitos/R-0466.csv": "725a833c539730da7ee1ee2fbaf13182060567f80520b99291fac5bea6cb4eee",
+    "docs/auditorias/controles_requisitos/R-0469.csv": "85d28aa3d4b90704a51f3f63da7d7b3412a61efd31f63683601ee727642f1822",
+    "docs/auditorias/controles_requisitos/R-0470.csv": "75a60b7fd0e9d3364f1a9db0d4d6215f076adb2ddc315de17e0c3d4594fe8d76",
+    "docs/auditorias/controles_requisitos/R-0471.csv": "6ebf5b0dc6fa7106116536d131edfbca7ff910ad9113ff8bfee8ee4410515874",
+    "docs/auditorias/controles_requisitos/R-0472.csv": "8ae3c02f56c87909baaf01fb7ed0bb1a4588b4d0f472a7e93152035d1af6a16f",
+    "docs/auditorias/controles_requisitos/R-0474.csv": "f9ff1ae6d489a7e144ee2f14e2ade3e69349465c975b3c6fcb45276537fa41d7",
+    "docs/auditorias/controles_requisitos/R-0475.csv": "8738a39e89b1d07acbc67738891503930f62bb8ec4afbe3445a0bd24882e9426",
+    "docs/auditorias/controles_requisitos/R-0477.csv": "a54eab573e309afaf16e9692e9eb8c08ccc9e2cabe087ffb5e435685e6d65d0c",
+    "docs/auditorias/delta_apendices_2026-08-08.csv": "4b2cf35bf798f025ba48433db1b60435b6b2713df13e19461c397daaacec7cd8",
+    "docs/auditorias/mapa_claves_inicial_final_2026-08-08.csv": "577cad247f7502949141ec544042d89ce78c7a1b8607d6e3393578e97b66eafd",
+    "docs/auditorias/matriz_afirmaciones_2026-08-08.csv": "b24d210f73291cfb0dfac99e2206e21a2752083b58cd61d2928b4eeae3ca6373",
+    "docs/auditorias/matriz_fuentes_2026-08-08.csv": "c5a99a40b3953645864bdeaaf0276039e7ef1884c624677eedac8a3e26f4e97e",
+    "docs/auditorias/matriz_requisitos_2026-08-08.csv": "029ec3ddd98f327fb92bb7c1f4da0a466864ee93c0157fd4c5fa36781b4fc6a5",
+    "docs/auditorias/matriz_trazabilidad_contenido_2026-08-08.csv": "525e1d5efb16c6b1be6e1cf5e2bed53d025d87cd4c2d9b06ab75a75d5c12fe0d",
+    "docs/auditorias/registro_busquedas_2026-08-08.csv": "31a4ecf4665bd1a7b96f2cf8e3171d01802dda865441b878c9f7a9e3c60cba94",
+    "docs/auditorias/segunda_revision_2026-08-08.csv": "b08b551e28dd73db9e81cfb0eb6a56ef1f8ffdbd2d533d27e3298f00625f6698",
+    "docs/secciones/000-preambulo.md": "de652a077c8b7a60a9508358087481ce6dcd32a2b0a2944880e0172104ec1e23",
+    "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md": "d606bac814de1d2693ee877eb0f07304caaa23f77591243a5e83ec037b86c104",
+    "docs/secciones/002-01-1-alcance-del-corpus.md": "c7dcfa9cc880bb81da94198562aa9c18273f9cff3a041912deddfb3d715486be",
+    "docs/secciones/003-02-2-el-punto-de-partida-dos-dominios-o-tres.md": "b1d17ee64fa6685be944ddd3474b2668e6389042355c2672b6595d9695c3deb9",
+    "docs/secciones/004-03-3-eucariogenesis.md": "b11a988f5c960553c980ad3c933db401f48e12571d3ed75988b3408d86ebb2f0",
+    "docs/secciones/005-04-4-la-raiz-eucariota-y-la-forma-de-amorphea.md": "b163d25fb37053de13e998fdcb6947652394bdd90eec6b5b53082bd019439b80",
+    "docs/secciones/006-05-5-el-registro-material-fosiles-y-biomarcadores.md": "c0922a2103a27f47884a95f4c4cd46ddbe322b7ef57142b5bc84ac5c24fbb9b5",
+    "docs/secciones/007-06-6-tiempo-relojes-moleculares-y-desacuerdo-con-las-rocas.md": "61ff4a0596fd692c8c09abab62860543e7cb01bf48a5c27c115c29362fdf3aaa",
+    "docs/secciones/008-07-7-ambiente.md": "75e6df114f5086a8ac6d5a8f0dc8254158ff9f07ea0506617df5b2fe64b497ec",
+    "docs/secciones/009-08-8-ecologia-y-trofismo.md": "189ffb4bf440277d3d50f52a771a0628b46c7b99ddaa9cffda0a7803e9e13bed",
+    "docs/secciones/010-09-9-asociacion-el-catalogo-de-desenlaces.md": "4c3107d34a62d6b64941bd0adb453f841d90e693eb71f5bf7747240252958217",
+    "docs/secciones/011-10-10-rasgos-con-costo.md": "528b41fbb0f5088257460ea7185036d0a2bd57a193b70264eb9ff6fb8c644016",
+    "docs/secciones/012-11-11-sexo-meiosis-y-ciclo-vital.md": "60953a3308492b4afc150ff64080f991a555554b998709937fe962083e74736a",
+    "docs/secciones/013-12-12-multicelularidad-y-el-repertorio-preanimal.md": "78a806f8868d18191775e0a8a36ddb4cc0b281fb7ec11a84d0c4a73308276749",
+    "docs/secciones/014-13-13-escalas-tasas-y-recuentos.md": "a25a781a6b02463eb6d6acf0c257080b6ef218afdfb6025dbd003592927deac9",
+    "docs/secciones/015-14-14-nombres-y-nomenclatura.md": "7f2698f9469093ccb3ab07a7edf78ee575d6a778e79c83955c4dbe7f1977a503",
+    "docs/secciones/016-15-15-lo-que-no-se-sabe-y-como-lo-sabemos.md": "6f9e7b0e063dbe63369c62718081e82a58b9aa0cfc9fe78cc01f05082384baba",
+    "docs/secciones/017-17-apendice-a-apendice-a-fuentes.md": "9588d5060143038815469e6c03fb9c89fc92641628a0161bd15f9a80b767f7ef",
+    "docs/secciones/018-17-apendice-b-apendice-b-entidades.md": "913da3986beb739105122c14352650985fa52a8eeb42a793f06763c73848a1f6",
+    "docs/secciones/019-17-apendice-c-apendice-c-eventos.md": "4d10122f3546947dd82ef38f5655c1c4c99a03457babd2bc5fc7d8ddc570a052",
+    "docs/secciones/020-17-apendice-d-apendice-d-fechas.md": "a3b8976565b1918fd23d116968a6477b3b10d0e57b659e5e7cc760941ffa07ed",
+    "docs/secciones/021-17-apendice-e-apendice-e-hipotesis.md": "13e8477d34ebcbb82e05f2f278cbe317be79fa2e5ed85f68439f0ee32eaebfd6",
+    "docs/secciones/022-17-apendice-f-apendice-f-magnitudes.md": "7388900bc5773e26118e70ecb0b32e39ba4b326afefd80e5bb261d8bef30b34a",
+    "docs/secciones/023-17-apendice-g-apendice-g-material-no-encajado.md": "e56ed0dd2a73a94a835161e1c38ef3d03d31597a31bea9ae82b759f8976f2f7d",
+    "docs/secciones/024-17-apendice-h-apendice-h-recuento-de-control.md": "55bd5965b30980e007044a570aecc4f8a7345c1290cc74670fda0a9d1c9a408b",
+    "docs/secciones/025-19-19-respuestas-a-las-seis-preguntas-de-cierre.md": "29f16a718161c8ac5ee60d2193bad0c16c16a61e9472ad9a3f92afaa88da174e"
+  },
+  "huellas_despues": {
+    "data/afirmaciones/00.csv": "f50b35b608ae2fc64719c64c83a5bac8c07b0ab4e0aed44a69e2aef326f53ebf",
+    "data/afirmaciones/01.csv": "38de749941d4f51521128aeda668bf763cee96cdb513fd3a6636e2c95bc6cd81",
+    "data/afirmaciones/02.csv": "d3cb5e24eb9f17b98e2e9ee2c3f1b2cb01b816fa9eb2568041c342a16b2fb751",
+    "data/afirmaciones/03.csv": "505032b2984240f59946c1c9fdbd1f2e7c73608a6bce1ff9d79d02a25630302a",
+    "data/afirmaciones/04.csv": "d7a20a2ef232c72fc8ad30a48b4f32db74d70ffd0c055a4518f9fff5b2a4aa70",
+    "data/afirmaciones/05.csv": "9e729fabdb7357cf6af1089b70f0887563d32c44ff3df933aba9fdd5ad91b29d",
+    "data/afirmaciones/06.csv": "864b16d4e79c51d8a9df1d29fb91de585aeb0ae902a0a7faf85582cae065e902",
+    "data/afirmaciones/07.csv": "8c129adcd24e778637936a7f8f7f10f941120ce3a109363b2b071033dc2bdea7",
+    "data/afirmaciones/08.csv": "1a23e72fcc1061e9a7cfe28c68f8d922e8f7d852e220852e882e0e4db064f306",
+    "data/afirmaciones/09.csv": "dc7294444975e529f52bb9142cb13d061c768964ed0525d4a040ecd8538aabbf",
+    "data/afirmaciones/10.csv": "2293d4e86dba99c1374537ba31b7579e0b26a2979fc42e11c39a2f0c55202585",
+    "data/afirmaciones/11.csv": "d9c744bd6293f9c5128d5667e79dbc49ff645bcdd78202ba7a9fe2a31aa2ee02",
+    "data/afirmaciones/12.csv": "709d603806f38ef18d909665a1e277bd5c45d88330793f4c33994f3056f575b8",
+    "data/afirmaciones/13.csv": "bd73c68d1a6d8302e952708479b8cc3de6e321f47c59aa89cd6edcb11f18a7e9",
+    "data/afirmaciones/14.csv": "251b70fc87f3a748113c5edef2360e7cad06bef8c34f3ebb0515b4e7d586b207",
+    "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+    "data/apendices/A_fuentes.csv": "3ca7177ccf58befcce10dbcf208da1385c4d53e5af130925e2788f9ecdabb6d8",
+    "data/apendices/B_entidades.csv": "7fd8a5fd97320a5b30d80f9f553d87cf6d3c552bc498c37d4909e947567d4a2f",
+    "data/apendices/C_eventos.csv": "18a99c58b691248347ae5218e74393a736eade54a93b7ee3888f15a643caf34b",
+    "data/apendices/D_fechas.csv": "b665a6731127fa11fde0eec87be6c9285cfd56f35bff8ef18a12be5ba5bfab17",
+    "data/apendices/E_hipotesis.csv": "e27f802bb37e4adafb84d097acbadb78f2de108e8eb1378ee6067777240694b1",
+    "data/apendices/F_magnitudes.csv": "5cd817e3ddda5dfba34b45e8a0ce7ecd1f1202ab1e2eaa9282a01808a54b3c77",
+    "data/apendices/G_material_no_encajado.csv": "069e0291bbd48caefb8cc2d69ca909bf5a3b04540428760037d3694a8e90c26b",
+    "data/apendices/H_recuento_control.csv": "68e589a1a428748780c6269a74146d7fc1edaeefce39fe65afaaf35b4c5f890e",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v1.csv": "30cd2599d1af58479a8e3e6448ca4323d366be5487d28866561e3d0063583630",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+    "data/auditoria/censo_campos_topologias_fosiles.csv": "58fa731f083fa3f1968bc68db030365b518ac050011fbb9f3097ce26a82fba05",
+    "data/auditoria/clasificacion_literales_cuantitativos_v1.csv": "1bdc0a7f9b0599b7413600ba5fba773df9315821b4654fe4688776c1de19b89f",
+    "data/auditoria/congelacion_censo_semantico_v1.json": "b177fab6468f0ccd7bd68cc25554676e69d4457f84ec77209f0b5a55e1bb6f9f",
+    "data/auditoria/conservacion_filas_cuestionadas.csv": "3bf9690569f076bafb50f2856b522ed12a0ee0c307671879a904070c6dd51a25",
+    "data/auditoria/contratos_semanticos_magnitudes_v1.csv": "3f49c4c5f63fc90fe824b0eca6ddd042cfd1366a138960a0bd99c48fd66988aa",
+    "data/auditoria/correcciones_celdas_semanticas_v1.csv": "5cfad5a16210d698f42d5a850e325ec9a441724ee8e9909741ec5928a180a270",
+    "data/auditoria/densidad_referencia.csv": "c303d5e9c2ea76f38b6cfe7ceaac1d17e52a33b3a04960c9f56b1283e12f0a86",
+    "data/auditoria/disposiciones_residuales_semanticas_v1.json": "3e8c22675e0d075ccf15897066b8e11dd1209b97c455a6bb13dcbabdd7616ed1",
+    "data/auditoria/entradas_congeladas_reconstruidas/afirmaciones_iniciales.csv": "d439d63751f5f1c7ce9c03695c0622e95b169d33538e2a4dc64759e0cb5b7297",
+    "data/auditoria/entradas_congeladas_reconstruidas/busquedas_iniciales.csv": "df6e5af6a874a04761ad146bcece70be02a8e5d27c7f3b0c8ab1dc6b7ce9a9fa",
+    "data/auditoria/entradas_congeladas_reconstruidas/delta_apendices_base.csv": "122c73c9579eb2c4531e4e564c17b71d530b2db36f2a2c71649ba8fe52430a23",
+    "data/auditoria/entradas_congeladas_reconstruidas/fuentes_iniciales.csv": "b4ae2f3733af6616e4c168ca6db58761e82e689c52e366db749e7d3431d212a5",
+    "data/auditoria/entradas_congeladas_reconstruidas/fuentes_retiradas.csv": "8df882ca35bd3d3bfdcb1da069c72ece0f5fe38553b66b3071763d502070995f",
+    "data/auditoria/entradas_congeladas_reconstruidas/historia_bn_inicial.csv": "ecc116edd1ee195cc18ef11554f0ac5ff5034ebf01f2831cae41bf7f5a671460",
+    "data/auditoria/entradas_congeladas_reconstruidas/origenes_afirmaciones_temporales.csv": "81d976188462179e5d6744600bcd70b7652c0e5dcc619c9ebee354658485b8df",
+    "data/auditoria/entradas_congeladas_reconstruidas/proveniencia.json": "f3c68e1c2410cefac0509ec4491683ef96958642ab9f0c7dd56dcf847e14c2a0",
+    "data/auditoria/entradas_congeladas_reconstruidas/requisitos_iniciales.csv": "2db831cdf9d6a4439a05f55c41ca7f9360a4a4da29abcd9f1420fe14142b5ece",
+    "data/auditoria/especificacion_magnitudes_por_requisito_v1.csv": "b5e8635babacf2da9b7c774c91f2b75a88d91f8dc1119068f450af2c9445fd03",
+    "data/auditoria/fechas_ejecuciones_bn.csv": "089cd9b1a227238a9574084d649a77070a41a72d48143133835623b391873b57",
+    "data/auditoria/fechas_objetos_revision.csv": "e1624c83c7e6975d090ebb15b2f931dcb1b78d2d96c820a346ae8957a3d07f94",
+    "data/auditoria/integracion_material_g.csv": "f8f3fb95032a176e7a8c07929a0f12781897237b603b8b12b08e7657c2387672",
+    "data/auditoria/magnitudes_por_requisito_v1.csv": "f89a31d6ad023e6b6c1097753acf4c1c7f5e92dd6da6ae155d295e0ff1bc0815",
+    "data/auditoria/magnitudes_requeridas_v1.csv": "bf44dc553c00809d9d9ef80c96606b59a7c334fa1c662c95a89b1be06da02b92",
+    "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+    "data/auditoria/procedencia_afirmaciones_v1.csv": "a9accb5170124cee2980f013d517f88b8fc587f6d8ad9b58d6a2ca0e31a95f45",
+    "data/auditoria/requisitos_disposiciones.csv": "1a4bb9ecbbd31e1ecf38999a4b0f3c759185767f7777191915084db2a5d19053",
+    "data/auditoria/residuales_trazabilidad_no_conformes_v3.csv": "8a33be0a189a42fe8a6c4b14ae5e36aa8df9da89aa312c045c6fd99de3c3f355",
+    "data/auditoria/sucesiones_afirmaciones.csv": "0844073c7b8750d3def69eb9ef8acf8e79dbc2ec1c44dcfb073200abfab0d0fa",
+    "data/busquedas_negativas/15_1_15-1-punto-de-partida-y-participantes-celulares.csv": "b231cc8c3cce4c78829d23492dd78d45387a807c063b98bccb724435b8427e10",
+    "data/busquedas_negativas/15_2_15-2-eucariogenesis.csv": "cf7afdddb7eb8dda9b88143a3b93c2cfa46fa8f959ed042d2ceb83a448f539be",
+    "data/busquedas_negativas/15_3_15-3-raiz-eucariota-y-corredor-filogenetico.csv": "f990acefac882a05ca20af9122e332d9e8c17956aa61280b30cfd122e4ea7245",
+    "data/busquedas_negativas/15_4_15-4-registro-material-tiempo-ambiente-y-ecologia.csv": "42730121255c5c3d1a373a12ed2325d69b92a7658544f52b87d348ebd23f76ee",
+    "data/busquedas_negativas/15_5_15-5-asociacion-integracion-y-transferencia.csv": "ea3c87cb0214712c7d059fd15e7b79dad9a09f3830ce5bf353c9fb09bb6afff7",
+    "data/busquedas_negativas/15_6_15-6-rasgos-con-costo-y-controversia-energetica.csv": "7b79889035b93066313fb1bd08fa3eb4841e6a7da1fbb353eb9b95c0c8ed73fd",
+    "data/busquedas_negativas/15_7_15-7-sexo-meiosis-y-ciclo-vital.csv": "5f6a4cde193f78fb592603a77c91c6bfc941ccd6ccdfc163b4d6b66d9f265dc4",
+    "data/busquedas_negativas/15_8_15-8-nombres-y-nomenclatura.csv": "7a4237d8f0f3e3fd3e8b4de87ec9f49641e2c46543bd0c43dfb993d2ff7cab01",
+    "data/busquedas_negativas/15_9_15-9-multicelularidad-y-repertorio-preanimal.csv": "e24c74f4e24e57305b60a1206751b5bdd0586203929ec8192f1cd90ca39177d4",
+    "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv": "5937b27066a0afd96d847776740cf7f3baf94604744571208d4d83e24d27524b",
+    "data/tablas/02/table-02-2-2-1-quimica-de-membrana.csv": "f8de46365f433628a8f06549a8eab962d368e74f997bae1b80c02a10c6c5a4fb",
+    "data/tablas/02/table-03-2-2-3-soluciones-propuestas-y-estado-del-problema.csv": "bd4d8019b022666709d3eb3a8b654cb5cd19d01ffb86c641c975bccdff9a6fd5",
+    "data/tablas/02/table-04-2-4-2-divisiones-nombradas-y-clase-de-evidencia-localizada.csv": "81a4d83c70cab7cdb5616effa769195cb90f16c66278b94a92ad697330c276ab",
+    "data/tablas/02/table-05-2-7-proteinas-de-firma-eucariota-deteccion-y-funcion.csv": "40c506d943d956d2e3128f2d1e616154d19912c228b7024c4db8f43dfdde85d4",
+    "data/tablas/02/table-06-2-8-2-el-grupo-vivo-mas-proximo-no-esta-resuelto.csv": "d3122401cde57c55d5c22bc0bff150b41b0475100f5d60c32382fc18912c78ed",
+    "data/tablas/02/table-06a-2-8-2-diversidad-ecologia-metabolismo-posicion-alphaproteobacteria.csv": "ee6e10444e767681add2cce2707ad0bcac6d47c930c331ee55541d313668bab8",
+    "data/tablas/03/table-08-3-1-1-etiquetas-y-alcance.csv": "34a58dd97367f72e3ca9ebeb4d50f3669c8c8bd4ef553f7b678032cbf731beb4",
+    "data/tablas/03/table-09-3-2-7-matriz-de-caracteres-y-metodo-de-inferencia.csv": "98f0fc76f55b3e5d3f04ec57937ee7bdddeed0457a1884c0d0ff45705fffddde",
+    "data/tablas/03/table-10-3-3-orden-de-los-eventos-mitocondria-y-fagotrofia.csv": "6340f011df02bb6cb9cdac97646f92f130befabaf753940e231a910bd65216f3",
+    "data/tablas/03/table-11-3-4-7-comparacion-del-montaje-inicial.csv": "6f8feaeb4b40c41acb45134318cfceae4ca62808661b0932e31409af012ca25f",
+    "data/tablas/03/table-12-3-5-5-comparacion-de-los-modelos-nucleares.csv": "aed22d8643fcce0e8bd8bc84781f35faa351d2d1c6fd0ec2e3fd78cd0e34c4da",
+    "data/tablas/03/table-13-3-7-matriz-de-compatibilidad.csv": "dccfdf8d0bc7bb11ef569a69e3ec2333a34a790e238c740060e80b817a2f3e15",
+    "data/tablas/04/table-15-4-2-8-comparacion-de-las-raices.csv": "c3abb5e5fbd432dbaafd2a611e5a751848b8e87426ed70b38cc26cd9bddedb13",
+    "data/tablas/04/table-16-4-6-1-eukaryota.csv": "519d2f9be2cd548cc8fb50d264841851d99bef109f6ffa760890661ac23190d8",
+    "data/tablas/04/table-17-4-6-2-amorphea.csv": "280795fd5a776f2837c7a175fcd7bac8a82e6562aadb346fc46a9f02ad99470e",
+    "data/tablas/04/table-18-4-6-3-amoebozoa.csv": "983263ff6e951914af0ecebc75aa03c0136e30e230728fd2de22514bca2e286c",
+    "data/tablas/04/table-19-4-6-4-obazoa.csv": "2649ce944deeaf9c0251ce6ca962b1822af788656b1b66d945c4e1a279cba220",
+    "data/tablas/04/table-20-4-6-5-apusomonadida.csv": "72f2e0db1f34a38cfabece0f26e0bfa1cd17fbe4e50ffb92b7d25e476a9e18ec",
+    "data/tablas/04/table-21-4-6-6-breviatea.csv": "e897e771d7aa593e1e4a0cb4c4f826643d7f31905fe40029866e7e5d017c28b8",
+    "data/tablas/04/table-22-4-6-7-opisthokonta.csv": "57cb5cecee509b435e577df22b49b9be11b8d5365d95d2c8e8e9182141436301",
+    "data/tablas/04/table-23-4-6-8-holomycota.csv": "fbe027fed7524e848d9fd19e129fc9f7c81402151e07ab40107c27b1450782eb",
+    "data/tablas/04/table-24-4-6-9-holozoa.csv": "a27ef84fedf4d2cbfe465685708f3a55966e7caf83cf614b9ca7e58a043d0062",
+    "data/tablas/04/table-25-4-6-10-ichthyosporea.csv": "f3c526eecbb29ce33cb3ad9e269880c6f68a7e83c0af89101464d861121daa60",
+    "data/tablas/04/table-26-4-6-11-pluriformea-sensu-hehenberger-et-al-2017.csv": "37fe5de28cb31625c4affa36105bb8cdc072e65d9242afb9664abbf8a1900502",
+    "data/tablas/04/table-27-4-6-12-corallochytrea.csv": "8e491fea4b05f9336726a4e3523dc8e13a82e731636b05ed29d6af8eed03cf08",
+    "data/tablas/04/table-28-4-6-13-filasterea.csv": "e8e52e593fb41c7ca200f8c9940b9b546568f99bb6c0a7a2aca71e390d2ab857",
+    "data/tablas/04/table-29-4-6-14-filozoa.csv": "e38bb0bbe5b6a8743c902dea8135573c5e4b91fb3017a96b341ea148a2204ff7",
+    "data/tablas/04/table-30-4-6-15-choanozoa-sensu-stricto-apoikozoa.csv": "771b7f937be51451f58e3575f3308813d1e5808727730713d4841fdc0e0ba9eb",
+    "data/tablas/04/table-31-4-6-16-choanoflagellata.csv": "6b401c213c81e60c8876e8aa7ade561adc37512c13b911e30716e23601b7f992",
+    "data/tablas/04/table-32-4-6-17-metazoa.csv": "60e7ce0349b1d24527582dd93d01d940f3137642cb3cd2fcdc548962cbc00edb",
+    "data/tablas/05/table-33-5-4-evidencia-de-interaccion-en-perforaciones-del-grupo-chuar.csv": "18741e574bfb9d0be6ac8f37cbc34f5e1fd39d48ab7de0618720054e9f742219",
+    "data/tablas/05/table-34-5-8-asignacion-fosil-mas-antigua-localizada-por-nodo.csv": "4288753b87a9ce1f654e213447ef8fb76a1947225d7140fa2ba967c8f9aaee03",
+    "data/tablas/05/table-34a-5-8-inventario-fosiles-proterozoicos.csv": "360e2346c291c7d0b8819ee1c748fa9319494cede5959ad2d14e7aec126487d6",
+    "data/tablas/06/table-36-6-1-estimaciones-publicadas.csv": "89a45f7dd7c7688b504e25453c834ea02e4e23ae2c800ad72a962c22a6595795",
+    "data/tablas/07/table-38-7-1-oxigeno-cronologia-proxies-y-discrepancias-cuantitativas.csv": "db6778a96b270d70e7f5cc290195c975ed9ae2d9525704fc31324550868175e9",
+    "data/tablas/07/table-38b-7-2-redox-y-aceptores.csv": "1af62b0f3195319c5881b6ef15fa450278c02852c26fa3ca5933ca4bd7ce42c4",
+    "data/tablas/07/table-38c-7-4-episodios-globales.csv": "2449b411827ce0a5edf5843811bd73fc9048f3f3352d1d4547a63913adbdc317",
+    "data/tablas/08/table-40-8-3-depredadores-holozoos-obazoa-holomycota-y-amoebozoa.csv": "31895894afafa7623fe06fb8303e44dc6fc24718a51b9eda453f09575ffcca60",
+    "data/tablas/08/table-40a-8-3-censo-morfologia-genoma-cultivo.csv": "a805209f180ae752f145c9242730c3ad5af2b1b375f3c3ce5eb79ea1f445a7c0",
+    "data/tablas/08/table-40b-8-5-virus-gigantes.csv": "d2cbcb72f735533c198def3daef9500b2c8482a4f45cefdf10b448492fc1b88f",
+    "data/tablas/09/table-42-9-1-1-tipologia-cerrada.csv": "836d2ebcfb6d8006e38cf03415cf670ec7fdd47d5da754237ffe533ca991fedd",
+    "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv": "24fa1c7c386343177c0bfdccef64f990ae7c3af0d5172375982d96b4bb3ee2cd",
+    "data/tablas/09/table-44-9-7-1-correlatos-publicados.csv": "d3bc306ceb50f70ca63beeff2d30d35033644ae4843813b76b29ff8850b66071",
+    "data/tablas/09/table-45-9-8-1-gradiente-funcional-comparado.csv": "23fd21bf9f4987425cc942bb8c127eae23364656d8c34a4937a11db38b5439a2",
+    "data/tablas/10/table-47-10-1-tabla-consolidada-de-rasgos-con-coste.csv": "3cf22e32e07885f1b153e6143f774a86e5b28cb4a25994a0aa974423197ffcef",
+    "data/tablas/11/table-49-11-11-vista-comparativa-de-clases-de-evidencia.csv": "bea869a65a6fc72e9da47c4637d71935f51a14204b029d4c6cd21ce52bbe06f3",
+    "data/tablas/12/table-51-12-1-1-vista-comparativa-de-rutas.csv": "a4d8fbd8ef670fd14963b1994f09f9edf6edc38998015739dec009c5d49e4412",
+    "data/tablas/12/table-52-12-6-1-costes-y-compensaciones-cuantificados-o-no-localizado.csv": "e607f0160cb07b0cac9276056fb14a4a5975436bc61eb49fbd152afc4ba6ac1c",
+    "data/tablas/12/table-53-12-7-1-tabla-comparativa-de-genomas.csv": "51a3012e78be89d0a98d747f87f0d5027e55610bf1783266fa7251b177fd961c",
+    "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv": "24357a3684598fb2597f02fb4859ca1df29f1245b2c3af273b7e35200ea04b61",
+    "data/tablas/13/table-55a-13-3-escalas-de-division-y-ambiente.csv": "8841302d2d5d4998180a388ce7e81065e0a4b359d1b5bf2e70bcc56fe9807407",
+    "data/tablas/13/table-55b-13-4-tasas-de-mutacion-directas.csv": "c1a499776755c4688ec7672447c383d70be868b7ae1902e361d6b707db6b3750",
+    "data/tablas/13/table-55c-13-6-cronologia-de-endosimbiosis-e-integracion.csv": "7b1d4ed68ae4461dee7ce41af67cc5215624963cc219de7bfb47f238645cd34d",
+    "data/tablas/13/table-55d-13-9-recuentos-de-origenes-y-perdidas.csv": "c5f8af110ee16144ab8ba48a385602f2368ba66b8803a817622d1ded6b7aba4f",
+    "data/tablas/14/table-56-14-8-1-codigos.csv": "c3954e74f6c5a7dee6a1c727342daf86d51f739ed1940729a5d29b5e76880cf4",
+    "data/tablas/14/table-56a-14-8-1-codigos-por-nodo.csv": "bee3ce6238fe941da10336fcb676255364c477ae4105553b037f577b4d470d46",
+    "data/tablas/14/table-57-14-8-2-nombres-rivales-o-solapados.csv": "6e0dfbe49a476759fa0c1f12b056552c3856890b330b7ad8849b690b34e747b4",
+    "data/tablas/14/table-58-14-8-3-terminos-problematicos-y-reemplazos.csv": "84df36dca22d35da426856152dc116924463812c4f81602b22fbd75bc7597c71",
+    "data/tablas/15/table-59-15-1-mapa-del-terreno-probatorio.csv": "fa8cd12d1ea5c7df7773889faae326a152e7485da79f31fe312edee1e85ba52c",
+    "data/tablas/15/table-60-15-2-evidencia-retirada-refutada-o-reinterpretada.csv": "d5fca6136f428e0f35258c18a5a1be06d8c98888ad2613036a4cea31b17ef449",
+    "data/tablas/15/table-61-15-3-nodos-fechas-y-relaciones-debiles.csv": "78c0f7f5858e4b8ddf9b1884be615f6d12eaeb7fbdadd4e6ddac7a84132cd47f",
+    "data/tablas/19/claims-19.csv": "f1e741032e83bfdb0e352321216727cb60cc27a61f0439aa60bfca9267c16b51",
+    "data/tablas/19/table-77-19-respuestas-a-las-seis-preguntas-de-cierre.csv": "4bca8cfdf60e2923fd80d3fe92b4766edb7180da8ff881234d897da8edf64743",
+    "data/table_index.json": "c486a13ac38c42f843f6c390739cea21518c6af2e0ef28da260d866e6e337665",
+    "data/table_lineage.csv": "30c20a6b6d725b08146d9bd86738f714fe92a7d3d5e18d96ab337ed64cc3160d",
+    "docs/auditorias/controles_requisitos/R-0001.csv": "2e17c9eb30ba10c85e7a5b62459aba42143289da34fb5089a389f4b2096e5a01",
+    "docs/auditorias/controles_requisitos/R-0002.csv": "a291dcdf72b654f8719edd19438deb7ab145cbefbbac6e18bcba08e86325f2e8",
+    "docs/auditorias/controles_requisitos/R-0003.csv": "0a28f988e5fe0f9ba385cea2d59d3a2c362abea98013635254d14b3c9ed01636",
+    "docs/auditorias/controles_requisitos/R-0004.csv": "fcc39d1c5a31a89e6f08497fa6035166ab86cc53917fa15b5702faf49b7ad1f4",
+    "docs/auditorias/controles_requisitos/R-0005.csv": "d22e4f224edaa5d2174076a0de45e30243f9a3cf22d1fb226aa4b962bdbe2f7f",
+    "docs/auditorias/controles_requisitos/R-0006.csv": "5c78e3d80d1f10108b280b1a8280dbcfce41c7cb66ec593b0ea8460a95c69423",
+    "docs/auditorias/controles_requisitos/R-0007.csv": "72b070e1755d76f929e9757cee9f0e49cbc033ec3802e7e93a55edcf7e2c8daa",
+    "docs/auditorias/controles_requisitos/R-0008.csv": "61b7deceb4a710a57be206bb5c1e8d7b83ed70be537ff52a04dbb879610c9973",
+    "docs/auditorias/controles_requisitos/R-0009.csv": "7fc94d52fc07f89348bc40f9a25b8425552de8e6bf0e601a1a97430068dccb4c",
+    "docs/auditorias/controles_requisitos/R-0010.csv": "d312b0a4fb874ba0729bd1d3d9ca2d99ead3af84ba5455ea9e76789567cc065b",
+    "docs/auditorias/controles_requisitos/R-0011.csv": "bfa5f71f8b5c1625e79e31f8aad17a73a725c53351d8dbed4aef4cde9cf15876",
+    "docs/auditorias/controles_requisitos/R-0012.csv": "792d82c4deea22c057041347158d71c7226c7642acd2b052ff903b78d11e7986",
+    "docs/auditorias/controles_requisitos/R-0013.csv": "9644f8f88b0fefa1a4dc8eebc7dc5a811c47b5de7ac208aae6ffa02c35d1a996",
+    "docs/auditorias/controles_requisitos/R-0014.csv": "0904ac3507ec0635d5651bce529471d5c5b79731c7c8e62afb4599780ccd4531",
+    "docs/auditorias/controles_requisitos/R-0015.csv": "1e8980f068ae1de0613230bf334138ac0032e6567d58731a0d7432ab4d4500ff",
+    "docs/auditorias/controles_requisitos/R-0016.csv": "e778d44886fa0ae5cef450cf434033bf859b2a801619c3f9b34977867722d048",
+    "docs/auditorias/controles_requisitos/R-0017.csv": "333c96be69377a2c76a4e028e65fb1a6625f0011402896970f2a3dd340d8e43d",
+    "docs/auditorias/controles_requisitos/R-0018.csv": "fd2865f16a817e9e077a78a247ba260c7ec4fbb3cbd8f6808b54956c29340aac",
+    "docs/auditorias/controles_requisitos/R-0019.csv": "3eec5e74debc03f7ba0afa7edced21f4663fbfc509d2130a485818aaf483df9c",
+    "docs/auditorias/controles_requisitos/R-0021.csv": "4ea2be7c20d172f4703b306e5249245481b437a60f32667a727dd36bbed03b9d",
+    "docs/auditorias/controles_requisitos/R-0022.csv": "fdabcd21405e5f9105c858b58037b9cf9218e38ef67640cbdbd64671dd24f916",
+    "docs/auditorias/controles_requisitos/R-0023.csv": "e90436359ccb605fce0e2d2cea2ab20c64c3f7b572e6e5950a7ad18e2f5b8c20",
+    "docs/auditorias/controles_requisitos/R-0024.csv": "f88e8b165fd5d4ac8d85e97bdfcd0fc84c6d200d8670c06ed15fd00f916a7435",
+    "docs/auditorias/controles_requisitos/R-0025.csv": "f3eb798ebf476d9145a1d2f859b93e184759deabf5f5a3cd3a23144a833b3be4",
+    "docs/auditorias/controles_requisitos/R-0026.csv": "ec055c68d8f15f1efde355608e40a31d30b7f408d3d6fe8fabf18ce0bca91759",
+    "docs/auditorias/controles_requisitos/R-0028.csv": "874072ab82a0cf6d27eb97333a7d7d53a2abee2ff51ab4c12fa55531676add91",
+    "docs/auditorias/controles_requisitos/R-0029.csv": "cc9d484aa20f96b0a83980c5fedd3929ed971f9e7448591c14c509f87e8b62e9",
+    "docs/auditorias/controles_requisitos/R-0031.csv": "9ce94cbf07aa7003db63a5860df30ae70fbd443a4727528436476407fa59c480",
+    "docs/auditorias/controles_requisitos/R-0032.csv": "8d57bce1147a865a5766c8b9a3b5f95c2970431d9163844d33f9d5767fe4987e",
+    "docs/auditorias/controles_requisitos/R-0033.csv": "3d066e9b4c277867142d038eddbdf9122aa7800d54cc699c99ca7e1a7563cf86",
+    "docs/auditorias/controles_requisitos/R-0034.csv": "9a55edfac63523e23fa73f1dcf93efa487b2ad5bd8e3521b232901093630edc9",
+    "docs/auditorias/controles_requisitos/R-0036.csv": "12c1d48ec7ee0a7207e4e6bacc9c9174fdcd559b6a4bb1f795a2b31d19629741",
+    "docs/auditorias/controles_requisitos/R-0037.csv": "12bd224c7ca6b7892bd851f668ee1bce6104a179bf7568b6d0729f58aca5ed8f",
+    "docs/auditorias/controles_requisitos/R-0039.csv": "d5cb976cce7ac9277ca30cf21e13135d1807113997e00bbe485b09c2d1959550",
+    "docs/auditorias/controles_requisitos/R-0040.csv": "2784e7bcc625c6fd5b612af2e718d2e1dcd367dda8d97669df7fe13436ae1fa7",
+    "docs/auditorias/controles_requisitos/R-0041.csv": "d719ecf444ef5592c36dfea4eb1d9356a81bbed1551933b6b3a3a5af645a043c",
+    "docs/auditorias/controles_requisitos/R-0042.csv": "f94cc4c569940d9f75485ce5f6c020c61043d44ef250075d1f08be272a26bf8f",
+    "docs/auditorias/controles_requisitos/R-0043.csv": "43a8407ecc39ae74f7e020de480f485771ff9ad68513cc829f2ba2fe9811cabc",
+    "docs/auditorias/controles_requisitos/R-0044.csv": "7259538f9be81960731f8fea097f0df8412ed2735dfbc9a1d0a55e1e7c16a0a6",
+    "docs/auditorias/controles_requisitos/R-0045.csv": "068a7809a8fd2983efba4b0ea5bbb3c9695660f023a9cfa0a79c945813271d9e",
+    "docs/auditorias/controles_requisitos/R-0046.csv": "0d140e7fc41b563e09b8b2fd025929a93dbf49981e3569f311e9a6c746742eb6",
+    "docs/auditorias/controles_requisitos/R-0047.csv": "bfb5c9453c8973091257439cf36cff4e5481ef1f01acfafe2fda8c2d1c7715f2",
+    "docs/auditorias/controles_requisitos/R-0052.csv": "829b629953a563c9c18e3ef9b823fd594f81bc877a35a5d76ec665fd3d20f672",
+    "docs/auditorias/controles_requisitos/R-0062.csv": "bf9c1e8d591ced031bcf80676c7f4dd5dba391ba2d5eb99d35f5a454f6cb7ee1",
+    "docs/auditorias/controles_requisitos/R-0074.csv": "261c290011f4cad8cd84ee6e210b7359b519715b7c80e3ea91169ffbc68bfd33",
+    "docs/auditorias/controles_requisitos/R-0079.csv": "3647f06e76c87f8f49068d3532abd6428080a8428158fe9e633458e79ea648d4",
+    "docs/auditorias/controles_requisitos/R-0081.csv": "642f8823afae97b578e2be9784786e657ad5f6ccde016d7e77aefbe7b074c120",
+    "docs/auditorias/controles_requisitos/R-0083.csv": "b6f3e79f9386e21d738603099056ef701ee0c8595fadd42112ec6439da190ce4",
+    "docs/auditorias/controles_requisitos/R-0085.csv": "655d6f9fcd6487b9c59f80cc7dcfaa7d9d15d107305b1f56c4ab224b68cd30ec",
+    "docs/auditorias/controles_requisitos/R-0087.csv": "c8ebd399caf35a15e8b07c72f99267b554602b13cc6f64014ae2d3fd6f14fc7b",
+    "docs/auditorias/controles_requisitos/R-0088.csv": "550a0f61d3252db1e45bc6b37f1849e2e04715c0f90380354ae2b0c6b3b576b8",
+    "docs/auditorias/controles_requisitos/R-0090.csv": "22a8c51ed6e543c8b43e6abe487c183ece1441c7ab5c38621c8a6d13d0758bd9",
+    "docs/auditorias/controles_requisitos/R-0091.csv": "834632673ed9c46c54efde8ba88f35e790e9a124672a72618d7f9d8c3c8b71e0",
+    "docs/auditorias/controles_requisitos/R-0093.csv": "b60bc7b6bc48b0ad9504b62f0c33ffc1177e8f44f68f5c65b47798842916129d",
+    "docs/auditorias/controles_requisitos/R-0097.csv": "84d4bab0a0b98f15d22b42a388265193f17bf0553001eee849ae4e0ae3b94f45",
+    "docs/auditorias/controles_requisitos/R-0103.csv": "04239f8da604b418db61d5125795ccd3a6c24e80065ba80f4abb02ce3f26f4e4",
+    "docs/auditorias/controles_requisitos/R-0104.csv": "1f4560de8da544fb8439d1a7ad105c09bdea99f03980ec2c52fda000cf4acb51",
+    "docs/auditorias/controles_requisitos/R-0108.csv": "2f52a1d881c670860eb89cce51b6c501cd29b75b774ca314fecb516a66043bb9",
+    "docs/auditorias/controles_requisitos/R-0115.csv": "d7929184d88d3f78073c58df1f2fbb08935bc6eca41f58259f51ac6437755343",
+    "docs/auditorias/controles_requisitos/R-0118.csv": "4ee7cfa6139f512ae5821890b8461645f39c842c2a3abc57e1fba7b5307de844",
+    "docs/auditorias/controles_requisitos/R-0119.csv": "88edfe7244102797906135ff3ff7d85499911b8785e28a8db48c09bd7669c07b",
+    "docs/auditorias/controles_requisitos/R-0121.csv": "6fddacc553c1afca9c2bcfc80deabc5685ae107dbe6f63c449842c66ce995fc6",
+    "docs/auditorias/controles_requisitos/R-0122.csv": "0ae67e5f6eee0476dadf8c5499153a04063933cdaa8f54fb5a9eb60b3a9b3354",
+    "docs/auditorias/controles_requisitos/R-0126.csv": "49e6be10058e4968c8f5929973f4ed8cb0e1f3f95aaa4e2657dacdef61e744da",
+    "docs/auditorias/controles_requisitos/R-0128.csv": "1b640002c320f14eff2b876f4ca522ec0c842501afbc66d43560236382a5a535",
+    "docs/auditorias/controles_requisitos/R-0129.csv": "0b01ec1fc3bf223073cf9cbde8e956b715fe91b1c9f7c412741c5a9068724da9",
+    "docs/auditorias/controles_requisitos/R-0130.csv": "270755a99990bb968f86c3177c10ba18859908c7e127803968a6b0ead93f9046",
+    "docs/auditorias/controles_requisitos/R-0131.csv": "e6c0a411bc405b44bf2564b42a88b0c6924da8a17f39591d9e75c871a1f2203d",
+    "docs/auditorias/controles_requisitos/R-0133.csv": "a29013e9c9d980b0055675045d58b578f083b2a53fe9843d9b9422120ef2847b",
+    "docs/auditorias/controles_requisitos/R-0138.csv": "3e59ee64846bd67f0f9c53d2d4cb74f88c2d5731f267466d9441bf6f4c1de2d3",
+    "docs/auditorias/controles_requisitos/R-0139.csv": "afbc6ad505405b2c538fd96b1e11cdb3c625126a7df47b61eedabb3d3bb9f3e2",
+    "docs/auditorias/controles_requisitos/R-0153.csv": "16a3f5b6a8e1565094b244131e991419a1e0095357808673f0035a106258c383",
+    "docs/auditorias/controles_requisitos/R-0154.csv": "c80a6ad8f87ecb165bd759ee1a23bcd0e2bae62827563d7d7c698563c4eaf481",
+    "docs/auditorias/controles_requisitos/R-0157.csv": "b440b9b74bb70f0339da9a5dec153482e587db93fce5e6d07b870913cd6688cd",
+    "docs/auditorias/controles_requisitos/R-0160.csv": "b7645893948019505de1a4b8c258a9497c8fb2c176bb7eee13fc0f92c271457e",
+    "docs/auditorias/controles_requisitos/R-0162.csv": "98be8ac836f80d0effc9def4f3ba1dfd282dd428e2ee594aa77fa4e311860f79",
+    "docs/auditorias/controles_requisitos/R-0167.csv": "6fe636ef9a816d6850c567be45612fca2aa5438ef301d799f3f9ba1631ff6cc9",
+    "docs/auditorias/controles_requisitos/R-0170.csv": "6807c20c48c41b92e8369c00683b301ac59436cbe02679d754b25aeb61521175",
+    "docs/auditorias/controles_requisitos/R-0173.csv": "50435cbbc8efbc69b2d2d33c16936f4f854b139cce7a1d9864aacd5695a54a6d",
+    "docs/auditorias/controles_requisitos/R-0176.csv": "c48f55bd581a1236c2b91dbb89cb1416348fabd7f2ca71c6c4f1051c12ae79a0",
+    "docs/auditorias/controles_requisitos/R-0179.csv": "f2e616f5e3436d8d3b4fd1bc9e686721dae3c0312980d5eecf5033fab1f6d2fb",
+    "docs/auditorias/controles_requisitos/R-0188.csv": "98b2b6a7dbac04b897839b1a48a40c004bc1c8453a274569ed5e4e6fd204cdfa",
+    "docs/auditorias/controles_requisitos/R-0189.csv": "875d2a7650ea991913fe70adedd7bcc8ccb516f62040064f2ea8cdbcc0dc4d8d",
+    "docs/auditorias/controles_requisitos/R-0190.csv": "e27abfb5deb8b332872fa980767ffe3e166e13925129096eb44e47c55d4b0e33",
+    "docs/auditorias/controles_requisitos/R-0191.csv": "69d4f5c276d7927d8b7e6fc208b61a636418635af3cb2a2bb37b16e98ae7fcd5",
+    "docs/auditorias/controles_requisitos/R-0200.csv": "dc17a0ff4cfe517fa8755dd4d7b34fee67ada8e873bcc1ba8eda74d980f33035",
+    "docs/auditorias/controles_requisitos/R-0203.csv": "e49811af8f531fa8fb122c159eb090052c751b2f33e4d7a91e805a5474e2d5e3",
+    "docs/auditorias/controles_requisitos/R-0205.csv": "8de9512ed1cb513c9bbbc88400dfcd3d0e0ede84a32d359dc3a50ef3aa139c3e",
+    "docs/auditorias/controles_requisitos/R-0224.csv": "c96a834758a90cbbb5612dde6606c671ecc51dde96dcc91b1d584daff4f9a117",
+    "docs/auditorias/controles_requisitos/R-0225.csv": "7ad59e18cb49eadf1c72b372d75212cb20f7c91bb2315d8217cf3269c0fac068",
+    "docs/auditorias/controles_requisitos/R-0226.csv": "398ebb528537c7d7bd356b5dd596e6e9ed6444f75f34f7ecabdb4643cd9690b3",
+    "docs/auditorias/controles_requisitos/R-0227.csv": "f920c09b7edf8749ab60343b1ae2a3664c70e8f3159ae50b1bdcf5345a69d10c",
+    "docs/auditorias/controles_requisitos/R-0228.csv": "8f14e1d87b310112d6f9976ea8de79f30f2be3275d65cb993b358920c26ec318",
+    "docs/auditorias/controles_requisitos/R-0229.csv": "e1f9ad4f4b101e5b762370df0fb158a2ca8390916cc646f293a4245a006ff698",
+    "docs/auditorias/controles_requisitos/R-0239.csv": "63c1ad1b3ce0fe4bb042808b69f65d03666d9981c0b012241025d4267899f24d",
+    "docs/auditorias/controles_requisitos/R-0243.csv": "0f41a4cf8eca655d995b78c29b53e0d0628d1373051e180ba59bde65c78e510e",
+    "docs/auditorias/controles_requisitos/R-0257.csv": "8269d2732c3a410367fb80d13286c1d98052d0b908e2b16e0bf0b88881faca91",
+    "docs/auditorias/controles_requisitos/R-0259.csv": "b8f339bb26e6f24b65cacc6ddc939719e82abc309cbfedae50af1facca462759",
+    "docs/auditorias/controles_requisitos/R-0263.csv": "8a87788fb0e1f42c9468bf3d8dc4e94fbe972a02ad3c948aaac69166fe97de14",
+    "docs/auditorias/controles_requisitos/R-0266.csv": "9f7b042dda9ce7e59ec495601dbdbcae160e91c7b82d00422f7436523290db3f",
+    "docs/auditorias/controles_requisitos/R-0267.csv": "5d9545e015d7eed27e15c450c552b28ee9693a79426c6f0d753013baa571a7be",
+    "docs/auditorias/controles_requisitos/R-0271.csv": "8543db7ed93f08d27b3aee747e64671b15bc9456772334541053682df2a066f4",
+    "docs/auditorias/controles_requisitos/R-0272.csv": "be0722ab56bb5d849ff6d9eed5b3365310e9cc178f94ba60438432a814268bb0",
+    "docs/auditorias/controles_requisitos/R-0281.csv": "637033e8e42c3e4e75ff516fe8a8d83e11fafefec28b54c53edd1ddbb5969792",
+    "docs/auditorias/controles_requisitos/R-0287.csv": "d5855c647a5bc63c217466b37fe56f0edd4e11d574abf924b7b4c88967593be5",
+    "docs/auditorias/controles_requisitos/R-0288.csv": "f51730a5d79c9bf013e4a26a9a3f355a27739f0b86c0885eebeb4b042ab2365d",
+    "docs/auditorias/controles_requisitos/R-0289.csv": "b0e6002c91b5e03e1c464e14a198d4253655743700ada3ffa78adef09f9361e1",
+    "docs/auditorias/controles_requisitos/R-0290.csv": "5ee42cba25bb1c7b3f2fb1bd2081034ccab5e688f3e1402d64121e0bb5cb2661",
+    "docs/auditorias/controles_requisitos/R-0291.csv": "4a02935f1836c07bfc23407075dd1a4fa1ed1d1bf1edcd206f8dfbd28403eeae",
+    "docs/auditorias/controles_requisitos/R-0292.csv": "1a868257e2a7872e40c3ab819357b48b2205c761c2429ad9da866dcb6f866914",
+    "docs/auditorias/controles_requisitos/R-0293.csv": "27e19225e3834c1b56afdbe7c31481c0ce37c6118eacd6273424dc96a6a3c214",
+    "docs/auditorias/controles_requisitos/R-0294.csv": "e9c9ea9296ce88b80e8d368b67af02daeddb05635241388ac76d6e61efc6b0bc",
+    "docs/auditorias/controles_requisitos/R-0295.csv": "8e0c927808abaeb2851f20dd8c55b3a3c0b9f532ac4ee33c2a3c5e21fb2b36d2",
+    "docs/auditorias/controles_requisitos/R-0296.csv": "da1d50ea0069b092f6d07839e39b29e0d4bbf096bcdf8132e5a2e8529816126d",
+    "docs/auditorias/controles_requisitos/R-0297.csv": "17d1e91364457025ed13085f97b273bd67a026333f36775e978fc664275291db",
+    "docs/auditorias/controles_requisitos/R-0299.csv": "ad2f10e4a2b6868364889e1779ace40a271bdc17b91d7b8f21c19129c64d3ea1",
+    "docs/auditorias/controles_requisitos/R-0300.csv": "d816db169daacc0acb3e1044eddf3d7e4ddd8e1c93b2ab3c0b5ff49a5abdcfbf",
+    "docs/auditorias/controles_requisitos/R-0303.csv": "9c7ea51bb6c5065d5fcecddffb45e6ca5356beee673b45479eff0fd05765c11f",
+    "docs/auditorias/controles_requisitos/R-0304.csv": "36a3a5aac04464203702c40ca6f6b2cee9b34137462b3c7472af4ea2bf083cf1",
+    "docs/auditorias/controles_requisitos/R-0307.csv": "a0a5a105b5d257b50b036cad255547867c5ed34f08277e4465e939768b7f44a4",
+    "docs/auditorias/controles_requisitos/R-0308.csv": "106c179195822a31c342e08ff95f0ffff7af51f8c8c2b544f7b39645985a0078",
+    "docs/auditorias/controles_requisitos/R-0311.csv": "5f210d040ece76a641d7639b472abcce8cc56215b3d51cff7a440c239c34d3c5",
+    "docs/auditorias/controles_requisitos/R-0313.csv": "5c87e7d562df42fdec884066732b8de5d643fbc4d91a018bf80e8d874911cf86",
+    "docs/auditorias/controles_requisitos/R-0315.csv": "efb361e97b212619de2b82a13e727375c1a10f80d8b8f6949957a054616ad425",
+    "docs/auditorias/controles_requisitos/R-0317.csv": "7ec1e01b85f8211fdc16d0c1f3dbbfbec8735868b6422001d6bbabbb896c17d0",
+    "docs/auditorias/controles_requisitos/R-0319.csv": "af9c844112b27b3483fd87df95a95cdfb21f9ad61d8a7d50b75a7104523cdd98",
+    "docs/auditorias/controles_requisitos/R-0320.csv": "5b0ca0d47a58811ef395c8c0c75e999cba21f03b43286c675a8d8c184f200b7d",
+    "docs/auditorias/controles_requisitos/R-0322.csv": "e0be6cf9207e06232abfed6f6921b6d19314c68aae92000e7d9e652b3ac41ce4",
+    "docs/auditorias/controles_requisitos/R-0327.csv": "589c375c9ffa31d0f558c9a30a47bcd73cbac291670ad12a2b275bba484d3979",
+    "docs/auditorias/controles_requisitos/R-0329.csv": "36932199966480de8c2e301ecf6fbb9e4ebb25aa1885b448eafcb83173263851",
+    "docs/auditorias/controles_requisitos/R-0330.csv": "2adadea15477d81ed839bb85a63ccc6ce3d5784935096e679a2be2c65985fe4f",
+    "docs/auditorias/controles_requisitos/R-0331.csv": "96e0f303f96b7118180be6b0623eaf822624e86484a2b3053aca7ddd910d0d72",
+    "docs/auditorias/controles_requisitos/R-0332.csv": "bbfc05aa23b3e369afc39a194daf9d259ad961605ed0fa3e96b3b203326f243f",
+    "docs/auditorias/controles_requisitos/R-0336.csv": "14f07dcf6bd9f18d8bf2b8ea863600163f5398458ffbb65b8e440f0fc88fa093",
+    "docs/auditorias/controles_requisitos/R-0338.csv": "bd288470dcfa75b2fe85ff8b0fb0dbee7b322d4dba9716dc05ad0836b97b83de",
+    "docs/auditorias/controles_requisitos/R-0339.csv": "840eddaca1c35b7f747ba433b7e48916d3c9f6324f6fb692fbf2d12c2845e679",
+    "docs/auditorias/controles_requisitos/R-0340.csv": "2e407fdf17a79edd0cabb941d61d2e2708625099ce2db2ebd971cd2116570ee6",
+    "docs/auditorias/controles_requisitos/R-0342.csv": "8cdea0f516b3a11af8c27baebfc09f327b83a2b604648620aaae598eb5e54cc1",
+    "docs/auditorias/controles_requisitos/R-0343.csv": "a09b9e148f8c9b034a25966dc65bce744c98c3b4241434bac4f55724be984b90",
+    "docs/auditorias/controles_requisitos/R-0344.csv": "a9e700530af7a9a417af6ab9d9ee14a7249c214c029c8a3c9bc11e5086cfa8ff",
+    "docs/auditorias/controles_requisitos/R-0345.csv": "2cee057796c0becfb402789dd22b55765f01e13ddc71a572c71b24461af7bab6",
+    "docs/auditorias/controles_requisitos/R-0347.csv": "fcc80c2d47932ab0fe85a3abd8afa6916188e3b4e89f434a55502816a185869e",
+    "docs/auditorias/controles_requisitos/R-0348.csv": "44cfd4eb4bda9acd706cb9dfec88d5c8819197354da8b14f2114fce164f005e3",
+    "docs/auditorias/controles_requisitos/R-0349.csv": "47660807390c268b597af31daa5372d12863502aaae53e1eadd3f3f53b8713e9",
+    "docs/auditorias/controles_requisitos/R-0350.csv": "b05217ae95cca3207f5a329489b1ad5b0d354c5f4e7bb840cb26e9e47544d5a5",
+    "docs/auditorias/controles_requisitos/R-0351.csv": "0c95a972fcdceb3f7313fd2326c597b6d5a492fd5528d6c9d334f3e89e9779c5",
+    "docs/auditorias/controles_requisitos/R-0352.csv": "020f97708b20a3f6f174a3a3ff98d7c33aeb42fe71d40615946911e46dee9bf5",
+    "docs/auditorias/controles_requisitos/R-0353.csv": "c5283b9926148f983d6f083c98b3c698e067a2e11ca100bdb01f6683acec0bbe",
+    "docs/auditorias/controles_requisitos/R-0354.csv": "ec7e22cba2882f236d860e782f71f8b03518679f203ed3d309b175b77316f4f8",
+    "docs/auditorias/controles_requisitos/R-0355.csv": "1bb2f46754cefa4ee6f84d19e2406a435f2bc5bd5c447b3508c25a4102ea9511",
+    "docs/auditorias/controles_requisitos/R-0356.csv": "8e294091b308f474f56c1d0b4c9229246b17da6c13196ea61c6ee5ecc8a45de6",
+    "docs/auditorias/controles_requisitos/R-0358.csv": "ad36a7c1795d9c7921ddb9c5db10fa4741fceebc5da1c17c4c5337b15adf4b94",
+    "docs/auditorias/controles_requisitos/R-0359.csv": "22f307a12a285e07333af86e45f610ba57b4c0dcefd532f0f7f2070e198db176",
+    "docs/auditorias/controles_requisitos/R-0360.csv": "5422310532582606d221caf39c85f7b830a749295256feec5f59fff089d1af9b",
+    "docs/auditorias/controles_requisitos/R-0361.csv": "2f9e54b6386edcb8b7039bc9f0e0cacda635f9d9fb6bfc674269f3c2898f57cc",
+    "docs/auditorias/controles_requisitos/R-0362.csv": "c183a4465341e7ed99cfd9f8bfdd3438493274f3f1f1d49ca86872d5d4744029",
+    "docs/auditorias/controles_requisitos/R-0363.csv": "02cc6610ad6f13d4b409bebb9f32ffd51f04133e93453803340908e4452eb8ea",
+    "docs/auditorias/controles_requisitos/R-0364.csv": "6e1714e72edf210f251cbe93da54be51c456beb3bfcddf469db2ba8f676e207f",
+    "docs/auditorias/controles_requisitos/R-0365.csv": "c034a88425446e45c0b430b96772044eac71ef5c07405e44dc615c6587d6839a",
+    "docs/auditorias/controles_requisitos/R-0366.csv": "aa3ea86431cc624bcde911f4d9160689ffd945c5f182a128c5d41f55569117eb",
+    "docs/auditorias/controles_requisitos/R-0367.csv": "f3241d6929eb96f3aaa551a638db1702f7f34547223cccb8718fd149a567d8a7",
+    "docs/auditorias/controles_requisitos/R-0368.csv": "2df2082f9095a065a5b51edfc92dbc4147ff768873ba7f5a2c35197b95e18448",
+    "docs/auditorias/controles_requisitos/R-0369.csv": "4f8843a623e65d105cd2080e97f319626349d26b16703689b18039b4eb3855c1",
+    "docs/auditorias/controles_requisitos/R-0370.csv": "633c0ff1dd19751cdb2701a9ca4b93f3e355ae74791a3c870c2e2b9bf792a4dc",
+    "docs/auditorias/controles_requisitos/R-0371.csv": "e6857cba965f74d56c049480aa453a90dc6a0a44b2b714346f97175c51bf0442",
+    "docs/auditorias/controles_requisitos/R-0373.csv": "b307b4a179c4406cd35ca64408f18189848277f963a437528f41b925d66468d8",
+    "docs/auditorias/controles_requisitos/R-0374.csv": "4f5a120dafe7f1977a2e0932f916116060d7255d22338867c48703530fca5fe8",
+    "docs/auditorias/controles_requisitos/R-0376.csv": "949f6400cbc209da9ce24401e63a5beab6dae150a6d2a3b77adb6d99694f8ec3",
+    "docs/auditorias/controles_requisitos/R-0377.csv": "c4f49c0400b3f7cce632bb7742d4078c99e329b0da52c50f2a06493eccbdbba7",
+    "docs/auditorias/controles_requisitos/R-0378.csv": "1d885f90c64e052f5366f5f54b703e0905bf4e5f5e00216113db4a58e0ce70cf",
+    "docs/auditorias/controles_requisitos/R-0379.csv": "f608305b476df56295a2acd87ae3889b12d1b3946ae36f5e253f05baf43667c3",
+    "docs/auditorias/controles_requisitos/R-0380.csv": "f4285607c52b986e20864074a41214e0f67ec429c355585510cd9e3ce54fe8d4",
+    "docs/auditorias/controles_requisitos/R-0381.csv": "54b3300fed9d5f026a3611df833a0f18fca493ffd4561c04b0039021db3d2fb9",
+    "docs/auditorias/controles_requisitos/R-0382.csv": "1b105470f9eb25299f23310cb16f163caaea63e2f3e34bf747b612a7881647c4",
+    "docs/auditorias/controles_requisitos/R-0383.csv": "81b1b261e99454e451574c352596d6b68b5e6b03c9fb8f97c66dbdc01427c079",
+    "docs/auditorias/controles_requisitos/R-0384.csv": "57d8314bd7c17f3c93553ad6d1bfe9149c0ef17665f8e261e9e98f6ec859d6e3",
+    "docs/auditorias/controles_requisitos/R-0387.csv": "fdc3fa06a1d5b6658777fc43f9d37248f71bee43020ea62445470f3e1c3072e8",
+    "docs/auditorias/controles_requisitos/R-0388.csv": "42a0ea0aa7c58df06da4a8919263e0c4f9c9576ef9a9bb54e423f985b34003df",
+    "docs/auditorias/controles_requisitos/R-0389.csv": "e20f744a6ea3b425a33ced9389f4f14d7de6f9473291a5e28e269f99135cb676",
+    "docs/auditorias/controles_requisitos/R-0390.csv": "4edea5480776b25d1703597af58dc5cff1ad6ae8cdb8c32cfa9825062e588f8e",
+    "docs/auditorias/controles_requisitos/R-0391.csv": "78bed7c3253e09359c12b58fd97d01182f2626065b72832ab2d24eaabaacc93e",
+    "docs/auditorias/controles_requisitos/R-0393.csv": "6a8e8bc5c39ef29987d53eb8b898cfbd2a569b9fd830368f85ba0e7342d6aad5",
+    "docs/auditorias/controles_requisitos/R-0394.csv": "7b4740914766b420249543e646136c4a1f34f2938300f8f568b0331587a87831",
+    "docs/auditorias/controles_requisitos/R-0396.csv": "619680001b476486dda1e8e04cae948f47ef021823de0029a014774eb14714a8",
+    "docs/auditorias/controles_requisitos/R-0397.csv": "186119ec33921c0a50e9e38c3209dadf1833e1185a677f8e58201b4fa8379727",
+    "docs/auditorias/controles_requisitos/R-0398.csv": "27b45baf0da4b1956734d73837c04fdb0c223fee7f873fb4e3d33e86b6a3166e",
+    "docs/auditorias/controles_requisitos/R-0399.csv": "4d7b8d174ca8cd9383f722b1ae1bf6302fe9e51c4e8d1cb7057963a9e5a1895e",
+    "docs/auditorias/controles_requisitos/R-0400.csv": "daeb334256966e821d45d156b82540bcb5501b75393558d11f59e8017bf02c39",
+    "docs/auditorias/controles_requisitos/R-0401.csv": "556929dbd2be86fe1c2f8d3d63eeb2f4a34319910f449e25a4c11921f0d9885f",
+    "docs/auditorias/controles_requisitos/R-0402.csv": "873813fd22ab973df1d1af42e18e6d5d310059f9f062410a57b3fc20d13e6d47",
+    "docs/auditorias/controles_requisitos/R-0404.csv": "b0e3deb0222cdbc38a9e2c70d31d6460c9e573bfa78e3e701ad3cba085a976cc",
+    "docs/auditorias/controles_requisitos/R-0405.csv": "f7e84cd4b6fe246b74e54804027dcea4450499e9b4e30d1067d75f0aea83fa8d",
+    "docs/auditorias/controles_requisitos/R-0406.csv": "5873e97ce2135f7331e94f8c3dec24123e630a98d086b87650d0bbbecec9f4d3",
+    "docs/auditorias/controles_requisitos/R-0407.csv": "0a3ccdc2ad810cfffe73174c3af8672cc874684e875a5328ca952f170a279087",
+    "docs/auditorias/controles_requisitos/R-0408.csv": "24332bf92574a5fe7dc4b430888e2eec7ddd4dfbc032c72be6dd69c5aafd22aa",
+    "docs/auditorias/controles_requisitos/R-0409.csv": "663b5b69f63f3593976f5073c3713afb0ef3d23c8690664fb0884358a312a708",
+    "docs/auditorias/controles_requisitos/R-0410.csv": "c1ccb90a0707bdd17f54c3d131cc4bfea1b0d5a9a3b7ccf7fd04ae49b259eec8",
+    "docs/auditorias/controles_requisitos/R-0411.csv": "c1a255225cc8a766b0db587fb80ed6b78f1dfba2579bec2f3abe288475de4473",
+    "docs/auditorias/controles_requisitos/R-0413.csv": "102c6920e25d627f1b929d0a1fbf93db635540f5a27854dda506a17cd6b4e6bf",
+    "docs/auditorias/controles_requisitos/R-0414.csv": "487f74851790f699f27f42f243b07b9626708a42c07e480f98753cf335de2d90",
+    "docs/auditorias/controles_requisitos/R-0415.csv": "82dd5c09fba263a8e7a37cc690adc98bbc56a0f10e03348defe9678689dd4df2",
+    "docs/auditorias/controles_requisitos/R-0416.csv": "efea6142469ba3ac91b9a98d8798358c1e12f4f11f44808d109170cd42f86587",
+    "docs/auditorias/controles_requisitos/R-0417.csv": "5a722bd3ce47a669c472552d1f80737180129248686c429a53c441d65ec43626",
+    "docs/auditorias/controles_requisitos/R-0418.csv": "624b9c54269f789912b1df1b216818014b409f2cd859c71f7a756d07ff8d6a28",
+    "docs/auditorias/controles_requisitos/R-0419.csv": "afa578a1a2aaef1fe83b448edde8de86fb6d05d5a96f0cfdbebf17aca40b0a12",
+    "docs/auditorias/controles_requisitos/R-0420.csv": "ca80e4520badc6cddd1f2269fda9243bf0d2cb646af2c093df0ebd2426204886",
+    "docs/auditorias/controles_requisitos/R-0421.csv": "0ce12cc2cfe8b2208079b9f193cf6cccb65370bffd7e53cd06c9403c94d34f56",
+    "docs/auditorias/controles_requisitos/R-0422.csv": "279fd114e5d0c8a41442080bd9171801f08c54fc9e390441f6866539c5cf9938",
+    "docs/auditorias/controles_requisitos/R-0423.csv": "ca8a1f7471eaf0555fe1f006c2f3d687e4362592ab3a99ee3ff0d6ccaf95a009",
+    "docs/auditorias/controles_requisitos/R-0424.csv": "a641b56a52dfe9c266ef5311e3ef2dfe3bf5c989039d06f4fdf4b59f1ce62fe0",
+    "docs/auditorias/controles_requisitos/R-0425.csv": "57a30ffbddf8dd86ce039e2e9cfc90fabc62806d1adf5ffc0a2aa0468493b074",
+    "docs/auditorias/controles_requisitos/R-0426.csv": "c46b7331488131914775b5ee922dd087d05b7f3f6e58a201b0d1e7885a9f47f0",
+    "docs/auditorias/controles_requisitos/R-0427.csv": "dc1781651705c97ac03192186de9a7389eeaccc56d7dc15ffba85d39afe9c24c",
+    "docs/auditorias/controles_requisitos/R-0428.csv": "e980a783199a80d32f0f879bb867f997110229c25ce9fd86858dbd03b90f0259",
+    "docs/auditorias/controles_requisitos/R-0429.csv": "bf05ce79cb3be7f2cf96fab45d553e988a5fb41199e1be6f96867fd40f2d372e",
+    "docs/auditorias/controles_requisitos/R-0430.csv": "a6ee34e19930449bef18ddd25461448286ec91fc1051caebb7de89740a3a8958",
+    "docs/auditorias/controles_requisitos/R-0432.csv": "2930bb21719323da33730f7c48caa619b2a528949c3834e3d49c8f944c7a1456",
+    "docs/auditorias/controles_requisitos/R-0433.csv": "841f0e3220bac20d643a7d2c95c4c2b6bafe0b1e620abb148db1362de5f19c50",
+    "docs/auditorias/controles_requisitos/R-0434.csv": "bced89c39b74db2f35a5cd81397c556ed042362f570626a542aa5e3303b4c6ae",
+    "docs/auditorias/controles_requisitos/R-0435.csv": "f97e46b2fc53df45d7e8a29535502673dcada2b5c836f6a9a58cf90d1eec10ab",
+    "docs/auditorias/controles_requisitos/R-0436.csv": "9559c79093476048c10abf3379de3dabbe5bb62b229bc57ecc73becae84444f8",
+    "docs/auditorias/controles_requisitos/R-0437.csv": "5e0bb88130ac6b2bacad9dcdaef7dfa7f68f81d72a7d53651d75f085dbbfd1d8",
+    "docs/auditorias/controles_requisitos/R-0438.csv": "f52cf4666e01437244893741d69305cb4e1fcca554428e04985350bc80420065",
+    "docs/auditorias/controles_requisitos/R-0439.csv": "f8a96b59a3a9dd464821832c8cf1e62d70739e5231a50b079854c44234b2045f",
+    "docs/auditorias/controles_requisitos/R-0440.csv": "c26199a239c90157e3716db1e65ab339216c73b681deefce563c442bbc446438",
+    "docs/auditorias/controles_requisitos/R-0441.csv": "a19eca30878cb9b05d3cc4354b55e9d6f700bee6b340153828bc6ce487434c55",
+    "docs/auditorias/controles_requisitos/R-0443.csv": "ed3fcac70f23485eb25ad180693b50be5dd366781ec9c53c9bfa96bbf4718f4b",
+    "docs/auditorias/controles_requisitos/R-0444.csv": "03f72707a85fe90c42f45e070eb08e9de85195fce40aa4b405bb048ea9b35997",
+    "docs/auditorias/controles_requisitos/R-0446.csv": "01d91f533ce703949ac93bebbba58e9dcd891388a1799e040d130a4e50fceddb",
+    "docs/auditorias/controles_requisitos/R-0448.csv": "92c0388fa092b34a29b931460b8e55fba6ac200e19ffe301ec1adc53bca649e7",
+    "docs/auditorias/controles_requisitos/R-0449.csv": "1e2e30042cb3df57d203f32b8103625b0e8536acfe40f7ccd77a7951a7c831b8",
+    "docs/auditorias/controles_requisitos/R-0450.csv": "944c54e5cebe9c4672d041c1896855d8b96fd4384468dc67b64ae7b3d725fef8",
+    "docs/auditorias/controles_requisitos/R-0451.csv": "86b7fba31e8094d8c73942acab8581a735e2ae414d69565b6f1fb511abd1483e",
+    "docs/auditorias/controles_requisitos/R-0452.csv": "4cf3185772c9eaadbb24863286c8294e41505add3c24286d25ace58831c91a31",
+    "docs/auditorias/controles_requisitos/R-0453.csv": "c61e9295440cc1d9a1eadb0633977253e96729a06125b08c7e1db8d1a6ca2126",
+    "docs/auditorias/controles_requisitos/R-0454.csv": "d30f26965fab541a76d0f5084b6213d419144d9c18b3a43c4308f2d2e3e92399",
+    "docs/auditorias/controles_requisitos/R-0456.csv": "b81e5f136ebd175fc61dcdf4ef5a02fb92cf30330d960aa7b7b9f556bd926ef1",
+    "docs/auditorias/controles_requisitos/R-0457.csv": "2ec448de032506c30be7e6e1c7c011edcde9035b75a834defb2b800c9341cee3",
+    "docs/auditorias/controles_requisitos/R-0459.csv": "fc3d032b5e3b46fdb779db46e95e6eac1c09f9b56c0cf031c3747e2ee416946c",
+    "docs/auditorias/controles_requisitos/R-0460.csv": "b81238a89efc7c2b2419f0e9c78a26b7dec770b37fb43f7b7854b31bb4f101d9",
+    "docs/auditorias/controles_requisitos/R-0461.csv": "d406acbd73c97853dd7a097ca9f6b74d7add3b3bf204b2508c7439ec91deef57",
+    "docs/auditorias/controles_requisitos/R-0462.csv": "4d52fefa2d23f0646990339eabe12293b7192a62522ad808aecb0d6be261ead1",
+    "docs/auditorias/controles_requisitos/R-0463.csv": "3d97bb2dd91553b46edb3c7d3e4769aef4d49cb55f07a83d74a288a9a43cd9ba",
+    "docs/auditorias/controles_requisitos/R-0465.csv": "38850807cbb2fc12d2f54e79379bd2cded2d8b2748a151c2f7b1abaa5d598332",
+    "docs/auditorias/controles_requisitos/R-0466.csv": "725a833c539730da7ee1ee2fbaf13182060567f80520b99291fac5bea6cb4eee",
+    "docs/auditorias/controles_requisitos/R-0469.csv": "85d28aa3d4b90704a51f3f63da7d7b3412a61efd31f63683601ee727642f1822",
+    "docs/auditorias/controles_requisitos/R-0470.csv": "75a60b7fd0e9d3364f1a9db0d4d6215f076adb2ddc315de17e0c3d4594fe8d76",
+    "docs/auditorias/controles_requisitos/R-0471.csv": "6ebf5b0dc6fa7106116536d131edfbca7ff910ad9113ff8bfee8ee4410515874",
+    "docs/auditorias/controles_requisitos/R-0472.csv": "8ae3c02f56c87909baaf01fb7ed0bb1a4588b4d0f472a7e93152035d1af6a16f",
+    "docs/auditorias/controles_requisitos/R-0474.csv": "f9ff1ae6d489a7e144ee2f14e2ade3e69349465c975b3c6fcb45276537fa41d7",
+    "docs/auditorias/controles_requisitos/R-0475.csv": "8738a39e89b1d07acbc67738891503930f62bb8ec4afbe3445a0bd24882e9426",
+    "docs/auditorias/controles_requisitos/R-0477.csv": "a54eab573e309afaf16e9692e9eb8c08ccc9e2cabe087ffb5e435685e6d65d0c",
+    "docs/auditorias/delta_apendices_2026-08-08.csv": "4b2cf35bf798f025ba48433db1b60435b6b2713df13e19461c397daaacec7cd8",
+    "docs/auditorias/mapa_claves_inicial_final_2026-08-08.csv": "577cad247f7502949141ec544042d89ce78c7a1b8607d6e3393578e97b66eafd",
+    "docs/auditorias/matriz_afirmaciones_2026-08-08.csv": "b24d210f73291cfb0dfac99e2206e21a2752083b58cd61d2928b4eeae3ca6373",
+    "docs/auditorias/matriz_fuentes_2026-08-08.csv": "c5a99a40b3953645864bdeaaf0276039e7ef1884c624677eedac8a3e26f4e97e",
+    "docs/auditorias/matriz_requisitos_2026-08-08.csv": "029ec3ddd98f327fb92bb7c1f4da0a466864ee93c0157fd4c5fa36781b4fc6a5",
+    "docs/auditorias/matriz_trazabilidad_contenido_2026-08-08.csv": "525e1d5efb16c6b1be6e1cf5e2bed53d025d87cd4c2d9b06ab75a75d5c12fe0d",
+    "docs/auditorias/registro_busquedas_2026-08-08.csv": "31a4ecf4665bd1a7b96f2cf8e3171d01802dda865441b878c9f7a9e3c60cba94",
+    "docs/auditorias/segunda_revision_2026-08-08.csv": "b08b551e28dd73db9e81cfb0eb6a56ef1f8ffdbd2d533d27e3298f00625f6698",
+    "docs/secciones/000-preambulo.md": "de652a077c8b7a60a9508358087481ce6dcd32a2b0a2944880e0172104ec1e23",
+    "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md": "d606bac814de1d2693ee877eb0f07304caaa23f77591243a5e83ec037b86c104",
+    "docs/secciones/002-01-1-alcance-del-corpus.md": "c7dcfa9cc880bb81da94198562aa9c18273f9cff3a041912deddfb3d715486be",
+    "docs/secciones/003-02-2-el-punto-de-partida-dos-dominios-o-tres.md": "b1d17ee64fa6685be944ddd3474b2668e6389042355c2672b6595d9695c3deb9",
+    "docs/secciones/004-03-3-eucariogenesis.md": "b11a988f5c960553c980ad3c933db401f48e12571d3ed75988b3408d86ebb2f0",
+    "docs/secciones/005-04-4-la-raiz-eucariota-y-la-forma-de-amorphea.md": "b163d25fb37053de13e998fdcb6947652394bdd90eec6b5b53082bd019439b80",
+    "docs/secciones/006-05-5-el-registro-material-fosiles-y-biomarcadores.md": "c0922a2103a27f47884a95f4c4cd46ddbe322b7ef57142b5bc84ac5c24fbb9b5",
+    "docs/secciones/007-06-6-tiempo-relojes-moleculares-y-desacuerdo-con-las-rocas.md": "61ff4a0596fd692c8c09abab62860543e7cb01bf48a5c27c115c29362fdf3aaa",
+    "docs/secciones/008-07-7-ambiente.md": "75e6df114f5086a8ac6d5a8f0dc8254158ff9f07ea0506617df5b2fe64b497ec",
+    "docs/secciones/009-08-8-ecologia-y-trofismo.md": "189ffb4bf440277d3d50f52a771a0628b46c7b99ddaa9cffda0a7803e9e13bed",
+    "docs/secciones/010-09-9-asociacion-el-catalogo-de-desenlaces.md": "4c3107d34a62d6b64941bd0adb453f841d90e693eb71f5bf7747240252958217",
+    "docs/secciones/011-10-10-rasgos-con-costo.md": "528b41fbb0f5088257460ea7185036d0a2bd57a193b70264eb9ff6fb8c644016",
+    "docs/secciones/012-11-11-sexo-meiosis-y-ciclo-vital.md": "60953a3308492b4afc150ff64080f991a555554b998709937fe962083e74736a",
+    "docs/secciones/013-12-12-multicelularidad-y-el-repertorio-preanimal.md": "78a806f8868d18191775e0a8a36ddb4cc0b281fb7ec11a84d0c4a73308276749",
+    "docs/secciones/014-13-13-escalas-tasas-y-recuentos.md": "a25a781a6b02463eb6d6acf0c257080b6ef218afdfb6025dbd003592927deac9",
+    "docs/secciones/015-14-14-nombres-y-nomenclatura.md": "7f2698f9469093ccb3ab07a7edf78ee575d6a778e79c83955c4dbe7f1977a503",
+    "docs/secciones/016-15-15-lo-que-no-se-sabe-y-como-lo-sabemos.md": "6f9e7b0e063dbe63369c62718081e82a58b9aa0cfc9fe78cc01f05082384baba",
+    "docs/secciones/017-17-apendice-a-apendice-a-fuentes.md": "9588d5060143038815469e6c03fb9c89fc92641628a0161bd15f9a80b767f7ef",
+    "docs/secciones/018-17-apendice-b-apendice-b-entidades.md": "913da3986beb739105122c14352650985fa52a8eeb42a793f06763c73848a1f6",
+    "docs/secciones/019-17-apendice-c-apendice-c-eventos.md": "4d10122f3546947dd82ef38f5655c1c4c99a03457babd2bc5fc7d8ddc570a052",
+    "docs/secciones/020-17-apendice-d-apendice-d-fechas.md": "a3b8976565b1918fd23d116968a6477b3b10d0e57b659e5e7cc760941ffa07ed",
+    "docs/secciones/021-17-apendice-e-apendice-e-hipotesis.md": "13e8477d34ebcbb82e05f2f278cbe317be79fa2e5ed85f68439f0ee32eaebfd6",
+    "docs/secciones/022-17-apendice-f-apendice-f-magnitudes.md": "7388900bc5773e26118e70ecb0b32e39ba4b326afefd80e5bb261d8bef30b34a",
+    "docs/secciones/023-17-apendice-g-apendice-g-material-no-encajado.md": "e56ed0dd2a73a94a835161e1c38ef3d03d31597a31bea9ae82b759f8976f2f7d",
+    "docs/secciones/024-17-apendice-h-apendice-h-recuento-de-control.md": "55bd5965b30980e007044a570aecc4f8a7345c1290cc74670fda0a9d1c9a408b",
+    "docs/secciones/025-19-19-respuestas-a-las-seis-preguntas-de-cierre.md": "29f16a718161c8ac5ee60d2193bad0c16c16a61e9472ad9a3f92afaa88da174e"
+  },
+  "entradas_estables": true,
+  "conteo_por_ruta": {
+    "data/afirmaciones/15.csv": 3,
+    "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": 3,
+    "data/auditoria/congelacion_censo_semantico_v1.json": 3,
+    "data/auditoria/fechas_ejecuciones_bn.csv": 5,
+    "data/auditoria/mapeo_celdas_afirmaciones.csv": 3,
+    "data/auditoria/procedencia_afirmaciones_v1.csv": 3,
+    "data/auditoria/residuales_trazabilidad_no_conformes_v3.csv": 1,
+    "data/busquedas_negativas/15_1_15-1-punto-de-partida-y-participantes-celulares.csv": 1,
+    "docs/auditorias/mapa_claves_inicial_final_2026-08-08.csv": 3,
+    "docs/auditorias/matriz_afirmaciones_2026-08-08.csv": 3,
+    "docs/auditorias/matriz_trazabilidad_contenido_2026-08-08.csv": 3,
+    "docs/auditorias/registro_busquedas_2026-08-08.csv": 1
+  },
+  "registros": [
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "tipo": "CSV",
+      "fila_csv": 702,
+      "identidad": "#=C-2598",
+      "sha256_fila_json_lf": "e1efedfc419bcefb289a764b67b5b26a5959d6586761d558b3db4c8ce458b4d9",
+      "contexto": {
+        "#": "C-2598",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «límite o campo no publicado/localizado» tiene el valor literal «Valores publicados de una prueba de topología.».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite o campo no publicado/localizado: Valores publicados de una prueba de topología.",
+        "Atribución": "sintesis(C-028, C-029, C-030)",
+        "Fuente": "n/a; dependencias canónicas C-028; C-029; C-030; BN-115 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 8:límite o campo no publicado/localizado. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "campos": {
+        "#": {
+          "texto": "C-2598",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2598",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2598"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "REGISTRO_RETIRADO_PRESERVAR_ORIGINAL",
+      "motivo_revision": "Las tres filas se preservan íntegramente fuera del canon en la adenda; pasan a glosa superada con sucesoras nominales. La sustitución canónica y fecha real requieren integración posterior."
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "tipo": "CSV",
+      "fila_csv": 705,
+      "identidad": "#=C-2601",
+      "sha256_fila_json_lf": "07a4cdebdc7a6af57948e8018f20f4ce0322eef1ae4240a6fa4455239b5c327d",
+      "contexto": {
+        "#": "C-2601",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «límite o campo no publicado/localizado» tiene el valor literal «La conclusión queda condicionada al modelo indicado.».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite o campo no publicado/localizado: La conclusión queda condicionada al modelo indicado.",
+        "Atribución": "sintesis(C-029, C-028, C-031)",
+        "Fuente": "n/a; dependencias canónicas C-029; C-028; C-031; BN-115 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 9:límite o campo no publicado/localizado. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "campos": {
+        "#": {
+          "texto": "C-2601",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2601",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2601"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "REGISTRO_RETIRADO_PRESERVAR_ORIGINAL",
+      "motivo_revision": "Las tres filas se preservan íntegramente fuera del canon en la adenda; pasan a glosa superada con sucesoras nominales. La sustitución canónica y fecha real requieren integración posterior."
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "tipo": "CSV",
+      "fila_csv": 716,
+      "identidad": "#=C-2612",
+      "sha256_fila_json_lf": "9194f6d35bf146ed001c502cb7919f63bbffd577722b57449c25a1e14df66054",
+      "contexto": {
+        "#": "C-2612",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «modelo» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-435]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "modelo: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-435]",
+        "Atribución": "sintesis(C-034, C-035, C-036)",
+        "Fuente": "n/a; dependencias canónicas C-034; C-035; C-036; BN-435; BN-115 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 12:modelo. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "campos": {
+        "#": {
+          "texto": "C-2612",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "REGISTRO_RETIRADO_PRESERVAR_ORIGINAL",
+      "motivo_revision": "Las tres filas se preservan íntegramente fuera del canon en la adenda; pasan a glosa superada con sucesoras nominales. La sustitución canónica y fecha real requieren integración posterior."
+    },
+    {
+      "ruta": "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv",
+      "tipo": "CSV",
+      "fila_csv": 28,
+      "identidad": "claim_id=C-2598",
+      "sha256_fila_json_lf": "901f73b69a40e888297bf1d29b0b255299b11d0a9567b6923c086ae5f6dc881c",
+      "contexto": {
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "8",
+        "columna": "límite o campo no publicado/localizado",
+        "contenido_sha256": "4456ede8b944c8ea53ff07579dc686b31d593c4274b13eb8e8306ae6102dc500",
+        "contenido": "Valores publicados de una prueba de topología.",
+        "afirmaciones_previas": "C-028; C-029",
+        "claim_id": "C-2598",
+        "revisor_origen": "Codex D (segunda revisión independiente)",
+        "evidencia_dictamen": "Las C enlazadas describen otra dimensión o solo una parte: la celda añade modelo, prueba, muestreo, ausencia, apoyo o límite que esas C no afirman literalmente. Cotejo: C-028: La matriz original del análisis de Williams et al. contenía 35 genes. | C-029: Bajo LG+G4+F, Williams et al. obtuvieron log-verosimilitudes de −684701.2 para dos dominios y −684716.1 para tres dominios. Localizadores: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 8:límite o campo no publicado/localizado; data/auditoria/mapeo_celdas_afirmaciones.csv:data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|límite o campo no publicado/localizado; data/afirmaciones/02.csv:C-028; data/afirmaciones/02.csv:C-029"
+      },
+      "campos": {
+        "claim_id": {
+          "texto": "C-2598",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2598",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2598"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "HISTORICO_NO_REESCRIBIR",
+      "motivo_revision": "Objetivo y dictamen original de celda: no renombrar la clave ni corregir su contenido retrospectivamente."
+    },
+    {
+      "ruta": "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv",
+      "tipo": "CSV",
+      "fila_csv": 31,
+      "identidad": "claim_id=C-2601",
+      "sha256_fila_json_lf": "0d9d745dbb8de1f08faffbab9890f134e5cb8372969eba672da7caef64d1e9c0",
+      "contexto": {
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "9",
+        "columna": "límite o campo no publicado/localizado",
+        "contenido_sha256": "fd7afc3e4c4582e0650ae3347d7d7707a8092bfe3ad1edc2c74843c705d19f20",
+        "contenido": "La conclusión queda condicionada al modelo indicado.",
+        "afirmaciones_previas": "C-029; C-028",
+        "claim_id": "C-2601",
+        "revisor_origen": "Codex D (segunda revisión independiente)",
+        "evidencia_dictamen": "Las C enlazadas describen otra dimensión o solo una parte: la celda añade modelo, prueba, muestreo, ausencia, apoyo o límite que esas C no afirman literalmente. Cotejo: C-029: Bajo LG+G4+F, Williams et al. obtuvieron log-verosimilitudes de −684701.2 para dos dominios y −684716.1 para tres dominios. | C-028: La matriz original del análisis de Williams et al. contenía 35 genes. Localizadores: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 9:límite o campo no publicado/localizado; data/auditoria/mapeo_celdas_afirmaciones.csv:data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|límite o campo no publicado/localizado; data/afirmaciones/02.csv:C-029; data/afirmaciones/02.csv:C-028"
+      },
+      "campos": {
+        "claim_id": {
+          "texto": "C-2601",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2601",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2601"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "HISTORICO_NO_REESCRIBIR",
+      "motivo_revision": "Objetivo y dictamen original de celda: no renombrar la clave ni corregir su contenido retrospectivamente."
+    },
+    {
+      "ruta": "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv",
+      "tipo": "CSV",
+      "fila_csv": 42,
+      "identidad": "claim_id=C-2612",
+      "sha256_fila_json_lf": "c2acbfe4c90b97abd3298d52b03502e46861708408203e4795261919ae534c11",
+      "contexto": {
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "12",
+        "columna": "modelo",
+        "contenido_sha256": "6c9826c9ff3ac0e7e396e06c0fd6e414fc8c62ff3e68f7e397c7a3f811b94be9",
+        "contenido": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-435]",
+        "afirmaciones_previas": "C-035",
+        "claim_id": "C-2612",
+        "revisor_origen": "Codex D (segunda revisión independiente)",
+        "evidencia_dictamen": "Las C enlazadas describen otra dimensión o solo una parte: la celda añade modelo, prueba, muestreo, ausencia, apoyo o límite que esas C no afirman literalmente. Cotejo: C-035: Williams et al. recuperaron a Eukaryota asociado con Heimdallarchaeia en el análisis citado. Localizadores: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 12:modelo; data/auditoria/mapeo_celdas_afirmaciones.csv:data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|modelo; data/afirmaciones/02.csv:C-035 Corrección de autor v3: valor positivo retirado tras rerevisión; hueco nominal pendiente de nueva revisión independiente."
+      },
+      "campos": {
+        "claim_id": {
+          "texto": "C-2612",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "HISTORICO_NO_REESCRIBIR",
+      "motivo_revision": "Objetivo y dictamen original de celda: no renombrar la clave ni corregir su contenido retrospectivamente."
+    },
+    {
+      "ruta": "data/auditoria/congelacion_censo_semantico_v1.json",
+      "tipo": "JSON_CLAVE",
+      "identidad": "/afirmaciones/C-2598",
+      "sha256_valor_json_lf": "d359d3c9f3b650ae4c263fd6ee8f98cbfa27bca0d3504f8d6246ea993770f100",
+      "texto": "C-2598",
+      "ocurrencias": [
+        {
+          "inicio": 0,
+          "fin": 6,
+          "literal": "C-2598",
+          "tipo": "DIRECTA",
+          "destinos": [
+            "C-2598"
+          ]
+        }
+      ],
+      "clasificacion": "CONGELACION_HISTORICA_NO_REUTILIZAR",
+      "motivo_revision": "Conserva la versión congelada; los cambios de huella invalidan su uso como revisión de la nueva glosa o sucesoras. No trasplantar firmas."
+    },
+    {
+      "ruta": "data/auditoria/congelacion_censo_semantico_v1.json",
+      "tipo": "JSON_CLAVE",
+      "identidad": "/afirmaciones/C-2601",
+      "sha256_valor_json_lf": "e7d5216dfe05095c3091ac14600ae8ab6505360bd710c7d0b88cd5298406e602",
+      "texto": "C-2601",
+      "ocurrencias": [
+        {
+          "inicio": 0,
+          "fin": 6,
+          "literal": "C-2601",
+          "tipo": "DIRECTA",
+          "destinos": [
+            "C-2601"
+          ]
+        }
+      ],
+      "clasificacion": "CONGELACION_HISTORICA_NO_REUTILIZAR",
+      "motivo_revision": "Conserva la versión congelada; los cambios de huella invalidan su uso como revisión de la nueva glosa o sucesoras. No trasplantar firmas."
+    },
+    {
+      "ruta": "data/auditoria/congelacion_censo_semantico_v1.json",
+      "tipo": "JSON_CLAVE",
+      "identidad": "/afirmaciones/C-2612",
+      "sha256_valor_json_lf": "2d10c3062a3e4632f2531fad58bbfc90fa9cb56ec6460a82e8ddc016b9cdc9db",
+      "texto": "C-2612",
+      "ocurrencias": [
+        {
+          "inicio": 0,
+          "fin": 6,
+          "literal": "C-2612",
+          "tipo": "DIRECTA",
+          "destinos": [
+            "C-2612"
+          ]
+        }
+      ],
+      "clasificacion": "CONGELACION_HISTORICA_NO_REUTILIZAR",
+      "motivo_revision": "Conserva la versión congelada; los cambios de huella invalidan su uso como revisión de la nueva glosa o sucesoras. No trasplantar firmas."
+    },
+    {
+      "ruta": "data/auditoria/fechas_ejecuciones_bn.csv",
+      "tipo": "CSV",
+      "fila_csv": 288,
+      "identidad": "fila=288",
+      "sha256_fila_json_lf": "7fd959aa1aaad32b3256ec38caf15ae3b2315acd470f3f09f0bc19dab6e6a724",
+      "contexto": {
+        "clave_bn": "BN-435",
+        "huella_fila_bn_sha256": "be90c108c341392a72db54e95fae0a2eca04bbf0ddd0cab4895ed83f9b5c0d9e",
+        "clase_fecha": "REINSPECCION",
+        "fecha_ejecucion": "2026-09-26T21:21:26Z",
+        "evidencia_local": "docs/auditorias/evidencia_reinspeccion_bn_v3_2026-09-26.csv",
+        "huella_evidencia_sha256": "980c5c51189f44f5bbb694006d9ecea6a6df919ce78e473a202fde9207f082b1",
+        "localizador_evidencia": "fila CSV 288; clave_bn=BN-435; claim_id_residual=C-2612; coincidencias_artefactos=0"
+      },
+      "campos": {
+        "localizador_evidencia": {
+          "texto": "fila CSV 288; clave_bn=BN-435; claim_id_residual=C-2612; coincidencias_artefactos=0",
+          "ocurrencias": [
+            {
+              "inicio": 49,
+              "fin": 55,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "HISTORICO_NO_REESCRIBIR",
+      "motivo_revision": "Cinco ejecuciones registradas de BN-435 remiten al residual C-2612 histórico; no se cambian fechas, consultas o locadores por los métodos nuevos."
+    },
+    {
+      "ruta": "data/auditoria/fechas_ejecuciones_bn.csv",
+      "tipo": "CSV",
+      "fila_csv": 697,
+      "identidad": "fila=697",
+      "sha256_fila_json_lf": "0d2121c11439cafc4090a4087c76ea7167faca83445386787e20f13a30fb116d",
+      "contexto": {
+        "clave_bn": "BN-435",
+        "huella_fila_bn_sha256": "d9d4a01baada1839cc8430bb87e2ee2fd816d19ec0c8edae6a5c413fe5f4fcdd",
+        "clase_fecha": "REINSPECCION",
+        "fecha_ejecucion": "2026-09-26T21:52:15Z",
+        "evidencia_local": "docs/auditorias/evidencia_reinspeccion_bn_v3_2026-09-26_inventario442.csv",
+        "huella_evidencia_sha256": "e9c1e5370a9f1a3e6450929d1ef212a01ff9deca29c80ebcbb290266af6f1036",
+        "localizador_evidencia": "fila CSV 288; clave_bn=BN-435; claim_id_residual=C-2612; artefactos_censados=442; coincidencias_artefactos=0"
+      },
+      "campos": {
+        "localizador_evidencia": {
+          "texto": "fila CSV 288; clave_bn=BN-435; claim_id_residual=C-2612; artefactos_censados=442; coincidencias_artefactos=0",
+          "ocurrencias": [
+            {
+              "inicio": 49,
+              "fin": 55,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "HISTORICO_NO_REESCRIBIR",
+      "motivo_revision": "Cinco ejecuciones registradas de BN-435 remiten al residual C-2612 histórico; no se cambian fechas, consultas o locadores por los métodos nuevos."
+    },
+    {
+      "ruta": "data/auditoria/fechas_ejecuciones_bn.csv",
+      "tipo": "CSV",
+      "fila_csv": 1129,
+      "identidad": "fila=1129",
+      "sha256_fila_json_lf": "687f8335c1063d492277378566020b66d2022fbf98dd8bfd34832e8a154662ce",
+      "contexto": {
+        "clave_bn": "BN-435",
+        "huella_fila_bn_sha256": "3ec0216f749877d62a9906ff20d82ce318fbc1c1c1f9a03d898fe681e529706a",
+        "clase_fecha": "REINSPECCION",
+        "fecha_ejecucion": "2026-09-27T00:04:42Z",
+        "evidencia_local": "docs/auditorias/evidencia_reinspeccion_autor_bn_v3_2026-09-26_inventario447.csv",
+        "huella_evidencia_sha256": "98781bb0c54d32d99deae6a6b333234d7b1775a2c2896b09a1911c4cbaa614e3",
+        "localizador_evidencia": "fila CSV 288; clave_bn=BN-435; claim_id_residual=C-2612; coincidencias_artefactos=0; ejecutor=/root; comprobación de autor, NO revisión independiente ni cierre científico"
+      },
+      "campos": {
+        "localizador_evidencia": {
+          "texto": "fila CSV 288; clave_bn=BN-435; claim_id_residual=C-2612; coincidencias_artefactos=0; ejecutor=/root; comprobación de autor, NO revisión independiente ni cierre científico",
+          "ocurrencias": [
+            {
+              "inicio": 49,
+              "fin": 55,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "HISTORICO_NO_REESCRIBIR",
+      "motivo_revision": "Cinco ejecuciones registradas de BN-435 remiten al residual C-2612 histórico; no se cambian fechas, consultas o locadores por los métodos nuevos."
+    },
+    {
+      "ruta": "data/auditoria/fechas_ejecuciones_bn.csv",
+      "tipo": "CSV",
+      "fila_csv": 1537,
+      "identidad": "fila=1537",
+      "sha256_fila_json_lf": "10dd7298552a3e77da021f617a5e186e8ad969505f3c1d528db987cd41c4a00e",
+      "contexto": {
+        "clave_bn": "BN-435",
+        "huella_fila_bn_sha256": "ba4612ac066e4472c7452b8929771cfdb814c8a54bcfe6faa7da590fa5ce3fad",
+        "clase_fecha": "REINSPECCION",
+        "fecha_ejecucion": "2026-09-27T00:43:27Z",
+        "evidencia_local": "docs/auditorias/evidencia_reinspeccion_autor_bn_v3_2026-09-27_inventario448.csv",
+        "huella_evidencia_sha256": "379055c23c99120da925a56c178bd78fdef0229338e4e9e93553c2de21b4d6ab",
+        "localizador_evidencia": "fila CSV 288; BN-435; C-2612; 448 artefactos; coincidencias=0; ejecutor /root (autor); no revisión independiente ni fecha original"
+      },
+      "campos": {
+        "localizador_evidencia": {
+          "texto": "fila CSV 288; BN-435; C-2612; 448 artefactos; coincidencias=0; ejecutor /root (autor); no revisión independiente ni fecha original",
+          "ocurrencias": [
+            {
+              "inicio": 22,
+              "fin": 28,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "HISTORICO_NO_REESCRIBIR",
+      "motivo_revision": "Cinco ejecuciones registradas de BN-435 remiten al residual C-2612 histórico; no se cambian fechas, consultas o locadores por los métodos nuevos."
+    },
+    {
+      "ruta": "data/auditoria/fechas_ejecuciones_bn.csv",
+      "tipo": "CSV",
+      "fila_csv": 1945,
+      "identidad": "fila=1945",
+      "sha256_fila_json_lf": "d1f3a0b9442919ad8274bf56635ee6a0e0626b036a6e122ed6aadc894f00787f",
+      "contexto": {
+        "clave_bn": "BN-435",
+        "huella_fila_bn_sha256": "fac9ee556b5ccddf07b44c541623993242610b26b826c0232d7766b7b5bce0af",
+        "clase_fecha": "REINSPECCION",
+        "fecha_ejecucion": "2026-09-27T01:29:11Z",
+        "evidencia_local": "docs/auditorias/evidencia_reinspeccion_autor_bn_v3_2026-09-27_inventario451.csv",
+        "huella_evidencia_sha256": "04c0f903bf5669ac54d12f461a5f7f9796c816e525dd3319a9d372971b20307e",
+        "localizador_evidencia": "fila CSV 288; BN-435; C-2612; 451 artefactos; coincidencias=0; ejecutor /root (autor); no revisión independiente ni fecha original"
+      },
+      "campos": {
+        "localizador_evidencia": {
+          "texto": "fila CSV 288; BN-435; C-2612; 451 artefactos; coincidencias=0; ejecutor /root (autor); no revisión independiente ni fecha original",
+          "ocurrencias": [
+            {
+              "inicio": 22,
+              "fin": 28,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "HISTORICO_NO_REESCRIBIR",
+      "motivo_revision": "Cinco ejecuciones registradas de BN-435 remiten al residual C-2612 histórico; no se cambian fechas, consultas o locadores por los métodos nuevos."
+    },
+    {
+      "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "tipo": "CSV",
+      "fila_csv": 50,
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|límite o campo no publicado/localizado",
+      "sha256_fila_json_lf": "6e35300a0226f7dbcf487e79b967b2b3514f6cedf4f3c88d72014893340b5b8b",
+      "contexto": {
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "8",
+        "columna": "límite o campo no publicado/localizado",
+        "contenido_sha256": "4456ede8b944c8ea53ff07579dc686b31d593c4274b13eb8e8306ae6102dc500",
+        "contenido": "Valores publicados de una prueba de topología.",
+        "afirmaciones": "C-2598",
+        "base_semantica": "cotejo_literal_C_atomica_por_celda",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+      },
+      "campos": {
+        "afirmaciones": {
+          "texto": "C-2598",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2598",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2598"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "RETARGET_PROPUESTO_CUBIERTO",
+      "motivo_revision": "Los tres mapas nominales de fila 8/límite, 9/límite y 12/modelo pasan a proposiciones propias en la adenda; se añade mapa de análisis fila12. Ninguna glosa retirada puede ser premisa de contenido."
+    },
+    {
+      "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "tipo": "CSV",
+      "fila_csv": 57,
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|límite o campo no publicado/localizado",
+      "sha256_fila_json_lf": "4d7ee554509d34c63292ec53c7f14fc730d04c04d68f66ee4ed5fff27cd40b1e",
+      "contexto": {
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "9",
+        "columna": "límite o campo no publicado/localizado",
+        "contenido_sha256": "fd7afc3e4c4582e0650ae3347d7d7707a8092bfe3ad1edc2c74843c705d19f20",
+        "contenido": "La conclusión queda condicionada al modelo indicado.",
+        "afirmaciones": "C-2601",
+        "base_semantica": "cotejo_literal_C_atomica_por_celda",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+      },
+      "campos": {
+        "afirmaciones": {
+          "texto": "C-2601",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2601",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2601"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "RETARGET_PROPUESTO_CUBIERTO",
+      "motivo_revision": "Los tres mapas nominales de fila 8/límite, 9/límite y 12/modelo pasan a proposiciones propias en la adenda; se añade mapa de análisis fila12. Ninguna glosa retirada puede ser premisa de contenido."
+    },
+    {
+      "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "tipo": "CSV",
+      "fila_csv": 75,
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|modelo",
+      "sha256_fila_json_lf": "a3f529f030b302a7f2524fc9096b18f9ab50c3ba47b251b2ac47ec2602f4bfd9",
+      "contexto": {
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "12",
+        "columna": "modelo",
+        "contenido_sha256": "6c9826c9ff3ac0e7e396e06c0fd6e414fc8c62ff3e68f7e397c7a3f811b94be9",
+        "contenido": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-435]",
+        "afirmaciones": "C-2612",
+        "base_semantica": "cotejo_literal_C_atomica_por_celda",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+      },
+      "campos": {
+        "afirmaciones": {
+          "texto": "C-2612",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "RETARGET_PROPUESTO_CUBIERTO",
+      "motivo_revision": "Los tres mapas nominales de fila 8/límite, 9/límite y 12/modelo pasan a proposiciones propias en la adenda; se añade mapa de análisis fila12. Ninguna glosa retirada puede ser premisa de contenido."
+    },
+    {
+      "ruta": "data/auditoria/procedencia_afirmaciones_v1.csv",
+      "tipo": "CSV",
+      "fila_csv": 2599,
+      "identidad": "id_afirmacion=C-2598",
+      "sha256_fila_json_lf": "5680bba211f87dd4dabe726dd247e4f0ee674d7d081c0d63f1bba6a904d0178d",
+      "contexto": {
+        "version_esquema": "1",
+        "id_afirmacion": "C-2598",
+        "ruta_canonica": "data/afirmaciones/15.csv",
+        "sha256_fila": "6a91e9fedf6eda1b5656287705dbbc6073f2267d71d58a1030a68e370edf1980",
+        "atribucion": "sintesis(C-028, C-029, C-030)",
+        "fuente_y_localizador_declarados": "n/a; dependencias canónicas C-028; C-029; C-030; BN-115 términos exactos y resultado",
+        "fuentes_declaradas": "n/a",
+        "dependencias_declaradas": "C-028; C-029; C-030",
+        "artefactos_locales": "NO HAY ARTEFACTO LOCAL VERSIONADO",
+        "estado_acceso_registrado": "n/a",
+        "alcance_del_censo": "SINTESIS_CON_DEPENDENCIAS_EXISTENTES; no implica verificación primaria nueva"
+      },
+      "campos": {
+        "id_afirmacion": {
+          "texto": "C-2598",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2598",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2598"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "DERIVADO_REGENERAR_SIN_APROBACION",
+      "motivo_revision": "Regenerar para registrar la glosa retirada y nuevas C; no borrar identidad histórica ni heredar el soporte de su versión anterior."
+    },
+    {
+      "ruta": "data/auditoria/procedencia_afirmaciones_v1.csv",
+      "tipo": "CSV",
+      "fila_csv": 2602,
+      "identidad": "id_afirmacion=C-2601",
+      "sha256_fila_json_lf": "ebb882dfb71d21ef45933e8c5e7ae079da67fb03101b234da23c281fe71a2a11",
+      "contexto": {
+        "version_esquema": "1",
+        "id_afirmacion": "C-2601",
+        "ruta_canonica": "data/afirmaciones/15.csv",
+        "sha256_fila": "017caaa3522cc9a7d3034029681cd0b77afd920d2102cfed3e0c81d39a6d2154",
+        "atribucion": "sintesis(C-029, C-028, C-031)",
+        "fuente_y_localizador_declarados": "n/a; dependencias canónicas C-029; C-028; C-031; BN-115 términos exactos y resultado",
+        "fuentes_declaradas": "n/a",
+        "dependencias_declaradas": "C-028; C-029; C-031",
+        "artefactos_locales": "NO HAY ARTEFACTO LOCAL VERSIONADO",
+        "estado_acceso_registrado": "n/a",
+        "alcance_del_censo": "SINTESIS_CON_DEPENDENCIAS_EXISTENTES; no implica verificación primaria nueva"
+      },
+      "campos": {
+        "id_afirmacion": {
+          "texto": "C-2601",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2601",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2601"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "DERIVADO_REGENERAR_SIN_APROBACION",
+      "motivo_revision": "Regenerar para registrar la glosa retirada y nuevas C; no borrar identidad histórica ni heredar el soporte de su versión anterior."
+    },
+    {
+      "ruta": "data/auditoria/procedencia_afirmaciones_v1.csv",
+      "tipo": "CSV",
+      "fila_csv": 2613,
+      "identidad": "id_afirmacion=C-2612",
+      "sha256_fila_json_lf": "ea82c8fb2576ce7855981ac45904a581e95b32e5943b7bbaf85b546e3318efa4",
+      "contexto": {
+        "version_esquema": "1",
+        "id_afirmacion": "C-2612",
+        "ruta_canonica": "data/afirmaciones/15.csv",
+        "sha256_fila": "e1d64562997675e793daf8a967a2422f43aaeb299f0461900215ad2d8bfd12b0",
+        "atribucion": "sintesis(C-034, C-035, C-036)",
+        "fuente_y_localizador_declarados": "n/a; dependencias canónicas C-034; C-035; C-036; BN-435; BN-115 términos exactos y resultado",
+        "fuentes_declaradas": "n/a",
+        "dependencias_declaradas": "C-034; C-035; C-036",
+        "artefactos_locales": "NO HAY ARTEFACTO LOCAL VERSIONADO",
+        "estado_acceso_registrado": "n/a",
+        "alcance_del_censo": "SINTESIS_CON_DEPENDENCIAS_EXISTENTES; no implica verificación primaria nueva"
+      },
+      "campos": {
+        "id_afirmacion": {
+          "texto": "C-2612",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "DERIVADO_REGENERAR_SIN_APROBACION",
+      "motivo_revision": "Regenerar para registrar la glosa retirada y nuevas C; no borrar identidad histórica ni heredar el soporte de su versión anterior."
+    },
+    {
+      "ruta": "data/auditoria/residuales_trazabilidad_no_conformes_v3.csv",
+      "tipo": "CSV",
+      "fila_csv": 290,
+      "identidad": "claim_id=C-2612",
+      "sha256_fila_json_lf": "00e637090a3850a23b459b117ec1d005c15ed319849c6731e9658036ad6373bf",
+      "contexto": {
+        "claim_id": "C-2612",
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "12",
+        "columna": "modelo",
+        "contenido_anterior": "modelos particulares no constan en las afirmaciones recuperadas [BN-115]",
+        "contenido_sha256": "9e0c39a48fba0c6c1e5b0b7c1641d031ec8f18ef15b7b2781aec6dfabb032a16",
+        "origen_revision": "/tmp/revision_rereview_trazabilidad_d_v2.csv sha256=dbee7ba2b083c1a033218bec0eef90f35f9e4eb6e34a7343df3e59945287c82a",
+        "resultado": "NO_CONFORME",
+        "evidencia": "La C nueva copia la celda, pero BN-115 informa huecos no homogéneos del conjunto y no individualiza este estudio/campo; o las C expresan el resultado pero no el límite editorial añadido. Dependencias cotejadas: C-034: El diseño ampliado de Williams et al. comprendió una matriz de 21 proteínas universales y otra de 43 proteínas arqueano-eucariotas, ambas dentro del muestreo de 125 genomas declarado. | C-035: Williams et al. recuperaron a Eukaryota asociado con Heimdallarchaeia en el análisis citado. | C-036: El clado LC3 del análisis de Williams et al. obtuvo PP = 0.95. Búsquedas declaradas: BN-115: Campos metodológicos o mecanísticos no publicados en las afirmaciones canónicas recuperadas para los mapas históricos y algunos modelos de eucariogénesis o de origen nuclear; para H22, participantes celulares, socio taxonómico, intercambio metabólico, dirección del intercambio y ambiente. — La búsqueda interna recuperó matrices, modelos, muestreos o apoyos parciales, pero no una estadística de soporte para Woese, Lake, Cox o Spang ni ambiente/intercambio completo para H14, H15 y H17 ni una predicción discriminante explícita para H19. S97 y S99 describen arquitectura, homología, duplicación y divergencia de coatómeros; no se localizaron valores para los cinco campos de asociación celular de H22, y las menciones generales a organismos o ambiente no se promovieron a esos campos.",
+        "localizadores": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 12:modelo; data/afirmaciones/15.csv:C-2612; data/afirmaciones/02.csv:C-034; data/afirmaciones/02.csv:C-035; data/afirmaciones/02.csv:C-036; data/busquedas_negativas/15_2_15-2-eucariogenesis.csv:BN-115; data/auditoria/mapeo_celdas_afirmaciones.csv:data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|modelo"
+      },
+      "campos": {
+        "claim_id": {
+          "texto": "C-2612",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        },
+        "localizadores": {
+          "texto": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 12:modelo; data/afirmaciones/15.csv:C-2612; data/afirmaciones/02.csv:C-034; data/afirmaciones/02.csv:C-035; data/afirmaciones/02.csv:C-036; data/busquedas_negativas/15_2_15-2-eucariogenesis.csv:BN-115; data/auditoria/mapeo_celdas_afirmaciones.csv:data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|modelo",
+          "ocurrencias": [
+            {
+              "inicio": 109,
+              "fin": 115,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "HISTORICO_NO_REESCRIBIR",
+      "motivo_revision": "Rechazo nominal histórico C-2612/BN-435 permanece; la disposición se liga a esta SHA, no altera retrospectivamente el rechazo."
+    },
+    {
+      "ruta": "data/busquedas_negativas/15_1_15-1-punto-de-partida-y-participantes-celulares.csv",
+      "tipo": "CSV",
+      "fila_csv": 82,
+      "identidad": "clave=BN-435",
+      "sha256_fila_json_lf": "fac9ee556b5ccddf07b44c541623993242610b26b826c0232d7766b7b5bce0af",
+      "contexto": {
+        "clave": "BN-435",
+        "estado": "NO LOCALIZADO EN ESTA SESIÓN",
+        "hueco": "Pasaje que sostenga conjuntamente el valor anterior del campo modelo para data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 12:modelo",
+        "términos exactos o n/a": "consulta nominal conjunta exacta identidad=«Williams et al. 2020»; campo=«modelo»; valor=«modelos particulares no constan en las afirmaciones recuperadas [BN-115]»; ámbito fuentes/ (451 artefactos); sha256_inventario=62fe8db317f35c6679f79343610a8ebd1e1069944c66769b477742860e2791bc; reproducible: python3 scripts/remediate_trace_residuals.py --probe BN-435",
+        "resultado": "0 artefactos con coocurrencia literal de los tres componentes exactos tras normalizar mayúsculas y blancos. El resultado se limita a esta consulta y no demuestra inexistencia del dato ni ausencia biológica; por el dictamen independiente se retira el valor no acreditado. Cierre nominal de trazabilidad v3; objeto nominal data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 12:modelo.",
+        "filas relacionadas": "C-2612; data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 12:modelo"
+      },
+      "campos": {
+        "filas relacionadas": {
+          "texto": "C-2612; data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 12:modelo",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "CONSULTA_HISTORICA_NO_RETARGET",
+      "motivo_revision": "BN-435 buscó coocurrencia literal del valor anterior, no los nuevos métodos. Su referencia a C-2612 identifica ese residual y no debe cambiarse a C-2908/09. No se aprueba su ciencia ni se transforma el no-match en ausencia."
+    },
+    {
+      "ruta": "docs/auditorias/mapa_claves_inicial_final_2026-08-08.csv",
+      "tipo": "CSV",
+      "fila_csv": 2599,
+      "identidad": "fila=2599",
+      "sha256_fila_json_lf": "bb74b31cfb59f9f530ee91148bf6452e174e36674475dc0615b2a11a8eb1bb8c",
+      "contexto": {
+        "clave_pre_renumeracion": "C-2598",
+        "clave_final": "C-2598",
+        "cambio": "no"
+      },
+      "campos": {
+        "clave_pre_renumeracion": {
+          "texto": "C-2598",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2598",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2598"
+              ]
+            }
+          ]
+        },
+        "clave_final": {
+          "texto": "C-2598",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2598",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2598"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "IDENTIDAD_HISTORICA_PRESERVAR",
+      "motivo_revision": "Las tres claves tardías coinciden en origen/destino; no son alias iniciales de C029/030/034. Se conservan, documentando sucesión por separado."
+    },
+    {
+      "ruta": "docs/auditorias/mapa_claves_inicial_final_2026-08-08.csv",
+      "tipo": "CSV",
+      "fila_csv": 2602,
+      "identidad": "fila=2602",
+      "sha256_fila_json_lf": "0c1b10bcd0e2bd16d670c08f2ff4cde1d462a5c7552c1411905404b528e2d220",
+      "contexto": {
+        "clave_pre_renumeracion": "C-2601",
+        "clave_final": "C-2601",
+        "cambio": "no"
+      },
+      "campos": {
+        "clave_pre_renumeracion": {
+          "texto": "C-2601",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2601",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2601"
+              ]
+            }
+          ]
+        },
+        "clave_final": {
+          "texto": "C-2601",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2601",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2601"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "IDENTIDAD_HISTORICA_PRESERVAR",
+      "motivo_revision": "Las tres claves tardías coinciden en origen/destino; no son alias iniciales de C029/030/034. Se conservan, documentando sucesión por separado."
+    },
+    {
+      "ruta": "docs/auditorias/mapa_claves_inicial_final_2026-08-08.csv",
+      "tipo": "CSV",
+      "fila_csv": 2613,
+      "identidad": "fila=2613",
+      "sha256_fila_json_lf": "2ade909abbb474e278cd41aa4ab03e7b09d8e5621e8f5fa11dba7043a6d5a4bc",
+      "contexto": {
+        "clave_pre_renumeracion": "C-2612",
+        "clave_final": "C-2612",
+        "cambio": "no"
+      },
+      "campos": {
+        "clave_pre_renumeracion": {
+          "texto": "C-2612",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        },
+        "clave_final": {
+          "texto": "C-2612",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "IDENTIDAD_HISTORICA_PRESERVAR",
+      "motivo_revision": "Las tres claves tardías coinciden en origen/destino; no son alias iniciales de C029/030/034. Se conservan, documentando sucesión por separado."
+    },
+    {
+      "ruta": "docs/auditorias/matriz_afirmaciones_2026-08-08.csv",
+      "tipo": "CSV",
+      "fila_csv": 2487,
+      "identidad": "clave_inicial=NUEVA:C-2598",
+      "sha256_fila_json_lf": "386678270908a0e8f23d5f09c3cca118d2b83388a51731d81e151eca8e44bd1c",
+      "contexto": {
+        "clave_inicial": "NUEVA:C-2598",
+        "seccion_inicial": "NO_APLICA",
+        "claves_finales": "C-2598",
+        "resultado": "NUEVA",
+        "estado_inicial": "NO_APLICA",
+        "atomicidad": "CONFORME",
+        "equivalencia_spo": "CONFORME",
+        "soporte": "NO_APLICA",
+        "localizador": "NO_APLICA",
+        "fidelidad_epistemica": "CONFORME",
+        "etiquetas": "NO_APLICA",
+        "trazabilidad_apendices": "CONFORME",
+        "severidad_inicial": "NINGUNA",
+        "accion_inicial": "Alta documentada durante la remediación; no existía en las 1.840 C congeladas.",
+        "accion_final": "ALTA DOCUMENTADA y renumerada una sola vez.",
+        "evidencia_auditoria_inicial": "Mapa temporal: C-2598 -> NUEVA.",
+        "evidencia_final": "C-2598; sección final 15; huella del corpus fijada. El constructor no atribuye inspección adicional.",
+        "estado_hallazgo": "CERRADO",
+        "huella_inicial_sha256": "NO_APLICA",
+        "huella_corpus_inicial_sha256": "NO_APLICA",
+        "huella_final_sha256": "48857dac530a660ab336bfd473d4bbad746529e62d5b17873fe99a5a9d1fbbcb"
+      },
+      "campos": {
+        "clave_inicial": {
+          "texto": "NUEVA:C-2598",
+          "ocurrencias": [
+            {
+              "inicio": 6,
+              "fin": 12,
+              "literal": "C-2598",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2598"
+              ]
+            }
+          ]
+        },
+        "claves_finales": {
+          "texto": "C-2598",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2598",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2598"
+              ]
+            }
+          ]
+        },
+        "evidencia_auditoria_inicial": {
+          "texto": "Mapa temporal: C-2598 -> NUEVA.",
+          "ocurrencias": [
+            {
+              "inicio": 15,
+              "fin": 21,
+              "literal": "C-2598",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2598"
+              ]
+            }
+          ]
+        },
+        "evidencia_final": {
+          "texto": "C-2598; sección final 15; huella del corpus fijada. El constructor no atribuye inspección adicional.",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2598",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2598"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "COBERTURA_REVISAR_IDENTIDADES_Y_SUCESORAS",
+      "motivo_revision": "Son altas NUEVA:C-2598/2601/2612, no entradas originales congeladas. Regenerar expediente de versión final y revisar glosas y sucesoras; el CERRADO visible antiguo no certifica el delta."
+    },
+    {
+      "ruta": "docs/auditorias/matriz_afirmaciones_2026-08-08.csv",
+      "tipo": "CSV",
+      "fila_csv": 2490,
+      "identidad": "clave_inicial=NUEVA:C-2601",
+      "sha256_fila_json_lf": "9be5ebaf4b22861878ed4a58125f22b66c757c2d5c8b9a619acd1e2048ababff",
+      "contexto": {
+        "clave_inicial": "NUEVA:C-2601",
+        "seccion_inicial": "NO_APLICA",
+        "claves_finales": "C-2601",
+        "resultado": "NUEVA",
+        "estado_inicial": "NO_APLICA",
+        "atomicidad": "CONFORME",
+        "equivalencia_spo": "CONFORME",
+        "soporte": "NO_APLICA",
+        "localizador": "NO_APLICA",
+        "fidelidad_epistemica": "CONFORME",
+        "etiquetas": "NO_APLICA",
+        "trazabilidad_apendices": "CONFORME",
+        "severidad_inicial": "NINGUNA",
+        "accion_inicial": "Alta documentada durante la remediación; no existía en las 1.840 C congeladas.",
+        "accion_final": "ALTA DOCUMENTADA y renumerada una sola vez.",
+        "evidencia_auditoria_inicial": "Mapa temporal: C-2601 -> NUEVA.",
+        "evidencia_final": "C-2601; sección final 15; huella del corpus fijada. El constructor no atribuye inspección adicional.",
+        "estado_hallazgo": "CERRADO",
+        "huella_inicial_sha256": "NO_APLICA",
+        "huella_corpus_inicial_sha256": "NO_APLICA",
+        "huella_final_sha256": "5cfd85bdac8ff73ad2f517645ed90d2843255799a5e7c6f47195a9e01a593148"
+      },
+      "campos": {
+        "clave_inicial": {
+          "texto": "NUEVA:C-2601",
+          "ocurrencias": [
+            {
+              "inicio": 6,
+              "fin": 12,
+              "literal": "C-2601",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2601"
+              ]
+            }
+          ]
+        },
+        "claves_finales": {
+          "texto": "C-2601",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2601",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2601"
+              ]
+            }
+          ]
+        },
+        "evidencia_auditoria_inicial": {
+          "texto": "Mapa temporal: C-2601 -> NUEVA.",
+          "ocurrencias": [
+            {
+              "inicio": 15,
+              "fin": 21,
+              "literal": "C-2601",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2601"
+              ]
+            }
+          ]
+        },
+        "evidencia_final": {
+          "texto": "C-2601; sección final 15; huella del corpus fijada. El constructor no atribuye inspección adicional.",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2601",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2601"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "COBERTURA_REVISAR_IDENTIDADES_Y_SUCESORAS",
+      "motivo_revision": "Son altas NUEVA:C-2598/2601/2612, no entradas originales congeladas. Regenerar expediente de versión final y revisar glosas y sucesoras; el CERRADO visible antiguo no certifica el delta."
+    },
+    {
+      "ruta": "docs/auditorias/matriz_afirmaciones_2026-08-08.csv",
+      "tipo": "CSV",
+      "fila_csv": 2501,
+      "identidad": "clave_inicial=NUEVA:C-2612",
+      "sha256_fila_json_lf": "42313fb52638d191e90e4dd2c29f3dd24c0b86012a4d627b7597d87c5017158f",
+      "contexto": {
+        "clave_inicial": "NUEVA:C-2612",
+        "seccion_inicial": "NO_APLICA",
+        "claves_finales": "C-2612",
+        "resultado": "NUEVA",
+        "estado_inicial": "NO_APLICA",
+        "atomicidad": "CONFORME",
+        "equivalencia_spo": "CONFORME",
+        "soporte": "NO_APLICA",
+        "localizador": "NO_APLICA",
+        "fidelidad_epistemica": "CONFORME",
+        "etiquetas": "NO_APLICA",
+        "trazabilidad_apendices": "CONFORME",
+        "severidad_inicial": "NINGUNA",
+        "accion_inicial": "Alta documentada durante la remediación; no existía en las 1.840 C congeladas.",
+        "accion_final": "ALTA DOCUMENTADA y renumerada una sola vez.",
+        "evidencia_auditoria_inicial": "Mapa temporal: C-2612 -> NUEVA.",
+        "evidencia_final": "C-2612; sección final 15; huella del corpus fijada. El constructor no atribuye inspección adicional.",
+        "estado_hallazgo": "CERRADO",
+        "huella_inicial_sha256": "NO_APLICA",
+        "huella_corpus_inicial_sha256": "NO_APLICA",
+        "huella_final_sha256": "2a1b9e5646288bff689e4a064313d17f140fdb6ec161c4c7f393a6dc4da204fd"
+      },
+      "campos": {
+        "clave_inicial": {
+          "texto": "NUEVA:C-2612",
+          "ocurrencias": [
+            {
+              "inicio": 6,
+              "fin": 12,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        },
+        "claves_finales": {
+          "texto": "C-2612",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        },
+        "evidencia_auditoria_inicial": {
+          "texto": "Mapa temporal: C-2612 -> NUEVA.",
+          "ocurrencias": [
+            {
+              "inicio": 15,
+              "fin": 21,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        },
+        "evidencia_final": {
+          "texto": "C-2612; sección final 15; huella del corpus fijada. El constructor no atribuye inspección adicional.",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "COBERTURA_REVISAR_IDENTIDADES_Y_SUCESORAS",
+      "motivo_revision": "Son altas NUEVA:C-2598/2601/2612, no entradas originales congeladas. Regenerar expediente de versión final y revisar glosas y sucesoras; el CERRADO visible antiguo no certifica el delta."
+    },
+    {
+      "ruta": "docs/auditorias/matriz_trazabilidad_contenido_2026-08-08.csv",
+      "tipo": "CSV",
+      "fila_csv": 1874,
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv||",
+      "sha256_fila_json_lf": "86cff2aee133fd32de0b0151ead71b5b0788284a18ee9a7ff6ff46f0e678ec42",
+      "contexto": {
+        "id_segmento": "TC-01873",
+        "tipo": "celda",
+        "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "localizador": "fila 8",
+        "columna": "límite o campo no publicado/localizado",
+        "contenido": "estudio=Williams et al. 2020 | límite o campo no publicado/localizado=Valores publicados de una prueba de topología.",
+        "sha256_contenido": "7ace1407136c1bcb0605fbbb2baefb7ac131814fc1f7f7b84ab040a8011233f7",
+        "afirmaciones": "C-2598",
+        "metodo_mapeo": "manifiesto_explicito_celda",
+        "estado_revision": "REVISADA"
+      },
+      "campos": {
+        "afirmaciones": {
+          "texto": "C-2598",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2598",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2598"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "DERIVADO_REGENERAR_SIN_APROBACION",
+      "motivo_revision": "Los tres segmentos de celda deben adoptar nuevo contenido y enlaces exactos; no mantener mapas científicos hacia las glosas retiradas."
+    },
+    {
+      "ruta": "docs/auditorias/matriz_trazabilidad_contenido_2026-08-08.csv",
+      "tipo": "CSV",
+      "fila_csv": 1881,
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv||",
+      "sha256_fila_json_lf": "3eb83bb02204952da88d8eb7eab6a29e1950e965a778719226b94cfaa8866c71",
+      "contexto": {
+        "id_segmento": "TC-01880",
+        "tipo": "celda",
+        "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "localizador": "fila 9",
+        "columna": "límite o campo no publicado/localizado",
+        "contenido": "estudio=Williams et al. 2020 | límite o campo no publicado/localizado=La conclusión queda condicionada al modelo indicado.",
+        "sha256_contenido": "33cbf3c9272cb92fc8874bc14b63ff50236ab1b7cf8029d1967171406844fc11",
+        "afirmaciones": "C-2601",
+        "metodo_mapeo": "manifiesto_explicito_celda",
+        "estado_revision": "REVISADA"
+      },
+      "campos": {
+        "afirmaciones": {
+          "texto": "C-2601",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2601",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2601"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "DERIVADO_REGENERAR_SIN_APROBACION",
+      "motivo_revision": "Los tres segmentos de celda deben adoptar nuevo contenido y enlaces exactos; no mantener mapas científicos hacia las glosas retiradas."
+    },
+    {
+      "ruta": "docs/auditorias/matriz_trazabilidad_contenido_2026-08-08.csv",
+      "tipo": "CSV",
+      "fila_csv": 1899,
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv||",
+      "sha256_fila_json_lf": "8b174cc4e5644de82e8af6c23f4f864751980b1c4c418afdb0477ce843709833",
+      "contexto": {
+        "id_segmento": "TC-01898",
+        "tipo": "celda",
+        "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "localizador": "fila 12",
+        "columna": "modelo",
+        "contenido": "estudio=Williams et al. 2020 | modelo=HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-435]",
+        "sha256_contenido": "26adde2bf76cb6c1e402f54e713bfbdd8ca7701d81a7d3eae2d2dc345c1c9c89",
+        "afirmaciones": "C-2612",
+        "metodo_mapeo": "manifiesto_explicito_celda",
+        "estado_revision": "REVISADA"
+      },
+      "campos": {
+        "afirmaciones": {
+          "texto": "C-2612",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "DERIVADO_REGENERAR_SIN_APROBACION",
+      "motivo_revision": "Los tres segmentos de celda deben adoptar nuevo contenido y enlaces exactos; no mantener mapas científicos hacia las glosas retiradas."
+    },
+    {
+      "ruta": "docs/auditorias/registro_busquedas_2026-08-08.csv",
+      "tipo": "CSV",
+      "fila_csv": 484,
+      "identidad": "fila=484",
+      "sha256_fila_json_lf": "dc2816dbd4913f7f48a2bc6968606c55e2c322ef8b4b87eeb2ce1bda0e998176",
+      "contexto": {
+        "id_busqueda": "Q-0483",
+        "fecha": "2026-08-13",
+        "bloque": "alta de control manual BN-435",
+        "clave_bn": "BN-435",
+        "prioridad": "P1",
+        "objetivo": "Pasaje que sostenga conjuntamente el valor anterior del campo modelo para data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 12:modelo",
+        "consulta_exacta": "consulta nominal conjunta exacta identidad=«Williams et al. 2020»; campo=«modelo»; valor=«modelos particulares no constan en las afirmaciones recuperadas [BN-115]»; ámbito fuentes/ (431 artefactos); sha256_inventario=c07763665a0c77434737e4dff7aa1647a518d448c0efa0d960bc49cd6ec3daac; reproducible: python3 scripts/remediate_trace_residuals.py --probe BN-435",
+        "servicio": "corpus vivo; consulta exacta reproducible declarada en la fila BN",
+        "fuentes_evaluadas": "C-2612; data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 12:modelo",
+        "resultado": "0 artefactos con coocurrencia literal de los tres componentes exactos tras normalizar mayúsculas y blancos. El resultado se limita a esta consulta y no demuestra inexistencia del dato ni ausencia biológica; por el dictamen independiente se retira el valor no acreditado. Cierre nominal de trazabilidad v3; objeto nominal data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 12:modelo.",
+        "accion_inicial": "NO_APLICA: alta posterior al inventario Q congelado.",
+        "cambio_realizado": "ALTA_CANONICA_DOCUMENTADA",
+        "desencadenante": "Nueva evidencia primaria que responda al hueco literal o amplíe el censo indicado.",
+        "evidencia_final": "BN-435; sha256_fila_bn=ee2ebe77fa37f52ec7986badbc5752a80ace36f68576d8c026df229c293e36e6; no se convierte el resultado negativo en una inferencia positiva.",
+        "estado_registro": "HUECO_CIENTIFICO_ETIQUETADO",
+        "huella_inicial_sha256": "NO_APLICA"
+      },
+      "campos": {
+        "fuentes_evaluadas": {
+          "texto": "C-2612; data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 12:modelo",
+          "ocurrencias": [
+            {
+              "inicio": 0,
+              "fin": 6,
+              "literal": "C-2612",
+              "tipo": "DIRECTA",
+              "destinos": [
+                "C-2612"
+              ]
+            }
+          ]
+        }
+      },
+      "clasificacion": "HISTORICO_NO_REESCRIBIR",
+      "motivo_revision": "Q-0483/BN-435 conserva consulta y C-2612 originales. Esta revisión no acredita su fecha antigua 2026-08-13 ni sustituye la consulta de 431 artefactos por otra posterior."
+    }
+  ],
+  "revisor": "/root/verificacion_fuentes_nuevas",
+  "fecha_clasificacion_utc": "2026-09-27T16:55:46Z",
+  "limite": "Inventario de 415 rutas explícitas: 32 registros; no lectura científica completa de 415 archivos, no búsqueda en exports/archive o todos los expedientes históricos. No se hallaron referencias semánticas adicionales a estas tres claves fuera de las celdas y consumidores enumerados, dentro de este ámbito."
+}

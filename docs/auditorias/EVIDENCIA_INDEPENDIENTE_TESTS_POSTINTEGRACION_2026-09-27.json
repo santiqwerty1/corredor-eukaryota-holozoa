@@ -1,0 +1,1431 @@
+{
+  "revisor": "/root/revision_residuales/candidatos_editoriales",
+  "inicio_utc": "2026-09-27T18:15:51Z",
+  "alcance": "DELTA_TESTS_NO_CIENCIA_NI_VERIFICACION_GLOBAL",
+  "reversion_exacta_sha256": "32046f8226b81e815a0d3fa429c751d3f8fd40b8cdaa78a231ef06b75832c19d",
+  "metodos_cambiados": [
+    "AtomicCellClaimTests.test_live_targets_are_one_to_one_and_literal",
+    "AtomicCellClaimTests.test_semantic_corrections_preserve_original_review_evidence"
+  ],
+  "huellas_antes": {
+    "tests/test_build_atomic_cell_claims.py": "5fb4c802e6aa5fe2643878eb5921391efed2c626863421931b2309da1cd99717",
+    "docs/auditorias/fixtures/delta_tests_32046_a_5fb4_20260927.patch": "b271a376ff7e7c165c332cc17ca5349470dcf554e5fbf72349dd2ce7334d2c3c",
+    "scripts/build_atomic_cell_claims.py": "84d60b0fbbe3882bb5159510fa2b6eba37c5760f700a791d83044dbb52cb255c",
+    "scripts/remediate_trace_residuals.py": "87ec861f175946c51bea6f3cde9b9cf9e3ddf3ede5dfe0aaed57df612dd2f037",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v1.csv": "30cd2599d1af58479a8e3e6448ca4323d366be5487d28866561e3d0063583630",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+    "data/auditoria/correcciones_celdas_semanticas_v1.csv": "b83b634c33e5e142dc67c5b53f31af02cde414d7dec8dc7305a3c03246e6393c",
+    "data/afirmaciones/15.csv": "d64bd5a856f027ba9a877ce73ab687e44182ae2690e63e20a18d1134818c46f3",
+    "data/auditoria/mapeo_celdas_afirmaciones.csv": "6e94c6bec1c9432b858eea1fee797a9a3e69b1960ff0423d0938f88814e3237b",
+    "data/auditoria/sucesiones_afirmaciones.csv": "5ab7ebc2ad92eb713f39debd4a0048c0b38a849437b1d7c345bf2802589a6027"
+  },
+  "casos_live": [
+    {
+      "resultado": "ACEPTADO",
+      "caso": "baseline_integrado",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "b'\"#\"[62390 chars]ta\",\"alteraci\\xc3\\xb3n ficticia\",\"resuelta\",\"v[976466 chars]e\"\\n' != b'\"#\"[62390 chars]ta\",\"Afirmaci\\xc3\\xb3n at\\xc3\\xb3mica de celda[976795 chars]e\"\\n'",
+      "caso": "payload_C_drift",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "b'\"cs[84176 chars]DA\",\"alteraci\\xc3\\xb3n ficticia\"\\n\"data/tablas[1144982 chars].\"\\n' != b'\"cs[84176 chars]DA\",\"Correcci\\xc3\\xb3n de autor posterior al d[1145101 chars].\"\\n'",
+      "caso": "payload_mapa_drift",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "816 != 815",
+      "caso": "816_ids_duplicado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "815 != 816",
+      "caso": "815_ids",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Items in the first set but not the second:\n'C-1996'",
+      "caso": "retirada_adicional",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'«HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-147]»' not found in 'omisión ficticia'",
+      "caso": "C-1996_literal_activa_omitido_Afirmación",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-147]' not found in 'omisión ficticia'",
+      "caso": "C-1996_literal_activa_omitido_Objeto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'C-1996' not found in 'C-032'",
+      "caso": "C-1996_mapa_sin_ancla",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'«HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]»' not found in 'omisión ficticia'",
+      "caso": "C-2705_literal_activa_omitido_Afirmación",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]' not found in 'omisión ficticia'",
+      "caso": "C-2705_literal_activa_omitido_Objeto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'C-2705' not found in 'C-032'",
+      "caso": "C-2705_mapa_sin_ancla",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'«HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-556]»' not found in 'omisión ficticia'",
+      "caso": "C-2813_literal_activa_omitido_Afirmación",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-556]' not found in 'omisión ficticia'",
+      "caso": "C-2813_literal_activa_omitido_Objeto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'C-2813' not found in 'C-032'",
+      "caso": "C-2813_mapa_sin_ancla",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('valor ficticio', 'tiene_estado*', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 0:\n'valor ficticio'\n'glosa'\n\n- ('valor ficticio', 'tiene_estado*', 'superada')\n?   ^^  ^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?   ^  ^^\n",
+      "caso": "C-2468_terna_Atribución",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'valor ficticio', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 1:\n'valor ficticio'\n'tiene_estado*'\n\n- ('glosa', 'valor ficticio', 'superada')\n+ ('glosa', 'tiene_estado*', 'superada')",
+      "caso": "C-2468_terna_Predicado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'tiene_estado*', 'valor ficticio') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 2:\n'valor ficticio'\n'superada'\n\n- ('glosa', 'tiene_estado*', 'valor ficticio')\n?                             ^ ^^^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?                             ^^^^^ ^^\n",
+      "caso": "C-2468_terna_Vigencia",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'C-2468' unexpectedly found in {'C-2844', 'C-2468', 'C-2843', 'C-2845', 'C-2847', 'C-2846', 'C-2849', 'C-2848'}",
+      "caso": "C-2468_autosoporte",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "False is not true",
+      "caso": "C-2468_sin_sucesores",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Items in the second set but not the first:\n'C-2468'",
+      "caso": "C-2468_sin_sucesion",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('valor ficticio', 'tiene_estado*', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 0:\n'valor ficticio'\n'glosa'\n\n- ('valor ficticio', 'tiene_estado*', 'superada')\n?   ^^  ^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?   ^  ^^\n",
+      "caso": "C-2469_terna_Atribución",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'valor ficticio', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 1:\n'valor ficticio'\n'tiene_estado*'\n\n- ('glosa', 'valor ficticio', 'superada')\n+ ('glosa', 'tiene_estado*', 'superada')",
+      "caso": "C-2469_terna_Predicado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'tiene_estado*', 'valor ficticio') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 2:\n'valor ficticio'\n'superada'\n\n- ('glosa', 'tiene_estado*', 'valor ficticio')\n?                             ^ ^^^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?                             ^^^^^ ^^\n",
+      "caso": "C-2469_terna_Vigencia",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'C-2469' unexpectedly found in {'C-2859', 'C-2856', 'C-2853', 'C-2855', 'C-2857', 'C-2469', 'C-2858', 'C-2854'}",
+      "caso": "C-2469_autosoporte",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "False is not true",
+      "caso": "C-2469_sin_sucesores",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Items in the second set but not the first:\n'C-2469'",
+      "caso": "C-2469_sin_sucesion",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('valor ficticio', 'tiene_estado*', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 0:\n'valor ficticio'\n'glosa'\n\n- ('valor ficticio', 'tiene_estado*', 'superada')\n?   ^^  ^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?   ^  ^^\n",
+      "caso": "C-2474_terna_Atribución",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'valor ficticio', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 1:\n'valor ficticio'\n'tiene_estado*'\n\n- ('glosa', 'valor ficticio', 'superada')\n+ ('glosa', 'tiene_estado*', 'superada')",
+      "caso": "C-2474_terna_Predicado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'tiene_estado*', 'valor ficticio') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 2:\n'valor ficticio'\n'superada'\n\n- ('glosa', 'tiene_estado*', 'valor ficticio')\n?                             ^ ^^^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?                             ^^^^^ ^^\n",
+      "caso": "C-2474_terna_Vigencia",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'C-2474' unexpectedly found in {'C-2867', 'C-2861', 'C-2875', 'C-2474', 'C-2860', 'C-2868', 'C-2877', 'C-2866', 'C-2876', 'C-2865'}",
+      "caso": "C-2474_autosoporte",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "False is not true",
+      "caso": "C-2474_sin_sucesores",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Items in the second set but not the first:\n'C-2474'",
+      "caso": "C-2474_sin_sucesion",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('valor ficticio', 'tiene_estado*', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 0:\n'valor ficticio'\n'glosa'\n\n- ('valor ficticio', 'tiene_estado*', 'superada')\n?   ^^  ^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?   ^  ^^\n",
+      "caso": "C-2475_terna_Atribución",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'valor ficticio', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 1:\n'valor ficticio'\n'tiene_estado*'\n\n- ('glosa', 'valor ficticio', 'superada')\n+ ('glosa', 'tiene_estado*', 'superada')",
+      "caso": "C-2475_terna_Predicado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'tiene_estado*', 'valor ficticio') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 2:\n'valor ficticio'\n'superada'\n\n- ('glosa', 'tiene_estado*', 'valor ficticio')\n?                             ^ ^^^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?                             ^^^^^ ^^\n",
+      "caso": "C-2475_terna_Vigencia",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'C-2475' unexpectedly found in {'C-2871', 'C-2878', 'C-2870', 'C-2864', 'C-2874', 'C-2475', 'C-2863', 'C-2873', 'C-2872', 'C-2869', 'C-2862'}",
+      "caso": "C-2475_autosoporte",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "False is not true",
+      "caso": "C-2475_sin_sucesores",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Items in the second set but not the first:\n'C-2475'",
+      "caso": "C-2475_sin_sucesion",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('valor ficticio', 'tiene_estado*', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 0:\n'valor ficticio'\n'glosa'\n\n- ('valor ficticio', 'tiene_estado*', 'superada')\n?   ^^  ^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?   ^  ^^\n",
+      "caso": "C-2598_terna_Atribución",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'valor ficticio', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 1:\n'valor ficticio'\n'tiene_estado*'\n\n- ('glosa', 'valor ficticio', 'superada')\n+ ('glosa', 'tiene_estado*', 'superada')",
+      "caso": "C-2598_terna_Predicado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'tiene_estado*', 'valor ficticio') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 2:\n'valor ficticio'\n'superada'\n\n- ('glosa', 'tiene_estado*', 'valor ficticio')\n?                             ^ ^^^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?                             ^^^^^ ^^\n",
+      "caso": "C-2598_terna_Vigencia",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'C-2598' unexpectedly found in {'C-2894', 'C-2598', 'C-2895'}",
+      "caso": "C-2598_autosoporte",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "False is not true",
+      "caso": "C-2598_sin_sucesores",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Items in the second set but not the first:\n'C-2598'",
+      "caso": "C-2598_sin_sucesion",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('valor ficticio', 'tiene_estado*', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 0:\n'valor ficticio'\n'glosa'\n\n- ('valor ficticio', 'tiene_estado*', 'superada')\n?   ^^  ^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?   ^  ^^\n",
+      "caso": "C-2601_terna_Atribución",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'valor ficticio', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 1:\n'valor ficticio'\n'tiene_estado*'\n\n- ('glosa', 'valor ficticio', 'superada')\n+ ('glosa', 'tiene_estado*', 'superada')",
+      "caso": "C-2601_terna_Predicado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'tiene_estado*', 'valor ficticio') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 2:\n'valor ficticio'\n'superada'\n\n- ('glosa', 'tiene_estado*', 'valor ficticio')\n?                             ^ ^^^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?                             ^^^^^ ^^\n",
+      "caso": "C-2601_terna_Vigencia",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'C-2601' unexpectedly found in {'C-2601', 'C-2896', 'C-2893', 'C-031'}",
+      "caso": "C-2601_autosoporte",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "False is not true",
+      "caso": "C-2601_sin_sucesores",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Items in the second set but not the first:\n'C-2601'",
+      "caso": "C-2601_sin_sucesion",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('valor ficticio', 'tiene_estado*', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 0:\n'valor ficticio'\n'glosa'\n\n- ('valor ficticio', 'tiene_estado*', 'superada')\n?   ^^  ^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?   ^  ^^\n",
+      "caso": "C-2612_terna_Atribución",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'valor ficticio', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 1:\n'valor ficticio'\n'tiene_estado*'\n\n- ('glosa', 'valor ficticio', 'superada')\n+ ('glosa', 'tiene_estado*', 'superada')",
+      "caso": "C-2612_terna_Predicado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'tiene_estado*', 'valor ficticio') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 2:\n'valor ficticio'\n'superada'\n\n- ('glosa', 'tiene_estado*', 'valor ficticio')\n?                             ^ ^^^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?                             ^^^^^ ^^\n",
+      "caso": "C-2612_terna_Vigencia",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'C-2612' unexpectedly found in {'C-2612', 'C-2909', 'C-2908'}",
+      "caso": "C-2612_autosoporte",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "False is not true",
+      "caso": "C-2612_sin_sucesores",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Items in the second set but not the first:\n'C-2612'",
+      "caso": "C-2612_sin_sucesion",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('valor ficticio', 'tiene_estado*', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 0:\n'valor ficticio'\n'glosa'\n\n- ('valor ficticio', 'tiene_estado*', 'superada')\n?   ^^  ^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?   ^  ^^\n",
+      "caso": "C-2708_terna_Atribución",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'valor ficticio', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 1:\n'valor ficticio'\n'tiene_estado*'\n\n- ('glosa', 'valor ficticio', 'superada')\n+ ('glosa', 'tiene_estado*', 'superada')",
+      "caso": "C-2708_terna_Predicado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'tiene_estado*', 'valor ficticio') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 2:\n'valor ficticio'\n'superada'\n\n- ('glosa', 'tiene_estado*', 'valor ficticio')\n?                             ^ ^^^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?                             ^^^^^ ^^\n",
+      "caso": "C-2708_terna_Vigencia",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'C-2708' unexpectedly found in {'C-2839', 'C-1037', 'C-2708'}",
+      "caso": "C-2708_autosoporte",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "False is not true",
+      "caso": "C-2708_sin_sucesores",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Items in the second set but not the first:\n'C-2708'",
+      "caso": "C-2708_sin_sucesion",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('valor ficticio', 'tiene_estado*', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 0:\n'valor ficticio'\n'glosa'\n\n- ('valor ficticio', 'tiene_estado*', 'superada')\n?   ^^  ^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?   ^  ^^\n",
+      "caso": "C-2709_terna_Atribución",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'valor ficticio', 'superada') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 1:\n'valor ficticio'\n'tiene_estado*'\n\n- ('glosa', 'valor ficticio', 'superada')\n+ ('glosa', 'tiene_estado*', 'superada')",
+      "caso": "C-2709_terna_Predicado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Tuples differ: ('glosa', 'tiene_estado*', 'valor ficticio') != ('glosa', 'tiene_estado*', 'superada')\n\nFirst differing element 2:\n'valor ficticio'\n'superada'\n\n- ('glosa', 'tiene_estado*', 'valor ficticio')\n?                             ^ ^^^^^^^^^^^^\n\n+ ('glosa', 'tiene_estado*', 'superada')\n?                             ^^^^^ ^^\n",
+      "caso": "C-2709_terna_Vigencia",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'C-2709' unexpectedly found in {'C-2840', 'C-2842', 'C-2841', 'C-2709'}",
+      "caso": "C-2709_autosoporte",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "False is not true",
+      "caso": "C-2709_sin_sucesores",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "Items in the second set but not the first:\n'C-2709'",
+      "caso": "C-2709_sin_sucesion",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'C-1037' not found in 'Registro ficticioRegistro ficticio'",
+      "caso": "retirada_sin_nombres_en_fila",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "{'C-2468'} is not false",
+      "caso": "retirada_soporte_otra_retirada",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'PENDIENTE' != 'REVISADA'\n- PENDIENTE\n+ REVISADA\n",
+      "caso": "C-1996_mapa_pendiente",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'' == ''",
+      "caso": "C-1996_fuente_vacia",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'PENDIENTE' != 'REVISADA'\n- PENDIENTE\n+ REVISADA\n",
+      "caso": "C-2708_mapa_pendiente",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'' == ''",
+      "caso": "C-2708_fuente_vacia",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "caso": "limite_no_fija_nota_firmada_fuera_canon_actual",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    }
+  ],
+  "casos_correcciones": [
+    {
+      "resultado": "ACEPTADO",
+      "caso": "baseline_40",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'HUECO DE TRAZABILIDAD: la consulta litera[128 chars]329]'\n- alteración ficticia\n+ HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-329]\n",
+      "caso": "C-2468_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'La celda atribuye a esta familia/linaje «[586 chars]nte.'\nDiff is 657 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2468_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'9b2b14deb7f475399f19e072675b8c8155ff80b36a7adb21a2792207f7bc6a75' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 9b2b14deb7f475399f19e072675b8c8155ff80b36a7adb21a2792207f7bc6a75\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2468_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'HUECO DE TRAZABILIDAD: la consulta litera[128 chars]330]'\n- alteración ficticia\n+ HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-330]\n",
+      "caso": "C-2469_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'La celda atribuye a esta familia/linaje «[588 chars]nte.'\nDiff is 659 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2469_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'4779971ea1bca688575bdf7fc04f94476d284da6681fad4a71939582fc86dfb1' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 4779971ea1bca688575bdf7fc04f94476d284da6681fad4a71939582fc86dfb1\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2469_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'no se extiende la ausencia a otros linajes'\n- alteración ficticia\n+ no se extiende la ausencia a otros linajes\n",
+      "caso": "C-2473_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'La celda afirma «no se extiende la ausenc[403 chars]1581'\n- alteración ficticia\n+ La celda afirma «no se extiende la ausencia a otros linajes», pero las C asignadas no cubren la presencia en este linaje o dejan sin sostén una cláusula sobre criterio, función, matriz completa o alcance. C cotejadas: C-1581: Suga et al. no localizaron receptores ni ligandos de la vía Hedgehog en Capsaspora owczarzaki ni Monosiga brevicollis. Localizadores: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:límite;C-1581\n",
+      "caso": "C-2473_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'9e01e2abc6f2cf613ad48f5439e34008d9b89f26d363bcb5d31bc58de399a7b9' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 9e01e2abc6f2cf613ad48f5439e34008d9b89f26d363bcb5d31bc58de399a7b9\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2473_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'HUECO DE TRAZABILIDAD: la consulta litera[128 chars]334]'\n- alteración ficticia\n+ HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-334]\n",
+      "caso": "C-2474_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'La celda atribuye a esta familia/linaje «[589 chars]nte.'\nDiff is 660 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2474_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'7fb883b8f7c1d1387a362247dc1d81b074dc532f3b4477e9f439de031d765f3a' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 7fb883b8f7c1d1387a362247dc1d81b074dc532f3b4477e9f439de031d765f3a\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2474_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'HUECO DE TRAZABILIDAD: la consulta litera[128 chars]335]'\n- alteración ficticia\n+ HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-335]\n",
+      "caso": "C-2475_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'La celda atribuye a esta familia/linaje «[591 chars]nte.'\nDiff is 662 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2475_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'38802a4c9a8aefac16b81ff74f05120a7867990f9fd43ac4b240cfc20fd69e27' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 38802a4c9a8aefac16b81ff74f05120a7867990f9fd43ac4b240cfc20fd69e27\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2475_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'HUECO DE TRAZABILIDAD: la consulta litera[128 chars]428]'\n- alteración ficticia\n+ HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-428]\n",
+      "caso": "C-2595_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Las C enlazadas describen otra dimensión [765 chars]nte.'\nDiff is 836 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2595_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2595_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'HUECO DE TRAZABILIDAD: la consulta litera[128 chars]429]'\n- alteración ficticia\n+ HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-429]\n",
+      "caso": "C-2596_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Las C enlazadas describen otra dimensión [765 chars]nte.'\nDiff is 836 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2596_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2596_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'prueba AU'\n- alteración ficticia\n+ prueba AU\n",
+      "caso": "C-2597_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Las C enlazadas describen otra dimensión [621 chars]-029'\nDiff is 692 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2597_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'2b13256ee671ac4edc2de312f47513a6081248f09856f8989d7e66d3509aa18b' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 2b13256ee671ac4edc2de312f47513a6081248f09856f8989d7e66d3509aa18b\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2597_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Valores publicados de una prueba de topología.'\n- alteración ficticia\n+ Valores publicados de una prueba de topología.\n",
+      "caso": "C-2598_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Las C enlazadas describen otra dimensión [681 chars]-029'\nDiff is 752 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2598_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'5d741b3cb4678e2f3e4e8233d13426d83341e2fee68f1c6656680f27bcb7e773' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 5d741b3cb4678e2f3e4e8233d13426d83341e2fee68f1c6656680f27bcb7e773\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2598_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'HUECO DE TRAZABILIDAD: la consulta litera[128 chars]430]'\n- alteración ficticia\n+ HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-430]\n",
+      "caso": "C-2599_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Las C enlazadas describen otra dimensión [765 chars]nte.'\nDiff is 836 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2599_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2599_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'prueba AU'\n- alteración ficticia\n+ prueba AU\n",
+      "caso": "C-2600_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Las C enlazadas describen otra dimensión [621 chars]-029'\nDiff is 692 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2600_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'5f5452b91817bbf109d444f2298983406a5ef3ebb7692fb06fd92f9338a5e7a6' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 5f5452b91817bbf109d444f2298983406a5ef3ebb7692fb06fd92f9338a5e7a6\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2600_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'La conclusión queda condicionada al modelo indicado.'\n- alteración ficticia\n+ La conclusión queda condicionada al modelo indicado.\n",
+      "caso": "C-2601_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Las C enlazadas describen otra dimensión [681 chars]-028'\nDiff is 752 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2601_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'848485a0a304359d2e79cdc56d2526aa929c5d506e55c496221a8c4c3b2ec596' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 848485a0a304359d2e79cdc56d2526aa929c5d506e55c496221a8c4c3b2ec596\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2601_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'HUECO DE TRAZABILIDAD: la consulta litera[128 chars]431]'\n- alteración ficticia\n+ HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-431]\n",
+      "caso": "C-2602_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Las C enlazadas describen otra dimensión [767 chars]nte.'\nDiff is 838 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2602_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2602_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'inferencia bayesiana'\n- alteración ficticia\n+ inferencia bayesiana\n",
+      "caso": "C-2603_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Las C enlazadas describen otra dimensión [623 chars]-029'\nDiff is 694 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2603_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'47b6ff30a5f8fc6fd735a5ae3b2e181b5095f910c9bfc225df1f910d8455540a' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 47b6ff30a5f8fc6fd735a5ae3b2e181b5095f910c9bfc225df1f910d8455540a\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2603_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'CAT+GTR+G4'\n- alteración ficticia\n+ CAT+GTR+G4\n",
+      "caso": "C-2604_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Las C enlazadas describen otra dimensión [508 chars]-029'\n- alteración ficticia\n+ Las C enlazadas describen otra dimensión o solo una parte: la celda añade modelo, prueba, muestreo, ausencia, apoyo o límite que esas C no afirman literalmente. Cotejo: C-029: Bajo LG+G4+F, Williams et al. obtuvieron log-verosimilitudes de −684701.2 para dos dominios y −684716.1 para tres dominios. Localizadores: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 10:modelo; data/auditoria/mapeo_celdas_afirmaciones.csv:data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|modelo; data/afirmaciones/02.csv:C-029\n",
+      "caso": "C-2604_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'08b842708e4c2999065f592a31d607b318d821f5137999bd5836f48f0ea12288' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 08b842708e4c2999065f592a31d607b318d821f5137999bd5836f48f0ea12288\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2604_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'apoyo posterior máximo'\n- alteración ficticia\n+ apoyo posterior máximo\n",
+      "caso": "C-2605_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Las C enlazadas describen otra dimensión [665 chars]-028'\nDiff is 736 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2605_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'a2d8b3d82697f9bbd71779c9071b3aad3317382628ceba890a19d29bfd193ee1' != '0000000000000000000000000000000000000000000000000000000000000000'\n- a2d8b3d82697f9bbd71779c9071b3aad3317382628ceba890a19d29bfd193ee1\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2605_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'No consta un valor numérico adicional en la afirmación recuperada [BN-115].'\n- alteración ficticia\n+ No consta un valor numérico adicional en la afirmación recuperada [BN-115].\n",
+      "caso": "C-2606_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'La C de glosa solo declara cobertura parc[711 chars]1983'\nDiff is 782 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2606_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'f119d8520762de5a0b678972e6ab2104fe8b0e28d1be36cec94a928e012e6ef2' != '0000000000000000000000000000000000000000000000000000000000000000'\n- f119d8520762de5a0b678972e6ab2104fe8b0e28d1be36cec94a928e012e6ef2\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2606_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != '35 genes con recodificación SR4'\n- alteración ficticia\n+ 35 genes con recodificación SR4\n",
+      "caso": "C-2607_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Las C enlazadas describen otra dimensión [454 chars]-028'\n- alteración ficticia\n+ Las C enlazadas describen otra dimensión o solo una parte: la celda añade modelo, prueba, muestreo, ausencia, apoyo o límite que esas C no afirman literalmente. Cotejo: C-028: La matriz original del análisis de Williams et al. contenía 35 genes. Localizadores: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 11:matriz; data/auditoria/mapeo_celdas_afirmaciones.csv:data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|matriz; data/afirmaciones/02.csv:C-028\n",
+      "caso": "C-2607_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'b06d161738ea1e361bf5ef143a68c42e3773cdb848cfa6dd11e33ccbde984052' != '0000000000000000000000000000000000000000000000000000000000000000'\n- b06d161738ea1e361bf5ef143a68c42e3773cdb848cfa6dd11e33ccbde984052\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2607_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'HUECO DE TRAZABILIDAD: la consulta litera[128 chars]432]'\n- alteración ficticia\n+ HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-432]\n",
+      "caso": "C-2608_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Las C enlazadas describen otra dimensión [767 chars]nte.'\nDiff is 838 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2608_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 731ba64aa426d70928538f8d1687673b377484ace62efe0468aacba3d5d7fdb1\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2608_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'HUECO DE TRAZABILIDAD: la consulta litera[128 chars]433]'\n- alteración ficticia\n+ HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-433]\n",
+      "caso": "C-2609_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Las C enlazadas describen otra dimensión [745 chars]nte.'\nDiff is 816 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2609_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'117b922d744a30e4c17a8c0a70c0385448df51713398540008201b41902cc2cf' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 117b922d744a30e4c17a8c0a70c0385448df51713398540008201b41902cc2cf\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2609_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'CAT con recodificación SR4'\n- alteración ficticia\n+ CAT con recodificación SR4\n",
+      "caso": "C-2610_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Las C enlazadas describen otra dimensión [508 chars]-029'\n- alteración ficticia\n+ Las C enlazadas describen otra dimensión o solo una parte: la celda añade modelo, prueba, muestreo, ausencia, apoyo o límite que esas C no afirman literalmente. Cotejo: C-029: Bajo LG+G4+F, Williams et al. obtuvieron log-verosimilitudes de −684701.2 para dos dominios y −684716.1 para tres dominios. Localizadores: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 11:modelo; data/auditoria/mapeo_celdas_afirmaciones.csv:data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|modelo; data/afirmaciones/02.csv:C-029\n",
+      "caso": "C-2610_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'5de568b8582537a90da187e6338adf8a70d1e987d96194b1529e54ca11b6ee0e' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 5de568b8582537a90da187e6338adf8a70d1e987d96194b1529e54ca11b6ee0e\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2610_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'HUECO DE TRAZABILIDAD: la consulta litera[128 chars]434]'\n- alteración ficticia\n+ HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-434]\n",
+      "caso": "C-2611_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Las C enlazadas describen otra dimensión [640 chars]nte.'\nDiff is 711 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2611_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'b2efae9572cc14b9645e9172bcc123addc6ccc30d6bc29ca064a31e5013a8483' != '0000000000000000000000000000000000000000000000000000000000000000'\n- b2efae9572cc14b9645e9172bcc123addc6ccc30d6bc29ca064a31e5013a8483\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2611_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'HUECO DE TRAZABILIDAD: la consulta litera[128 chars]435]'\n- alteración ficticia\n+ HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-435]\n",
+      "caso": "C-2612_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'Las C enlazadas describen otra dimensión [599 chars]nte.'\nDiff is 670 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2612_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'8435265ea22e2f6a7e87c664119304d68739b8efa8985ebca8f640a539bb5458' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 8435265ea22e2f6a7e87c664119304d68739b8efa8985ebca8f640a539bb5458\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2612_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'HUECO DE TRAZABILIDAD: la consulta litera[128 chars]473]'\n- alteración ficticia\n+ HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-473]\n",
+      "caso": "C-2708_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'La C de glosa solo declara cobertura parc[828 chars]nte.'\nDiff is 899 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2708_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'e1e6be220e49c81955be181397bf72b08348799cc5e575885f26343de7d4a5cd' != '0000000000000000000000000000000000000000000000000000000000000000'\n- e1e6be220e49c81955be181397bf72b08348799cc5e575885f26343de7d4a5cd\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2708_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'HUECO DE TRAZABILIDAD: la consulta litera[128 chars]474]'\n- alteración ficticia\n+ HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-474]\n",
+      "caso": "C-2709_historia_previa",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'La C describe la asociación o un rasgo po[731 chars]nte.'\nDiff is 802 characters long. Set self.maxDiff to None to see it.",
+      "caso": "C-2709_metadato_original",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'6b92e5f4ab3ec21ca9589f49586c922b3b61435003ee61a9b2b6a6932ec0a124' != '0000000000000000000000000000000000000000000000000000000000000000'\n- 6b92e5f4ab3ec21ca9589f49586c922b3b61435003ee61a9b2b6a6932ec0a124\n+ 0000000000000000000000000000000000000000000000000000000000000000\n",
+      "caso": "C-2709_hash_nuevo_incorrecto",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "39 != 40",
+      "caso": "nueva_correccion_eliminada",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'criterio discriminatorio de cercanía a protomitocondrias'\n- alteración ficticia\n+ criterio discriminatorio de cercanía a protomitocondrias\n",
+      "caso": "C-2009_literal_previo_modificado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'criterio discriminatorio de cercanía a protomitocondrias'\n- alteración ficticia\n+ criterio discriminatorio de cercanía a protomitocondrias\n",
+      "caso": "C-2020_literal_previo_modificado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'criterio discriminatorio de cercanía a protomitocondrias'\n- alteración ficticia\n+ criterio discriminatorio de cercanía a protomitocondrias\n",
+      "caso": "C-2031_literal_previo_modificado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'criterio discriminatorio de cercanía a protomitocondrias'\n- alteración ficticia\n+ criterio discriminatorio de cercanía a protomitocondrias\n",
+      "caso": "C-2042_literal_previo_modificado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'criterio discriminatorio de cercanía a protomitocondrias'\n- alteración ficticia\n+ criterio discriminatorio de cercanía a protomitocondrias\n",
+      "caso": "C-2053_literal_previo_modificado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'criterio discriminatorio de cercanía a protomitocondrias'\n- alteración ficticia\n+ criterio discriminatorio de cercanía a protomitocondrias\n",
+      "caso": "C-2075_literal_previo_modificado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'criterio discriminatorio de cercanía a protomitocondrias'\n- alteración ficticia\n+ criterio discriminatorio de cercanía a protomitocondrias\n",
+      "caso": "C-2141_literal_previo_modificado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'criterio discriminatorio de cercanía a protomitocondrias'\n- alteración ficticia\n+ criterio discriminatorio de cercanía a protomitocondrias\n",
+      "caso": "C-2152_literal_previo_modificado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'criterio discriminatorio de cercanía a protomitocondrias'\n- alteración ficticia\n+ criterio discriminatorio de cercanía a protomitocondrias\n",
+      "caso": "C-2163_literal_previo_modificado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'criterio discriminatorio de cercanía a protomitocondrias'\n- alteración ficticia\n+ criterio discriminatorio de cercanía a protomitocondrias\n",
+      "caso": "C-2174_literal_previo_modificado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'criterio discriminatorio de cercanía a protomitocondrias'\n- alteración ficticia\n+ criterio discriminatorio de cercanía a protomitocondrias\n",
+      "caso": "C-2185_literal_previo_modificado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'criterio discriminatorio de cercanía a protomitocondrias'\n- alteración ficticia\n+ criterio discriminatorio de cercanía a protomitocondrias\n",
+      "caso": "C-2196_literal_previo_modificado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'criterio discriminatorio de cercanía a protomitocondrias'\n- alteración ficticia\n+ criterio discriminatorio de cercanía a protomitocondrias\n",
+      "caso": "C-2207_literal_previo_modificado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'criterio discriminatorio de cercanía a protomitocondrias'\n- alteración ficticia\n+ criterio discriminatorio de cercanía a protomitocondrias\n",
+      "caso": "C-2218_literal_previo_modificado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "RECHAZADO",
+      "clase": "AssertionError",
+      "error": "'alteración ficticia' != 'tamaño: ensamblaje de referencia de S446;[95 chars]ntes'\n- alteración ficticia\n+ tamaño: ensamblaje de referencia de S446; intrones: reconstrucción comparativa de S434; las métricas se atribuyen por separado a sus fuentes\n",
+      "caso": "C-2783_literal_previo_modificado",
+      "esperado": "RECHAZADO",
+      "expectativa_cumplida": true
+    },
+    {
+      "resultado": "ACEPTADO",
+      "caso": "limite_nuevo_literal_hash_coherente_no_fijado_expediente",
+      "esperado": "ACEPTADO",
+      "expectativa_cumplida": true
+    }
+  ],
+  "vivo": {
+    "ids": 816,
+    "retiradas": [
+      "C-2468",
+      "C-2469",
+      "C-2474",
+      "C-2475",
+      "C-2598",
+      "C-2601",
+      "C-2612",
+      "C-2708",
+      "C-2709"
+    ],
+    "activas": 807,
+    "dos_builds_identicos": true,
+    "C_y_mapa_iguales_canon": true,
+    "claims_sha256": "d64bd5a856f027ba9a877ce73ab687e44182ae2690e63e20a18d1134818c46f3",
+    "mapa_sha256": "6e94c6bec1c9432b858eea1fee797a9a3e69b1960ff0423d0938f88814e3237b"
+  },
+  "limites_adjudicacion": [
+    "Los mutantes aíslan las aserciones de dos tests; aceptar un mutante aquí no demuestra bypass del constructor, firmas o validadores.",
+    "Las 25 nuevas correcciones se fijan por conjunto de IDs y preservación del target/hash coherente, no por literal nuevo anclado a expediente independiente.",
+    "La igualdad byte a byte es contra canon actual, no un hash externo de su revisión científica; las notas adjudicadas se verifican en contratos separados.",
+    "No se modificaron canónicos ni validadores y no se adjudicó ninguna proposición científica."
+  ],
+  "huellas_despues": {
+    "tests/test_build_atomic_cell_claims.py": "5fb4c802e6aa5fe2643878eb5921391efed2c626863421931b2309da1cd99717",
+    "docs/auditorias/fixtures/delta_tests_32046_a_5fb4_20260927.patch": "b271a376ff7e7c165c332cc17ca5349470dcf554e5fbf72349dd2ce7334d2c3c",
+    "scripts/build_atomic_cell_claims.py": "84d60b0fbbe3882bb5159510fa2b6eba37c5760f700a791d83044dbb52cb255c",
+    "scripts/remediate_trace_residuals.py": "87ec861f175946c51bea6f3cde9b9cf9e3ddf3ede5dfe0aaed57df612dd2f037",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v1.csv": "30cd2599d1af58479a8e3e6448ca4323d366be5487d28866561e3d0063583630",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+    "data/auditoria/correcciones_celdas_semanticas_v1.csv": "b83b634c33e5e142dc67c5b53f31af02cde414d7dec8dc7305a3c03246e6393c",
+    "data/afirmaciones/15.csv": "d64bd5a856f027ba9a877ce73ab687e44182ae2690e63e20a18d1134818c46f3",
+    "data/auditoria/mapeo_celdas_afirmaciones.csv": "6e94c6bec1c9432b858eea1fee797a9a3e69b1960ff0423d0938f88814e3237b",
+    "data/auditoria/sucesiones_afirmaciones.csv": "5ab7ebc2ad92eb713f39debd4a0048c0b38a849437b1d7c345bf2802589a6027"
+  },
+  "entradas_intactas": true,
+  "fin_utc": "2026-09-27T18:16:37Z",
+  "dictamen": "CONFORME_TECNICO_LIMITADO_ADAPTACION_TESTS_SIN_REBAJA",
+  "fecha_dictamen_utc": "2026-09-27T18:17:21Z",
+  "probe": {
+    "ruta": "docs/auditorias/probe_independiente_tests_postintegracion_2026-09-27.py",
+    "sha256": "6672809a85b3661a1dd5fa1a4f31b09031c4425dcbfd4fc874a6388f6dc5ef75"
+  },
+  "tests_suplementarios": {
+    "comando": "python3 -m unittest tests.test_build_atomic_cell_claims tests.test_residual_semantic_dispositions tests.test_remediate_trace_residuals",
+    "tests": 93,
+    "duracion_segundos": 15.435,
+    "exit_code": 0
+  },
+  "artefactos_autorales": {
+    "diario_materializacion": {
+      "ruta": "docs/auditorias/MATERIALIZACION_LOTE_NOMINAL_1617_2026-09-27.json",
+      "sha256": "659b93f672bd03602b6289a7beaa452dfe7142dc5b7ed311b85269ec4480ad55"
+    },
+    "entrega_tests": {
+      "ruta": "docs/auditorias/ENTREGA_AUTOR_TESTS_POSTINTEGRACION_2026-09-27.md",
+      "sha256": "ad2c90742bda80504608a037e170ef21c660bf80a7449c3db7eae069c593effe"
+    }
+  }
+}

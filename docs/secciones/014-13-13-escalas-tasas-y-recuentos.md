@@ -162,7 +162,7 @@ Parfrey y Lahr reconocieron al menos siete orígenes de multicelularidad agregat
 
 ### 13.9.5. Parasitismo intracelular y simbiosis obligada
 
-Weinstein y Kuris reconstruyeron al menos 223 orígenes de parasitismo en 15 filos animales; Cornwallis y colaboradores, al menos 16 orígenes de simbiosis obligada en 89 familias de insectos. [C-1664] Parasitismo animal no equivale a parasitismo intracelular y el censo de insectos no es un denominador de Eukaryota: la frecuencia pan-eucariota permanece sin localizar. [C-1664; S517 resumen; S513 resultados; BN-113]
+Weinstein y Kuris reconstruyeron al menos 223 orígenes independientes de parasitismo y registraron su presencia en 15 filos animales, restringiendo consumidores y presas/huéspedes a Animalia y definiendo alimentación sobre un único individuo huésped durante al menos una fase vital. [C-2910; C-2879; S517 Results and discussion, primer y segundo párrafos, p. 2; Material and methods, primer párrafo, p. 2] Cornwallis y colaboradores reconstruyeron al menos 16 orígenes de simbiosis obligada distribuidos en 89 familias de insectos, con límites de resolución dentro de las familias. [C-2880–C-2881; C-2883; S513 Evolutionary origins of obligate symbiosis, P7; Methods → Specific analyses, P60–P61] El resultado documental de BN-113 sigue siendo «NO LOCALIZADO EN ESTA SESIÓN» para la estimación pan-eucariota buscada; no se afirma que tal estimación no exista. [C-2882; BN-113 términos exactos y resultado; glosa]
 
 Bartošová-Sojková et al. comparan transiciones paralelas en Kinetoplastea, Holomycota y Apicomplexa. [C-1665] Es evidencia de convergencia en tres grupos distantes, no un denominador de todos los eucariotas ni una frecuencia por unidad de tiempo. [C-1665; S460 resumen y alcance]
 
@@ -179,7 +179,7 @@ No se reconstruyó una cronología comparable de cada etapa de integración para
 
 No se localizó un recuento global actualizado de todas las trayectorias independientes de reducción mitocondrial ni un inventario pan-eucariota de pérdidas de fagocitosis; las cuatro transiciones osmotróficas reconstruidas no completan este último. [C-1656; C-1659; C-1667; BN-110; BN-112; S509]
 
-No se localizó una partición universal y exhaustiva de orígenes multicelulares para las tres rutas de este corpus ni una frecuencia pan-eucariota de parasitismo intracelular o simbiosis obligada; los recuentos de animales e insectos conservan denominadores restringidos. [C-1606; C-1662; C-1664; S458; BN-113; S517; S513]
+No se localizó una partición universal y exhaustiva de orígenes multicelulares para las tres rutas de este corpus ni una frecuencia pan-eucariota de parasitismo intracelular o simbiosis obligada; los recuentos de animales e insectos conservan denominadores restringidos. [C-1606; C-1662; C-2910; C-2879–C-2883; S458; BN-113; S517 Results and discussion, p. 2; S513 Evolutionary origins of obligate symbiosis, P7]
 
 Estos huecos no se rellenan con promedios de estudios heterogéneos: la ausencia de un denominador común es parte del resultado. [C-1630; C-1642; C-1666]
 

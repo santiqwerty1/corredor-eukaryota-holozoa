@@ -112,6 +112,38 @@ class AuditFullMutationTests(unittest.TestCase):
         audit_full.audit_claims(context, findings)
         self.assertIn("AF131", {finding.code for finding in findings})
 
+    def test_stable_id_synthesis_can_point_to_newer_non_circular_premise(self) -> None:
+        context = self._claim_context([
+            self._row("C-001", attribution="sintesis(C-002)"),
+            self._row("C-002"),
+        ])
+        findings: list[audit_full.Finding] = []
+        audit_full.audit_claims(context, findings)
+        self.assertFalse({finding.code for finding in findings} & {"AF130", "AF131", "AF133", "AF134"})
+
+    def test_new_dependency_cannot_make_a_cycle(self) -> None:
+        context = self._claim_context([
+            self._row("C-001", attribution="sintesis(C-002)"),
+            self._row("C-002", attribution="sintesis(C-001)"),
+        ])
+        findings: list[audit_full.Finding] = []
+        audit_full.audit_claims(context, findings)
+        self.assertIn("AF133", {finding.code for finding in findings})
+
+    def test_self_synthesis_is_still_rejected(self) -> None:
+        context = self._claim_context([self._row("C-001", attribution="sintesis(C-001)")])
+        findings: list[audit_full.Finding] = []
+        audit_full.audit_claims(context, findings)
+        self.assertIn("AF131", {finding.code for finding in findings})
+
+    def test_retired_registry_row_is_not_a_scientific_premise(self) -> None:
+        retired = self._row("C-001", predicate="tiene_estado*", attribution="glosa", source="n/a")
+        retired[-1] = "superada"
+        context = self._claim_context([retired, self._row("C-002", attribution="sintesis(C-001)")])
+        findings: list[audit_full.Finding] = []
+        audit_full.audit_claims(context, findings)
+        self.assertIn("AF134", {finding.code for finding in findings})
+
     def test_derived_quantity_language_is_rejected(self) -> None:
         context = self._claim_context([
             self._row("C-001", obj="punto medio derivado de los extremos"),
@@ -206,10 +238,13 @@ class AuditFullMutationTests(unittest.TestCase):
         self.assertFalse(audit_full.valid_iso_date("2026-08-09"))
         self.assertFalse(audit_full.valid_iso_date("08/08/2026"))
 
-    def test_review_closure_date_accepts_only_the_literal_later_close(self) -> None:
+    def test_review_closure_date_preserves_calendar_and_order_without_fixed_day(self) -> None:
         self.assertTrue(audit_full.valid_review_closure_date("2026-08-13"))
+        self.assertTrue(audit_full.valid_review_closure_date("2026-09-26"))
         self.assertFalse(audit_full.valid_review_closure_date("2026-08-08"))
         self.assertFalse(audit_full.valid_review_closure_date("2026-02-30"))
+        self.assertFalse(audit_full.valid_review_closure_date("2026-W33-4"))
+        self.assertFalse(audit_full.valid_review_closure_date("2026-09-26", ("2026-09-26T01:00:00Z",)))
 
     def test_stratified_sample_is_stable_and_uses_ceiling(self) -> None:
         keys = {f"C-{number:03d}" for number in range(1, 8)}

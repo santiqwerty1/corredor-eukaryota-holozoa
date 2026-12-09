@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "autor": "/root",
+  "acto": "INCORPORACION_DURABLE_DE_COPIAS_PRIMARIAS_YA_RECUPERADAS",
+  "inicio_copia_utc": "2026-09-27T16:54:50Z",
+  "fin_comprobacion_utc": "2026-09-27T16:57:55Z",
+  "rama": "codex/cierre-plan-pendiente",
+  "archivos": [
+    {
+      "key": "S352",
+      "from": "/tmp/S352-supplement-preparacion-v2-20260927.pdf",
+      "to": "fuentes/S352 [2013] The Capsaspora genome reveals a complex unicellular prehistory of anim - Supplementary Information.pdf",
+      "sha": "d0f556e6436a6bb67ac99f65f645fbd0995491e27ebce0eaef9585050c388c23",
+      "bytes": 3712874,
+      "identidad_bytes_verificada": true
+    },
+    {
+      "key": "S563",
+      "from": "/tmp/S240-ref25-Jackson2016-preparacion-v2-20260927.xml",
+      "to": "fuentes/S563 [2016] Kinetoplastid Phylogenomics Reveals the Evolutionary Innovations Associated with the Origins of Parasitism.xml",
+      "sha": "bef0178c91ff7ad19da896857bb861fc1dc2bf60ce02da5a99b7febc2df29094",
+      "bytes": 132768,
+      "identidad_bytes_verificada": true
+    },
+    {
+      "key": "S517",
+      "from": "/tmp/s517-c1664-20260927.wRKfUK/S517-author-copy.pdf",
+      "to": "fuentes/S517 [2016] Independent origins of parasitism in Animalia - copia de autores.pdf",
+      "sha": "61955ee69452e0303df9d90382515529529cefeb3513141d485f926711d5a247",
+      "bytes": 363273,
+      "identidad_bytes_verificada": true
+    },
+    {
+      "key": "S10",
+      "from": "/tmp/s10-figuras-cierre-20260927.pBwbOd/EMS84653-supplement-Supplementary_information.pdf",
+      "to": "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life - suplemento.pdf",
+      "sha": "dfe47e4d3e8a1fb086db29ae6f423cf92d55037ef411f77bc4fa84cb4d01d6c5",
+      "bytes": 10820718,
+      "identidad_bytes_verificada": true
+    }
+  ],
+  "inventario_nuevo": {
+    "artefactos": 455,
+    "sha256": "3750d9fa24ff5e6ed83d6a0a1fa088498d669380579671c6bfb899d03986956f"
+  },
+  "reconstruccion_anterior_excluyendo_solo_las_cuatro_altas": {
+    "artefactos_previos_preservados": 451,
+    "sha256": "62fe8db317f35c6679f79343610a8ebd1e1069944c66769b477742860e2791bc"
+  },
+  "metodo_inventario": "Archivos regulares ordenados por Path; cada registro nombre\\0sha256_bytes\\0tamaño; registros separados por LF y LF final, como source_snapshot. Se recalculó por streaming sin extraer ni interpretar texto.",
+  "procedencia": {
+    "S352": {
+      "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fncomms3325/MediaObjects/41467_2013_BFncomms3325_MOESM833_ESM.pdf",
+      "antecedente": "docs/auditorias/PROPUESTA_AUTOR_6_CELDAS_S240_S352_V2_2026-09-27.json"
+    },
+    "S563": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4728078/fullTextXML",
+      "antecedente": "docs/auditorias/PROPUESTA_AUTOR_6_CELDAS_S240_S352_V2_2026-09-27.json"
+    },
+    "S517": {
+      "url": "https://parasitology.msi.ucsb.edu/sites/default/files/docs/publications/Weinstein%26Kuris2016BioLett.pdf",
+      "antecedente": "docs/auditorias/PROPUESTA_REPARACION_C1664_C1642_C1121_V4_2026-09-27.json"
+    },
+    "S10": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6942926/supplementaryFiles",
+      "termino_normalmente": true,
+      "archivo_en_zip": "EMS84653-supplement-Supplementary_information.pdf",
+      "instante_comprobacion": "2026-09-27T03:31:48Z",
+      "zip": "/tmp/s10-figuras-cierre-20260927.pBwbOd/supplementary-files.zip",
+      "nota": "No se usa la marca horaria interna del ZIP como hora de recuperación."
+    }
+  },
+  "limites": [
+    "Estas horas registran la copia local y su comprobación; NO sustituyen fechas de descarga o consulta ni prueban autenticidad editorial.",
+    "Se comprobaron destinos ausentes antes de copiar y se usó copia sin sobrescritura. Ningún archivo anterior fue eliminado o sustituido.",
+    "La reconstrucción exacta del inventario451 demuestra preservación de nombres/bytes/tamaños de las entradas anteriores en el alcance de esta fórmula.",
+    "El primer intento de verificación combinado devolvió ejecución continuada, cuyo handle no quedó registrado por un error del envoltorio. No se usa ese intento como resultado. La comparación explícita de cuatro pares y el inventario por streaming terminaron después y sostienen este registro.",
+    "A/S563, acceso, consumidores C, derivados, reejecuciones BN y cronología siguen pendientes; esta incorporación no los marca conformes.",
+    "No se modifican proposiciones, disposiciones ni revisiones firmadas; las rutas futuras de evidencia ya pueden resolver a los mismos bytes leídos.",
+    "Archivos locales en fuentes/ conservados conforme al ignore del repositorio; no se publican con este acto."
+  ]
+}

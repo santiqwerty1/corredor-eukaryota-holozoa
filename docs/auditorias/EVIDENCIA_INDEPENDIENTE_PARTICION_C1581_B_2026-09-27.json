@@ -1,0 +1,928 @@
+{
+  "revisor": "/root/revision_residuales/candidatos_editoriales",
+  "fecha_ejecucion_utc": "2026-09-27T16:28:05Z",
+  "archivos_fijos": {
+    "PROPUESTA_AUTOR_PARTICION_C1581_B_2026-09-27.json": "ba7c1615d7ca124c7c55f9893b79c1fb40de713df697d1a79e89edf434502c9f",
+    "EVIDENCIA_AUTOR_PARTICION_C1581_B_2026-09-27.json": "26c9d2188b52418978d6d2a00bb140229f0de1b243bb4ac51a1ceeefc19210a0",
+    "INFORME_AUTOR_PARTICION_C1581_B_2026-09-27.md": "9dcd8e1f24f43b8f9e9f62184b304a65cd3a2218fedc6a2c90d6affe42e84543"
+  },
+  "scripts": {
+    "build_atomic_cell_claims.py": "f0aca797c4fa2ae0f9deaa374ac55b3e45cb8326f9fa478e23a68132f1c71ba3",
+    "audit_semantics.py": "c8640f86a7f69f130f670948c11fcb1869afa5ae184c46e4d8adf7f889a154eb",
+    "audit_full.py": "a8f1fd10327decc65b6640f510484b9e4cf551f9e6258eb84ad2919f8021275f",
+    "residual_semantic_dispositions.py": "222a9dd383dc904a08ccb881fd8122abd9b337e24a062e0b5c84cc32b3a593d4"
+  },
+  "objetos": [
+    {
+      "objeto": "C-1581",
+      "antes_calculado": "9bdb1a21bbf293aed15a0e5a71b4bc62ac893567a672da0f7a356d3fd3f0ce16",
+      "antes_declarado": "9bdb1a21bbf293aed15a0e5a71b4bc62ac893567a672da0f7a356d3fd3f0ce16",
+      "antes_coincide_overlay": true,
+      "despues_calculado": "5137db81b58899e83933d2f19a25471c05efdf06aad0f6bc8df563a584b31c83",
+      "despues_declarado": "5137db81b58899e83933d2f19a25471c05efdf06aad0f6bc8df563a584b31c83",
+      "fila_despues": {
+        "#": "C-1581",
+        "Afirmación": "La formulación compuesta original de C-1581 queda retirada del registro científico activo y sustituida por C-2843, C-2844, C-2903 y C-2904.",
+        "Sujeto": "registro C-1581",
+        "Predicado": "tiene_estado*",
+        "Objeto": "retirado por no atomicidad; sustitutas C-2843, C-2844, C-2903 y C-2904",
+        "Atribución": "glosa",
+        "Fuente": "n/a; historial íntegro en data/auditoria/historial_afirmaciones/C-1581_2026-09-27.csv; fila JSON SHA-256 9bdb1a21bbf293aed15a0e5a71b4bc62ac893567a672da0f7a356d3fd3f0ce16",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "tiene_estado* relaciona aquí una fila del registro con su estado documental; ejemplo: C-1581, retirada y descompuesta. Se conservan en el historial todos los campos originales, incluidos el sujeto «receptores y ligandos de Hedgehog en Capsaspora y Monosiga» y el objeto «comparación genómica de Suga et al. 2013». No se reutiliza el ID para una quinta proposición científica. Las cuatro posiciones se conservan por organismo y objeto; C-2850 mantiene la contraevidencia contextual, y C-2851 documenta su enlace con el historial.",
+        "Resolución": "resuelta",
+        "Vigencia": "superada"
+      }
+    },
+    {
+      "objeto": "C-2843",
+      "antes_calculado": "7908768474da973bc3ec762f99f84687cea3c0db61b9d1b2b462b012e8d69b33",
+      "antes_declarado": "7908768474da973bc3ec762f99f84687cea3c0db61b9d1b2b462b012e8d69b33",
+      "antes_coincide_overlay": true,
+      "despues_calculado": "cbccb5de575df180dfa0909e26a36322ca8fc753839db01bafe6a6170fc604b1",
+      "despues_declarado": "cbccb5de575df180dfa0909e26a36322ca8fc753839db01bafe6a6170fc604b1",
+      "fila_despues": {
+        "#": "C-2843",
+        "Afirmación": "El párrafo general de Suga et al. atribuye a Monosiga brevicollis la falta de receptores del sistema Hedgehog.",
+        "Sujeto": "posición textual de Suga et al. sobre receptores Hedgehog de Monosiga brevicollis",
+        "Predicado": "propuesto_por",
+        "Objeto": "Suga et al. 2013",
+        "Atribución": "expresa",
+        "Fuente": "S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «lack receptors and ligands»",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Se registra sólo la parte referente a receptores en un organismo, como posición textual. Fig. 4 representa Patched en Monosiga; C-2850 enlaza esta contraevidencia. No se reinterpreta la generalización como ausencia de todos los componentes ni como resultado funcional. El alcance es el genoma de Monosiga analizado y las familias que el estudio pudo anotar; no se extrapola a otros linajes ni constituye un ensayo de función.",
+        "Resolución": "sin resolver",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "objeto": "C-2844",
+      "antes_calculado": "e47bb6671d073d35925825606c313e81872ce5606ad1b7ed29ffde8a1a708bcc",
+      "antes_declarado": "e47bb6671d073d35925825606c313e81872ce5606ad1b7ed29ffde8a1a708bcc",
+      "antes_coincide_overlay": true,
+      "despues_calculado": "da6b0c4e0c04e5cc6c10a7e1e3f9718d6fcbca51baaf908250509616684af376",
+      "despues_declarado": "da6b0c4e0c04e5cc6c10a7e1e3f9718d6fcbca51baaf908250509616684af376",
+      "fila_despues": {
+        "#": "C-2844",
+        "Afirmación": "El párrafo general de Suga et al. atribuye a Monosiga brevicollis la falta de ligandos del sistema Hedgehog.",
+        "Sujeto": "posición textual de Suga et al. sobre ligandos Hedgehog de Monosiga brevicollis",
+        "Predicado": "propuesto_por",
+        "Objeto": "Suga et al. 2013",
+        "Atribución": "expresa",
+        "Fuente": "S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «lack receptors and ligands»",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Se separa la proposición referente a ligandos. Los dominios Hedge/Hog se describen en proteínas distintas; eso no prueba un ligando Hedgehog completo o su función, pero impide generalizar la frase a ausencia indiferenciada de sus componentes. El alcance es el genoma de Monosiga analizado y las familias que el estudio pudo anotar; no se extrapola a otros linajes ni constituye un ensayo de función.",
+        "Resolución": "sin resolver",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "objeto": "C-2851",
+      "antes_calculado": "266cd67714b6dc63d80e3e9bbb7c6d113a70e36e6288c1809c170d01100ec313",
+      "antes_declarado": "266cd67714b6dc63d80e3e9bbb7c6d113a70e36e6288c1809c170d01100ec313",
+      "antes_coincide_overlay": true,
+      "despues_calculado": "e136fec686ce61e2a886e192bd01e208165354f16ccb7ee0dfe9059e0aac8dcb",
+      "despues_declarado": "e136fec686ce61e2a886e192bd01e208165354f16ccb7ee0dfe9059e0aac8dcb",
+      "fila_despues": {
+        "#": "C-2851",
+        "Afirmación": "La contraevidencia contextual al componente sobre receptores de Monosiga de la formulación original de C-1581 queda enlazada a su sustituta C-2843 mediante C-2850.",
+        "Sujeto": "componente sobre receptores de Monosiga de la formulación original de C-1581",
+        "Predicado": "tiene_estado*",
+        "Objeto": "contraevidencia preservada por C-2850 sobre la sustituta C-2843",
+        "Atribución": "glosa",
+        "Fuente": "n/a; cotejo documental del original íntegro en data/auditoria/historial_afirmaciones/C-1581_2026-09-27.csv (fila SHA-256 9bdb1a21bbf293aed15a0e5a71b4bc62ac893567a672da0f7a356d3fd3f0ce16) y de C-2843, C-2845 y C-2850",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "tiene_estado* expresa aquí un estado documental del enlace. La relación científica cuestionado_por permanece en C-2850, entre la posición textual C-2843 y Patched C-2845; esta glosa no crea otra refutación ni usa la glosa activa C-1581 como premisa científica. La formulación original y la propuesta previa de esta fila se preservan íntegras en sus respectivos historiales/expedientes.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "objeto": "C-2852",
+      "antes_calculado": "a151b6cd6bec10aa4f1965abb83d0a6933c7bec628cdc873a6099b7223fb4e5d",
+      "antes_declarado": "a151b6cd6bec10aa4f1965abb83d0a6933c7bec628cdc873a6099b7223fb4e5d",
+      "antes_coincide_overlay": true,
+      "despues_calculado": "633d0f0e22555a7fe44ce73de8de1eeab2b6c3027f97f3fc72a53dc9da6b9a92",
+      "despues_declarado": "633d0f0e22555a7fe44ce73de8de1eeab2b6c3027f97f3fc72a53dc9da6b9a92",
+      "fila_despues": {
+        "#": "C-2852",
+        "Afirmación": "La descripción de dominios Hedge y Hog en proteínas distintas de C-2849 no equivale documentalmente a la identificación de un ligando Hedgehog completo.",
+        "Sujeto": "C-2849",
+        "Predicado": "no_equivale_documentalmente_a*",
+        "Objeto": "identificación documental de un ligando Hedgehog completo",
+        "Atribución": "glosa",
+        "Fuente": "n/a; contraste documental acotado de C-2847, C-2848 y C-2849 propuestas, con sus huellas fijadas en la adenda; no nueva afirmación científica atribuida a S352",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "no_equivale_documentalmente_a* Distingue el contenido explícito de una descripción documental de otra identificación que esa descripción no enuncia; no establece una ausencia biológica ni refuta una afirmación diferente. C-2847 y C-2848 describen similitud de partes/dominios; C-2849 documenta su distribución en proteínas distintas. Esta glosa delimita lo que esas filas dicen, no la existencia, inexistencia ni función de un ligando. La formulación original de C-1581 conservada íntegra en data/auditoria/historial_afirmaciones/C-1581_2026-09-27.csv sólo atribuye falta de receptores y ligandos, no falta de cualquier componente semejante: esta fila no constituye contraevidencia a esa formulación ni la aprueba; C-1581 activa es ahora una glosa de sucesión. Las tres filas de dominio conservan su contenido y su evidencia primaria.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "objeto": "C-2839",
+      "antes_calculado": "a37914308e2b72fb7bfec32fbe07b0b48f5086519d76b7136cdb9445ce2f7185",
+      "antes_declarado": "a37914308e2b72fb7bfec32fbe07b0b48f5086519d76b7136cdb9445ce2f7185",
+      "antes_coincide_overlay": true,
+      "despues_calculado": "1433f1df7f1faa5101d6961aa7870d516c50a47ba978f4d3d7ad7ce8a45d5a7c",
+      "despues_declarado": "1433f1df7f1faa5101d6961aa7870d516c50a47ba978f4d3d7ad7ce8a45d5a7c",
+      "fila_despues": {
+        "#": "C-2839",
+        "Afirmación": "Tanifuji et al. consignan 39.9 Mbp para el tamaño genómico nuclear del flagelado de vida libre Bodo saltans cepa Konstanz reconstruido por ensamblaje.",
+        "Sujeto": "ensamblaje genómico nuclear de Bodo saltans cepa Konstanz",
+        "Predicado": "tiene_longitud_ensamblada*",
+        "Objeto": "39.9 Mbp",
+        "Atribución": "expresa",
+        "Fuente": "S240 Results and Discussion, §Biology of a kinetoplastid endosymbiont, Par10 y Table 1, fila Genome size (Mbp), columna Bodo saltans, nota b/ref. 25; requiere inspección humana; S563 Results and Discussion, §Comparative Analysis of Kinetoplastid Genomes, primer párrafo; Experimental Procedures, §DNA Preparation and Sequencing y §Genome Assembly; fragmentos originales: S240 Par10 «free-living» y S563 Results, §Comparative Analysis of Kinetoplastid Genomes «genome was assembled»",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "tiene_longitud_ensamblada* relaciona un ensamblaje identificado con su longitud publicada, no con una medición citométrica del genoma completo. Se conserva 39.9 Mbp de S240; S563 describe Illumina HiSeq, corrección SGA, ensamblaje Velvet, scaffolding SSPACE, cierre de huecos con Gapfiller e Image, depuración bacteriana, corrección de errores de bases con ICORN y partición de scaffolds con REAPR. Es una reconstrucción desde lecturas: F se clasifica inferido por ese procedimiento, no por leer una tabla. No se calcula equivalencia ni cociente.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "objeto": "C-2473",
+      "antes_calculado": "944d9933e066fc517c8f27200859e00e6e4c1db62553375a4a9af0c6197f51ab",
+      "antes_declarado": "944d9933e066fc517c8f27200859e00e6e4c1db62553375a4a9af0c6197f51ab",
+      "antes_coincide_overlay": true,
+      "despues_calculado": "ebb5d44c68f0d1297a8684a503de4698a86b8d5a2a8b485903cf4701832ce072",
+      "despues_declarado": "ebb5d44c68f0d1297a8684a503de4698a86b8d5a2a8b485903cf4701832ce072",
+      "fila_despues": {
+        "#": "C-2473",
+        "Afirmación": "Para familia o sistema «Hedgehog», el campo «límite» tiene el valor literal «las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes».",
+        "Sujeto": "familia o sistema «Hedgehog»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite: las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes",
+        "Atribución": "sintesis(C-2843, C-2844, C-2903, C-2904)",
+        "Fuente": "n/a; dependencias canónicas propuestas C-2843, C-2844, C-2903, C-2904",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Resumen del alcance documental compartido por las cuatro posiciones textuales, no una negativa universal ni una premisa tomada de la glosa C-1581. Se distingue la atribución publicada de la contraevidencia nominal C-2850 y de la cuestión funcional no resuelta. Celda de tabla54, fila7, límite.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "objeto": "C-2903",
+      "despues_calculado": "47e8ac3bb5ca6ef1aa7b5b4a0c622a2db184e7cd5c92bf611882feca2394ef15",
+      "despues_declarado": "47e8ac3bb5ca6ef1aa7b5b4a0c622a2db184e7cd5c92bf611882feca2394ef15",
+      "fila_despues": {
+        "#": "C-2903",
+        "Afirmación": "El párrafo general de Suga et al. atribuye a Capsaspora owczarzaki la falta de receptores del sistema Hedgehog.",
+        "Sujeto": "posición textual de Suga et al. sobre receptores Hedgehog de Capsaspora owczarzaki",
+        "Predicado": "propuesto_por",
+        "Objeto": "Suga et al. 2013",
+        "Atribución": "expresa",
+        "Fuente": "S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «Both Capsaspora and M. brevicollis lack receptors and ligands»; el párrafo enumera «Hedgehog»; Methods, §Gene family analysis, «we inferred»",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Se conserva una sola posición textual: receptores de Capsaspora en el genoma analizado y las familias que el estudio pudo anotar. El método infiere presencia/ausencia por homología; no se extrapola a otros linajes ni se afirma ausencia funcional universal. Los componentes nominales Patched y Smoothened se registran por separado en C-2855 y C-2856.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    {
+      "objeto": "C-2904",
+      "despues_calculado": "55836a1df37132aa995dcf5dc4298c3e3b9f9290bf00d59259451dd428eb7df7",
+      "despues_declarado": "55836a1df37132aa995dcf5dc4298c3e3b9f9290bf00d59259451dd428eb7df7",
+      "fila_despues": {
+        "#": "C-2904",
+        "Afirmación": "El párrafo general de Suga et al. atribuye a Capsaspora owczarzaki la falta de ligandos del sistema Hedgehog.",
+        "Sujeto": "posición textual de Suga et al. sobre ligandos Hedgehog de Capsaspora owczarzaki",
+        "Predicado": "propuesto_por",
+        "Objeto": "Suga et al. 2013",
+        "Atribución": "expresa",
+        "Fuente": "S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «Both Capsaspora and M. brevicollis lack receptors and ligands»; el párrafo enumera «Hedgehog»; Methods, §Gene family analysis, «we inferred»",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Se conserva una sola posición textual: ligandos de Capsaspora en el genoma analizado y las familias que el estudio pudo anotar. El método infiere presencia/ausencia por homología; no se extrapola a otros linajes ni se afirma ausencia funcional universal. La falta de identificación de Hh se registra por separado en C-2853; no se deduce esta posición a partir de una ausencia de receptores.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      }
+    }
+  ],
+  "historial": {
+    "sha256_bytes_calculado": "c287960ba0c3b408578a0c26dc620c0ed9b277473dffbcc3bb6ef6c316ac6e67",
+    "sha256_bytes_declarado": "c287960ba0c3b408578a0c26dc620c0ed9b277473dffbcc3bb6ef6c316ac6e67",
+    "fila_igual_original_vivo": true,
+    "sha256_fila": "9bdb1a21bbf293aed15a0e5a71b4bc62ac893567a672da0f7a356d3fd3f0ce16",
+    "destino_existe": false
+  },
+  "glosa_errors": [
+    "Glosa con fuente bibliográfica S: C-2852 (n/a; contraste documental acotado de C-2847, C-2848 y C-2849 propuestas, con sus huellas fijadas en la adenda; no nueva afirmación científica atribuida a S352)"
+  ],
+  "C2473_generacion": {
+    "target_original": {
+      "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+      "fila": "7",
+      "columna": "límite",
+      "contenido_sha256": "5d953365bec796acd75c9a9a7109b131e25566c776006e1c8e869bba6e1533bc",
+      "contenido": "no se extiende la ausencia a otros linajes",
+      "afirmaciones_previas": "C-1581",
+      "claim_id": "C-2473",
+      "revisor_origen": "Codex-Revisor-A",
+      "evidencia_dictamen": "La celda afirma «no se extiende la ausencia a otros linajes», pero las C asignadas no cubren la presencia en este linaje o dejan sin sostén una cláusula sobre criterio, función, matriz completa o alcance. C cotejadas: C-1581: Suga et al. no localizaron receptores ni ligandos de la vía Hedgehog en Capsaspora owczarzaki ni Monosiga brevicollis. Localizadores: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:límite;C-1581"
+    },
+    "correcciones_vivas": [],
+    "valor_celda_cambio": true,
+    "refs_propias_nuevo_valor": [],
+    "resultado_hipotetico_sin_escribir": {
+      "#": "C-2473",
+      "Afirmación": "Para familia o sistema «Hedgehog», el campo «límite» tiene el valor literal «las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes».",
+      "Sujeto": "familia o sistema «Hedgehog»",
+      "Predicado": "tiene_valor_literal_de_campo*",
+      "Objeto": "límite: las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes",
+      "Atribución": "sintesis(C-1581)",
+      "Fuente": "n/a; dependencias canónicas C-1581",
+      "Aceptación": "no evaluado",
+      "Fuerza": "desconocida",
+      "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:límite. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+      "Resolución": "resuelta",
+      "Vigencia": "vigente"
+    },
+    "campos_distintos_fila_propuesta": [
+      "Atribución",
+      "Fuente",
+      "Fuerza",
+      "Motivo",
+      "Resolución"
+    ],
+    "marca_generada_en_propuesta": false,
+    "alcance": "Invocación pura; no se materializa corrección ni se ejecuta build sobre un canon modificado."
+  },
+  "audit_full_overlay": [
+    {
+      "code": "AF131",
+      "path": "data/afirmaciones",
+      "row": 2469,
+      "key": "C-2468",
+      "message": "Dependencia de síntesis inexistente o no anterior: C-2843"
+    },
+    {
+      "code": "AF131",
+      "path": "data/afirmaciones",
+      "row": 2469,
+      "key": "C-2468",
+      "message": "Dependencia de síntesis inexistente o no anterior: C-2844"
+    },
+    {
+      "code": "AF131",
+      "path": "data/afirmaciones",
+      "row": 2469,
+      "key": "C-2468",
+      "message": "Dependencia de síntesis inexistente o no anterior: C-2845"
+    },
+    {
+      "code": "AF131",
+      "path": "data/afirmaciones",
+      "row": 2469,
+      "key": "C-2468",
+      "message": "Dependencia de síntesis inexistente o no anterior: C-2846"
+    },
+    {
+      "code": "AF131",
+      "path": "data/afirmaciones",
+      "row": 2469,
+      "key": "C-2468",
+      "message": "Dependencia de síntesis inexistente o no anterior: C-2847"
+    },
+    {
+      "code": "AF131",
+      "path": "data/afirmaciones",
+      "row": 2469,
+      "key": "C-2468",
+      "message": "Dependencia de síntesis inexistente o no anterior: C-2848"
+    },
+    {
+      "code": "AF131",
+      "path": "data/afirmaciones",
+      "row": 2469,
+      "key": "C-2468",
+      "message": "Dependencia de síntesis inexistente o no anterior: C-2849"
+    },
+    {
+      "code": "AF131",
+      "path": "data/afirmaciones",
+      "row": 2474,
+      "key": "C-2473",
+      "message": "Dependencia de síntesis inexistente o no anterior: C-2843"
+    },
+    {
+      "code": "AF131",
+      "path": "data/afirmaciones",
+      "row": 2474,
+      "key": "C-2473",
+      "message": "Dependencia de síntesis inexistente o no anterior: C-2844"
+    },
+    {
+      "code": "AF131",
+      "path": "data/afirmaciones",
+      "row": 2474,
+      "key": "C-2473",
+      "message": "Dependencia de síntesis inexistente o no anterior: C-2903"
+    },
+    {
+      "code": "AF131",
+      "path": "data/afirmaciones",
+      "row": 2474,
+      "key": "C-2473",
+      "message": "Dependencia de síntesis inexistente o no anterior: C-2904"
+    },
+    {
+      "code": "AF131",
+      "path": "data/afirmaciones",
+      "row": 2709,
+      "key": "C-2708",
+      "message": "Dependencia de síntesis inexistente o no anterior: C-2839"
+    },
+    {
+      "code": "AF120",
+      "path": "data/afirmaciones",
+      "row": 2851,
+      "key": "C-2850",
+      "message": "cuestionado_por requiere exactamente una C destino"
+    }
+  ],
+  "atómicas_disposiciones_proyectadas": {
+    "C-2708": {
+      "#": "C-2708",
+      "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «genoma del socio comparado con parientes de vida libre» tiene el valor literal «Comparación nuclear: Perkinsela sp., tamaño estimado ~9.5 Mbp [C-1037]; Bodo saltans cepa Konstanz, comparando de vida libre, tamaño reconstruido por ensamblaje 39.9 Mbp [C-2839]. Límite: no se calcula una razón ni se adjudica aquí la comparación del genoma mitocondrial.».",
+      "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+      "Predicado": "tiene_valor_literal_de_campo*",
+      "Objeto": "genoma del socio comparado con parientes de vida libre: Comparación nuclear: Perkinsela sp., tamaño estimado ~9.5 Mbp [C-1037]; Bodo saltans cepa Konstanz, comparando de vida libre, tamaño reconstruido por ensamblaje 39.9 Mbp [C-2839]. Límite: no se calcula una razón ni se adjudica aquí la comparación del genoma mitocondrial.",
+      "Atribución": "sintesis(C-1037, C-2839)",
+      "Fuente": "n/a; dependencias canónicas C-1037; C-2839",
+      "Aceptación": "no evaluado",
+      "Fuerza": "media",
+      "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:genoma del socio comparado con parientes de vida libre. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+      "Resolución": "resuelta",
+      "Vigencia": "vigente"
+    },
+    "C-2468": {
+      "#": "C-2468",
+      "Afirmación": "Para familia o sistema «Hedgehog», el campo «Monosiga» tiene el valor literal «Posición textual de Suga et al.: falta de receptores [C-2843] y, por separado, de ligandos [C-2844] del sistema Hedgehog en Monosiga brevicollis. Componentes publicados: Patched [C-2845], Dispatched [C-2846], parte Hint/Hog [C-2847] y dominio Hedge [C-2848]; Hedge y Hog se sitúan en proteínas diferentes [C-2849]. Límite: se preservan ambas descripciones; la función de una vía Hedgehog completa queda no resuelta y no se equipara a la presencia de componentes.».",
+      "Sujeto": "familia o sistema «Hedgehog»",
+      "Predicado": "tiene_valor_literal_de_campo*",
+      "Objeto": "Monosiga: Posición textual de Suga et al.: falta de receptores [C-2843] y, por separado, de ligandos [C-2844] del sistema Hedgehog en Monosiga brevicollis. Componentes publicados: Patched [C-2845], Dispatched [C-2846], parte Hint/Hog [C-2847] y dominio Hedge [C-2848]; Hedge y Hog se sitúan en proteínas diferentes [C-2849]. Límite: se preservan ambas descripciones; la función de una vía Hedgehog completa queda no resuelta y no se equipara a la presencia de componentes.",
+      "Atribución": "sintesis(C-2843, C-2844, C-2845, C-2846, C-2847, C-2848, C-2849)",
+      "Fuente": "n/a; dependencias canónicas C-2843; C-2844; C-2845; C-2846; C-2847; C-2848; C-2849",
+      "Aceptación": "no evaluado",
+      "Fuerza": "baja",
+      "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:Monosiga. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+      "Resolución": "resuelta",
+      "Vigencia": "vigente"
+    }
+  },
+  "B": [
+    {
+      "etiqueta": "Gapfiller",
+      "fila": {
+        "etiqueta preferida": "Gapfiller",
+        "tipo": "herramienta de análisis",
+        "sinónimos y grafías alternativas": "n/a",
+        "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+        "# de la fila del registro donde aparece por primera vez": "C-2839"
+      },
+      "sha256_calculado": "69aaa9540396c1cd5b639dd4e59ec2fcea1a740b01a6480f570d03ba313af9b6",
+      "sha256_declarado": "69aaa9540396c1cd5b639dd4e59ec2fcea1a740b01a6480f570d03ba313af9b6",
+      "primeras_menciones_literales": [
+        "C-2839"
+      ]
+    },
+    {
+      "etiqueta": "Image",
+      "fila": {
+        "etiqueta preferida": "Image",
+        "tipo": "herramienta de análisis",
+        "sinónimos y grafías alternativas": "n/a",
+        "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+        "# de la fila del registro donde aparece por primera vez": "C-2839"
+      },
+      "sha256_calculado": "b662485933e37c9dc69404a91d8c8c0ca04884e466525e5c46016a56127cc18d",
+      "sha256_declarado": "b662485933e37c9dc69404a91d8c8c0ca04884e466525e5c46016a56127cc18d",
+      "primeras_menciones_literales": [
+        "C-2839"
+      ]
+    },
+    {
+      "etiqueta": "ICORN",
+      "fila": {
+        "etiqueta preferida": "ICORN",
+        "tipo": "herramienta de análisis",
+        "sinónimos y grafías alternativas": "n/a",
+        "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+        "# de la fila del registro donde aparece por primera vez": "C-2839"
+      },
+      "sha256_calculado": "b2fef9debfff4277b435ddec0b4218de18a3f338448559a09ccc5cd4d0cb4af6",
+      "sha256_declarado": "b2fef9debfff4277b435ddec0b4218de18a3f338448559a09ccc5cd4d0cb4af6",
+      "primeras_menciones_literales": [
+        "C-2839"
+      ]
+    },
+    {
+      "etiqueta": "REAPR",
+      "fila": {
+        "etiqueta preferida": "REAPR",
+        "tipo": "herramienta de análisis",
+        "sinónimos y grafías alternativas": "n/a",
+        "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+        "# de la fila del registro donde aparece por primera vez": "C-2839"
+      },
+      "sha256_calculado": "aba840620b1cd3730f9eb8e7982c163aa4f2adda08f27dcec76683426c38767f",
+      "sha256_declarado": "aba840620b1cd3730f9eb8e7982c163aa4f2adda08f27dcec76683426c38767f",
+      "primeras_menciones_literales": [
+        "C-2839"
+      ]
+    },
+    {
+      "etiqueta": "HMMER",
+      "fila": {
+        "etiqueta preferida": "HMMER",
+        "tipo": "herramienta de análisis",
+        "sinónimos y grafías alternativas": "n/a",
+        "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+        "# de la fila del registro donde aparece por primera vez": "C-2865"
+      },
+      "sha256_calculado": "1272a85414a9067a7c3f61a34d1f466dcf75491f2572e3e3e7713886f348881a",
+      "sha256_declarado": "1272a85414a9067a7c3f61a34d1f466dcf75491f2572e3e3e7713886f348881a",
+      "primeras_menciones_literales": [
+        "C-2865",
+        "C-2866",
+        "C-2867",
+        "C-2868",
+        "C-2869"
+      ]
+    }
+  ],
+  "pasajes": {
+    "S240_Par7": {
+      "fuente": "S240",
+      "localizador": "Par7",
+      "texto_normalizado": "From a set of 15,623 genomic scaffolds, 693 scaffolds (all manually curated) were determined to be from the Perkinsela sp. nuclear genome. The N50 for these scaffolds was 57,461 base pairs (bp), with an average Illumina sequence depth of ~550X and a G + C content of 47.1% (Table S1.1). The total genome size was estimated to be ~9.5 Mbp. 5,252 protein-coding genes were predicted, with a mean intergenic distance of ~515 bp. 332 of a set of 458 ‘core eukaryotic genes’ (72%) were found in Perkinsela sp. using webMGA23.",
+      "sha256_pasaje": "1cdc7ab7524fae2ca75884306ca21c631c09b06613ef62ea920c892d04b6e1d9"
+    },
+    "S240_Par10": {
+      "fuente": "S240",
+      "localizador": "Par10",
+      "texto_normalizado": "At ~9.5 Mbp in size and with < 5,500 predicted protein-coding genes, the Perkinsela sp. nuclear genome is substantially smaller than that of the free-living kinetoplastid flagellate Bodo saltans 25, the plant pathogen Phytomonas sp.26, and the human parasites Trypanosoma brucei 27 and Leishmania major 28 (Table 1). An analysis of proteins with KOG-based functional predictions (euKaryotic Orthologous Groups29) revealed > 600 KOG identifiers present in B. saltans, T. brucei, and Phytomonas sp. but absent in Perkinsela sp. (Fig. 2a; refs 25–27). The size and functional diversity of the Perkinsela sp. proteome is thus substantially reduced (Fig. 2a and b), presumably as a consequence of adaptation to intracellular life. Almost 14% of its proteome (721 of 5,252 proteins) appears to service its giant mitochondrion (including its mass of mitochondrial DNA, the kinetoplast) (Supplementary Note 1.7), which occupies the majority of the cell’s volume (Fig. 1e) and whose transcripts have been shown to undergo extensive and error-prone U-insertion/deletion RNA editing24.",
+      "sha256_pasaje": "cefb555a5c85a5a23d93c7172945cd42df85ebef8193f768d5757f30be5b9a12"
+    },
+    "S240_Table1": {
+      "fuente": "S240",
+      "localizador": "Table 1, completa y notas",
+      "texto_normalizado": "Table 1Features of the Perkinsela sp. nuclear genome and those of select kintetoplastids. Perkinsela sp.a Bodo saltans b Phytomonas sp.c Trypanosoma brucei d Leishmania major e Genome size (Mbp)9.539.917.826.132.8G + C (%)47.146.648.046.459.7Protein-coding genes5,25218,9436,3819,0688,272Mean intergenic distance (bp)515.4462.91,1401,2792,045 Trans-splicing?yesyesyesyesyes aStrain CCAP1560/4; This study. bStrain Konstanz; numbers shown correspond to Jackson et al.25. We analyzed 18,963 protein-coding genes taken from http://www.sanger.ac.uk/resources/downloads/protozoa/bodo-saltans.html cStrain EM26. dStrain TREU92727. eStrain Friedlin28.",
+      "sha256_pasaje": "b80376e09d480ccbc539c582ba9835d66fe7716125695273ef065cf7e873644b"
+    },
+    "S352_GeneRepertoire_p4": {
+      "fuente": "S352",
+      "localizador": "Gene repertoire of Capsaspora, párrafo hijo directo 4",
+      "texto_normalizado": "Our data reveal the contrasting evolutionary histories of extracellular (or membrane-bound) components versus cytoplasmic components of signalling pathways involved in metazoan multicellularity and development. Most metazoan receptors and diffusible ligands are either ancestral metazoan innovations or have independently diversified in metazoans, whereas the majority of their intracellular components were already present in the unicellular ancestors of metazoans (Fig. 4). Both Capsaspora and M. brevicollis lack receptors and ligands in several systems involved in cell communication and development in metazoans, for example, those in the Hedgehog, Rhodopsin family G-protein-coupled receptors, Wnt, transforming growth factor-β and nuclear receptor signalling pathways (Fig. 4). Notch signalling also seems to be a metazoan innovation, although Capsaspora has several receptor proteins that resemble the metazoan Notch and Delta proteins in their domain architecture, which may represent the ancestral components of this system (Supplementary Figs S19–S21, Supplementary Note 5). Both Capsaspora and M. brevicollis have large numbers of TKs (92 and 128, respectively)20 (Supplementary Figs S22 and S23, Supplementary Table S9). Again, the receptor-type TKs independently diversified in Capsaspora, M. brevicollis and metazoans, whereas the cytoplasmic TKs are mostly homologous among these three lineages, highlighting the animal-specific adaptation of the receptor-ligand system in the Metazoa20. The mitogen-activated protein kinase pathway, a downstream cytoplasmic signalling system of the TK pathway, is also present in Capsaspora in the diversified form that we see now in metazoans (Supplementary Figs S24 and S25, Supplementary Note 5). The diverse members of the G-protein α-subunit family and the regulator of G-protein-signalling family, which together coordinate signal transduction from the 7TM receptors to their specific effectors, are also present in the Capsaspora genome, indicating that the diversity of these components has been secondarily lost, to some extent, in the lineage leading to M. brevicollis (Supplementary Figs S26 and S27, Supplementary Note 5).",
+      "sha256_pasaje": "9ead51962e724d863df9f227df84776902afbe56cf9066773b4c267d7c0d1d75"
+    },
+    "S352_Methods": {
+      "fuente": "S352",
+      "localizador": "Methods, Gene family analysis",
+      "texto_normalizado": "Gene family analysisWe chose several gene families that are particularly interesting in the context of the evolution of multicellularity. For each gene family, we inferred the presence and absence of the gene or protein domains in chosen taxa using the HMMER45 package, mutual Blast and phylogenetic analyses based on maximum likelihood trees inferred by RAxML42. Analysed taxa include three bilaterians (Homo sapiens, Strongylocentrotus purpuratus and Drosophila melanogaster), three non-bilaterian metazoans (Nematostella vectensis, Trichoplax adhaerens and Amphimedon queenslandica), the choanoflagellate M. brevicollis, the filasterean C. owczarzaki, three fungi (Rhizopus oryzae, Laccaria bicolor and Neurospora crassa), and the amoebozoan Dictyostelium discoideum. We also searched, if necessary, further basal eukaryotes whose genomes have been sequenced, in order to know the origin of gene families that could predate the split between amoebozoans and opisthokonts.",
+      "sha256_pasaje": "1bac48aef5c2c2bff6c085d66b498c00ec5bad93b8dce6b95ad5e287a12c0d8d"
+    },
+    "S563_sec2.1": {
+      "fuente": "S563",
+      "localizador": "sec2.1",
+      "texto_normalizado": "Comparative Analysis of Kinetoplastid GenomesThe 39.9 Mb genome of Bodo saltans strain Konstanz was sequenced to 170× coverage using Illumina HiSeq. The genome was assembled into 2,402 scaffolds (N50 = 31.5 kb) and includes 18,936 predicted protein-coding sequences. To prevent contamination of the assembly from xenic culture, we restricted the B. saltans genome to contigs that contain both eukaryotic homologs and transcriptomic coverage (see the Supplemental Experimental Procedures). The genome sequences of B. saltans and model trypanosomatids are compared in Table 1; based on CEGMA (core eukaryotic genes mapping approach) score [13], the B. saltans sequence displays a comparable degree of completeness to the reference genomes.Table 1Genome Size and Content Compared across Kinetoplastid SpeciesB. saltans KonstansT. brucei TREU927L. major FriedlinT. cruzi Non-EsmeraldoSize (Mb)39.926.132.827.8G + C content (%)50.946.459.750.7Coding component (%)78.950.547.959.8Genes18,9439,0688,27210,834Gene density (kb per gene)2.12.942.6Mean CDS length (bp)1,953a1,5921,9011,532Median CDS length (bp)1,467a1,2421,4071,149CDS G + C content (%)53.4a50.962.553.1CEGMA score (%)b79.878.678.668.2Intergenic mean distance (bp)c462.91,2792,0451,029Intergenic G + C content (%)444157.347Size (Mb)39.926.132.827.8CDS, coding sequence.aBased on 10,933 complete gene models.bSee [13].cDistance between adjacent coding sequences.The parasite sequences are 18%–34% shorter than the B. saltans genome (Table 1), but they have 41%–56% fewer genes dependent on species, indicating that the parasite genomes are less gene dense. In fact, B. saltans has roughly twice as many genes as a parasite but packs them into a comparable space, due to the expansion of non-coding DNA in the parasites. Relative to B. saltans, intergenic regions are 63.7%, 55.0%, and 77.3% longer in T. brucei, T. cruzi, and L. major, respectively.Transcription in trypanosomatids is polycistronic, and the genome is organized into conserved polycistronic transcription units (PTUs) [11]. To compare genome structure between trypanosomatids and B. saltans, we separated B. saltans contigs according to sequence similarity with T. brucei 927 chromosomes and then aligned each T. brucei chromosome and its corresponding B. saltans contig bin using wgVISTA [14]. The widespread conservation of genomic position among trypanosomatids [11] does not extend to B. saltans; only 1,743 (9.2%) B. saltans genes display co-linearity with trypanosomatids, and these are arranged in 157 regions with an average size of 45,240 bp (Figures 1A and 1B; Data S1, sheet 1).Figure 1Structural Conservation among Kinetoplastid Genomes and a Putative, Ultraconserved Transcriptional Promoter(A) A cartoon depicting chromosomes of the T. cruzi Non-Esmeraldo, L. major Friedlin, and T. brucei 927 genomes as rectangles, according to scale. T. brucei chromosomes are color coded and in ascending order. T. cruzi and L. major chromosomes are ordered to maximize co-linearity of homologous sequences between species. Homologous sequences are linked by vertical columns that are similarly shaded.(B) Regions of the B. saltans and T. brucei genome sequences that display co-linearity. Co-linear regions are marked and color coded by the T. brucei chromosome to which they correspond. Black arrows indicate two strand-switch regions (SSRs) in the trypanosomatid genomes that are conserved in B. saltans.(C and D) Conserved SSRs compared across four genomes. DNA strands are shown as horizontal gray lines adjacent to the coding sequences. The B. saltans sequence represents a scaffold of contigs separated by sequence gaps, which are indicated, but physically linked by read pairs. Homologous coding sequences are linked by vertical colored lines. The strand switches are indicated by black arrows. We identified a 102 bp region (E) and a 180 bp region (F) that display 45% and 42% sequence identity, respectively, across the four genomes.(E and F) Consensus nucleotide sequence generated using Weblogo [15] at the SSRs in (C) and (D).See also Data S1.Although generally exceptional, these rare co-linear regions permit us to address the conservation of genome regulation through comparison of non-coding DNA. We examined the two largest co-linear regions (Figures 1C and 1D), which both contain a conserved strand-switch region (SSR) occurring at the junction between PTUs. Within the intergenic region between the PTUs in B. saltans and the trypanosomatids, we identified two GA-rich regions of 102 bp (Figure 1E) and 180 bp (Figure 1F), respectively, that display 45% and 42% sequence identity respectively across the four genomes. Polypurine tracts and especially poly(dA:dT) are features of eukaryotic proximal promoter regions [16]. Given that divergent SSRs in T. brucei are also known to contain GA-rich transcription initiation sites [17], we suggest that these two regions represent exceptionally well-conserved regulators of transcription common to free-living and parasitic kinetoplastids. This is further supported by the presence, in the second consensus (Figure 1F), of a CAAAT-like motif, which in yeast is bound by transcription factors and is frequently associated with bidirectional promoters [18].",
+      "sha256_pasaje": "5685808ee9dab4d943c19d968b5172c469dff21632e289f19c0b8410e6453228"
+    },
+    "S563_sec4.2": {
+      "fuente": "S563",
+      "localizador": "sec4.2",
+      "texto_normalizado": "DNA Preparation and SequencingB. saltans genomic DNA was prepared from cell cultures after reduction of the bacterial microflora (see the Supplemental Experimental Procedures). However, the sample retained a significant bacterial component. Genomic DNA was prepared from the cell pellet using phenol-chloroform extraction and used to create 500 bp and 3 Kb genomic libraries. T. borreli genomic DNA was prepared directly from commercial cell culture (LGC Standards) and used to create a 500 bp genomic library. All libraries were sequenced on the Illumina HiSeq platform.",
+      "sha256_pasaje": "cef086c256811ed421d0dbf17c81cb9c82c8d37f7249ceca8d1b79698db47760"
+    },
+    "S563_sec4.4": {
+      "fuente": "S563",
+      "localizador": "sec4.4",
+      "texto_normalizado": "Genome AssemblyTo obtain the genome sequence of B. saltans, we applied an iterative approach. First, we corrected the reads for errors using SGA [43]. Then, 500-bp-insert sequence reads were assembled with Velvet version 1.0.18 [44], under the following parameters: kmer (41), exp_cov (auto), cov_cutoff (3), and insertsize (400). The scaffolds obtained were further joined with SSPACE [45] using first the 500-bp and then the 3-kb-insert libraries. Sequencing gaps were closed with Gapfiller [46] and Image [47]. Finally, we manually identified contigs that represented bacterial contamination and excluded reads mapping back to these. A contig was considered a contaminant if it displayed >70% similarity with the UniProt bacteria database and had no mapped RNA sequencing reads. This process was repeated three times. After the last iteration, we corrected small base errors with five iterations of ICORN [48] and split scaffolds with reads from the 3-kb-insert library and REAPR [49] under default parameters.",
+      "sha256_pasaje": "aef4b49e03b1c9990ac9a0734b43184956a163cd5fdcac2a48b59e772c61747a"
+    },
+    "S352_SI_p95": {
+      "fuente": "S352_SI",
+      "localizador": "página física e impresa 95",
+      "texto_normalizado": "CAOG_03395) (Supplementary Figure S26). This indicates that the divergence between the distinct metazoan Gα genes antedates the split of filastereans and metazoans+choanoflagellates. Similarly the Gβ-1-4 and Gβ-5 groups also diverged before this split. G protein signaling is regulated also by a group of proteins sharing a domain called regulator of G protein signaling (RGS). RGS proteins modulate the G protein activity by interacting with Gα113. We classified them into 13 families according to the protein domain architectures and sequence similarity between the RGS domains (Supplementary Figures S26 and S27). The C. owczarzaki genome shows a stronger conservation of these families (seven out of 13) than the M. brevicollis genome, which retains only three. G protein signaling is also mediated by second messengers such as cyclic nucleotides. Cyclic nucleotide phosphodiesterases (PDEs) regulate the spatiotemporal concentration of cyclic nucleotides, and thus they are important for interpreting extracellular signals to specific intracellular signals114. C. owczarzaki has three PDEs, two of which belong to the PDE2 family (CAOG_04883) and the PDE7 family (CAOG_01392), respectively. Other signal transduction systems The C. owczarzaki genome does not encode proteins involved in the TGF-β signaling, i.e. its ligand, receptor, the downstream transcription factors Smad, Jun, and Fos, the ligand inhibitor Noggin, and the other downstream target c-Jun N-terminal kinase (JNK). It is likely that this pathway is a truly metazoan innovation9,115. Main players of the canonical Hedgehog (Hh) signaling are lacking in the C. owczarzaki genome. C. owczarzaki does not have the ligand Hh, Dispatched (involved in ligand secretion), or Patched and Smoothened (involved in ligand reception). The Hh-like protein identified in M. brevicollis is split up into two different proteins: one having a sequence similarity with the 95",
+      "sha256_pasaje": "51844d74d21126fc619e62b8d231cc7a65942167a0a9334235f87c2b5ec86bbc"
+    },
+    "S352_SI_p96": {
+      "fuente": "S352_SI",
+      "localizador": "página física e impresa 96",
+      "texto_normalizado": "C-terminal part (Hint or Hog domain) of Hh, and another possessing the N-terminal part (Hedge domain), which appears as a large transmembrane protein9,116. However, neither Hint nor Hedge domain is encoded by the C. owczarzaki genome. One of the main targets of the Hh signaling is the transcription factor Gli117. Although C. owczarzaki has a protein (CAOG_06541) containing five Cys2His2 zinc fingers that are closely related to those of Gli, whether it is the bona fide Gli ortholog remains unclear. Similarly, no receptor or ligand genes were found for Wnt signaling in the genome of C. owczarzaki. None of the 7TM receptors of C. owczarzaki is closely-related to the Frizzled family (see Supplementary Figure S26), which is the receptor of canonical Wnt signaling. Moreover, none of its 7TM receptors have the specific Fz domain, which is involved in the interaction with the ligand Wnt. Because the amoebozoan D. discoideum has a putative Frizzled homolog with the Fz domain118, the receptor Frizzled may have been secondary lost in both C. owczarzaki and M. brevicollis. The JAK/STAT signaling is involved in relaying various cellular signals of metazoans such as extracellular growth factors. C. owczarzaki and M. brevicollis have a STAT transcription factor (see Supplementary Figure S16). However, both of them lack an ortholog of the cytoplasmic tyrosine kinase (CTK) JAK, even though they have the orthologs of most metazoan CTKs10,20,119. M. brevicollis has a possible JAK homolog with a domain architecture shared with metazoan JAKs; yet the orthology of its kinase domain to those of metazoans is not supported by phylogenetic analyses20. The Hippo signaling is involved in controlling organ size in metazoans, coordinating cell proliferation and apoptosis. The main players of this pathway, i.e., the kinases Hippo and Warts, the co-activator Yorkie, and the transcription factor Scalloped, are present in the C. owczarzaki genome19. Moreover, their functions and biochemical properties are also conserved between C. owczarzaki and D. melanogaster19. It has been recently suggested that 96",
+      "sha256_pasaje": "cf43490a4f6a95f1c3f622d2732ce7bb81f86ecc4ea8decdc090f529727d8d59"
+    },
+    "S352_PDF_p6": {
+      "fuente": "S352_PDF",
+      "localizador": "Fig. 4 y leyenda; página física e impresa 6",
+      "texto_normalizado": "ARTICLE NATURE COMMUNICATIONS | DOI: 10.1038/ncomms3325 Cell adhesion Extracellular matrix Cadherin Integrins DG SSPN SG IgCAM C-lectin Catenins Src FAK DP DB SYN ILK/PINCH/parvin Ras Talin/vinculin/paxillin Smoothened MAPK MAPKK MAPKKK RTKs Hedge Hog Patched Nuclear receptor JNK CTKs HedgeHog **** * Dispatched Gli pTyr signalling JAK p53 Runt NFκB Grh STAT *** NRPTPs RPTP Notch Notch Myc Brachyury Fringe CSL Delta ** Jun Fos Sox Ets SMAD TGFβR TGFβ TGFβ HD (TALE) HD (non-TALE) Noggin Rhodopsin 7TM Sd/TEAD S6K p70 TOR GluR Lef-1/Tcf AKT Secretin 4E-BP1 Raptor Gα Gβ Gγ Yorkie/YAP ITR RGS Hippo/Mst Merlin GPR108 PDE Growth Sav Kibra regulation FAT OA1 Warts/Lats Expanded Dsh Axin *** Wnt Frizzled \u0002-Catenin Mats/Mob1 Gα CK1 GSK3 Figure 4 | Schematic representation of the putative Capsaspora owczarzaki cell. Protein components of major metazoan cell adhesion complexes (green background) and various signalling pathways including receptors (yellow background) are depicted. Components with red and blue backgrounds indicate those found both in C. owczarzaki and M. brevicollis and those found in C. owczarzaki but not in M. brevicollis, respectively. Dotted components are absent in the C. owczarzaki genome; greyed when M. brevicollis has them. A grey striped line represents an actin ﬁlament, to which the cell–ECM–adhesion complexes bind. See Supplementary Note 5 for details. *, two domains hedge and hog are found in different proteins in M. brevicollis. **, receptor-type proteins with domain architectures similar to Notch and Delta proteins are present in C. owczarzaki. ***, proteins with similar domain architectures are present in M. brevicollis, but not conﬁdently mapped to those metazoan families by phylogenetic analyses. ****, the repertoires of RTKs are totally different between C. owczarzaki, M. brevicollis and metazoans, and thus likely to have diversiﬁed independently in each lineage. 4E-BP1, eukaryotic initiation factor 4E-binding protein 1; CK1, Casein kinase 1; C-Lectin, C-type lectin; CSL, CBF1/RBP-Jk/suppressor of hairless/LAG-1; CTKs, cytoplasmic tyrosine kinases; DB, Dystrobrevin; DG, Dystroglycan; DP, Dystrophin; Dsh, Dishevelled; Ets, E-twenty six; FOX, Forkhead box; Ga, G-protein-a subunit; GluR, glutamate receptor; GPR108, G-protein-coupled receptor 108; GSK3, glycogen synthetase kinase 3; Grh, Grainy head; HD, homeodomain; IgCAM, Immunoglobulin-like cell adhesion molecule; ILK, Integrin-linked kinase; ITR, intimal thickness-related receptor; JNK, c-Jun N-terminal kinase; NRPTPs, non-receptor protein tyrosine phosphatases; OA1, Ocular albinism 1-like; PDE, phosphodiesterase; RGS, regulator of G-protein signalling; RTKs, receptor tyrosine kinases; RPTP, receptor protein tyrosine phosphatase; S6K p70; 70kDa ribosomal protein S6 kinase; SAV, Salvador; Sd, Scalloped; SG, Sarcoglycan; SSPN, Sarcospan; SYN, Syntrophin; TALE, three amino-acid loop extension-class homeodomain; TGFb, Transforming growth factor b; TOR, Target of rapamycin; YAP, Yes-associated protein. Neither sexual reproduction nor meiosis has been reported in highly divergent. The Capsaspora genome also possesses, similar Capsaspora. Nonetheless, we identiﬁed in its genome a rich to the M. brevicollis genome, a large number of proteins repertoire of proteins known to be involved in sex and meiosis in homologous to those involved in neurosecretion and pre- and post- metazoans (Supplementary Fig. S28, Supplementary Note 5), synapse formation and function (Supplementary Figs S33–S36, suggesting the presence of a full sexual reproductive cycle in this Supplementary Note 5). organism. Capsaspora also has a rich repertoire of genes involved in cell cycle regulation (Supplementary Fig. S29), including some genes not present in M. brevicollis, such as cyclin E. We also Discussion found, as expected, that Capsaspora, which lacks ﬂagellum or We have reported the ﬁrst whole genome sequence of a cilia, retains only a minor fraction (29 out of 117 genes) of the ﬁlasterean, a close relative of metazoans. We show that the gene set encoding ﬂagellar components (Supplementary Fig. 30, genome of Capsaspora encodes many proteins that are involved Supplementary Note 5). Moreover, all motor protein kinesins, in cell adhesion, signalling and development in metazoans. which are involved in various basic cellular functions such as Previously, the absence of a number of these proteins in the mitosis and transport in many cellular structures, are conserved choanoﬂagellate M. brevicollis and in any sequenced fungi had between Capsaspora and H. sapiens, except for a few families misled inferences that they were metazoan-speciﬁc12,27,28, including kinesins 2, 9, 13 and 17, which are thought to be underscoring the importance of taxonomic sampling in ﬂagellum components26. We also identiﬁed several RNA-binding comparative genomics. By adding the whole genome proteins (Supplementary Figs S31 and S32, Supplementary information of the ﬁlasterean Capsaspora, the sister group of Note 5), some of which are homologous to those involved in choanoﬂagellates and metazoans, we have reconstructed a more stem cell or germ-line cell development, such as bruno, daz, pl10 robust picture of the unicellular ancestry of metazoans. This and pumilio. Although we identiﬁed putative homologues of evolutionary scenario will be increasingly clariﬁed as genome data some RNA-binding proteins involved in synthesis and function- from additional holozoan taxa (for example, ichthyosporeans) ing of the non-coding RNA in metazoans (for example, armi- become available. tage, exportin-5 and Tudor-SN), many other key players Our data show that the unicellular common ancestor of (piwi, argonaute, dicer, drosha and pasha) are absent, suggesting metazoans, choanoﬂagellates and ﬁlastereans already possessed a either that the non-coding RNA system is non-functional in wide variety of gene families that, in metazoans, are involved in Capsaspora, or that the silencing mechanism of this ﬁlasterean is multicellularity and development. This early genetic complexity 6 NATURE COMMUNICATIONS | 4:2325 | DOI: 10.1038/ncomms3325 | www.nature.com/naturecommunications & 2013 Macmillan Publishers Limited. All rights reserved.",
+      "sha256_pasaje": "ecf359360f026d7d7428c7f98693e206a28b50662b2c20fc76b943a757f91127"
+    }
+  },
+  "consumidores_propuestos": [
+    {
+      "objeto": "tabla54_fila7",
+      "ruta": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+      "fila_despues": {
+        "familia o sistema": "Hedgehog",
+        "Monosiga": "Posición textual de Suga et al.: falta de receptores [C-2843] y, por separado, de ligandos [C-2844] del sistema Hedgehog en Monosiga brevicollis. Componentes publicados: Patched [C-2845], Dispatched [C-2846], parte Hint/Hog [C-2847] y dominio Hedge [C-2848]; Hedge y Hog se sitúan en proteínas diferentes [C-2849]. Límite: se preservan ambas descripciones; la función de una vía Hedgehog completa queda no resuelta y no se equipara a la presencia de componentes.",
+        "Capsaspora": "En Capsaspora owczarzaki, Suga et al. no identificaron Hh [C-2853], Dispatched [C-2854], Patched [C-2855], Smoothened [C-2856], el dominio Hint/Hog [C-2857] ni el dominio Hedge [C-2858]. La ortología bona fide de CAOG_06541 respecto de Gli queda no resuelta [C-2859]. Límite: resultados del análisis genómico publicado, no una ausencia universal por clado ni ensayo de función.",
+        "otros choanoflagelados": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-331]",
+        "otros holozoos unicelulares": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-332]",
+        "Metazoa": "presente",
+        "criterio de presencia/ausencia": "Posiciones textuales separadas por organismo y objeto [C-2843; C-2844; C-2903; C-2904]; contraevidencia contextual de Patched preservada [C-2850].",
+        "límite": "las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes",
+        "#": "C-2472; C-2473; C-2843; C-2844; C-2845; C-2846; C-2847; C-2848; C-2849; C-2850; C-2851; C-2852; C-2853; C-2854; C-2855; C-2856; C-2857; C-2858; C-2859; C-2903; C-2904"
+      },
+      "sha256_calculado": "59e758124393aa090d1433990d2f9c8605c334d67b1f4a8838275b56e313884f",
+      "sha256_declarado": "59e758124393aa090d1433990d2f9c8605c334d67b1f4a8838275b56e313884f"
+    },
+    {
+      "objeto": "R0267",
+      "ruta": "data/auditoria/requisitos_disposiciones.csv",
+      "fila_despues": {
+        "id_requisito": "R-0267",
+        "tipo": "CONTROL_ESTRUCTURAL",
+        "estado_disposicion": "CONTROL_DEFINIDO",
+        "afirmaciones_exactas": "C-1569; C-1570; C-1571; C-1572; C-1573; C-1574; C-1575; C-1576; C-1577; C-1578; C-1579; C-1580; C-1582; C-1583; C-1584; C-1585; C-1586; C-1587; C-1588; C-1589; C-1590; C-1591; C-1592; C-1598; C-1599; C-1600; C-1601; C-1608; C-1609; C-1610; C-1611; C-2843; C-2844; C-2845; C-2846; C-2847; C-2848; C-2849; C-2850; C-2853; C-2854; C-2855; C-2856; C-2857; C-2858; C-2859; C-2860; C-2861; C-2862; C-2863; C-2864; C-2865; C-2866; C-2867; C-2868; C-2869; C-2870; C-2871; C-2872; C-2873; C-2874; C-2875; C-2876; C-2877; C-2878; C-2903; C-2904",
+        "tablas_exactas": "table-54-12-10-1-repertorio-funcional-localizado",
+        "fuentes_exactas": "S134; S147; S206; S352; S376; S434; S435; S436; S437; S438; S439; S440; S441; S550",
+        "busquedas_negativas_exactas": "n/a",
+        "busquedas_ejecutadas_exactas": "n/a",
+        "control_o_rollup": "CONTROL::R-0267::PRESENCIA_AUSENCIA_POR_FAMILIA_Y_LINAJE",
+        "artefacto_control": "docs/auditorias/controles_requisitos/R-0267.csv",
+        "alcance_o_censo": "PENDIENTE",
+        "comando_o_consulta": "PENDIENTE",
+        "resultado_control": "PENDIENTE",
+        "huella_control_sha256": "PENDIENTE",
+        "accion": "Pendiente de control y revisión independiente nominal; C1581 es glosa de sucesión, no soporte científico. Se declaran sustitutas y componentes del lote, sin cierre automático ni aprobación de filas ajenas."
+      },
+      "sha256_calculado": "f01d092e3250872602650b659be7c6e1c9d85863da33832427c26bd669f8d2cb",
+      "sha256_declarado": "f01d092e3250872602650b659be7c6e1c9d85863da33832427c26bd669f8d2cb"
+    },
+    {
+      "objeto": "G_fuente",
+      "ruta": "data/apendices/G_material_no_encajado.csv",
+      "fila_despues": {
+        "material": "repertorio preanimal",
+        "afirmación o estado": "Los repertorios de adhesión, señalización y regulación aparecen solo como evidencia nodal resumida.",
+        "fuente y localizador": "S127; S134; S147; C-1559–C-1580; C-1582–C-1605; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; Fig. 4 y Supplementary Information, Note 5, §§Seven transmembrane receptors and G protein signaling y Other signal transduction systems, pp.94–96; C-2843–C-2850; C-2853–C-2878; C-2903; C-2904",
+        "sección propuesta": "Sección 12",
+        "#": "C-1559–C-1580; C-1582–C-1605; C-2843–C-2850; C-2853–C-2878; C-2903; C-2904"
+      },
+      "sha256_calculado": "8d7d5b804810fcc760961b89df5fbd325e565088d446c09cbdb5b9fa15aeb9bb",
+      "sha256_declarado": "8d7d5b804810fcc760961b89df5fbd325e565088d446c09cbdb5b9fa15aeb9bb"
+    },
+    {
+      "objeto": "mapeo:criterio de presencia/ausencia",
+      "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "fila_despues": {
+        "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+        "fila": "7",
+        "columna": "criterio de presencia/ausencia",
+        "contenido_sha256": "8f219542ad900c419771ad58db50b85ab0cc9e9f5dbeb830a883c5bf65cf3650",
+        "contenido": "Posiciones textuales separadas por organismo y objeto [C-2843; C-2844; C-2903; C-2904]; contraevidencia contextual de Patched preservada [C-2850].",
+        "afirmaciones": "C-2843; C-2844; C-2903; C-2904; C-2850",
+        "base_semantica": "propuesta_cotejo_nominal_sucesion_C1581",
+        "estado_revision": "PENDIENTE_REVISION_INDEPENDIENTE",
+        "nota_adjudicacion": "Propuesta autoral no operativa; el revisor debe adjudicar el mapeo exacto. No heredar REVISADA del contenido anterior."
+      },
+      "sha256_calculado": "126909ad322f97a185078b38ceca5ae22d0c58642fefad8422e3f3657bdd7833",
+      "sha256_declarado": "126909ad322f97a185078b38ceca5ae22d0c58642fefad8422e3f3657bdd7833"
+    },
+    {
+      "objeto": "mapeo:límite",
+      "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "fila_despues": {
+        "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+        "fila": "7",
+        "columna": "límite",
+        "contenido_sha256": "5f7ba10611232d364040940af131d07e604d30cbf4f83c53e376fb03709be8a8",
+        "contenido": "las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes",
+        "afirmaciones": "C-2473",
+        "base_semantica": "propuesta_cotejo_nominal_sucesion_C1581",
+        "estado_revision": "PENDIENTE_REVISION_INDEPENDIENTE",
+        "nota_adjudicacion": "Propuesta autoral no operativa; el revisor debe adjudicar el mapeo exacto. No heredar REVISADA del contenido anterior."
+      },
+      "sha256_calculado": "c275d2aa7c6af40b954ada1dbfcd1ef567600accd44d6cb83554568306059181",
+      "sha256_declarado": "c275d2aa7c6af40b954ada1dbfcd1ef567600accd44d6cb83554568306059181"
+    }
+  ],
+  "censo_referencias_expandidas_vivas": [
+    {
+      "ruta": "data/afirmaciones/12.csv",
+      "fila": 101,
+      "coincidencias": {
+        "#": [
+          "C-1581"
+        ]
+      },
+      "sha256_fila": "9bdb1a21bbf293aed15a0e5a71b4bc62ac893567a672da0f7a356d3fd3f0ce16"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "fila": 577,
+      "coincidencias": {
+        "Atribución": [
+          "C-1581"
+        ],
+        "Fuente": [
+          "C-1581"
+        ]
+      },
+      "sha256_fila": "944d9933e066fc517c8f27200859e00e6e4c1db62553375a4a9af0c6197f51ab"
+    },
+    {
+      "ruta": "data/apendices/B_entidades.csv",
+      "fila": 1437,
+      "coincidencias": {
+        "# de la fila del registro donde aparece por primera vez": [
+          "C-1581"
+        ]
+      },
+      "sha256_fila": "1b4cfef34253f5de3eea3cb186bc29e9e1aca34f013831d7d6cc704ecab96421"
+    },
+    {
+      "ruta": "data/apendices/B_entidades.csv",
+      "fila": 1438,
+      "coincidencias": {
+        "# de la fila del registro donde aparece por primera vez": [
+          "C-1581"
+        ]
+      },
+      "sha256_fila": "5bd2afc176f5e395879ab56aa4598f6b7b28e0d373e3771a1409ade1eaae5bc1"
+    },
+    {
+      "ruta": "data/apendices/G_material_no_encajado.csv",
+      "fila": 8,
+      "coincidencias": {
+        "fuente y localizador": [
+          "C-1581"
+        ],
+        "#": [
+          "C-1581"
+        ]
+      },
+      "sha256_fila": "e511938c3b3a768ee5af56e0b6e5303dbd789c4f052273b24280149cae264645"
+    },
+    {
+      "ruta": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+      "fila": 7,
+      "coincidencias": {
+        "#": [
+          "C-1581"
+        ]
+      },
+      "sha256_fila": "12cf9c8dd03be0bfe569271c71230056d1deeb4182cb7cea59c10cb5bd83ef8c"
+    }
+  ],
+  "imagen_fig4_reinspeccionada": {
+    "ruta": "/tmp/S352-fig4-review-20260927.png",
+    "sha256": "b7d12beb90dbd75c95c57cb26240c7678129e26c305c21485beafe12384281ab"
+  },
+  "fuentes": {
+    "S240": {
+      "ruta_leida": "/home/santi/code/corredor-eukaryota-holozoa/fuentes/S240 [2017] Genome sequencing reveals metabolic and cellular interdependence in an.xml",
+      "sha256": "f48e9fa6e660c47322028ce349c68cc77429c9a45e18269023ab033a00068ad7"
+    },
+    "S352": {
+      "ruta_leida": "/home/santi/code/corredor-eukaryota-holozoa/fuentes/S352 [2013] The Capsaspora genome reveals a complex unicellular prehistory of anim.xml",
+      "sha256": "7c62b5db6668fc64d252e5e0621fbb0831be592eda21d90895594c6eb8e23f6c"
+    },
+    "S352_PDF": {
+      "ruta_leida": "/home/santi/code/corredor-eukaryota-holozoa/fuentes/S352 [2013] The Capsaspora genome reveals a complex unicellular prehistory of anim.pdf",
+      "sha256": "4aa789fa55f7df7872eca7df96b7536408ceb5e4a4af315eb1cf98bb158f857d"
+    },
+    "S352_SI": {
+      "ruta_leida": "/tmp/S352-supplement-preparacion-v2-20260927.pdf",
+      "sha256": "d0f556e6436a6bb67ac99f65f645fbd0995491e27ebce0eaef9585050c388c23"
+    },
+    "S563": {
+      "ruta_leida": "/tmp/S240-ref25-Jackson2016-preparacion-v2-20260927.xml",
+      "sha256": "bef0178c91ff7ad19da896857bb861fc1dc2bf60ce02da5a99b7febc2df29094"
+    }
+  },
+  "disposiciones_nuevas": [
+    {
+      "claim_id": "C-2708",
+      "sha256_sin_revision": "8a9c2ddde587874adca4ed2e9e6fa139e53a913ae0790174425b2977d2704512",
+      "declarado": "8a9c2ddde587874adca4ed2e9e6fa139e53a913ae0790174425b2977d2704512",
+      "record": {
+        "claim_id": "C-2708",
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "7",
+        "columna": "genoma del socio comparado con parientes de vida libre",
+        "bn": "BN-473",
+        "sha256_residual": "eac7f5f2de554f1b45db9944de7f387627bf12f5f6cc46c37f5aa23268d2620f",
+        "contenido_previo": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-473]",
+        "sha256_previo": "7bca140dd364e02c0196303da87f3d8fb79c4e7afcb6e13fe97e3e0272a8df4c",
+        "contenido_nuevo": "Comparación nuclear: Perkinsela sp., tamaño estimado ~9.5 Mbp [C-1037]; Bodo saltans cepa Konstanz, comparando de vida libre, tamaño reconstruido por ensamblaje 39.9 Mbp [C-2839]. Límite: no se calcula una razón ni se adjudica aquí la comparación del genoma mitocondrial.",
+        "sha256_nuevo": "e1e6be220e49c81955be181397bf72b08348799cc5e575885f26343de7d4a5cd",
+        "autor": "/root/inspeccion_relojes",
+        "fecha_utc": "2026-09-27T16:13:16Z",
+        "componentes": [
+          "genoma_nuclear_Perkinsela_estimado",
+          "genoma_Bodo_ensamblado_y_comparando_libre",
+          "limite_comparacion_mitocondrial_y_cociente"
+        ],
+        "limites_pendientes": "no se calcula una razón ni se adjudica aquí la comparación del genoma mitocondrial.",
+        "afirmaciones_soporte": {
+          "C-1037": "58ccfa35bf952f266fc3e77239bc24347428d2a4b87285fd82c7e763c75c4ae8",
+          "C-2839": "1433f1df7f1faa5101d6961aa7870d516c50a47ba978f4d3d7ad7ce8a45d5a7c"
+        },
+        "artefactos_soporte": {
+          "fuentes/S240 [2017] Genome sequencing reveals metabolic and cellular interdependence in an.xml": "f48e9fa6e660c47322028ce349c68cc77429c9a45e18269023ab033a00068ad7",
+          "fuentes/S563 [2016] Kinetoplastid Phylogenomics Reveals the Evolutionary Innovations Associated with the Origins of Parasitism.xml": "bef0178c91ff7ad19da896857bb861fc1dc2bf60ce02da5a99b7febc2df29094"
+        },
+        "evidencia_autor": {
+          "ruta": "docs/auditorias/EVIDENCIA_AUTOR_PARTICION_C1581_B_2026-09-27.json",
+          "sha256": "26c9d2188b52418978d6d2a00bb140229f0de1b243bb4ac51a1ceeefc19210a0"
+        },
+        "revision_independiente": null,
+        "identidad_fila": {
+          "caso ordenado por grado de integración": "Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*"
+        }
+      },
+      "soportes_exactos": {
+        "C-1037": true,
+        "C-2839": true
+      }
+    },
+    {
+      "claim_id": "C-2468",
+      "sha256_sin_revision": "775775003059623ba0f1c2e817624a94d4f3d041148afefb0e995d000b2a6fda",
+      "declarado": "775775003059623ba0f1c2e817624a94d4f3d041148afefb0e995d000b2a6fda",
+      "record": {
+        "claim_id": "C-2468",
+        "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+        "fila": "7",
+        "columna": "Monosiga",
+        "bn": "BN-329",
+        "sha256_residual": "46ff2e4d49ef49a73cb56c610eab3c5c367e15afb6ea6a797623cca1a1de4bc1",
+        "contenido_previo": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-329]",
+        "sha256_previo": "8e525c6f1357d2a706115d250f5c8363c76836e342d121aa7e095f9fc429b7ee",
+        "contenido_nuevo": "Posición textual de Suga et al.: falta de receptores [C-2843] y, por separado, de ligandos [C-2844] del sistema Hedgehog en Monosiga brevicollis. Componentes publicados: Patched [C-2845], Dispatched [C-2846], parte Hint/Hog [C-2847] y dominio Hedge [C-2848]; Hedge y Hog se sitúan en proteínas diferentes [C-2849]. Límite: se preservan ambas descripciones; la función de una vía Hedgehog completa queda no resuelta y no se equipara a la presencia de componentes.",
+        "sha256_nuevo": "9b2b14deb7f475399f19e072675b8c8155ff80b36a7adb21a2792207f7bc6a75",
+        "autor": "/root/inspeccion_relojes",
+        "fecha_utc": "2026-09-27T16:13:16Z",
+        "componentes": [
+          "posicion_textual_receptores_Monosiga",
+          "posicion_textual_ligandos_Monosiga",
+          "Patched_Monosiga",
+          "Dispatched_Monosiga",
+          "Hint_Hog_Monosiga",
+          "Hedge_Monosiga",
+          "dominios_en_proteinas_separadas",
+          "limite_contraste_y_funcion_Hedgehog"
+        ],
+        "limites_pendientes": "se preservan ambas descripciones; la función de una vía Hedgehog completa queda no resuelta y no se equipara a la presencia de componentes.",
+        "afirmaciones_soporte": {
+          "C-2843": "cbccb5de575df180dfa0909e26a36322ca8fc753839db01bafe6a6170fc604b1",
+          "C-2844": "da6b0c4e0c04e5cc6c10a7e1e3f9718d6fcbca51baaf908250509616684af376",
+          "C-2845": "b155ea1f86ca430f675c2c28a22e76ea5983eb1fc51365e6fa5a2d78e28a4421",
+          "C-2846": "73b6bbc20eec7edcb5a72b35a63c702365320484f694f387cd51d6300f7fd4e0",
+          "C-2847": "180c16e4e726f4937643c8f73eae1a4546525ea65b0761d7f774b1ad00d4e808",
+          "C-2848": "0cd33c4ec6504cb6aea0b9f5c729f6fc6ed0bb490ec1d8a8d5acdefbfc611434",
+          "C-2849": "c295db6b7a87c8d338e2f3e1fb97525c9401492ec1d5287767a63678774e5fd2"
+        },
+        "artefactos_soporte": {
+          "fuentes/S352 [2013] The Capsaspora genome reveals a complex unicellular prehistory of anim.xml": "7c62b5db6668fc64d252e5e0621fbb0831be592eda21d90895594c6eb8e23f6c",
+          "fuentes/S352 [2013] The Capsaspora genome reveals a complex unicellular prehistory of anim.pdf": "4aa789fa55f7df7872eca7df96b7536408ceb5e4a4af315eb1cf98bb158f857d",
+          "fuentes/S352 [2013] The Capsaspora genome reveals a complex unicellular prehistory of anim - Supplementary Information.pdf": "d0f556e6436a6bb67ac99f65f645fbd0995491e27ebce0eaef9585050c388c23"
+        },
+        "evidencia_autor": {
+          "ruta": "docs/auditorias/EVIDENCIA_AUTOR_PARTICION_C1581_B_2026-09-27.json",
+          "sha256": "26c9d2188b52418978d6d2a00bb140229f0de1b243bb4ac51a1ceeefc19210a0"
+        },
+        "revision_independiente": null,
+        "identidad_fila": {
+          "familia o sistema": "Hedgehog"
+        }
+      },
+      "soportes_exactos": {
+        "C-2843": true,
+        "C-2844": true,
+        "C-2845": true,
+        "C-2846": true,
+        "C-2847": true,
+        "C-2848": true,
+        "C-2849": true
+      }
+    }
+  ],
+  "otras_disposiciones": [
+    {
+      "claim_id": "C-2709",
+      "sha256_sin_revision": "68b732543469c480a44460d8ea2b80a66c2b65867df9d363bcde63177f435673",
+      "soportes_exactos": {
+        "C-2840": true,
+        "C-2841": true,
+        "C-2842": true
+      },
+      "depende_de_glosas_2851_2852": false
+    },
+    {
+      "claim_id": "C-2469",
+      "sha256_sin_revision": "ae27235263a93876bc1e2b2dc018036ed17b2ac25ca03d691c9423c42745e6d1",
+      "soportes_exactos": {
+        "C-2853": true,
+        "C-2854": true,
+        "C-2855": true,
+        "C-2856": true,
+        "C-2857": true,
+        "C-2858": true,
+        "C-2859": true
+      },
+      "depende_de_glosas_2851_2852": false
+    },
+    {
+      "claim_id": "C-2475",
+      "sha256_sin_revision": "ff934a0106273148cd7a1a6fc05a218d6fa12275b85fe62d6bd567e3ea87bab4",
+      "soportes_exactos": {
+        "C-2862": true,
+        "C-2863": true,
+        "C-2864": true,
+        "C-2869": true,
+        "C-2870": true,
+        "C-2871": true,
+        "C-2872": true,
+        "C-2873": true,
+        "C-2874": true,
+        "C-2878": true
+      },
+      "depende_de_glosas_2851_2852": false
+    },
+    {
+      "claim_id": "C-2474",
+      "sha256_sin_revision": "677f853560fc329aa845378334a7e30ce424180fb9d6798d2ab7d51a41b1ebfc",
+      "soportes_exactos": {
+        "C-2860": true,
+        "C-2861": true,
+        "C-2865": true,
+        "C-2866": true,
+        "C-2867": true,
+        "C-2868": true,
+        "C-2875": true,
+        "C-2876": true,
+        "C-2877": true
+      },
+      "depende_de_glosas_2851_2852": false
+    }
+  ],
+  "C2472_intacta": true,
+  "C2850_preservada": true,
+  "tombstone_reconocido_por_audit_full": false,
+  "fecha_dictamen_utc": "2026-09-27T16:30:22Z",
+  "probe_sha256": "85ccc492e80bd3b04d908c116fce7ce2eab17ed3d6e5565f37a9db5d23c0ecc3",
+  "independencia": "REVISION_INDEPENDIENTE_SIN_PARTICIPACION_EN_CORRECCION",
+  "dictamen_paquete": "NO_CONFORME",
+  "alcance": "Propuesta ba7c1615: cotejo científico/documental nominal, no integración, no censo científico global, no 210 controles. Los hashes de pasajes son SHA-256 de texto normalizado por colapso de espacios sin LF; los hashes de filas usan JSON canónico con LF.",
+  "hallazgos": [
+    {
+      "id": "PART-C2473-01",
+      "dictamen": "NO_CONFORME",
+      "objeto": "C-2473",
+      "sha256": "ebb5d44c68f0d1297a8684a503de4698a86b8d5a2a8b485903cf4701832ce072",
+      "observacion": "Falta corrección ligada al target histórico. Valor nuevo sin C propias conserva sintesis(C-1581) en la generación pura; la fila propuesta difiere en Atribución/Fuente/Fuerza/Motivo/Resolución y pierde GENERATED_MARKER. No se incorpora el roll-up por ser C2473 menor de 2572.",
+      "reparacion": "Nueva propuesta inmutable con C científicas explícitas en valor, corrección ligada al target histórico, celda y C exactas generadas por constructor; revisión nueva del delta."
+    },
+    {
+      "id": "PART-C2852-02",
+      "dictamen": "NO_CONFORME",
+      "objeto": "C-2852",
+      "sha256": "633d0f0e22555a7fe44ce73de8de1eeab2b6c3027f97f3fc72a53dc9da6b9a92",
+      "observacion": "Sentido documental acotado es legítimo; Fuente sigue incluyendo S352 y audit_glosa_source_contract lo rechaza. Hallazgo de representación no detectado en la adenda anterior; no se reescribe aquel dictamen.",
+      "reparacion": "Fuente n/a con referencias documentales, contexto bibliográfico sólo como contexto en Motivo; sincronizar prosa sin hacer de la glosa una ausencia biológica."
+    },
+    {
+      "id": "PART-OPER-03",
+      "dictamen": "NO_CONFORME",
+      "objeto": "consumidores",
+      "observacion": "AF131 se reproduce para dependencias posteriores C2468/C2708/C2473 y AF120 para C2850. Las pruebas usan overlay en memoria, no canon modificado.",
+      "reparacion": "Resolver explícitamente compatibilidad entre IDs estables, precedencia cronológica y dependencias acíclicas, conservando existencia/identidad/atribución/revisión independiente; no eliminar controles ni deshacer contraevidencia."
+    },
+    {
+      "id": "PART-OPER-04",
+      "dictamen": "PENDIENTE",
+      "objeto": "sucesiones_afirmaciones.csv",
+      "observacion": "No hay referencia al registro/campos en scripts/tests; is_auditable_tombstone(C1581 propuesta)=false y build_content_trace.validate_payload sólo rechaza explícitamente C681. No se demuestra rechazo general de destinos ausentes/ciclos o uso del nuevo tombstone como premisa.",
+      "reparacion": "Consumidor técnico del protocolo con identidad/historial/sustitutas existentes/ciclos y uso de tombstones verificable; no basta añadir un token al Motivo."
+    },
+    {
+      "id": "PART-MAP-05",
+      "dictamen": "PENDIENTE",
+      "objeto": "dos mapeos",
+      "observacion": "Estados PENDIENTE_REVISION_INDEPENDIENTE y base propuesta son honestamente no operativos. Criterio es semánticamente cotejable; límite depende de C2473 rechazada.",
+      "reparacion": "Cotejo exacto independiente antes de materializar estado operativo; no transferir REVISADA ni modificar consumidores para aceptar pendiente."
+    }
+  ],
+  "limites": "No se han escrito canónicos ni el registro de sucesiones; fecha de integración todavía no existe. Fuentes S563 y suplemento S352 leídos en /tmp, no declarados ya incorporados a fuentes/. Los dos nuevos JSON de disposición son dictámenes científicos prospectivos, no prueba de que load ni make verify pase sobre el canon vivo."
+}

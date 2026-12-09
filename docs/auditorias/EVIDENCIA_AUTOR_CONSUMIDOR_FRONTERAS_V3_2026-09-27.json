@@ -1,0 +1,76 @@
+{
+  "tipo": "EVIDENCIA_AUTORAL_V3_NO_REVISION_INDEPENDIENTE",
+  "autor": "/root/revision_residuales/candidatos_editoriales",
+  "objetos_sha256": {
+    "scripts/reviewed_sentence_spans.py": "7d55a62b2b13c6be86e3e79c27f6b7eea54578bca15eb554f36dd9b9abb91348",
+    "tests/test_reviewed_sentence_spans.py": "422828eb5abefa1b8ad9d676c31db1ff3e72b078e10b314ffef18fde6eb5d162",
+    "docs/auditorias/CONTRATO_AUTOR_CONSUMIDOR_FRONTERAS_V3_2026-09-27.md": "c709e4c9229f518058ed4ba2244a6129daf4ed8760408a31c88cb9fa5170c91a",
+    "scripts/build_content_trace.py": "f6f808cf1102901616ca8e77984f4c4e5db11493d902169b0e35ca334f1f3854",
+    "tests/test_content_trace_sentence_boundaries.py": "9d1a9545f7f2bd39e436de7c9d451eec4fc3551a65f65a354c015d43f5264296",
+    "docs/auditorias/fixtures/revision_ampliada_independiente_fronteras_v2_20260927.py": "740e7381c4e51273a245dfacc7f348acc5e5eca46647bb6dee3fee4242d0d498",
+    "docs/auditorias/REVISION_AMPLIADA_INDEPENDIENTE_FRONTERAS_V2_NC_2026-09-27.md": "c03a621293e50fc2b024800077fd703bca008c96498a5881b2858a973d5fc505",
+    "docs/auditorias/EVIDENCIA_AMPLIADA_INDEPENDIENTE_FRONTERAS_V2_2026-09-27.json": "c1968d9dbd175a65294451d0deb2bd540aff785f61ce3f2154eebcd4e4f70d70",
+    "docs/auditorias/fixtures/consumidor_fronteras_v2_66db11c_20260927.py": "66db11c8fcb359ca5e162ebec2d31a9b99d750e735677f7f00ac29282854f574",
+    "docs/auditorias/fixtures/test_reviewed_sentence_spans_v2_e03fbce_20260927.py": "e03fbcefaea5f35f42a6928da386c76abf25dbc32a8ff0b7d0eb5106daa6abf7",
+    "docs/auditorias/fixtures/contrato_consumidor_fronteras_v2_c6a9cfe_20260927.md": "c6a9cfeb6618d554de0aba683ee85ee1258288c7e0394c9b4e3aa87959cf0fb5"
+  },
+  "suite": {
+    "comando": [
+      "python3",
+      "-m",
+      "unittest",
+      "tests.test_reviewed_sentence_spans",
+      "tests.test_content_trace_sentence_boundaries"
+    ],
+    "inicio_utc": "2026-09-27T19:14:24Z",
+    "fin_utc": "2026-09-27T19:14:32Z",
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ".............................................................................\n----------------------------------------------------------------------\nRan 77 tests in 8.131s\n\nOK\n"
+  },
+  "replay_3_contraejemplos_ajenos": {
+    "tipo": "AUTORAL_NO_NUEVO_DICTAMEN_AJENO",
+    "inicio_utc": "2026-09-27T19:14:32Z",
+    "fin_utc": "2026-09-27T19:14:32Z",
+    "fixture_original_inmutable": "docs/auditorias/fixtures/revision_ampliada_independiente_fronteras_v2_20260927.py",
+    "metodo": "Se importa Case y se invoca run sobre tres propuestas exactas; no se llama main ni se cambia su guarda CODE_SHA fijada para V2. No se declara reejecución de los otros96casos.",
+    "casos": [
+      {
+        "caso": "C",
+        "texto": "Se analizaron spp. [C-001] Otro resultado. [C-002]",
+        "aceptado": false,
+        "error": "Cita pospuesta separada del tramo precedente; requiere propuesta compatible nueva",
+        "salida": null,
+        "propuesta_ficticia_inmutable": true,
+        "directorio_temporal": "/tmp/FICCION-fronteras-independiente-v2-03uu029_"
+      },
+      {
+        "caso": "S",
+        "texto": "Se analizaron spp. [S10 p. 3] Otro resultado. [C-002]",
+        "aceptado": false,
+        "error": "Cita pospuesta separada del tramo precedente; requiere propuesta compatible nueva",
+        "salida": null,
+        "propuesta_ficticia_inmutable": true,
+        "directorio_temporal": "/tmp/FICCION-fronteras-independiente-v2-i_pc8j9a"
+      },
+      {
+        "caso": "BN",
+        "texto": "Se analizaron spp. [BN-114] Otro resultado. [C-002]",
+        "aceptado": false,
+        "error": "Cita pospuesta separada del tramo precedente; requiere propuesta compatible nueva",
+        "salida": null,
+        "propuesta_ficticia_inmutable": true,
+        "directorio_temporal": "/tmp/FICCION-fronteras-independiente-v2-urp489qd"
+      }
+    ]
+  },
+  "incidencia_previa_del_colector_autoral": {
+    "error": "AttributeError: module replay_nominal_author has no attribute SEGMENTER",
+    "correccion": "Usar mod.mod.SEGMENTER en el envoltorio de captura; ningún cambio en consumidor/tests/fixture ajena.",
+    "resultado": "El intento anterior terminó antes de las tres reproducciones; no se presenta como corrida exitosa ni se reconstruyen horas no registradas."
+  },
+  "objetos_inmutables_durante_corrida": true,
+  "firmas_vivas": 0,
+  "integracion_pipeline": false,
+  "aprobacion_independiente": false
+}

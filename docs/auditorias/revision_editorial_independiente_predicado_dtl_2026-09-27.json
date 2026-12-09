@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "fecha_revision_utc": "2026-09-27T17:06:55Z",
+  "revisor": "/root/verificacion_fuentes_nuevas",
+  "independencia": "REVISION_INDEPENDIENTE_SIN_PARTICIPACION_EN_CORRECCION",
+  "dictamen": "CONFORME_SOLO_DELTA_EDITORIAL",
+  "propuesta": {
+    "ruta": "docs/auditorias/PROPUESTA_NORMALIZACION_PREDICADO_DTL_2026-09-27.json",
+    "sha256": "6744435248350d55bb0162657ca01714e908e96fabdcb8e30ac14532bc8bd1e7"
+  },
+  "objetos": [
+    {
+      "id": "C-2836",
+      "sha256_antes": "ae2ee2ba4b2ffa003b14762e806608b5698a0c3fabf36cf8bda880423519b587",
+      "sha256_despues": "eab11d02867a46a51680ee186682d199c0e0d2b62531f27e43e21db530def2d0",
+      "dictamen": "CONFORME_SOLO_GRAFIA_PREDICADO"
+    },
+    {
+      "id": "C-2837",
+      "sha256_antes": "38341dc4fea9995302f5917ef422215f286e954d57df955b088ebdfec565d8a5",
+      "sha256_despues": "243a98e0a7792ae6fb3c12fe9094815fede7100f71e5b5d5ab23205f79f90288",
+      "dictamen": "CONFORME_SOLO_GRAFIA_PREDICADO"
+    },
+    {
+      "id": "§0 definición tiene_parametro_dtl*",
+      "dictamen": "CONFORME_SOLO_GRAFIA_PREDICADO",
+      "localizador": "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md; texto antes/después exacto ligado a propuesta"
+    }
+  ],
+  "motivo": "En ambas C solo cambia Predicado tiene_parametro_DTL*→tiene_parametro_dtl*; los otros once campos, incluido ID, son idénticos. La definición solo cambia esa grafía del nombre: no la sigla científica en Afirmación, Objeto o texto explicativo. La regex existente CUSTOM_PREDICATE rechaza la forma anterior y admite la nueva; el predicado no pertenece al vocabulario cerrado y no incurre en AF111.",
+  "prueba_propia": {
+    "version": 1,
+    "fecha_utc": "2026-09-27T17:06:55Z",
+    "rol": "REVISION_EDITORIAL_NO_CIENTIFICA",
+    "inputs_before": {
+      "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+      "docs/auditorias/PROPUESTA_NORMALIZACION_PREDICADO_DTL_2026-09-27.json": "6744435248350d55bb0162657ca01714e908e96fabdcb8e30ac14532bc8bd1e7",
+      "docs/auditorias/fixtures/revision_editorial_predicado_dtl_20260927.py": "99bc2c984407965620bca55622fb003c5b20e482ca995eb38d9684533da2af66",
+      "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md": "d606bac814de1d2693ee877eb0f07304caaa23f77591243a5e83ec037b86c104",
+      "scripts/audit_full.py": "7c6dfc4cb9a2d7a0d8e203c50c64d520ad4eea0f8a2951d59d528673cecbfdb3"
+    },
+    "inputs_after": {
+      "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+      "docs/auditorias/PROPUESTA_NORMALIZACION_PREDICADO_DTL_2026-09-27.json": "6744435248350d55bb0162657ca01714e908e96fabdcb8e30ac14532bc8bd1e7",
+      "docs/auditorias/fixtures/revision_editorial_predicado_dtl_20260927.py": "99bc2c984407965620bca55622fb003c5b20e482ca995eb38d9684533da2af66",
+      "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md": "d606bac814de1d2693ee877eb0f07304caaa23f77591243a5e83ec037b86c104",
+      "scripts/audit_full.py": "7c6dfc4cb9a2d7a0d8e203c50c64d520ad4eea0f8a2951d59d528673cecbfdb3"
+    },
+    "inputs_stable": true,
+    "n_comprobaciones": 25,
+    "fallos": [],
+    "comprobaciones": [
+      {
+        "tipo": "propuesta_fija",
+        "id": "docs/auditorias/PROPUESTA_NORMALIZACION_PREDICADO_DTL_2026-09-27.json",
+        "pass": true
+      },
+      {
+        "tipo": "base_viva",
+        "id": "data/afirmaciones/15.csv",
+        "pass": true
+      },
+      {
+        "tipo": "base_viva",
+        "id": "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md",
+        "pass": true
+      },
+      {
+        "tipo": "poblacion_exacta",
+        "id": "C",
+        "pass": true
+      },
+      {
+        "tipo": "antes_canonico_exacto",
+        "id": "C-2836",
+        "pass": true
+      },
+      {
+        "tipo": "delta_solo_predicado",
+        "id": "C-2836",
+        "pass": true
+      },
+      {
+        "tipo": "normalizacion_exacta",
+        "id": "C-2836",
+        "pass": true
+      },
+      {
+        "tipo": "huellas_objeto",
+        "id": "C-2836",
+        "pass": true
+      },
+      {
+        "tipo": "AF110_rechaza_anterior",
+        "id": "C-2836",
+        "pass": true
+      },
+      {
+        "tipo": "AF110_admite_nuevo",
+        "id": "C-2836",
+        "pass": true
+      },
+      {
+        "tipo": "no_AF111",
+        "id": "C-2836",
+        "pass": true
+      },
+      {
+        "tipo": "antes_canonico_exacto",
+        "id": "C-2837",
+        "pass": true
+      },
+      {
+        "tipo": "delta_solo_predicado",
+        "id": "C-2837",
+        "pass": true
+      },
+      {
+        "tipo": "normalizacion_exacta",
+        "id": "C-2837",
+        "pass": true
+      },
+      {
+        "tipo": "huellas_objeto",
+        "id": "C-2837",
+        "pass": true
+      },
+      {
+        "tipo": "AF110_rechaza_anterior",
+        "id": "C-2837",
+        "pass": true
+      },
+      {
+        "tipo": "AF110_admite_nuevo",
+        "id": "C-2837",
+        "pass": true
+      },
+      {
+        "tipo": "no_AF111",
+        "id": "C-2837",
+        "pass": true
+      },
+      {
+        "tipo": "definicion_antes_unica",
+        "id": "§0",
+        "pass": true
+      },
+      {
+        "tipo": "definicion_solo_nombre",
+        "id": "§0",
+        "pass": true
+      },
+      {
+        "tipo": "gramatica_no_ampliada",
+        "id": "regex",
+        "pass": true
+      },
+      {
+        "tipo": "contraejemplo_rechazado",
+        "id": "tiene_parametro_DTL*",
+        "pass": true
+      },
+      {
+        "tipo": "contraejemplo_rechazado",
+        "id": "tiene_parametro_dtl",
+        "pass": true
+      },
+      {
+        "tipo": "contraejemplo_rechazado",
+        "id": "tiene parametro dtl*",
+        "pass": true
+      },
+      {
+        "tipo": "contraejemplo_rechazado",
+        "id": "tiene_parametro_dtl**",
+        "pass": true
+      }
+    ],
+    "auditoria_global_ejecutada": false
+  },
+  "limites": [
+    "No revisión científica integral de C2836/2837 ni S512, cifras, unidades, incertidumbres, atomicidad o soporte primario.",
+    "No cambia validador ni regex; no implica que audit_full entero pase. Los cuatro contraejemplos gramaticales continúan rechazados.",
+    "Propuesta no materializada; requerirá ligaduras nuevas de las filas al censo final. Las firmas históricas mantienen su hash original, no se reescriben.",
+    "No nueva C, no cambios canon, definiciones vivas, fuentes o auditorías previas."
+  ]
+}

@@ -1,0 +1,1409 @@
+{
+  "tipo": "REVISION_INDEPENDIENTE_AMPLIADA_FRONTERAS_V2_FICCIONES",
+  "revisor": "/root/verificacion_fuentes_nuevas",
+  "fecha_inicio_utc": "2026-09-27T19:01:56Z",
+  "fecha_fin_utc": "2026-09-27T19:01:59Z",
+  "codigo_sha256": "66db11c8fcb359ca5e162ebec2d31a9b99d750e735677f7f00ac29282854f574",
+  "segmentador_sha256": "f6f808cf1102901616ca8e77984f4c4e5db11493d902169b0e35ca334f1f3854",
+  "entradas_sha256": {
+    "scripts/reviewed_sentence_spans.py": "66db11c8fcb359ca5e162ebec2d31a9b99d750e735677f7f00ac29282854f574",
+    "scripts/build_content_trace.py": "f6f808cf1102901616ca8e77984f4c4e5db11493d902169b0e35ca334f1f3854",
+    "tests/test_reviewed_sentence_spans.py": "e03fbcefaea5f35f42a6928da386c76abf25dbc32a8ff0b7d0eb5106daa6abf7",
+    "docs/auditorias/CONTRATO_AUTOR_CONSUMIDOR_FRONTERAS_V2_2026-09-27.md": "c6a9cfeb6618d554de0aba683ee85ee1258288c7e0394c9b4e3aa87959cf0fb5"
+  },
+  "entradas_intactas": {
+    "scripts/reviewed_sentence_spans.py": true,
+    "scripts/build_content_trace.py": true,
+    "tests/test_reviewed_sentence_spans.py": true,
+    "docs/auditorias/CONTRATO_AUTOR_CONSUMIDOR_FRONTERAS_V2_2026-09-27.md": true
+  },
+  "fixture_sha256": "740e7381c4e51273a245dfacc7f348acc5e5eca46647bb6dee3fee4242d0d498",
+  "total": 99,
+  "fallos": [
+    {
+      "caso": "cita_pospuesta_separada:C",
+      "debe_aceptar": false,
+      "aceptado": true,
+      "pass": false,
+      "error": null,
+      "excepcion": null,
+      "salida": {
+        "B-9c1548442ef84d69bd7692926560748a517b224c57f06fece5abe673bc5c8581": [
+          {
+            "inicio": 0,
+            "fin": 18,
+            "texto": "Se analizaron spp."
+          },
+          {
+            "inicio": 19,
+            "fin": 26,
+            "texto": "[C-001]"
+          },
+          {
+            "inicio": 27,
+            "fin": 50,
+            "texto": "Otro resultado. [C-002]"
+          }
+        ]
+      },
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-mh4p6ld5"
+    },
+    {
+      "caso": "cita_pospuesta_separada:S",
+      "debe_aceptar": false,
+      "aceptado": true,
+      "pass": false,
+      "error": null,
+      "excepcion": null,
+      "salida": {
+        "B-9c1548442ef84d69bd7692926560748a517b224c57f06fece5abe673bc5c8581": [
+          {
+            "inicio": 0,
+            "fin": 18,
+            "texto": "Se analizaron spp."
+          },
+          {
+            "inicio": 19,
+            "fin": 29,
+            "texto": "[S10 p. 3]"
+          },
+          {
+            "inicio": 30,
+            "fin": 53,
+            "texto": "Otro resultado. [C-002]"
+          }
+        ]
+      },
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-9iyf62g1"
+    },
+    {
+      "caso": "cita_pospuesta_separada:BN",
+      "debe_aceptar": false,
+      "aceptado": true,
+      "pass": false,
+      "error": null,
+      "excepcion": null,
+      "salida": {
+        "B-9c1548442ef84d69bd7692926560748a517b224c57f06fece5abe673bc5c8581": [
+          {
+            "inicio": 0,
+            "fin": 18,
+            "texto": "Se analizaron spp."
+          },
+          {
+            "inicio": 19,
+            "fin": 27,
+            "texto": "[BN-114]"
+          },
+          {
+            "inicio": 28,
+            "fin": 51,
+            "texto": "Otro resultado. [C-002]"
+          }
+        ]
+      },
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-y5_u6ahn"
+    }
+  ],
+  "resultados": [
+    {
+      "caso": "positivo_unicode_abreviatura",
+      "debe_aceptar": true,
+      "aceptado": true,
+      "pass": true,
+      "error": null,
+      "excepcion": null,
+      "salida": {
+        "B-9c1548442ef84d69bd7692926560748a517b224c57f06fece5abe673bc5c8581": [
+          {
+            "inicio": 0,
+            "fin": 29,
+            "texto": "Ámbito B. floridanus. [C-001]"
+          },
+          {
+            "inicio": 30,
+            "fin": 53,
+            "texto": "Otro resultado. [C-002]"
+          }
+        ]
+      },
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-ku8e_y99"
+    },
+    {
+      "caso": "positivo_unicode_corte",
+      "debe_aceptar": true,
+      "aceptado": true,
+      "pass": true,
+      "error": null,
+      "excepcion": null,
+      "salida": {
+        "B-9c1548442ef84d69bd7692926560748a517b224c57f06fece5abe673bc5c8581": [
+          {
+            "inicio": 0,
+            "fin": 9,
+            "texto": "Ámbito B."
+          },
+          {
+            "inicio": 10,
+            "fin": 29,
+            "texto": "floridanus. [C-001]"
+          },
+          {
+            "inicio": 30,
+            "fin": 53,
+            "texto": "Otro resultado. [C-002]"
+          }
+        ]
+      },
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-xgbxeg3j"
+    },
+    {
+      "caso": "composicion_dos_abreviatura_abreviatura",
+      "debe_aceptar": true,
+      "aceptado": true,
+      "pass": true,
+      "error": null,
+      "excepcion": null,
+      "salida": {
+        "B-9c1548442ef84d69bd7692926560748a517b224c57f06fece5abe673bc5c8581": [
+          {
+            "inicio": 0,
+            "fin": 38,
+            "texto": "Modelo B. este usa C. elegans. [C-001]"
+          },
+          {
+            "inicio": 39,
+            "fin": 62,
+            "texto": "Otro resultado. [C-002]"
+          }
+        ]
+      },
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-piqv_f2_"
+    },
+    {
+      "caso": "composicion_dos_abreviatura_corte",
+      "debe_aceptar": true,
+      "aceptado": true,
+      "pass": true,
+      "error": null,
+      "excepcion": null,
+      "salida": {
+        "B-9c1548442ef84d69bd7692926560748a517b224c57f06fece5abe673bc5c8581": [
+          {
+            "inicio": 0,
+            "fin": 21,
+            "texto": "Modelo B. este usa C."
+          },
+          {
+            "inicio": 22,
+            "fin": 38,
+            "texto": "elegans. [C-001]"
+          },
+          {
+            "inicio": 39,
+            "fin": 62,
+            "texto": "Otro resultado. [C-002]"
+          }
+        ]
+      },
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-ax8dl41c"
+    },
+    {
+      "caso": "composicion_dos_corte_abreviatura",
+      "debe_aceptar": true,
+      "aceptado": true,
+      "pass": true,
+      "error": null,
+      "excepcion": null,
+      "salida": {
+        "B-9c1548442ef84d69bd7692926560748a517b224c57f06fece5abe673bc5c8581": [
+          {
+            "inicio": 0,
+            "fin": 9,
+            "texto": "Modelo B."
+          },
+          {
+            "inicio": 10,
+            "fin": 38,
+            "texto": "este usa C. elegans. [C-001]"
+          },
+          {
+            "inicio": 39,
+            "fin": 62,
+            "texto": "Otro resultado. [C-002]"
+          }
+        ]
+      },
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-fdzmjxg6"
+    },
+    {
+      "caso": "composicion_dos_corte_corte",
+      "debe_aceptar": true,
+      "aceptado": true,
+      "pass": true,
+      "error": null,
+      "excepcion": null,
+      "salida": {
+        "B-9c1548442ef84d69bd7692926560748a517b224c57f06fece5abe673bc5c8581": [
+          {
+            "inicio": 0,
+            "fin": 9,
+            "texto": "Modelo B."
+          },
+          {
+            "inicio": 10,
+            "fin": 21,
+            "texto": "este usa C."
+          },
+          {
+            "inicio": 22,
+            "fin": 38,
+            "texto": "elegans. [C-001]"
+          },
+          {
+            "inicio": 39,
+            "fin": 62,
+            "texto": "Otro resultado. [C-002]"
+          }
+        ]
+      },
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-70erakse"
+    },
+    {
+      "caso": "sin_diagnostico_no_aprueba",
+      "debe_aceptar": true,
+      "aceptado": true,
+      "pass": true,
+      "error": null,
+      "excepcion": null,
+      "salida": {},
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-g7fuu1co"
+    },
+    {
+      "caso": "pasaje_unicode_offset_no_bytes",
+      "debe_aceptar": true,
+      "aceptado": true,
+      "pass": true,
+      "error": null,
+      "excepcion": null,
+      "salida": {
+        "B-9c1548442ef84d69bd7692926560748a517b224c57f06fece5abe673bc5c8581": [
+          {
+            "inicio": 0,
+            "fin": 29,
+            "texto": "Ámbito B. floridanus. [C-001]"
+          },
+          {
+            "inicio": 30,
+            "fin": 53,
+            "texto": "Otro resultado. [C-002]"
+          }
+        ]
+      },
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-4ktu3w6n"
+    },
+    {
+      "caso": "falta_bloque",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Faltan adjudicaciones de bloques ambiguos",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-tgof0jth"
+    },
+    {
+      "caso": "bloque_repetido",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Bloque ajeno, repetido o no ambiguo",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-a8th11hr"
+    },
+    {
+      "caso": "propuesta_extra",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "propuesta: esquema cerrado incompatible",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-eyivg2vl"
+    },
+    {
+      "caso": "bloque_extra",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Bloque/candidatos no son los actuales completos",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-w2xlbtvd"
+    },
+    {
+      "caso": "candidato_omitido",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Bloque/candidatos no son los actuales completos",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-4rra815s"
+    },
+    {
+      "caso": "eleccion_omitida",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Faltan o sobran elecciones",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-aivz5ilu"
+    },
+    {
+      "caso": "eleccion_repetida",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Faltan o sobran elecciones",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-5h28a6as"
+    },
+    {
+      "caso": "alternativa_inventada",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Elección fuera de alternativas",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-yocxbq9d"
+    },
+    {
+      "caso": "sin_spans",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Spans elegidos distintos de elecciones exactas",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-_joh3ztr"
+    },
+    {
+      "caso": "span_bool",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Spans elegidos distintos de elecciones exactas",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-521b0e_7"
+    },
+    {
+      "caso": "span_literales_falsos",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Spans elegidos distintos de elecciones exactas",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-i2grwpmh"
+    },
+    {
+      "caso": "span_solapado",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Spans elegidos distintos de elecciones exactas",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-08_oxbf1"
+    },
+    {
+      "caso": "corte_cierto_eliminado",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Spans elegidos distintos de elecciones exactas",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-ej1mi43o"
+    },
+    {
+      "caso": "review_dictamen_negativo",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Frontera pendiente/negativa o alcance indebido",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-0igs6w29"
+    },
+    {
+      "caso": "review_limite_ciencia",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Frontera pendiente/negativa o alcance indebido",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-62aq4icu"
+    },
+    {
+      "caso": "review_independencia_numerica",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Conflicto de autoría o independencia/lectura no declarada",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-azze_5b0"
+    },
+    {
+      "caso": "review_lectura_falsa",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Conflicto de autoría o independencia/lectura no declarada",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-nb973vbh"
+    },
+    {
+      "caso": "revisor_igual_texto_NFKC",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Conflicto de autoría o independencia/lectura no declarada",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-_kfqd9lr"
+    },
+    {
+      "caso": "revisor_igual_proponente",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Conflicto de autoría o independencia/lectura no declarada",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-e2i4d8wj"
+    },
+    {
+      "caso": "revision_antes_version",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Orden UTC imposible o posterior al horizonte observado",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-1s_a_kxg"
+    },
+    {
+      "caso": "revision_futura",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Orden UTC imposible o posterior al horizonte observado",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-iaz95pwy"
+    },
+    {
+      "caso": "dia_imposible",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Fecha UTC imposible",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-r3rm9aod"
+    },
+    {
+      "caso": "version_fecha_sinUTC",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Se requiere instante UTC con segundos",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-8kfqsikb"
+    },
+    {
+      "caso": "evidencia_ausente",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Falta evidencia contextual",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-0afk4an0"
+    },
+    {
+      "caso": "pasaje_repetido",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Pasaje contextual duplicado",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-99k8yt05"
+    },
+    {
+      "caso": "pasaje_fuera_rango",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Offsets Unicode inválidos",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-2a0gs19y"
+    },
+    {
+      "caso": "pasaje_offset_bool",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Offsets Unicode inválidos",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-as36rd6a"
+    },
+    {
+      "caso": "pasaje_literal_falso",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Pasaje contextual inexistente o vacío",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-wzx1hjal"
+    },
+    {
+      "caso": "evidencia_huella_falsa",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Evidencia desactualizada",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-b7q2fbmu"
+    },
+    {
+      "caso": "registro_version_bool",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Versión de contrato incompatible",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-99lfl6pw"
+    },
+    {
+      "caso": "propuesta_version_float",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Versión de contrato incompatible",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-hroimb9q"
+    },
+    {
+      "caso": "revision_version_string",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Versión de contrato incompatible",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-wr_md5_h"
+    },
+    {
+      "caso": "autor_texto: PENDIENTE ",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "autor del texto: marcador explícito de ausencia o pendiente",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-4y9xd1w4"
+    },
+    {
+      "caso": "autor_texto: ｎ／ａ ",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "autor del texto: marcador explícito de ausencia o pendiente",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-f37t9n0_"
+    },
+    {
+      "caso": "autor_texto:DESCONOCIDO",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "autor del texto: marcador explícito de ausencia o pendiente",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-yoy2hwh2"
+    },
+    {
+      "caso": "autor_propuesta: PENDIENTE ",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "autor de la propuesta: marcador explícito de ausencia o pendiente",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-y5_stoy7"
+    },
+    {
+      "caso": "autor_propuesta: ｎ／ａ ",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "autor de la propuesta: marcador explícito de ausencia o pendiente",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-pvp6895s"
+    },
+    {
+      "caso": "autor_propuesta:DESCONOCIDO",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "autor de la propuesta: marcador explícito de ausencia o pendiente",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-3rksfi75"
+    },
+    {
+      "caso": "revisor: PENDIENTE ",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "revisor: marcador explícito de ausencia o pendiente",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-h2qeebcx"
+    },
+    {
+      "caso": "revisor: ｎ／ａ ",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "revisor: marcador explícito de ausencia o pendiente",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-8qx_7659"
+    },
+    {
+      "caso": "revisor:DESCONOCIDO",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "revisor: marcador explícito de ausencia o pendiente",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-yzsk2crz"
+    },
+    {
+      "caso": "motivo_revision: PENDIENTE ",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "motivo del revisor: marcador explícito de ausencia o pendiente",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-htulifzi"
+    },
+    {
+      "caso": "motivo_revision: ｎ／ａ ",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "motivo del revisor: marcador explícito de ausencia o pendiente",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-q_dqnlr2"
+    },
+    {
+      "caso": "motivo_revision:DESCONOCIDO",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "motivo del revisor: marcador explícito de ausencia o pendiente",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-0330r1h4"
+    },
+    {
+      "caso": "motivo_eleccion: PENDIENTE ",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "motivo nominal de frontera: marcador explícito de ausencia o pendiente",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-6hbm0mh_"
+    },
+    {
+      "caso": "motivo_eleccion: ｎ／ａ ",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "motivo nominal de frontera: marcador explícito de ausencia o pendiente",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-pgzfwww1"
+    },
+    {
+      "caso": "motivo_eleccion:DESCONOCIDO",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "motivo nominal de frontera: marcador explícito de ausencia o pendiente",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-f2t5_d_n"
+    },
+    {
+      "caso": "ruta:../externa.txt",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Ruta externa o no normalizada",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-2eqwx67p"
+    },
+    {
+      "caso": "ruta:/tmp/externa.txt",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Ruta externa o no normalizada",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-o9ob_vys"
+    },
+    {
+      "caso": "ruta:docs//nota.txt",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Ruta externa o no normalizada",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-eaftygtv"
+    },
+    {
+      "caso": "ruta:docs/./nota.txt",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Ruta externa o no normalizada",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-k16ajuic"
+    },
+    {
+      "caso": "ruta:docs/auditorias/evidencias_fronteras/../nota.txt",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Ruta externa o no normalizada",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-mkc_flw7"
+    },
+    {
+      "caso": "ruta:manifest.json",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Referencia externa al directorio de evidencia o circular",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-yooc5n7t"
+    },
+    {
+      "caso": "ruta:docs/auditorias/ledger-ficticio.json",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Referencia externa al directorio de evidencia o circular",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-98y997v1"
+    },
+    {
+      "caso": "ruta:docs/secciones/ficcion-propia.md",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Referencia externa al directorio de evidencia o circular",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-l7rhpcrp"
+    },
+    {
+      "caso": "ruta:scripts/build_content_trace.py",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Referencia externa al directorio de evidencia o circular",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-q4h2bz1r"
+    },
+    {
+      "caso": "ruta:docs/auditorias/evidencias_fronteras/revision-propia.json",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Referencia externa al directorio de evidencia o circular",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-5o86t606"
+    },
+    {
+      "caso": "obsoleto:prosa",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Inventario/contexto/segmentador obsoleto",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-wcuok0n3"
+    },
+    {
+      "caso": "obsoleto:code",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Inventario/contexto/segmentador obsoleto",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-cyh83n44"
+    },
+    {
+      "caso": "obsoleto:note",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Evidencia desactualizada",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-sfcq4vlz"
+    },
+    {
+      "caso": "obsoleto:review",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Evidencia desactualizada",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-tp6tw924"
+    },
+    {
+      "caso": "symlink:prosa",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Symlink prohibido: docs/secciones/ficcion-propia.md",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-xdffd_o4"
+    },
+    {
+      "caso": "symlink:note",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Symlink prohibido: docs/auditorias/evidencias_fronteras/nota-propia.txt",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-a5vbkc0u"
+    },
+    {
+      "caso": "symlink:review",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Symlink prohibido: docs/auditorias/evidencias_fronteras/revision-propia.json",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-p5hg8n_m"
+    },
+    {
+      "caso": "hardlink_entre_roles",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Alias de archivo/hardlink entre roles: docs/auditorias/evidencias_fronteras/nota-propia.txt",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-kkq6vs22"
+    },
+    {
+      "caso": "json_malformado:b'{\"version\":1,\"version\":1}'",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Clave JSON duplicada: version",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-b195zm6x"
+    },
+    {
+      "caso": "json_malformado:b'{\"version\":NaN}'",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Constante JSON no permitida: NaN",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-uu5e4vqt"
+    },
+    {
+      "caso": "json_malformado:b'{\"version\":Infinity}'",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Constante JSON no permitida: Infinity",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-nnfrpg66"
+    },
+    {
+      "caso": "json_malformado:b'\\xff'",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "JSON UTF-8 inválido",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-j429x9wm"
+    },
+    {
+      "caso": "revision_no_religada",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Revisión no liga esta propuesta",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-g6czvx1w"
+    },
+    {
+      "caso": "contexto_vecino_con_misma_linea",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Inventario/contexto/segmentador obsoleto",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-q6c6obnl"
+    },
+    {
+      "caso": "posicion_con_mismo_texto",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Inventario/contexto/segmentador obsoleto",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-nnb_nust"
+    },
+    {
+      "caso": "nuevo_ambito_orden",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Inventario/contexto/segmentador obsoleto",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-dy73007r"
+    },
+    {
+      "caso": "dos_bloques:orden",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Adjudicaciones fuera del orden de bloques del ámbito",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-lu1akkxz"
+    },
+    {
+      "caso": "dos_bloques:falta",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Faltan adjudicaciones de bloques ambiguos",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-dyprw7za"
+    },
+    {
+      "caso": "dos_bloques:review_reutilizada",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Evidencia desactualizada",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-sbfa3wcv"
+    },
+    {
+      "caso": "carrera_relectura:docs/secciones/ficcion-propia.md:edit",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Entrada cambió durante relecturas: docs/secciones/ficcion-propia.md",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": {
+        "note_reads": 2,
+        "mutated": true
+      },
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-ik1qhd1a"
+    },
+    {
+      "caso": "carrera_relectura:docs/secciones/ficcion-propia.md:ABA",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Entrada cambió durante relecturas: docs/secciones/ficcion-propia.md",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": {
+        "note_reads": 2,
+        "mutated": true
+      },
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-dcc17fjz"
+    },
+    {
+      "caso": "carrera_relectura:docs/secciones/ficcion-propia.md:replace",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Entrada cambió durante relecturas: docs/secciones/ficcion-propia.md",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": {
+        "note_reads": 2,
+        "mutated": true
+      },
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-fvj4shq3"
+    },
+    {
+      "caso": "carrera_relectura:scripts/build_content_trace.py:edit",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Entrada cambió durante relecturas: scripts/build_content_trace.py",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": {
+        "note_reads": 2,
+        "mutated": true
+      },
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-ct8gt3e8"
+    },
+    {
+      "caso": "carrera_relectura:scripts/build_content_trace.py:ABA",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Entrada cambió durante relecturas: scripts/build_content_trace.py",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": {
+        "note_reads": 2,
+        "mutated": true
+      },
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-okqzhvnh"
+    },
+    {
+      "caso": "carrera_relectura:scripts/build_content_trace.py:replace",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Entrada cambió durante relecturas: scripts/build_content_trace.py",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": {
+        "note_reads": 2,
+        "mutated": true
+      },
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-xzkix63m"
+    },
+    {
+      "caso": "carrera_relectura:docs/auditorias/ledger-ficticio.json:edit",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Entrada cambió durante relecturas: docs/auditorias/ledger-ficticio.json",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": {
+        "note_reads": 2,
+        "mutated": true
+      },
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-q6njbcfz"
+    },
+    {
+      "caso": "carrera_relectura:docs/auditorias/ledger-ficticio.json:ABA",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Entrada cambió durante relecturas: docs/auditorias/ledger-ficticio.json",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": {
+        "note_reads": 2,
+        "mutated": true
+      },
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-n0wv859_"
+    },
+    {
+      "caso": "carrera_relectura:docs/auditorias/ledger-ficticio.json:replace",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Entrada cambió durante relecturas: docs/auditorias/ledger-ficticio.json",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": {
+        "note_reads": 2,
+        "mutated": true
+      },
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-47di1iu0"
+    },
+    {
+      "caso": "carrera_relectura:docs/auditorias/evidencias_fronteras/revision-propia.json:edit",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Entrada cambió durante relecturas: docs/auditorias/evidencias_fronteras/revision-propia.json",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": {
+        "note_reads": 2,
+        "mutated": true
+      },
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-p_5r2u1o"
+    },
+    {
+      "caso": "carrera_relectura:docs/auditorias/evidencias_fronteras/revision-propia.json:ABA",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Entrada cambió durante relecturas: docs/auditorias/evidencias_fronteras/revision-propia.json",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": {
+        "note_reads": 2,
+        "mutated": true
+      },
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-1ak0w5bs"
+    },
+    {
+      "caso": "carrera_relectura:docs/auditorias/evidencias_fronteras/revision-propia.json:replace",
+      "debe_aceptar": false,
+      "aceptado": false,
+      "pass": true,
+      "error": "Entrada cambió durante relecturas: docs/auditorias/evidencias_fronteras/revision-propia.json",
+      "excepcion": "SpanReviewError",
+      "salida": null,
+      "observado": {
+        "note_reads": 2,
+        "mutated": true
+      },
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-tji1pvwt"
+    },
+    {
+      "caso": "cita_pospuesta_separada:C",
+      "debe_aceptar": false,
+      "aceptado": true,
+      "pass": false,
+      "error": null,
+      "excepcion": null,
+      "salida": {
+        "B-9c1548442ef84d69bd7692926560748a517b224c57f06fece5abe673bc5c8581": [
+          {
+            "inicio": 0,
+            "fin": 18,
+            "texto": "Se analizaron spp."
+          },
+          {
+            "inicio": 19,
+            "fin": 26,
+            "texto": "[C-001]"
+          },
+          {
+            "inicio": 27,
+            "fin": 50,
+            "texto": "Otro resultado. [C-002]"
+          }
+        ]
+      },
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-mh4p6ld5"
+    },
+    {
+      "caso": "cita_pospuesta_separada:S",
+      "debe_aceptar": false,
+      "aceptado": true,
+      "pass": false,
+      "error": null,
+      "excepcion": null,
+      "salida": {
+        "B-9c1548442ef84d69bd7692926560748a517b224c57f06fece5abe673bc5c8581": [
+          {
+            "inicio": 0,
+            "fin": 18,
+            "texto": "Se analizaron spp."
+          },
+          {
+            "inicio": 19,
+            "fin": 29,
+            "texto": "[S10 p. 3]"
+          },
+          {
+            "inicio": 30,
+            "fin": 53,
+            "texto": "Otro resultado. [C-002]"
+          }
+        ]
+      },
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-9iyf62g1"
+    },
+    {
+      "caso": "cita_pospuesta_separada:BN",
+      "debe_aceptar": false,
+      "aceptado": true,
+      "pass": false,
+      "error": null,
+      "excepcion": null,
+      "salida": {
+        "B-9c1548442ef84d69bd7692926560748a517b224c57f06fece5abe673bc5c8581": [
+          {
+            "inicio": 0,
+            "fin": 18,
+            "texto": "Se analizaron spp."
+          },
+          {
+            "inicio": 19,
+            "fin": 27,
+            "texto": "[BN-114]"
+          },
+          {
+            "inicio": 28,
+            "fin": 51,
+            "texto": "Otro resultado. [C-002]"
+          }
+        ]
+      },
+      "observado": null,
+      "fixture_temporal": "/tmp/FICCION-fronteras-independiente-v2-y5_u6ahn"
+    }
+  ],
+  "limites": "Expedientes ficticios; no es revisión de fronteras vivas, densidad o ciencia. No altera código ni corpus."
+}

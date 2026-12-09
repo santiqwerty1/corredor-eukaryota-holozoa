@@ -1,0 +1,2270 @@
+{
+  "tipo": "ADENDA_AUTORAL_CONSUMIDORES_C1030_S237_S239_FASE2",
+  "version": 1,
+  "autor": "/root/inspeccion_relojes",
+  "fecha_utc": "2026-09-27T18:59:04Z",
+  "estado": "PROPUESTA_NO_APROBADA_NO_INTEGRADA",
+  "base": {
+    "ruta": "docs/auditorias/PROPUESTA_AUTOR_PARTICION_C1030_S237_S239_FASE1_2026-09-27.json",
+    "sha256": "d333f9c29e33e57bb053eda3fa7eb085e2987582296dc736de1168e0d70ee329"
+  },
+  "revision_fase1": {
+    "ruta": "docs/auditorias/REVISION_INDEPENDIENTE_NUCLEO_C1030_FASE1_2026-09-27.json",
+    "sha256": "d0fcff2fee97755fab529b671db6638cc45b3c67ad746de6dadd8194c5f9b1a9"
+  },
+  "afirmaciones_nuevas": [
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2911",
+        "Afirmación": "Alves y colaboradores publicaron longitudes de 810–833 kbp para los cinco genomas de Kinetoplastibacterium secuenciados en su estudio.",
+        "Sujeto": "conjunto de cinco genomas de Kinetoplastibacterium secuenciados por Alves et al. 2013",
+        "Predicado": "tiene_longitud_ensamblada*",
+        "Objeto": "810–833 kbp en el conjunto de cinco genomas",
+        "Atribución": "expresa",
+        "Fuente": "S237 §Results and Discussion → Overall Genomic Content, segundo párrafo: «being between 810 and 833 kbp in length»; S237 §Materials and Methods → Genome Sequencing and Analysis, and Gene Calling and Annotation, primer párrafo",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "tiene_longitud_ensamblada* relaciona ensamblajes identificados con su longitud publicada; aquí el intervalo corresponde al conjunto de cinco, no a una medida individual. Roche 454, Newbler 2.3 y cierre mediante PCR de largo alcance, secuenciación capilar y cierre manual reconstruyeron las secuencias. No se convierte la unidad publicada ni se identifica longitud ensamblada con una medición citométrica.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "a6002bb800c654e82fa0c99a4c69856352a79c9cae973ac644c8a95a01251958"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2912",
+        "Afirmación": "Maurya y colaboradores interpretan una pérdida de casi todo el divisoma en los Kinetoplastibacteria de su análisis.",
+        "Sujeto": "Kinetoplastibacteria incluidos en el análisis genómico de Maurya et al. 2025",
+        "Predicado": "pierde_rasgo",
+        "Objeto": "casi todo el divisoma según la interpretación comparativa de Maurya et al. 2025",
+        "Atribución": "expresa",
+        "Fuente": "S239 §DISCUSSION → Gene losses in Kinetoplastibacteria imply loss of autonomous division capacity, primer párrafo: «the divisome is nearly completely lost in the Kinetoplastibacteria» y «loss of the nearly entire core divisome appears to have occurred»; S239 §RESULTS → Kinetoplastibacteria lack most essential bacterial cell division genes, quinto párrafo: «almost all core divisome proteins besides FtsZ are missing»",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Interpretación de pérdida a partir de la comparación genómica; no observación temporal directa. Conserva los calificadores «nearly», «almost all» y «appears» y las excepciones del párrafo de resultados; no equivale a desaparición de todos los componentes ni registra aquí pérdida de autonomía funcional o una fecha de pérdida.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "6f43038fcb05af916e71684333bfe640106c422bf052656d8fafa63915b2451d"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2913",
+        "Afirmación": "S237 identifica a Candidatus Kinetoplastibacterium crithidii como endosimbionte de Angomonas deanei en el muestreo de Alves y colaboradores.",
+        "Sujeto": "Angomonas deanei del muestreo de Alves et al. 2013",
+        "Predicado": "es_huesped_de",
+        "Objeto": "Candidatus Kinetoplastibacterium crithidii",
+        "Atribución": "expresa",
+        "Fuente": "S237 §Introduction, cuarto párrafo, lista de cinco simbiontes y hospedadores terminada en «respectively»; S237 §Materials and Methods → Organisms and Growth Conditions, primer párrafo",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "La correspondencia está enumerada explícitamente por los autores; el cultivo del hospedador se identifica como TCC036E. Se limita al par muestreado, sin asignar a esta especie el intervalo completo como valor individual.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "5acbd7a3a3ee6414d3590fa45b2204da239ecc4aa5b58dcdc1a5d94cb703123f"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2914",
+        "Afirmación": "Alves y colaboradores seleccionaron Achromobacter xylosoxidans como representante de vida libre de Alcaligenaceae para la comparación genómica.",
+        "Sujeto": "Achromobacter xylosoxidans en el estudio de Alves et al. 2013",
+        "Predicado": "seleccionado_como_comparando*",
+        "Objeto": "representante de vida libre de Alcaligenaceae",
+        "Atribución": "expresa",
+        "Fuente": "S237 §Introduction, cuarto párrafo: «a free-living representative in the family»",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "seleccionado_como_comparando* relaciona un organismo con el papel que los autores le asignan en una comparación publicada; ejemplo: Achromobacter xylosoxidans como representante de vida libre. El papel no equivale a pariente más próximo ni excluye otros modos de vida; no se extrapola a una reconstrucción del estado ancestral.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "3d80ed062546d0fceb8e7077f7e816099cb041378522a8e0eb29e90c0881e4bf"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2915",
+        "Afirmación": "Alves y colaboradores publicaron un tamaño genómico de 7.36 Mbp para Achromobacter xylosoxidans en su comparación.",
+        "Sujeto": "genoma de Achromobacter xylosoxidans comparado por Alves et al. 2013",
+        "Predicado": "tiene_longitud_ensamblada*",
+        "Objeto": "7.36 Mbp",
+        "Atribución": "expresa",
+        "Fuente": "S237 §Results and Discussion → Overall Genomic Content, tercer párrafo: «a 7.36 Mbp genome»; S237 Table 1, nota a: «numbers include plasmid-located sequences»; requiere inspección humana",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Valor de secuencia genómica incorporado a la comparación, incluidas secuencias plasmídicas según la nota a. No es una nueva secuenciación de este comparando declarada en este registro ni una medida citométrica. Se conserva la precisión original; el protocolo específico de ensamblaje del comparando no se ha cotejado aquí.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "56eea0e81ce8a9117bc1854c3461f4728b8920f4c1047267d7608f074d416228"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2916",
+        "Afirmación": "Alves y colaboradores sitúan probablemente en el Cretácico tardío la asociación ancestral entre tripanosomátidos y Betaproteobacteria, según trabajos previos.",
+        "Sujeto": "evento ancestral de asociación entre tripanosomátidos y Betaproteobacteria recogido por Alves et al. 2013",
+        "Predicado": "tiene_edad_estimada",
+        "Objeto": "Cretácico tardío, según la posición atribuida en S237",
+        "Atribución": "expresa",
+        "Fuente": "S237 §Results and Discussion → Overall Genomic Content, primer párrafo: «As previously suggested» y «was probably the result of a single event that occurred in the late Cretaceous Period», con citas a Du et al. 1994 y Teixeira et al. 2011",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Se registra sólo la ubicación temporal atribuida, no un recuento de orígenes ni un reloj nuevo realizado por S237. Tampoco es fecha directa de captura de la pareja individual. Los originales citados y sus calibraciones no se han inspeccionado en este lote. Se conserva «probably» y el intervalo temporal nominal sin convertirlo en Ma.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "13306ecf4eb144802e636929da6cb1a717a48a51f901141e6af942ad8ea512ae"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2917",
+        "Afirmación": "La fila Genome length de la Table 1 de S237 consigna el literal «821,932» en la columna CKcri, correspondiente a Candidatus Kinetoplastibacterium crithidii.",
+        "Sujeto": "columna CKcri de la Table 1 de S237",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "Genome length: «821,932»",
+        "Atribución": "expresa",
+        "Fuente": "S237 §Results and Discussion → Overall Genomic Content, Table 1 Comparative Genome Statistics, fila Genome length, columna CKcri y nota de abreviaturas; requiere inspección humana",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "tiene_valor_literal_de_campo* registra el contenido literal de esta celda identificada. La cabecera y la fila no imprimen unidad; se conserva en F como «no consta en la fuente recuperada» y no se añade bp. El método del conjunto es reconstrucción de genomas secuenciados, no lectura citométrica. La unidad del valor individual sigue sin adjudicarse; la constancia documental no cierra ese límite.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "4506ac7ecd3a16f2c8b1f302405e04375b08066eb4f672f23ca3bc38a14330db"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2918",
+        "Afirmación": "Maurya y colaboradores recogen una edad aproximada de 40 a 120 millones de años para el origen de la endosimbiosis de Kinetoplastibacteria.",
+        "Sujeto": "origen de la endosimbiosis de Kinetoplastibacteria según Maurya et al. 2025",
+        "Predicado": "tiene_edad_estimada",
+        "Objeto": "alrededor de 40 a 120 millones de años",
+        "Atribución": "expresa",
+        "Fuente": "S239 §INTRODUCTION, párrafo 4: «likely originated from a single endosymbiosis event around 40 to 120 million years ago», con cita a Du et al. 1994",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Se conserva la edad atribuida y los calificadores «likely» y «around»; no se registra aquí un recuento de orígenes ni una nueva datación propia. Du et al. 1994 no se ha inspeccionado directamente en este lote; método y calibración no constan en el pasaje recuperado. No se identifica la edad ancestral con la captura de la pareja experimental ni se combina con la ubicación nominal de C-2916.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "f86951cc251e3e35d1ab6c826c1653769e747e58a089dca0e5c1980e935141cc"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2919",
+        "Afirmación": "Maurya y colaboradores atribuyen a Kinetoplastibacteria el aporte de hemo al hospedador flagelado.",
+        "Sujeto": "Kinetoplastibacteria asociados a Strigomonadinae según la introducción de Maurya et al. 2025",
+        "Predicado": "aporta_metabolito*",
+        "Objeto": "hemo",
+        "Atribución": "expresa",
+        "Fuente": "S239 §INTRODUCTION, párrafo 3: «supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids», referencias 21–24",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "aporta_metabolito* relaciona el participante donante con un metabolito o una clase de metabolitos cuyo aporte al receptor declara una fuente; ejemplo: el aporte de hemo (heme) al flagelado. Es la posición introductoria atribuida a estudios previos, no un nuevo ensayo de flujo de metabolitos realizado en S239 ni una medición individual de TCC036E o PRA-265. Los ensayos originales de cada clase no se han cotejado aquí.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "88788d1e2abf8c1f440af33c1f0c3bd86ee6e3bbe716acc62dbacfb22cc3144e"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2920",
+        "Afirmación": "Maurya y colaboradores atribuyen a Kinetoplastibacteria el aporte de purinas al hospedador flagelado.",
+        "Sujeto": "Kinetoplastibacteria asociados a Strigomonadinae según la introducción de Maurya et al. 2025",
+        "Predicado": "aporta_metabolito*",
+        "Objeto": "purinas",
+        "Atribución": "expresa",
+        "Fuente": "S239 §INTRODUCTION, párrafo 3: «supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids», referencias 21–24",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "aporta_metabolito* relaciona el participante donante con un metabolito o una clase de metabolitos cuyo aporte al receptor declara una fuente; ejemplo: el aporte de purinas (purines) al flagelado. Es la posición introductoria atribuida a estudios previos, no un nuevo ensayo de flujo de metabolitos realizado en S239 ni una medición individual de TCC036E o PRA-265. Los ensayos originales de cada clase no se han cotejado aquí.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "d99a0539bb0ae9cddfdb0486664c26474935820b45ba2dc7d574975689f20a5c"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2921",
+        "Afirmación": "Maurya y colaboradores atribuyen a Kinetoplastibacteria el aporte de vitaminas al hospedador flagelado.",
+        "Sujeto": "Kinetoplastibacteria asociados a Strigomonadinae según la introducción de Maurya et al. 2025",
+        "Predicado": "aporta_metabolito*",
+        "Objeto": "vitaminas",
+        "Atribución": "expresa",
+        "Fuente": "S239 §INTRODUCTION, párrafo 3: «supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids», referencias 21–24",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "aporta_metabolito* relaciona el participante donante con un metabolito o una clase de metabolitos cuyo aporte al receptor declara una fuente; ejemplo: el aporte de vitaminas (vitamins) al flagelado. Es la posición introductoria atribuida a estudios previos, no un nuevo ensayo de flujo de metabolitos realizado en S239 ni una medición individual de TCC036E o PRA-265. Los ensayos originales de cada clase no se han cotejado aquí.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "be2de728f4bf294a18ee26c28b56e78e7aec116e3a9f011383edd7bf197be7c4"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2922",
+        "Afirmación": "Maurya y colaboradores atribuyen a Kinetoplastibacteria el aporte de aminoácidos al hospedador flagelado.",
+        "Sujeto": "Kinetoplastibacteria asociados a Strigomonadinae según la introducción de Maurya et al. 2025",
+        "Predicado": "aporta_metabolito*",
+        "Objeto": "aminoácidos",
+        "Atribución": "expresa",
+        "Fuente": "S239 §INTRODUCTION, párrafo 3: «supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids», referencias 21–24",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "aporta_metabolito* relaciona el participante donante con un metabolito o una clase de metabolitos cuyo aporte al receptor declara una fuente; ejemplo: el aporte de aminoácidos (amino acids) al flagelado. Es la posición introductoria atribuida a estudios previos, no un nuevo ensayo de flujo de metabolitos realizado en S239 ni una medición individual de TCC036E o PRA-265. Los ensayos originales de cada clase no se han cotejado aquí.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "a3974a7919c625bc422a2030d95d066fe00ad8ffa1fdc7046fbd1003aabeedde"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2923",
+        "Afirmación": "Maurya y colaboradores recogen una transferencia documentada de un gen de ornitina ciclodeaminasa desde el endosimbionte al núcleo de Angomonas deanei.",
+        "Sujeto": "gen de ornitina ciclodeaminasa (OCD) del endosimbionte de Angomonas deanei",
+        "Predicado": "transfiere_gen_a",
+        "Objeto": "núcleo de Angomonas deanei",
+        "Atribución": "expresa",
+        "Fuente": "S239 §INTRODUCTION, párrafo 3: «a single transfer of an endosymbiont gene to the nucleus has been documented» y «the gene product, an ornithine cyclodeaminase», referencia 22",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Posición bibliográfica explícita de la introducción, no una inferencia filogenética propia de S239. Se conserva el recuento documentado de una transferencia; no se equipara con prueba de que no haya otras transferencias. El trabajo original citado en la referencia 22 no se ha cotejado directamente en este lote.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "a813284cfb5a7c6daaa1bd42b92b8a8b1a84ace831fc9a1f55eed45641557d9d"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2924",
+        "Afirmación": "Maurya y colaboradores recogen la localización glicosomal de la proteína OCD de origen endosimbiótico en Angomonas deanei.",
+        "Sujeto": "proteína OCD de origen endosimbiótico de Angomonas deanei",
+        "Predicado": "posee_rasgo",
+        "Objeto": "localización glicosomal",
+        "Atribución": "expresa",
+        "Fuente": "S239 §INTRODUCTION, párrafo 3: «has acquired glycosomal localization», referencia 25 (Morales et al. 2023)",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Posición publicada y atribuida al estudio previo de localización. El resumen recuperado de Morales et al. concuerda, pero no se obtuvo su texto completo: no se afirman aquí los límites de detección ni se presenta ese experimento como releído. Esta fila conserva la localización, separada de la no importación registrada en C-2925.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "bfaf91d778a5ce50442b7d0238691fd09149635227ffb477fb2d22f92c1f53cc"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2925",
+        "Afirmación": "Maurya y colaboradores indican que la proteína OCD de origen endosimbiótico no se importa de vuelta al endosimbionte de Angomonas deanei.",
+        "Sujeto": "proteína OCD de origen endosimbiótico de Angomonas deanei",
+        "Predicado": "no_importado_segun_fuente*",
+        "Objeto": "endosimbionte de Angomonas deanei",
+        "Atribución": "expresa",
+        "Fuente": "S239 §INTRODUCTION, párrafo 3: «is not imported back into the endosymbiont», referencia 25 (Morales et al. 2023)",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "no_importado_segun_fuente* registra una negación explícita de importación para la proteína y el sistema que delimita una fuente; ejemplo: la posición de S239 sobre OCD. Se atribuye la negación a esta formulación publicada, sin convertirla en ausencia universal ni inventar sensibilidad experimental. El original íntegro de C-1034 conserva su formulación distinta «no fue detectada»; no se atribuye esa expresión a este pasaje. El texto completo del estudio de localización citado no se recuperó.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "2e94c0fc0791bac4c188207d80d7827075b0d19aae74da260f9ac15048730eb8"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2926",
+        "Afirmación": "Maurya y colaboradores declaran desconocido si los componentes nucleares de la maquinaria de división penetran en el periplasma del endosimbionte.",
+        "Sujeto": "penetración de componentes nucleares de división en el periplasma de Kinetoplastibacteria, evaluada por Maurya et al. 2025",
+        "Predicado": "tiene_limite_de_resolucion*",
+        "Objeto": "penetración al periplasma bacteriano desconocida",
+        "Atribución": "expresa",
+        "Fuente": "S239 §DISCUSSION → Kinetoplastibacteria are in the gray zone between endosymbiont and organelle, párrafo 1: «Whether the nucleus-encoded components interact with the endosymbiont exclusively from the outside, as assumed for ETP9, or penetrate also into the periplasm (possibly the predicted PG hydrolase ETP7) or the bacterial cytosol is currently unknown»",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Límite declarado por los autores; «as assumed for ETP9» conserva el carácter supuesto de la acción exclusivamente externa. No es una ausencia deducida de una búsqueda ni una negación de toda importación. Un anillo de localización no demuestra por sí mismo penetración de membrana; no se reparte el límite entre proteínas no ensayadas.",
+        "Resolución": "sin resolver",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "b3249675ed845223bd0ec932a2aa4fdd02911660483fbe195f3dc5949276e839"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2927",
+        "Afirmación": "En la reconstrucción del ciclo celular de Angomonas deanei de Maurya y colaboradores, cada célula hija contiene un endosimbionte al finalizar la citocinesis.",
+        "Sujeto": "células hijas de Angomonas deanei ATCC PRA-265 en la reconstrucción microscópica de Maurya et al. 2025",
+        "Predicado": "es_huesped_de",
+        "Objeto": "un endosimbionte por célula hija al final de la citocinesis",
+        "Atribución": "expresa",
+        "Fuente": "S239 §RESULTS → FtsZ and ETP9 show cell cycle–dependent localization at the ESDS, párrafos 1–2: «reconstructed from epifluorescence microscopic analysis of >1000 fixed cells» y «At the end of this process, both protist cells contain one nucleus, one kinetoplast, and one endosymbiont again»; S239 §MATERIALS AND METHODS → Microbial strains and growth conditions, párrafo 1",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Reconstrucción de etapas mediante epifluorescencia de >1000 células fijadas de cultivo en crecimiento que expresa el marcador mS-ETP1. No es seguimiento de una misma célula viva ni ensayo de transmisión horizontal o entre hospedadores. Se conserva la cepa simbiótica PRA-265; no se la identifica con TCC036E del muestreo genómico de Alves et al. ni con la aposimbiótica ATCC 30969.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "79034a754cea11400381f94e97100db243dd0f452ae0f2cab5b69771cfdafad8"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2928",
+        "Afirmación": "Maurya y colaboradores mantuvieron la cepa aposimbiótica Angomonas deanei ATCC 30969 en medio BHI suplementado con hemina y suero de caballo.",
+        "Sujeto": "Angomonas deanei ATCC 30969 aposimbiótica",
+        "Predicado": "posee_rasgo",
+        "Objeto": "mantenimiento en medio BHI suplementado con hemina y suero de caballo",
+        "Atribución": "expresa",
+        "Fuente": "S239 §RESULTS → Symbiotic cells with reduced ETP9 levels show a weak division phenotype, párrafo 2: «it can be maintained in brain heart infusion (BHI) medium containing hemin and horse serum»; S239 §MATERIALS AND METHODS → Microbial strains and growth conditions, párrafo 1",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Cultivo de la cepa aposimbiótica obtenida de ATCC; BHI significa brain heart infusion. No representa una eliminación del simbionte realizada con éxito en PRA-265 por este estudio, ni un estado facultativo universal de la especie, ni demuestra reversibilidad mediante readquisición. Se conserva por separado el resultado de la cepa simbiótica.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "90c9362566425f7134abbb283509f52d26f085d4b5a27ed130e01848a082d01e"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2929",
+        "Afirmación": "Los intentos de Maurya y colaboradores de aislar y cultivar mutantes heterocigotos etp9 de Angomonas deanei ATCC PRA-265 que habían perdido el endosimbionte fallaron en los medios ensayados.",
+        "Sujeto": "mutantes heterocigotos etp9 de Angomonas deanei ATCC PRA-265 que perdieron el endosimbionte",
+        "Predicado": "no_cultivado_en_ensayo*",
+        "Objeto": "aislamiento y cultivo por diluciones límite en los medios ensayados",
+        "Atribución": "expresa",
+        "Fuente": "S239 §RESULTS → Symbiotic cells with reduced ETP9 levels show a weak division phenotype, párrafo 6: «All attempts to isolate and cultivate heterozygous etp9 deletion mutants that lost the endosymbiont by limiting dilutions» y «failed»; S239 §MATERIALS AND METHODS → Microbial strains and growth conditions, párrafo 1",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "no_cultivado_en_ensayo* registra el fallo de cultivo declarado para una población y un procedimiento identificados; ejemplo: estos mutantes en diluciones límite. Se ensayó BHI con hemina y suero de caballo, una mezcla 1:1 de ese medio y medio condicionado, y medio condicionado solo obtenido del cultivo simbiótico silvestre. No se generaliza a condiciones no ensayadas, a todas las cepas ni a imposibilidad biológica absoluta. El mantenimiento de ATCC 30969 se conserva como caso distinto.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "30af639deecbed99a6db261a64b835598da85db87dfaa009217bf895a94df1ba"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2930",
+        "Afirmación": "Maurya y colaboradores interpretan sus ensayos como apoyo adicional al carácter obligado del endosimbionte en Angomonas deanei ATCC PRA-265.",
+        "Sujeto": "endosimbionte de Angomonas deanei ATCC PRA-265 en los ensayos de Maurya et al. 2025",
+        "Predicado": "tiene_estado_de_dependencia*",
+        "Objeto": "carácter obligado apoyado por los ensayos delimitados",
+        "Atribución": "expresa",
+        "Fuente": "S239 §RESULTS → Symbiotic cells with reduced ETP9 levels show a weak division phenotype, párrafo 6: «further supporting the obligate nature of the endosymbiont in A. deanei strain ATCC-PRA 265»; párrafos 1–2",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "tiene_estado_de_dependencia* relaciona una asociación identificada con el estado de dependencia que una fuente le atribuye y su alcance; ejemplo: la interpretación restringida a PRA-265. Se conserva «supporting» y la base de fallos de cultivo, sin llamarlo demostración de imposibilidad bajo cualquier condición. El cultivo aposimbiótico ATCC 30969 es una cepa diferente y limita cualquier extrapolación a toda la especie.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "ec87bf229fbd5894998a994086ae880892d21e4efd55ee97711d484b4d9d5030"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": null,
+      "despues": {
+        "#": "C-2931",
+        "Afirmación": "Maurya y colaboradores declaran desconocido si los componentes nucleares de la maquinaria de división penetran en el citosol del endosimbionte.",
+        "Sujeto": "penetración de componentes nucleares de división en el citosol de Kinetoplastibacteria, evaluada por Maurya et al. 2025",
+        "Predicado": "tiene_limite_de_resolucion*",
+        "Objeto": "penetración al citosol bacteriano desconocida",
+        "Atribución": "expresa",
+        "Fuente": "S239 §DISCUSSION → Kinetoplastibacteria are in the gray zone between endosymbiont and organelle, párrafo 1: «Whether the nucleus-encoded components interact with the endosymbiont exclusively from the outside, as assumed for ETP9, or penetrate also into the periplasm (possibly the predicted PG hydrolase ETP7) or the bacterial cytosol is currently unknown»",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Límite declarado por los autores; «as assumed for ETP9» conserva el carácter supuesto de la acción exclusivamente externa. No es una ausencia deducida de una búsqueda ni una negación de toda importación. Un anillo de localización no demuestra por sí mismo penetración de membrana; no se reparte el límite entre proteínas no ensayadas.",
+        "Resolución": "sin resolver",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": null,
+      "sha256_despues_json_lf": "e1aae955baf90075f7cf866534d760f8bda7f42688d2e1de674b62d829038edf"
+    }
+  ],
+  "correcciones_C": [
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "antes": {
+        "#": "C-1032",
+        "Afirmación": "Una proteína nuclear denominada ETP9 controla la división del endosimbionte de Angomonas deanei.",
+        "Sujeto": "ETP9",
+        "Predicado": "controla*",
+        "Objeto": "división de Kinetoplastibacterium",
+        "Atribución": "expresa",
+        "Fuente": "S239 resumen y resultados",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "La función se probó mediante perturbación genética.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "despues": {
+        "#": "C-1032",
+        "Afirmación": "Una proteína nuclear denominada ETP9 controla la división del endosimbionte de Angomonas deanei.",
+        "Sujeto": "ETP9",
+        "Predicado": "controla*",
+        "Objeto": "división de Kinetoplastibacterium",
+        "Atribución": "expresa",
+        "Fuente": "S239 §DISCUSSION → ETP9 is a nucleus-encoded effector essential for endosymbiont division, párrafos 1–2: «ETP9 as a nuclear effector protein that is essential for endosymbiont division»; §RESULTS → ETP9 knockdowns resulted in filamentous endosymbionts in distorted host cells, párrafos 1–3",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Intervención por oligonucleótidos antisentido morfolino (morpholino antisense oligonucleotides, MAOs) y localización/perturbaciones genéticas en Angomonas deanei, con comparación de cepas simbiótica ATCC PRA-265 y aposimbiótica ATCC 30969. S239 interpreta ETP9 como efector necesario de división; el control de división no equivale a demostrar importación de ETP9 al interior bacteriano.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": "e3326da3b151bb0ab99b590aad4ae712424879159a86a799f9a9ec62373e7a62",
+      "sha256_despues_json_lf": "b6dc818b3c60673cb3428399db90fbc9834f18ed93695912cb97ddcc15f2c98c"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "antes": {
+        "#": "C-1035",
+        "Afirmación": "La transferencia de un gen no implica que su producto regrese al compartimento donante.",
+        "Sujeto": "transferencia génica endosimbiótica en Angomonas",
+        "Predicado": "no_implica*",
+        "Objeto": "importación de la proteína al endosimbionte",
+        "Atribución": "sintesis(C-1033, C-1034)",
+        "Fuente": "S238",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "OCD proporciona un contraejemplo directo.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "despues": {
+        "#": "C-1035",
+        "Afirmación": "La transferencia de un gen no implica que su producto regrese al compartimento donante.",
+        "Sujeto": "transferencia génica endosimbiótica en Angomonas",
+        "Predicado": "no_implica*",
+        "Objeto": "importación de la proteína al endosimbionte",
+        "Atribución": "sintesis(C-2923, C-2925)",
+        "Fuente": "n/a; dependencias canónicas C-2923; C-2925",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "El contraste entre las posiciones publicadas de transferencia de OCD y de no importación de su producto impide deducir automáticamente retorno desde la mera transferencia. No se presenta como un experimento nuevo ni como ausencia general de importación; el texto completo del ensayo de localización citado por la fuente permanece sin cotejar.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_json_lf": "5673becfce3d015a8b7a289868af6bab1755ccce9ccfc8b2d07c8fb2899d0ec9",
+      "sha256_despues_json_lf": "9044fbae0082f78e2e2d4ca1ecfcb6aa21c26d433a38d061927ae605c1122126"
+    }
+  ],
+  "retiradas": [
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "antes": {
+        "#": "C-1030",
+        "Afirmación": "Los genomas de Kinetoplastibacterium estudiados rondan 0,8 Mb y han perdido genes bacterianos de división.",
+        "Sujeto": "Candidatus Kinetoplastibacterium",
+        "Predicado": "tiene_valor_medido",
+        "Objeto": "aproximadamente 0,8 Mb",
+        "Atribución": "expresa",
+        "Fuente": "S237 resultados; S239 introducción",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Los tamaños y ausencias proceden de genomas completos.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "despues": {
+        "#": "C-1030",
+        "Afirmación": "La clave C-1030 se conserva como registro de retirada por sucesión; sus dos proposiciones se registran separadamente en C-2911 y C-2912.",
+        "Sujeto": "registro C-1030",
+        "Predicado": "tiene_estado*",
+        "Objeto": "retirada por sucesión a C-2911; C-2912",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "tiene_estado* relaciona una fila con su estado documental; ejemplo: la retirada de C-1030. El original canónico íntegro se conserva en data/auditoria/historial_afirmaciones/C-1030_2026-09-27.csv, con huella de fila d24e99c99a55cd5af39541037d7ad93c1054985282d40dea522de92492b11b65. C-2911 registra la longitud del conjunto y C-2912 la interpretación de pérdida del divisoma. Las otras altas del lote son contexto nuevo, no sustitutas automáticas de esta fila. Este registro no constituye apoyo científico ni transmite fuerza a sus consumidoras; resuelta califica sólo la constancia documental.",
+        "Resolución": "resuelta",
+        "Vigencia": "superada"
+      },
+      "sustitutas": [
+        "C-2911",
+        "C-2912"
+      ],
+      "historia": {
+        "ruta": "data/auditoria/historial_afirmaciones/C-1030_2026-09-27.csv",
+        "fila_original": {
+          "#": "C-1030",
+          "Afirmación": "Los genomas de Kinetoplastibacterium estudiados rondan 0,8 Mb y han perdido genes bacterianos de división.",
+          "Sujeto": "Candidatus Kinetoplastibacterium",
+          "Predicado": "tiene_valor_medido",
+          "Objeto": "aproximadamente 0,8 Mb",
+          "Atribución": "expresa",
+          "Fuente": "S237 resultados; S239 introducción",
+          "Aceptación": "no evaluado",
+          "Fuerza": "alta",
+          "Motivo": "Los tamaños y ausencias proceden de genomas completos.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "csv_texto": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-1030\",\"Los genomas de Kinetoplastibacterium estudiados rondan 0,8 Mb y han perdido genes bacterianos de división.\",\"Candidatus Kinetoplastibacterium\",\"tiene_valor_medido\",\"aproximadamente 0,8 Mb\",\"expresa\",\"S237 resultados; S239 introducción\",\"no evaluado\",\"alta\",\"Los tamaños y ausencias proceden de genomas completos.\",\"resuelta\",\"vigente\"\n",
+        "sha256_csv_utf8": "5844833f15c718293b8cb84b5753c7c54c5d9ba2d32f325d43d88ac940c77a71",
+        "sha256_fila_original_json_lf": "d24e99c99a55cd5af39541037d7ad93c1054985282d40dea522de92492b11b65"
+      },
+      "sucesion": {
+        "fila_retirada": "C-1030",
+        "filas_sustitutas": "C-2911; C-2912",
+        "motivo": "Separación de longitud genómica e interpretación de pérdida.",
+        "fecha": null
+      },
+      "sha256_antes_json_lf": "d24e99c99a55cd5af39541037d7ad93c1054985282d40dea522de92492b11b65",
+      "sha256_despues_json_lf": "55b54802fb2c57a569830a67d51aaabf1edb3b206d94a76239a237cbd4b04a60"
+    },
+    {
+      "ruta": "data/afirmaciones/09.csv",
+      "antes": {
+        "#": "C-1034",
+        "Afirmación": "La proteína OCD transferida se localiza en el glicosoma y no fue detectada dentro del endosimbionte.",
+        "Sujeto": "proteína OCD de origen endosimbiótico",
+        "Predicado": "posee_rasgo",
+        "Objeto": "localización glicosomal",
+        "Atribución": "expresa",
+        "Fuente": "S238 resultados",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "La localización se ensayó experimentalmente.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "despues": {
+        "#": "C-1034",
+        "Afirmación": "La clave C-1034 se conserva como registro de retirada por sucesión; su contenido operativo se sustituye por C-2924; C-2925.",
+        "Sujeto": "registro C-1034",
+        "Predicado": "tiene_estado*",
+        "Objeto": "retirada por sucesión a C-2924; C-2925",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "tiene_estado* relaciona una fila con su estado documental; ejemplo: la retirada de C-1034. Se conserva el original íntegro en data/auditoria/historial_afirmaciones/C-1034_2026-09-27.csv. No es apoyo científico ni transmite fuerza a las sustitutas. La localización y la negación se separan. La expresión histórica «no fue detectada» no se atribuye al nuevo pasaje que declara no importación; se conserva el límite de acceso al experimento original. «Resuelta» se refiere sólo al registro documental.",
+        "Resolución": "resuelta",
+        "Vigencia": "superada"
+      },
+      "sustitutas": [
+        "C-2924",
+        "C-2925"
+      ],
+      "historia": {
+        "ruta": "data/auditoria/historial_afirmaciones/C-1034_2026-09-27.csv",
+        "fila_original": {
+          "#": "C-1034",
+          "Afirmación": "La proteína OCD transferida se localiza en el glicosoma y no fue detectada dentro del endosimbionte.",
+          "Sujeto": "proteína OCD de origen endosimbiótico",
+          "Predicado": "posee_rasgo",
+          "Objeto": "localización glicosomal",
+          "Atribución": "expresa",
+          "Fuente": "S238 resultados",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "La localización se ensayó experimentalmente.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "csv_texto": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-1034\",\"La proteína OCD transferida se localiza en el glicosoma y no fue detectada dentro del endosimbionte.\",\"proteína OCD de origen endosimbiótico\",\"posee_rasgo\",\"localización glicosomal\",\"expresa\",\"S238 resultados\",\"no evaluado\",\"media\",\"La localización se ensayó experimentalmente.\",\"resuelta\",\"vigente\"\n",
+        "sha256_csv_utf8": "68692f9004f89e1851a0da7023276f1c3d2353cd778f2b6e76ca0c6bf6ebd546",
+        "sha256_fila_original_json_lf": "b2654e4e594e7d363916e9cb51c56ecaef343a987d401f943e677a8b75c55e7e"
+      },
+      "sucesion": {
+        "fila_retirada": "C-1034",
+        "filas_sustitutas": "C-2924; C-2925",
+        "motivo": "Separación de localización glicosomal y negación de importación; conservar límite de recuperación y formulación histórica.",
+        "fecha": null
+      },
+      "sha256_antes_json_lf": "b2654e4e594e7d363916e9cb51c56ecaef343a987d401f943e677a8b75c55e7e",
+      "sha256_despues_json_lf": "a286bacd5e02c7d02794e30af5343b3f35290f37f635c0ba6a73affdaf5a118e"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": {
+        "#": "C-2700",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «aporte documentado del hospedador; aporte documentado del socio» tiene el valor literal «Hospedador: ETP9 y proteínas para controlar división; socio: funciones metabólicas y OCD ancestral transferida.».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "aporte documentado del hospedador; aporte documentado del socio: Hospedador: ETP9 y proteínas para controlar división; socio: funciones metabólicas y OCD ancestral transferida.",
+        "Atribución": "sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035)",
+        "Fuente": "n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; BN-111 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:aporte documentado del hospedador; aporte documentado del socio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "despues": {
+        "#": "C-2700",
+        "Afirmación": "La clave C-2700 se conserva como registro de retirada por sucesión; su contenido operativo se sustituye por C-1032; C-2919; C-2920; C-2921; C-2922; C-2923.",
+        "Sujeto": "registro C-2700",
+        "Predicado": "tiene_estado*",
+        "Objeto": "retirada por sucesión a C-1032; C-2919; C-2920; C-2921; C-2922; C-2923",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "tiene_estado* relaciona una fila con su estado documental; ejemplo: la retirada de C-2700. Se conserva el original íntegro en data/auditoria/historial_afirmaciones/C-2700_2026-09-27.csv. No es apoyo científico ni transmite fuerza a las sustitutas. Se retira la proyección de celda con dependencias heredadas; los componentes científicos se registran por separado y no se legitima la antigua importación inferida desde un anillo de localización. «Resuelta» se refiere sólo al registro documental.",
+        "Resolución": "resuelta",
+        "Vigencia": "superada"
+      },
+      "sustitutas": [
+        "C-1032",
+        "C-2919",
+        "C-2920",
+        "C-2921",
+        "C-2922",
+        "C-2923"
+      ],
+      "historia": {
+        "ruta": "data/auditoria/historial_afirmaciones/C-2700_2026-09-27.csv",
+        "fila_original": {
+          "#": "C-2700",
+          "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «aporte documentado del hospedador; aporte documentado del socio» tiene el valor literal «Hospedador: ETP9 y proteínas para controlar división; socio: funciones metabólicas y OCD ancestral transferida.».",
+          "Sujeto": "caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»",
+          "Predicado": "tiene_valor_literal_de_campo*",
+          "Objeto": "aporte documentado del hospedador; aporte documentado del socio: Hospedador: ETP9 y proteínas para controlar división; socio: funciones metabólicas y OCD ancestral transferida.",
+          "Atribución": "sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035)",
+          "Fuente": "n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; BN-111 términos exactos y resultado",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:aporte documentado del hospedador; aporte documentado del socio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "csv_texto": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-2700\",\"Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «aporte documentado del hospedador; aporte documentado del socio» tiene el valor literal «Hospedador: ETP9 y proteínas para controlar división; socio: funciones metabólicas y OCD ancestral transferida.».\",\"caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»\",\"tiene_valor_literal_de_campo*\",\"aporte documentado del hospedador; aporte documentado del socio: Hospedador: ETP9 y proteínas para controlar división; socio: funciones metabólicas y OCD ancestral transferida.\",\"sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035)\",\"n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; BN-111 términos exactos y resultado\",\"no evaluado\",\"media\",\"Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:aporte documentado del hospedador; aporte documentado del socio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.\",\"resuelta\",\"vigente\"\n",
+        "sha256_csv_utf8": "21bcee66a85c57d1616bc2d1663376debe95f1aad6636042ae80f2a93172fd7e",
+        "sha256_fila_original_json_lf": "3ce47cbb297e9a555ecd93edc03b2fd62adfc972a22e8cb7e6d98c0d7a5f78a6"
+      },
+      "sucesion": {
+        "fila_retirada": "C-2700",
+        "filas_sustitutas": "C-1032; C-2919; C-2920; C-2921; C-2922; C-2923",
+        "motivo": "Retirada de proyección tabular heredada y sustitución por afirmaciones delimitadas, con historia y resultados BN intactos.",
+        "fecha": null
+      },
+      "sha256_antes_json_lf": "3ce47cbb297e9a555ecd93edc03b2fd62adfc972a22e8cb7e6d98c0d7a5f78a6",
+      "sha256_despues_json_lf": "009d1e231808678778e46f2156b1b1f43459213e9c97f284cb2f337a3d50a6d8"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": {
+        "#": "C-2701",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «antigüedad estimada del inicio» tiene el valor literal «NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "antigüedad estimada del inicio: NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+        "Atribución": "sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035, C-1987)",
+        "Fuente": "n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; C-1987; BN-111 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:antigüedad estimada del inicio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "despues": {
+        "#": "C-2701",
+        "Afirmación": "La clave C-2701 se conserva como registro de retirada por sucesión; su contenido operativo se sustituye por C-2916; C-2918.",
+        "Sujeto": "registro C-2701",
+        "Predicado": "tiene_estado*",
+        "Objeto": "retirada por sucesión a C-2916; C-2918",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "tiene_estado* relaciona una fila con su estado documental; ejemplo: la retirada de C-2701. Se conserva el original íntegro en data/auditoria/historial_afirmaciones/C-2701_2026-09-27.csv. No es apoyo científico ni transmite fuerza a las sustitutas. Se retira la proyección de celda con dependencias heredadas; los componentes científicos se registran por separado y no se legitima la antigua importación inferida desde un anillo de localización. «Resuelta» se refiere sólo al registro documental.",
+        "Resolución": "resuelta",
+        "Vigencia": "superada"
+      },
+      "sustitutas": [
+        "C-2916",
+        "C-2918"
+      ],
+      "historia": {
+        "ruta": "data/auditoria/historial_afirmaciones/C-2701_2026-09-27.csv",
+        "fila_original": {
+          "#": "C-2701",
+          "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «antigüedad estimada del inicio» tiene el valor literal «NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación».",
+          "Sujeto": "caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»",
+          "Predicado": "tiene_valor_literal_de_campo*",
+          "Objeto": "antigüedad estimada del inicio: NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+          "Atribución": "sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035, C-1987)",
+          "Fuente": "n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; C-1987; BN-111 términos exactos y resultado",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:antigüedad estimada del inicio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "csv_texto": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-2701\",\"Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «antigüedad estimada del inicio» tiene el valor literal «NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación».\",\"caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»\",\"tiene_valor_literal_de_campo*\",\"antigüedad estimada del inicio: NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación\",\"sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035, C-1987)\",\"n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; C-1987; BN-111 términos exactos y resultado\",\"no evaluado\",\"media\",\"Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:antigüedad estimada del inicio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.\",\"resuelta\",\"vigente\"\n",
+        "sha256_csv_utf8": "67f09db7804d44eaabf1242e50cd65d5d911ae1fa5c896cb2250f6acabdbc201",
+        "sha256_fila_original_json_lf": "380a1a9fdfa613fdc0b83180525362973e78e9a3af3c544808b705b8b653811a"
+      },
+      "sucesion": {
+        "fila_retirada": "C-2701",
+        "filas_sustitutas": "C-2916; C-2918",
+        "motivo": "Retirada de proyección tabular heredada y sustitución por afirmaciones delimitadas, con historia y resultados BN intactos.",
+        "fecha": null
+      },
+      "sha256_antes_json_lf": "380a1a9fdfa613fdc0b83180525362973e78e9a3af3c544808b705b8b653811a",
+      "sha256_despues_json_lf": "2927505c7537e33e7ceed02d93e483540b9dc3b7e222cd547924734b32b0153a"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": {
+        "#": "C-2702",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «transmisión» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-469]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "transmisión: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-469]",
+        "Atribución": "sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035)",
+        "Fuente": "n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; BN-469; BN-111 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:transmisión. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "despues": {
+        "#": "C-2702",
+        "Afirmación": "La clave C-2702 se conserva como registro de retirada por sucesión; su contenido operativo se sustituye por C-2927.",
+        "Sujeto": "registro C-2702",
+        "Predicado": "tiene_estado*",
+        "Objeto": "retirada por sucesión a C-2927",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "tiene_estado* relaciona una fila con su estado documental; ejemplo: la retirada de C-2702. Se conserva el original íntegro en data/auditoria/historial_afirmaciones/C-2702_2026-09-27.csv. No es apoyo científico ni transmite fuerza a las sustitutas. El hueco editorial y la consulta literal negativa anteriores siguen conservados; esta sustitución prospectiva no modifica sus resultados ni los convierte en evidencia positiva. «Resuelta» se refiere sólo al registro documental.",
+        "Resolución": "resuelta",
+        "Vigencia": "superada"
+      },
+      "sustitutas": [
+        "C-2927"
+      ],
+      "historia": {
+        "ruta": "data/auditoria/historial_afirmaciones/C-2702_2026-09-27.csv",
+        "fila_original": {
+          "#": "C-2702",
+          "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «transmisión» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-469]».",
+          "Sujeto": "caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»",
+          "Predicado": "tiene_valor_literal_de_campo*",
+          "Objeto": "transmisión: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-469]",
+          "Atribución": "sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035)",
+          "Fuente": "n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; BN-469; BN-111 términos exactos y resultado",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:transmisión. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "csv_texto": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-2702\",\"Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «transmisión» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-469]».\",\"caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»\",\"tiene_valor_literal_de_campo*\",\"transmisión: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-469]\",\"sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035)\",\"n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; BN-469; BN-111 términos exactos y resultado\",\"no evaluado\",\"media\",\"Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:transmisión. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.\",\"resuelta\",\"vigente\"\n",
+        "sha256_csv_utf8": "274961946ef85980aec77957f3071dadc43a0bcbf878dc7e4e63989c99885768",
+        "sha256_fila_original_json_lf": "c3d19c1871b85eeaaf11e9fec0f24f6750767c1441390df2f1ef4d6d111261f0"
+      },
+      "sucesion": {
+        "fila_retirada": "C-2702",
+        "filas_sustitutas": "C-2927",
+        "motivo": "Retirada de proyección tabular heredada y sustitución por afirmaciones delimitadas, con historia y resultados BN intactos.",
+        "fecha": null
+      },
+      "sha256_antes_json_lf": "c3d19c1871b85eeaaf11e9fec0f24f6750767c1441390df2f1ef4d6d111261f0",
+      "sha256_despues_json_lf": "0b74789d9f0483768eaecb24cf0a6f2edbdd57eb3e5d11a3f0263471961e637e"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": {
+        "#": "C-2703",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «EGT al núcleo; importación de proteínas de vuelta» tiene el valor literal «EGT: OCD al núcleo; importación: proteínas nucleares regresan para controlar división, pero OCD no fue detectada dentro del endosimbionte».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "EGT al núcleo; importación de proteínas de vuelta: EGT: OCD al núcleo; importación: proteínas nucleares regresan para controlar división, pero OCD no fue detectada dentro del endosimbionte",
+        "Atribución": "sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035)",
+        "Fuente": "n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; BN-111 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:EGT al núcleo; importación de proteínas de vuelta. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "despues": {
+        "#": "C-2703",
+        "Afirmación": "La clave C-2703 se conserva como registro de retirada por sucesión; su contenido operativo se sustituye por C-2923; C-2925; C-2926; C-2931.",
+        "Sujeto": "registro C-2703",
+        "Predicado": "tiene_estado*",
+        "Objeto": "retirada por sucesión a C-2923; C-2925; C-2926; C-2931",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "tiene_estado* relaciona una fila con su estado documental; ejemplo: la retirada de C-2703. Se conserva el original íntegro en data/auditoria/historial_afirmaciones/C-2703_2026-09-27.csv. No es apoyo científico ni transmite fuerza a las sustitutas. Se retira la proyección de celda con dependencias heredadas; los componentes científicos se registran por separado y no se legitima la antigua importación inferida desde un anillo de localización. «Resuelta» se refiere sólo al registro documental.",
+        "Resolución": "resuelta",
+        "Vigencia": "superada"
+      },
+      "sustitutas": [
+        "C-2923",
+        "C-2925",
+        "C-2926",
+        "C-2931"
+      ],
+      "historia": {
+        "ruta": "data/auditoria/historial_afirmaciones/C-2703_2026-09-27.csv",
+        "fila_original": {
+          "#": "C-2703",
+          "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «EGT al núcleo; importación de proteínas de vuelta» tiene el valor literal «EGT: OCD al núcleo; importación: proteínas nucleares regresan para controlar división, pero OCD no fue detectada dentro del endosimbionte».",
+          "Sujeto": "caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»",
+          "Predicado": "tiene_valor_literal_de_campo*",
+          "Objeto": "EGT al núcleo; importación de proteínas de vuelta: EGT: OCD al núcleo; importación: proteínas nucleares regresan para controlar división, pero OCD no fue detectada dentro del endosimbionte",
+          "Atribución": "sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035)",
+          "Fuente": "n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; BN-111 términos exactos y resultado",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:EGT al núcleo; importación de proteínas de vuelta. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "csv_texto": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-2703\",\"Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «EGT al núcleo; importación de proteínas de vuelta» tiene el valor literal «EGT: OCD al núcleo; importación: proteínas nucleares regresan para controlar división, pero OCD no fue detectada dentro del endosimbionte».\",\"caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»\",\"tiene_valor_literal_de_campo*\",\"EGT al núcleo; importación de proteínas de vuelta: EGT: OCD al núcleo; importación: proteínas nucleares regresan para controlar división, pero OCD no fue detectada dentro del endosimbionte\",\"sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035)\",\"n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; BN-111 términos exactos y resultado\",\"no evaluado\",\"media\",\"Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:EGT al núcleo; importación de proteínas de vuelta. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.\",\"resuelta\",\"vigente\"\n",
+        "sha256_csv_utf8": "1ecb2a9bce9f02ddeb5af477cd59d8908a36992fd80fde6532e7b467a38e8511",
+        "sha256_fila_original_json_lf": "bcd93dcb7684be0c5fa66ee63f33825b7a72772ef6e895fd8378043978fc1449"
+      },
+      "sucesion": {
+        "fila_retirada": "C-2703",
+        "filas_sustitutas": "C-2923; C-2925; C-2926; C-2931",
+        "motivo": "Retirada de proyección tabular heredada y sustitución por afirmaciones delimitadas, con historia y resultados BN intactos.",
+        "fecha": null
+      },
+      "sha256_antes_json_lf": "bcd93dcb7684be0c5fa66ee63f33825b7a72772ef6e895fd8378043978fc1449",
+      "sha256_despues_json_lf": "9ee7c8d73aad3b08eb7b7504d1197f31f01d9698a796bf9d84c6d22f2eb022f0"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": {
+        "#": "C-2704",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «estado obligado, facultativo o reversible» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-470]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "estado obligado, facultativo o reversible: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-470]",
+        "Atribución": "sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035)",
+        "Fuente": "n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; BN-470; BN-111 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:estado obligado, facultativo o reversible. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "despues": {
+        "#": "C-2704",
+        "Afirmación": "La clave C-2704 se conserva como registro de retirada por sucesión; su contenido operativo se sustituye por C-2928; C-2929; C-2930.",
+        "Sujeto": "registro C-2704",
+        "Predicado": "tiene_estado*",
+        "Objeto": "retirada por sucesión a C-2928; C-2929; C-2930",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "tiene_estado* relaciona una fila con su estado documental; ejemplo: la retirada de C-2704. Se conserva el original íntegro en data/auditoria/historial_afirmaciones/C-2704_2026-09-27.csv. No es apoyo científico ni transmite fuerza a las sustitutas. El hueco editorial y la consulta literal negativa anteriores siguen conservados; esta sustitución prospectiva no modifica sus resultados ni los convierte en evidencia positiva. «Resuelta» se refiere sólo al registro documental.",
+        "Resolución": "resuelta",
+        "Vigencia": "superada"
+      },
+      "sustitutas": [
+        "C-2928",
+        "C-2929",
+        "C-2930"
+      ],
+      "historia": {
+        "ruta": "data/auditoria/historial_afirmaciones/C-2704_2026-09-27.csv",
+        "fila_original": {
+          "#": "C-2704",
+          "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «estado obligado, facultativo o reversible» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-470]».",
+          "Sujeto": "caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»",
+          "Predicado": "tiene_valor_literal_de_campo*",
+          "Objeto": "estado obligado, facultativo o reversible: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-470]",
+          "Atribución": "sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035)",
+          "Fuente": "n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; BN-470; BN-111 términos exactos y resultado",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:estado obligado, facultativo o reversible. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "csv_texto": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-2704\",\"Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «estado obligado, facultativo o reversible» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-470]».\",\"caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»\",\"tiene_valor_literal_de_campo*\",\"estado obligado, facultativo o reversible: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-470]\",\"sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035)\",\"n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; BN-470; BN-111 términos exactos y resultado\",\"no evaluado\",\"media\",\"Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:estado obligado, facultativo o reversible. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.\",\"resuelta\",\"vigente\"\n",
+        "sha256_csv_utf8": "97e23ed9065740b87d84e60373ab742c6963b4dbb904b3eb4650fb14b4d1f8ba",
+        "sha256_fila_original_json_lf": "b487dd4ec01184c26855312b52eb94d1f846b641e120ac6ae7349c26e9be1244"
+      },
+      "sucesion": {
+        "fila_retirada": "C-2704",
+        "filas_sustitutas": "C-2928; C-2929; C-2930",
+        "motivo": "Retirada de proyección tabular heredada y sustitución por afirmaciones delimitadas, con historia y resultados BN intactos.",
+        "fecha": null
+      },
+      "sha256_antes_json_lf": "b487dd4ec01184c26855312b52eb94d1f846b641e120ac6ae7349c26e9be1244",
+      "sha256_despues_json_lf": "7f9d03ed794013f1d857888a420a550e1eade8931c7a05be2413c4cf7949f290"
+    }
+  ],
+  "tabla43": {
+    "ruta": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+    "fila_csv": "6",
+    "antes": {
+      "caso ordenado por grado de integración": "Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*",
+      "hospedador": "*Angomonas deanei*",
+      "socio": "*Candidatus Kinetoplastibacterium*",
+      "aporte documentado del hospedador; aporte documentado del socio": "Hospedador: ETP9 y proteínas para controlar división; socio: funciones metabólicas y OCD ancestral transferida.",
+      "antigüedad estimada del inicio": "NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+      "transmisión": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-469]",
+      "genoma del socio comparado con parientes de vida libre": "aprox. 0,8 Mb y pérdida de genes bacterianos de división; comparación cuantitativa con pariente libre NO LOCALIZADA",
+      "EGT al núcleo; importación de proteínas de vuelta": "EGT: OCD al núcleo; importación: proteínas nucleares regresan para controlar división, pero OCD no fue detectada dentro del endosimbionte",
+      "estado obligado, facultativo o reversible": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-470]",
+      "filas": "C-1028–C-1035; BN-111"
+    },
+    "despues": {
+      "caso ordenado por grado de integración": "Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*",
+      "hospedador": "*Angomonas deanei*",
+      "socio": "*Candidatus Kinetoplastibacterium crithidii* [C-2913]",
+      "aporte documentado del hospedador; aporte documentado del socio": "Hospedador: ETP9 controla la división del endosimbionte; ello no demuestra importación al interior bacteriano [C-1032]. Socio: S239 atribuye a Kinetoplastibacteria aportes de hemo [C-2919], purinas [C-2920], vitaminas [C-2921] y aminoácidos [C-2922], como síntesis de trabajos previos y no nuevos ensayos de flujo. EGT: recoge una transferencia documentada del gen OCD al núcleo; no es una medida de aporte metabólico actual [C-2923].",
+      "antigüedad estimada del inicio": "Posiciones atribuidas sobre el origen ancestral, no fechas directas de captura de la pareja experimental: Cretácico tardío, probablemente, según la posición recogida por Alves et al. [C-2916]; alrededor de 40 a 120 millones de años según la recogida por Maurya et al. [C-2918]. No son dos dataciones nuevas, no se combinan y sus originales citados no se cotejaron en este lote.",
+      "transmisión": "En la reconstrucción de etapas del ciclo celular de A. deanei ATCC PRA-265 mediante >1000 células fijadas, cada célula hija contiene un endosimbionte al acabar la citocinesis; no es seguimiento de una misma célula viva ni ensayo de transmisión entre hospedadores [C-2927]. BN-469 conserva la consulta literal histórica, no demuestra ausencia biológica ni se usa como apoyo positivo.",
+      "genoma del socio comparado con parientes de vida libre": "Caso muestreado: *Candidatus Kinetoplastibacterium crithidii* en *Angomonas deanei* [C-2913]. Table 1 consigna para CKcri el literal «821,932» en Genome length, sin unidad impresa en la cabecera o fila; no se añade bp [C-2917]. El conjunto de cinco genomas tiene longitudes publicadas de 810–833 kbp, no un intervalo individual de CKcri [C-2911]. Comparando seleccionado como representante de vida libre: *Achromobacter xylosoxidans* [C-2914], 7.36 Mbp con secuencias plasmídicas incluidas [C-2915]. S239 interpreta la pérdida de casi todo el divisoma en los Kinetoplastibacteria de su análisis [C-2912]. La unidad del dato individual y el método específico del ensamblaje comparando mantienen los límites del registro; no se calcula un cociente.",
+      "EGT al núcleo; importación de proteínas de vuelta": "EGT: S239 recoge una transferencia documentada de OCD al núcleo [C-2923]. La localización glicosomal [C-2924] y la no importación de OCD de vuelta [C-2925] son posiciones publicadas de su introducción, atribuida al ensayo previo cuyo texto completo no se recuperó. Para los componentes nucleares de división, S239 declara desconocida la penetración al periplasma [C-2926] y, separadamente, al citosol bacteriano [C-2931]; el anillo de localización no se convierte en demostración de retorno.",
+      "estado obligado, facultativo o reversible": "Cepas distintas: ATCC 30969 aposimbiótica se mantuvo en BHI con hemina y suero de caballo [C-2928]. En ATCC PRA-265 falló el aislamiento/cultivo de mutantes etp9 que habían perdido el simbionte en los medios ensayados [C-2929]; S239 interpreta ese resultado como apoyo al carácter obligado del simbionte en esa cepa [C-2930]. No se generaliza a toda la especie ni se demuestra readquisición/reversibilidad. BN-470 conserva la consulta literal histórica.",
+      "filas": "C-1028; C-1029; C-1031; C-1032; C-1033; C-1035; C-2911; C-2912; C-2913; C-2914; C-2915; C-2916; C-2917; C-2918; C-2919; C-2920; C-2921; C-2922; C-2923; C-2924; C-2925; C-2926; C-2927; C-2928; C-2929; C-2930; C-2931; BN-111; BN-469; BN-470"
+    },
+    "estado": "PROPUESTA_EXACTA_CONDICIONAL_NO_APLICAR",
+    "sha256_antes_json_lf": "48cd7223c0b61009bef66392148160e6514779814f3425a44824c2b94011dbfa",
+    "sha256_despues_json_lf": "9aa4f062337f93e320d23e63c62fae1726ff106697cd5bb7eea6af1ea56abb06"
+  },
+  "F_propuestas": [
+    {
+      "magnitud": "longitud del conjunto de cinco genomas de Kinetoplastibacterium secuenciados en S237",
+      "valor tal como lo publica la fuente": "810–833",
+      "unidad original": "kbp",
+      "organismo, nodo o intervalo al que se aplica": "cinco genomas secuenciados por Alves et al. 2013; no intervalo individual de Ca. K. crithidii",
+      "método o proxy": "Roche 454, Newbler 2.3, PCR de largo alcance, secuenciación capilar y cierre manual; longitud reconstruida desde secuencias",
+      "incertidumbre publicada": "no consta en la fuente recuperada un intervalo de incertidumbre; 810–833 es intervalo entre genomas",
+      "observado o inferido": "inferido",
+      "fuente con localizador": "S237 §Results and Discussion → Overall Genomic Content, segundo párrafo; S237 §Materials and Methods → Genome Sequencing and Analysis, and Gene Calling and Annotation, primer párrafo",
+      "#": "C-2911"
+    },
+    {
+      "magnitud": "tamaño genómico comparativo de Achromobacter xylosoxidans en S237",
+      "valor tal como lo publica la fuente": "7.36",
+      "unidad original": "Mbp",
+      "organismo, nodo o intervalo al que se aplica": "Achromobacter xylosoxidans comparado por Alves et al. 2013; incluye secuencias plasmídicas",
+      "método o proxy": "valor de una comparación genómica publicada en S237; el comparando procede de secuencias citadas por los autores, no se le atribuye a S237 una nueva secuenciación. No consta en el pasaje cotejado el protocolo particular de ensamblaje del comparando.",
+      "incertidumbre publicada": "no consta en la fuente recuperada",
+      "observado o inferido": "inferido",
+      "fuente con localizador": "S237 §Results and Discussion → Overall Genomic Content, tercer párrafo; S237 Table 1, nota a; requiere inspección humana",
+      "#": "C-2915"
+    },
+    {
+      "magnitud": "literal del campo Genome length de CKcri en Table 1 de S237",
+      "valor tal como lo publica la fuente": "821,932",
+      "unidad original": "no consta en la fuente recuperada",
+      "organismo, nodo o intervalo al que se aplica": "Candidatus Kinetoplastibacterium crithidii, columna CKcri",
+      "método o proxy": "Transcripción documental de Table 1. El valor del campo procede del conjunto de genomas reconstruidos mediante Roche 454, Newbler 2.3 y cierre; «inferido» clasifica el origen de secuencia, no una unidad supuesta. No se adjudica bp ni se calcula conversión.",
+      "incertidumbre publicada": "no consta en la fuente recuperada",
+      "observado o inferido": "inferido",
+      "fuente con localizador": "S237 §Results and Discussion → Overall Genomic Content, Table 1 Comparative Genome Statistics, fila Genome length, columna CKcri y nota de abreviaturas; requiere inspección humana",
+      "#": "C-2917"
+    },
+    {
+      "magnitud": "edad ancestral recogida por Maurya et al. 2025",
+      "valor tal como lo publica la fuente": "40 to 120",
+      "unidad original": "million years ago",
+      "organismo, nodo o intervalo al que se aplica": "origen ancestral de Kinetoplastibacteria",
+      "método o proxy": "posición atribuida a Du et al. 1994; no consta en el pasaje recuperado el método/calibración, y el original no se cotejó",
+      "incertidumbre publicada": "likely; around",
+      "observado o inferido": "inferido",
+      "fuente con localizador": "S239 §INTRODUCTION, párrafo 4: «likely originated from a single endosymbiosis event around 40 to 120 million years ago», con cita a Du et al. 1994",
+      "#": "C-2918"
+    },
+    {
+      "magnitud": "transferencia documentada del gen OCD recogida por S239",
+      "valor tal como lo publica la fuente": "a single",
+      "unidad original": "transfer of an endosymbiont gene",
+      "organismo, nodo o intervalo al que se aplica": "endosimbionte → núcleo de Angomonas deanei",
+      "método o proxy": "recuento bibliográfico de la introducción de S239, referencia 22; no se cotejó la inferencia original",
+      "incertidumbre publicada": "documented; no constituye límite superior al total de EGT",
+      "observado o inferido": "inferido",
+      "fuente con localizador": "S239 §INTRODUCTION, párrafo 3: «a single transfer of an endosymbiont gene to the nucleus has been documented» y «the gene product, an ornithine cyclodeaminase», referencia 22",
+      "#": "C-2923"
+    },
+    {
+      "magnitud": "células fijadas usadas para reconstruir el ciclo celular",
+      "valor tal como lo publica la fuente": ">1000",
+      "unidad original": "fixed cells",
+      "organismo, nodo o intervalo al que se aplica": "Angomonas deanei ATCC PRA-265 con marcador mS-ETP1",
+      "método o proxy": "microscopía de epifluorescencia de células fijadas de un cultivo en crecimiento; no seguimiento live-cell",
+      "incertidumbre publicada": "no consta en la fuente recuperada",
+      "observado o inferido": "observado",
+      "fuente con localizador": "S239 §RESULTS → FtsZ and ETP9 show cell cycle–dependent localization at the ESDS, párrafos 1–2: «reconstructed from epifluorescence microscopic analysis of >1000 fixed cells» y «At the end of this process, both protist cells contain one nucleus, one kinetoplast, and one endosymbiont again»; S239 §MATERIALS AND METHODS → Microbial strains and growth conditions, párrafo 1",
+      "#": "C-2927"
+    },
+    {
+      "magnitud": "endosimbiontes por célula hija al final de citocinesis reconstruida",
+      "valor tal como lo publica la fuente": "one",
+      "unidad original": "endosymbiont",
+      "organismo, nodo o intervalo al que se aplica": "cada célula hija de Angomonas deanei ATCC PRA-265",
+      "método o proxy": "reconstrucción de fases desde células fijadas; la ordenación temporal es reconstruida, no seguimiento individual",
+      "incertidumbre publicada": "no consta en la fuente recuperada",
+      "observado o inferido": "inferido",
+      "fuente con localizador": "S239 §RESULTS → FtsZ and ETP9 show cell cycle–dependent localization at the ESDS, párrafos 1–2: «reconstructed from epifluorescence microscopic analysis of >1000 fixed cells» y «At the end of this process, both protist cells contain one nucleus, one kinetoplast, and one endosymbiont again»; S239 §MATERIALS AND METHODS → Microbial strains and growth conditions, párrafo 1",
+      "#": "C-2927"
+    },
+    {
+      "magnitud": "proporción de mezcla de medios de un ensayo de aislamiento",
+      "valor tal como lo publica la fuente": "1:1",
+      "unidad original": "mixture",
+      "organismo, nodo o intervalo al que se aplica": "mezcla de BHI suplementado y medio condicionado de cultivo simbiótico silvestre, en uno de los ensayos de mutantes PRA-265",
+      "método o proxy": "composición experimental publicada para diluciones límite; no expresa probabilidad de cultivo ni tamaño del efecto",
+      "incertidumbre publicada": "no consta en la fuente recuperada",
+      "observado o inferido": "observado",
+      "fuente con localizador": "S239 §RESULTS → Symbiotic cells with reduced ETP9 levels show a weak division phenotype, párrafo 6: «All attempts to isolate and cultivate heterozygous etp9 deletion mutants that lost the endosymbiont by limiting dilutions» y «failed»; S239 §MATERIALS AND METHODS → Microbial strains and growth conditions, párrafo 1",
+      "#": "C-2929"
+    }
+  ],
+  "F_retirada": {
+    "magnitud": "tamaño de genoma de *Kinetoplastibacterium*",
+    "valor tal como lo publica la fuente": "aprox. 0,8",
+    "unidad original": "Mb",
+    "organismo, nodo o intervalo al que se aplica": "*Kinetoplastibacterium*",
+    "método o proxy": "secuenciación genómica",
+    "incertidumbre publicada": "según cepa; detalle en S237",
+    "observado o inferido": "observado",
+    "fuente con localizador": "S237 resultados",
+    "#": "C-1030"
+  },
+  "D_propuestas": [
+    {
+      "a qué se aplica": "asociación ancestral entre tripanosomátidos y Betaproteobacteria, según la posición recogida por Alves et al. 2013",
+      "límite más antiguo": "Cretácico tardío",
+      "límite más reciente": "Cretácico tardío",
+      "unidad explícita": "intervalo temporal nominal «Cretácico tardío»; sin conversión a Ma",
+      "incertidumbre tal como la da la fuente": "«probably»; sin límites numéricos publicados en el pasaje",
+      "tipo": "intervalo de evento",
+      "método y calibración": "posición atribuida en S237 a Du et al. 1994 y Teixeira et al. 2011; el método y las calibraciones no constan en el pasaje recuperado y los originales no se inspeccionaron en este lote",
+      "observado o inferido": "inferido",
+      "fuente con localizador": "S237 §Results and Discussion → Overall Genomic Content, primer párrafo: «As previously suggested» y «was probably the result of a single event that occurred in the late Cretaceous Period», con citas a Du et al. 1994 y Teixeira et al. 2011",
+      "# de la fila que la sostiene": "C-2916"
+    },
+    {
+      "a qué se aplica": "origen ancestral de Kinetoplastibacteria según la posición recogida por Maurya et al. 2025",
+      "límite más antiguo": "120",
+      "límite más reciente": "40",
+      "unidad explícita": "million years ago",
+      "incertidumbre tal como la da la fuente": "likely; around",
+      "tipo": "intervalo de evento",
+      "método y calibración": "atribución introductoria a Du et al. 1994; no consta en el pasaje recuperado; original no cotejado en este lote",
+      "observado o inferido": "inferido",
+      "fuente con localizador": "S239 §INTRODUCTION, párrafo 4: «likely originated from a single endosymbiosis event around 40 to 120 million years ago», con cita a Du et al. 1994",
+      "# de la fila que la sostiene": "C-2918"
+    }
+  ],
+  "B_altas_propuestas": [
+    {
+      "etiqueta preferida": "Roche 454",
+      "tipo": "método",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2911"
+    },
+    {
+      "etiqueta preferida": "Newbler 2.3",
+      "tipo": "método",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2911"
+    },
+    {
+      "etiqueta preferida": "PCR de largo alcance",
+      "tipo": "método",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2911"
+    },
+    {
+      "etiqueta preferida": "secuenciación capilar",
+      "tipo": "método",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2911"
+    },
+    {
+      "etiqueta preferida": "Candidatus Kinetoplastibacterium crithidii",
+      "tipo": "taxón",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2913"
+    },
+    {
+      "etiqueta preferida": "Achromobacter xylosoxidans",
+      "tipo": "taxón",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2914"
+    },
+    {
+      "etiqueta preferida": "Alcaligenaceae",
+      "tipo": "taxón",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2914"
+    },
+    {
+      "etiqueta preferida": "divisoma",
+      "tipo": "maquinaria de división bacteriana",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-1030"
+    },
+    {
+      "etiqueta preferida": "FtsZ",
+      "tipo": "proteína",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2912"
+    },
+    {
+      "etiqueta preferida": "Cretácico tardío",
+      "tipo": "concepto o magnitud",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-1061"
+    },
+    {
+      "etiqueta preferida": "810–833 kbp",
+      "tipo": "concepto o magnitud",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2911"
+    },
+    {
+      "etiqueta preferida": "7.36 Mbp",
+      "tipo": "concepto o magnitud",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2915"
+    },
+    {
+      "etiqueta preferida": "821,932",
+      "tipo": "concepto o magnitud",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2917"
+    },
+    {
+      "etiqueta preferida": "Strigomonadinae",
+      "tipo": "clado",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2919"
+    },
+    {
+      "etiqueta preferida": "hemo",
+      "tipo": "metabolito",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-118"
+    },
+    {
+      "etiqueta preferida": "purinas",
+      "tipo": "clase de metabolitos",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2920"
+    },
+    {
+      "etiqueta preferida": "vitaminas",
+      "tipo": "clase de metabolitos",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-1121"
+    },
+    {
+      "etiqueta preferida": "aminoácidos",
+      "tipo": "clase de metabolitos",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-098"
+    },
+    {
+      "etiqueta preferida": "ATCC PRA-265",
+      "tipo": "cepa simbiótica",
+      "sinónimos y grafías alternativas": "PRA-265; ATCC-PRA 265",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-1032"
+    },
+    {
+      "etiqueta preferida": "ATCC 30969",
+      "tipo": "cepa aposimbiótica",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-1032"
+    },
+    {
+      "etiqueta preferida": "TCC036E",
+      "tipo": "cepa del muestreo genómico",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2913"
+    },
+    {
+      "etiqueta preferida": "BHI",
+      "tipo": "medio de cultivo",
+      "sinónimos y grafías alternativas": "brain heart infusion",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2928"
+    },
+    {
+      "etiqueta preferida": "hemina",
+      "tipo": "suplemento de cultivo",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2928"
+    },
+    {
+      "etiqueta preferida": "suero de caballo",
+      "tipo": "suplemento de cultivo",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2928"
+    },
+    {
+      "etiqueta preferida": "mS-ETP1",
+      "tipo": "marcador de endosimbionte",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2927"
+    },
+    {
+      "etiqueta preferida": "epifluorescencia",
+      "tipo": "método de microscopía",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2927"
+    },
+    {
+      "etiqueta preferida": "diluciones límite",
+      "tipo": "método de cultivo",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2929"
+    },
+    {
+      "etiqueta preferida": "oligonucleótidos antisentido morfolino",
+      "tipo": "método experimental",
+      "sinónimos y grafías alternativas": "morpholino antisense oligonucleotides; MAOs",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-1032"
+    },
+    {
+      "etiqueta preferida": "ETP7",
+      "tipo": "proteína candidata",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2926"
+    },
+    {
+      "etiqueta preferida": "periplasma",
+      "tipo": "compartimento bacteriano",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2926"
+    },
+    {
+      "etiqueta preferida": "citosol bacteriano",
+      "tipo": "compartimento bacteriano",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2931"
+    },
+    {
+      "etiqueta preferida": "40 a 120 millones de años",
+      "tipo": "intervalo temporal",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2918"
+    },
+    {
+      "etiqueta preferida": "medio condicionado",
+      "tipo": "medio de cultivo",
+      "sinónimos y grafías alternativas": "n/a",
+      "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+      "# de la fila del registro donde aparece por primera vez": "C-2929"
+    }
+  ],
+  "snapshot_entradas": {
+    "data/afirmaciones/09.csv": "7ec957bfd4da870da206afd0b92374608e9b83de2502a2406eec642706f27029",
+    "data/afirmaciones/15.csv": "5a1f0e29b6c3eb3bcc0ee524728336cf1df157e1b814304e101222c2ed69f25b",
+    "data/apendices/A_fuentes.csv": "39b64fbd736232ad4df24f0c20cb960f56f089624126f87f835f0bd768a27f85",
+    "data/apendices/B_entidades.csv": "3ce227040a6434278089ac585af06c379ba8cb7257a92282679914fef15fab49",
+    "data/apendices/C_eventos.csv": "18a99c58b691248347ae5218e74393a736eade54a93b7ee3888f15a643caf34b",
+    "data/apendices/D_fechas.csv": "b665a6731127fa11fde0eec87be6c9285cfd56f35bff8ef18a12be5ba5bfab17",
+    "data/apendices/F_magnitudes.csv": "2108bd3fd8e6aac0b58ae80a739580c75af8e0539e41ff9826dcb2faf509316b",
+    "data/auditoria/mapeo_celdas_afirmaciones.csv": "bea4829aa9be16f892def0cb6dbff7de0f9711d7e8a330ef2e28fad3be185219",
+    "data/auditoria/requisitos_disposiciones.csv": "c04218f8e9ae6ca619382cb6ff43767cd1ec2c1be7244e755cc729a6d7172bd8",
+    "data/auditoria/sucesiones_afirmaciones.csv": "5ab7ebc2ad92eb713f39debd4a0048c0b38a849437b1d7c345bf2802589a6027",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+    "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv": "09f4cd90cb615f60edcb2de8752aa1d9e57a31c521d5f27cbff84788a591d983",
+    "docs/secciones/010-09-9-asociacion-el-catalogo-de-desenlaces.md": "afeca32ba70d088f72aea377bdefccbec2e3bc9171e8d39fba2956a2810d3c7a"
+  },
+  "pendiente": [
+    "Revisión nominal independiente de nuevos objetos y hashes modificados; no se arrastra firma de fase1 a sus deltas.",
+    "Dos disposiciones semánticas de BN469/470 y mapeos de celdas requieren firma ajena.",
+    "Fuentes/ no cambiado; S238 texto completo no recuperado. Las posiciones introductorias se atribuyen a S239, no a una relectura de los experimentos previos.",
+    "Ninguna sucesión se fechará con la hora de propuesta; fecha=null se sustituirá sólo por la UTC real de aplicación."
+  ],
+  "evidencia_autor": {
+    "ruta": "docs/auditorias/EVIDENCIA_AUTOR_CONSUMIDORES_C1030_FASE2_2026-09-27.json",
+    "sha256": "034d10899aac8ab66fca6e8fea1cbe2cc8598963a51f72991b48b4c18f5c0914"
+  },
+  "definiciones_prospectivas": [
+    {
+      "nombre": "seleccionado_como_comparando*",
+      "definicion": "Relaciona un organismo con el papel que los autores le asignan en una comparación publicada, sin inferir parentesco más próximo, ancestralidad o exclusividad ecológica.",
+      "ejemplo": "C-2914",
+      "destino": "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md",
+      "integracion": "Inserción por fragmento nominal en §0.0.3; rebasar vista documental§0.0.4 sin sobrescribir archivo completo."
+    },
+    {
+      "nombre": "aporta_metabolito*",
+      "definicion": "Relaciona el participante donante con un metabolito o clase de metabolitos cuyo aporte a un receptor identificado declara una fuente; no implica un ensayo de flujo propio de la fuente si ésta atribuye resultados anteriores.",
+      "ejemplo": "C-2919",
+      "destino": "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md",
+      "integracion": "Inserción por fragmento nominal en §0.0.3; rebasar vista documental§0.0.4 sin sobrescribir archivo completo."
+    },
+    {
+      "nombre": "no_importado_segun_fuente*",
+      "definicion": "Registra una negación explícita de importación para la proteína y el sistema delimitados por una fuente; no extiende la negación a otras proteínas ni implica una nueva medición experimental.",
+      "ejemplo": "C-2925",
+      "destino": "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md",
+      "integracion": "Inserción por fragmento nominal en §0.0.3; rebasar vista documental§0.0.4 sin sobrescribir archivo completo."
+    },
+    {
+      "nombre": "no_cultivado_en_ensayo*",
+      "definicion": "Registra el fallo de cultivo declarado para una población y un procedimiento delimitados; no afirma imposibilidad biológica bajo cualquier condición.",
+      "ejemplo": "C-2929",
+      "destino": "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md",
+      "integracion": "Inserción por fragmento nominal en §0.0.3; rebasar vista documental§0.0.4 sin sobrescribir archivo completo."
+    },
+    {
+      "nombre": "tiene_estado_de_dependencia*",
+      "definicion": "Relaciona una asociación identificada con el estado de dependencia que le atribuye una fuente y su alcance experimental/taxonómico; no generaliza entre cepas.",
+      "ejemplo": "C-2930",
+      "destino": "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md",
+      "integracion": "Inserción por fragmento nominal en §0.0.3; rebasar vista documental§0.0.4 sin sobrescribir archivo completo."
+    }
+  ],
+  "B_correcciones": [
+    {
+      "ruta": "data/apendices/B_entidades.csv",
+      "antes": {
+        "etiqueta preferida": "aproximadamente 0,8 Mb",
+        "tipo": "magnitud o conjunto de datos",
+        "sinónimos y grafías alternativas": "n/a",
+        "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+        "# de la fila del registro donde aparece por primera vez": "C-1030"
+      },
+      "despues": null,
+      "motivo": "Etiqueta de cifra redondeada retirada del índice activo; la fila original íntegra se preserva en este expediente y en el historial de C1030. No se equipara a 810–833kbp.",
+      "sha256_antes_json_lf": "f242720210fe822529a4b43f3f85ab9a67ed025f3d4c2d813042ebb4d736419c",
+      "sha256_despues_json_lf": null
+    },
+    {
+      "ruta": "data/apendices/B_entidades.csv",
+      "antes": {
+        "etiqueta preferida": "Candidatus Kinetoplastibacterium",
+        "tipo": "concepto o entidad biológica",
+        "sinónimos y grafías alternativas": "n/a",
+        "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+        "# de la fila del registro donde aparece por primera vez": "C-1030"
+      },
+      "despues": {
+        "etiqueta preferida": "Candidatus Kinetoplastibacterium",
+        "tipo": "taxón bacteriano",
+        "sinónimos y grafías alternativas": "n/a",
+        "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+        "# de la fila del registro donde aparece por primera vez": "C-1028"
+      },
+      "motivo": "Reancla nominal tras retirada, no herencia científica del registro retirado.",
+      "sha256_antes_json_lf": "54ac1209e17db28a8041ebedbe0de3ff71a11fe7efb1c652a227297c3eb90aa6",
+      "sha256_despues_json_lf": "cba47f8b416ad7feef936e13782efee51da98fddd46ca98a46ab824967113f6b"
+    },
+    {
+      "ruta": "data/apendices/B_entidades.csv",
+      "antes": {
+        "etiqueta preferida": "localización glicosomal",
+        "tipo": "magnitud o conjunto de datos",
+        "sinónimos y grafías alternativas": "n/a",
+        "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+        "# de la fila del registro donde aparece por primera vez": "C-1034"
+      },
+      "despues": {
+        "etiqueta preferida": "localización glicosomal",
+        "tipo": "rasgo de localización subcelular",
+        "sinónimos y grafías alternativas": "n/a",
+        "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+        "# de la fila del registro donde aparece por primera vez": "C-2924"
+      },
+      "motivo": "Reancla nominal tras retirada, no herencia científica del registro retirado.",
+      "sha256_antes_json_lf": "11d01d0597341fe70e0c8aa926a5505d649297be9d4d000ead80e17110097a90",
+      "sha256_despues_json_lf": "a04784b0e8fa3617bccde39844061e8d7f7f2f80695ef1413a1985d0db5dcbaf"
+    },
+    {
+      "ruta": "data/apendices/B_entidades.csv",
+      "antes": {
+        "etiqueta preferida": "proteína OCD de origen endosimbiótico",
+        "tipo": "gen, proteína o sistema molecular",
+        "sinónimos y grafías alternativas": "n/a",
+        "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+        "# de la fila del registro donde aparece por primera vez": "C-1034"
+      },
+      "despues": {
+        "etiqueta preferida": "proteína OCD de origen endosimbiótico",
+        "tipo": "gen, proteína o sistema molecular",
+        "sinónimos y grafías alternativas": "n/a",
+        "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+        "# de la fila del registro donde aparece por primera vez": "C-2924"
+      },
+      "motivo": "Reancla nominal tras retirada, no herencia científica del registro retirado.",
+      "sha256_antes_json_lf": "803ee1199eb57178d31dc58199a029503c54b56418ba62fc530564261b01e3db",
+      "sha256_despues_json_lf": "476cf8a74163d51995c29cfd1b69515809fa405ef49bd31ffe6761ccd7c3661c"
+    }
+  ],
+  "eventos": [
+    {
+      "ruta": "data/apendices/C_eventos.csv",
+      "antes": {
+        "clave": "E57",
+        "tipo": "endosimbiosis",
+        "participantes con su papel": "*Angomonas deanei* (hospedador); *Candidatus Kinetoplastibacterium* (endosimbionte)",
+        "entidad resultante si la hay": "asociación heredable de una bacteria por célula",
+        "intervalo temporal": "origen: no consta en la fuente recuperada",
+        "# de las filas que lo sostienen": "C-1028–C-1032",
+        "qué fuente lo describe como evento": "S237, S238, S239",
+        "desenlace": "integración heredable"
+      },
+      "despues": {
+        "clave": "E57",
+        "tipo": "endosimbiosis",
+        "participantes con su papel": "*Angomonas deanei* (hospedador); *Candidatus Kinetoplastibacterium* (endosimbionte)",
+        "entidad resultante si la hay": "asociación heredable de una bacteria por célula",
+        "intervalo temporal": "Ubicaciones ancestrales atribuidas, no fecha directa de captura de la pareja experimental: Cretácico tardío probablemente según S237; alrededor de 40 a 120 millones de años según S239; sin combinar posiciones.",
+        "# de las filas que lo sostienen": "C-1028; C-1029; C-1032; C-2913; C-2916; C-2918; C-2927",
+        "qué fuente lo describe como evento": "S237 §Results and Discussion → Overall Genomic Content, párrafo 1; S239 §INTRODUCTION, párrafo 4; §RESULTS → FtsZ and ETP9 show cell cycle–dependent localization at the ESDS, párrafos 1–2",
+        "desenlace": "integración heredable"
+      },
+      "sha256_antes_json_lf": "a1204ba6dac6adcb0233a646bd3c6816048cababf55c7a9a18d1c3c227bf2b35",
+      "sha256_despues_json_lf": "185bdd0b7994425b4ce40124e19b1f12199a10f716a976fe52bd307735ae3629"
+    },
+    {
+      "ruta": "data/apendices/C_eventos.csv",
+      "antes": {
+        "clave": "E58",
+        "tipo": "transferencia génica endosimbiótica",
+        "participantes con su papel": "*Kinetoplastibacterium* (donante); núcleo de *Angomonas* (receptor)",
+        "entidad resultante si la hay": "gen OCD nuclear",
+        "intervalo temporal": "origen: no consta en la fuente recuperada",
+        "# de las filas que lo sostienen": "C-1033–C-1035",
+        "qué fuente lo describe como evento": "S238",
+        "desenlace": "integración heredable"
+      },
+      "despues": {
+        "clave": "E58",
+        "tipo": "transferencia génica endosimbiótica",
+        "participantes con su papel": "*Kinetoplastibacterium* (donante); núcleo de *Angomonas* (receptor)",
+        "entidad resultante si la hay": "gen OCD nuclear",
+        "intervalo temporal": "no consta en la fuente recuperada",
+        "# de las filas que lo sostienen": "C-2923",
+        "qué fuente lo describe como evento": "S239 §INTRODUCTION, párrafo 3, posición atribuida a referencia22; no relectura del original",
+        "desenlace": "integración heredable"
+      },
+      "sha256_antes_json_lf": "fc885f7163afcb62cfaa74db3bc00638c80e2a7e7f53c07351baf266891f496d",
+      "sha256_despues_json_lf": "4fbef407a54c0eac8b525eda31f5b5b798401cdd18f8f5995b7974bc33bebf23"
+    }
+  ],
+  "requisitos": [
+    {
+      "ruta": "data/auditoria/requisitos_disposiciones.csv",
+      "antes": {
+        "id_requisito": "R-0191",
+        "tipo": "CONTROL_ESTRUCTURAL",
+        "estado_disposicion": "CONTROL_DEFINIDO",
+        "afirmaciones_exactas": "C-993; C-994; C-995; C-996; C-997; C-998; C-999; C-1000; C-1001; C-1002; C-1003; C-1004; C-1005; C-1006; C-1007; C-1008; C-1009; C-1010; C-1011; C-1012; C-1013; C-1014; C-1015; C-1016; C-1017; C-1018; C-1019; C-1020; C-1021; C-1022; C-1023; C-1024; C-1025; C-1026; C-1027; C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; C-1043; C-1044; C-1045; C-1046; C-1047; C-1048; C-1049; C-1050; C-1051; C-1052; C-1053; C-1054; C-1055; C-1056; C-1057; C-1058; C-1059; C-1060; C-1061; C-1062; C-1063; C-1064; C-1065; C-1066; C-1067; C-1068; C-1069; C-1070; C-1071; C-1072; C-1073; C-1074; C-1075; C-1076; C-1077; C-1078; C-1079; C-1080; C-1081; C-1082; C-1083; C-1084; C-1085; C-1086; C-1087; C-1088; C-1089; C-1090; C-1091; C-1092; C-1093; C-1094; C-1095; C-1096; C-1097; C-1098; C-1099; C-1100; C-1101; C-1102; C-1103; C-1104; C-1105; C-1106; C-1107; C-1205; C-1206; C-1207; C-1208; C-1209; C-1210; C-1211; C-1212; C-1213; C-1214",
+        "tablas_exactas": "table-43-9-4-1-fichas-comparativas-por-grado-de-integracion",
+        "fuentes_exactas": "S210; S225; S226; S227; S231; S232; S233; S234; S235; S236; S237; S238; S239; S240; S241; S242; S243; S244; S245; S246; S247; S248; S249; S250; S251; S252; S253; S254; S255; S256; S257; S258; S259; S260; S261; S262; S263; S264; S265; S266; S267; S268; S301; S302; S303; S455; S511; S512; S515",
+        "busquedas_negativas_exactas": "n/a",
+        "busquedas_ejecutadas_exactas": "n/a",
+        "control_o_rollup": "CONTROL::R-0191::ORDEN_INTEGRACION_PARRAFO_MECANISMO",
+        "artefacto_control": "docs/auditorias/controles_requisitos/R-0191.csv",
+        "alcance_o_censo": "PENDIENTE",
+        "comando_o_consulta": "PENDIENTE",
+        "resultado_control": "PENDIENTE",
+        "huella_control_sha256": "PENDIENTE",
+        "accion": "Pendiente de prueba nominal automatizada o revisión manual independiente; conservar CONTROL_DEFINIDO."
+      },
+      "despues": {
+        "id_requisito": "R-0191",
+        "tipo": "CONTROL_ESTRUCTURAL",
+        "estado_disposicion": "CONTROL_DEFINIDO",
+        "afirmaciones_exactas": "C-993; C-994; C-995; C-996; C-997; C-998; C-999; C-1000; C-1001; C-1002; C-1003; C-1004; C-1005; C-1006; C-1007; C-1008; C-1009; C-1010; C-1011; C-1012; C-1013; C-1014; C-1015; C-1016; C-1017; C-1018; C-1019; C-1020; C-1021; C-1022; C-1023; C-1024; C-1025; C-1026; C-1027; C-1028; C-1029; C-2911; C-2912; C-1031; C-1032; C-1033; C-2924; C-2925; C-1035; C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; C-1043; C-1044; C-1045; C-1046; C-1047; C-1048; C-1049; C-1050; C-1051; C-1052; C-1053; C-1054; C-1055; C-1056; C-1057; C-1058; C-1059; C-1060; C-1061; C-1062; C-1063; C-1064; C-1065; C-1066; C-1067; C-1068; C-1069; C-1070; C-1071; C-1072; C-1073; C-1074; C-1075; C-1076; C-1077; C-1078; C-1079; C-1080; C-1081; C-1082; C-1083; C-1084; C-1085; C-1086; C-1087; C-1088; C-1089; C-1090; C-1091; C-1092; C-1093; C-1094; C-1095; C-1096; C-1097; C-1098; C-1099; C-1100; C-1101; C-1102; C-1103; C-1104; C-1105; C-1106; C-1107; C-1205; C-1206; C-1207; C-1208; C-1209; C-1210; C-1211; C-1212; C-1213; C-1214",
+        "tablas_exactas": "table-43-9-4-1-fichas-comparativas-por-grado-de-integracion",
+        "fuentes_exactas": "S210; S225; S226; S227; S231; S232; S233; S234; S235; S236; S237; S238; S239; S240; S241; S242; S243; S244; S245; S246; S247; S248; S249; S250; S251; S252; S253; S254; S255; S256; S257; S258; S259; S260; S261; S262; S263; S264; S265; S266; S267; S268; S301; S302; S303; S455; S511; S512; S515",
+        "busquedas_negativas_exactas": "n/a",
+        "busquedas_ejecutadas_exactas": "n/a",
+        "control_o_rollup": "CONTROL::R-0191::ORDEN_INTEGRACION_PARRAFO_MECANISMO",
+        "artefacto_control": "docs/auditorias/controles_requisitos/R-0191.csv",
+        "alcance_o_censo": "PENDIENTE",
+        "comando_o_consulta": "PENDIENTE",
+        "resultado_control": "PENDIENTE",
+        "huella_control_sha256": "PENDIENTE",
+        "accion": "Pendiente de prueba nominal automatizada o revisión manual independiente; conservar CONTROL_DEFINIDO."
+      },
+      "alcance": "Sólo sustitución de referencias retiradas; no estado, no cierre, no aprobación de requisito.",
+      "sha256_antes_json_lf": "b6fcbbde45a5f1f2a6b800433a1e57d1530898b466927f6676fc66735220f61a",
+      "sha256_despues_json_lf": "509002b69ff6a98a7d1e170d80c799d4d47273f41def13eec8936b40cdc2a33b"
+    },
+    {
+      "ruta": "data/auditoria/requisitos_disposiciones.csv",
+      "antes": {
+        "id_requisito": "R-0193",
+        "tipo": "CIENTIFICO",
+        "estado_disposicion": "CUBIERTO",
+        "afirmaciones_exactas": "C-1014; C-1015; C-1016; C-1017; C-1018; C-1019; C-1020; C-1021; C-1022; C-1023; C-1024; C-1025; C-1026; C-1027; C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035",
+        "tablas_exactas": "table-40-8-3-depredadores-holozoos-obazoa-holomycota-y-amoebozoa; table-42-9-1-1-tipologia-cerrada; table-43-9-4-1-fichas-comparativas-por-grado-de-integracion",
+        "fuentes_exactas": "S231; S232; S233; S234; S235; S236; S237; S238; S239",
+        "busquedas_negativas_exactas": "n/a",
+        "busquedas_ejecutadas_exactas": "n/a",
+        "control_o_rollup": "n/a",
+        "artefacto_control": "n/a",
+        "alcance_o_censo": "n/a",
+        "comando_o_consulta": "n/a",
+        "resultado_control": "n/a",
+        "huella_control_sha256": "n/a",
+        "accion": "Pelomyxa, ciliados y tripanosomátidos."
+      },
+      "despues": {
+        "id_requisito": "R-0193",
+        "tipo": "CIENTIFICO",
+        "estado_disposicion": "CUBIERTO",
+        "afirmaciones_exactas": "C-1014; C-1015; C-1016; C-1017; C-1018; C-1019; C-1020; C-1021; C-1022; C-1023; C-1024; C-1025; C-1026; C-1027; C-1028; C-1029; C-2911; C-2912; C-1031; C-1032; C-1033; C-2924; C-2925; C-1035",
+        "tablas_exactas": "table-40-8-3-depredadores-holozoos-obazoa-holomycota-y-amoebozoa; table-42-9-1-1-tipologia-cerrada; table-43-9-4-1-fichas-comparativas-por-grado-de-integracion",
+        "fuentes_exactas": "S231; S232; S233; S234; S235; S236; S237; S238; S239",
+        "busquedas_negativas_exactas": "n/a",
+        "busquedas_ejecutadas_exactas": "n/a",
+        "control_o_rollup": "n/a",
+        "artefacto_control": "n/a",
+        "alcance_o_censo": "n/a",
+        "comando_o_consulta": "n/a",
+        "resultado_control": "n/a",
+        "huella_control_sha256": "n/a",
+        "accion": "Pelomyxa, ciliados y tripanosomátidos."
+      },
+      "alcance": "Sólo sustitución de referencias retiradas; no estado, no cierre, no aprobación de requisito.",
+      "sha256_antes_json_lf": "58e38c19fde4892589e508061d8752d236a709539d99baf5634d10cbe8b43e7c",
+      "sha256_despues_json_lf": "ffb2df288792eb138d8fceeecc460794b4fdbb62c4ca61c816d29deee3699c36"
+    },
+    {
+      "ruta": "data/auditoria/requisitos_disposiciones.csv",
+      "antes": {
+        "id_requisito": "R-0200",
+        "tipo": "CONTROL_ESTRUCTURAL",
+        "estado_disposicion": "CONTROL_DEFINIDO",
+        "afirmaciones_exactas": "C-993; C-994; C-995; C-996; C-997; C-998; C-999; C-1000; C-1001; C-1002; C-1003; C-1004; C-1005; C-1006; C-1007; C-1008; C-1009; C-1010; C-1011; C-1012; C-1013; C-1014; C-1015; C-1016; C-1017; C-1018; C-1019; C-1020; C-1021; C-1022; C-1023; C-1024; C-1025; C-1026; C-1027; C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; C-1043; C-1044; C-1045; C-1046; C-1047; C-1048; C-1049; C-1050; C-1051; C-1052; C-1053; C-1054; C-1055; C-1056; C-1057; C-1058; C-1059; C-1060; C-1061; C-1062; C-1063; C-1064; C-1065; C-1066; C-1067; C-1068; C-1069; C-1070; C-1071; C-1072; C-1073; C-1074; C-1075; C-1076; C-1077; C-1078; C-1079; C-1080; C-1081; C-1082; C-1083; C-1084; C-1085; C-1086; C-1087; C-1088; C-1089; C-1090; C-1091; C-1092; C-1093; C-1094; C-1095; C-1096; C-1097; C-1098; C-1099; C-1100; C-1101; C-1102; C-1103; C-1104; C-1105; C-1106; C-1107; C-1205; C-1206; C-1207; C-1208; C-1209; C-1210; C-1211; C-1212; C-1213; C-1214",
+        "tablas_exactas": "table-43-9-4-1-fichas-comparativas-por-grado-de-integracion",
+        "fuentes_exactas": "S210; S225; S226; S227; S231; S232; S233; S234; S235; S236; S237; S238; S239; S240; S241; S242; S243; S244; S245; S246; S247; S248; S249; S250; S251; S252; S253; S254; S255; S256; S257; S258; S259; S260; S261; S262; S263; S264; S265; S266; S267; S268; S301; S302; S303; S455; S511; S512; S515",
+        "busquedas_negativas_exactas": "n/a",
+        "busquedas_ejecutadas_exactas": "n/a",
+        "control_o_rollup": "CONTROL::R-0200::9_CAMPOS_POR_CASO_ASOCIACION",
+        "artefacto_control": "docs/auditorias/controles_requisitos/R-0200.csv",
+        "alcance_o_censo": "PENDIENTE",
+        "comando_o_consulta": "PENDIENTE",
+        "resultado_control": "PENDIENTE",
+        "huella_control_sha256": "PENDIENTE",
+        "accion": "Pendiente de prueba nominal automatizada o revisión manual independiente; conservar CONTROL_DEFINIDO."
+      },
+      "despues": {
+        "id_requisito": "R-0200",
+        "tipo": "CONTROL_ESTRUCTURAL",
+        "estado_disposicion": "CONTROL_DEFINIDO",
+        "afirmaciones_exactas": "C-993; C-994; C-995; C-996; C-997; C-998; C-999; C-1000; C-1001; C-1002; C-1003; C-1004; C-1005; C-1006; C-1007; C-1008; C-1009; C-1010; C-1011; C-1012; C-1013; C-1014; C-1015; C-1016; C-1017; C-1018; C-1019; C-1020; C-1021; C-1022; C-1023; C-1024; C-1025; C-1026; C-1027; C-1028; C-1029; C-2911; C-2912; C-1031; C-1032; C-1033; C-2924; C-2925; C-1035; C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; C-1043; C-1044; C-1045; C-1046; C-1047; C-1048; C-1049; C-1050; C-1051; C-1052; C-1053; C-1054; C-1055; C-1056; C-1057; C-1058; C-1059; C-1060; C-1061; C-1062; C-1063; C-1064; C-1065; C-1066; C-1067; C-1068; C-1069; C-1070; C-1071; C-1072; C-1073; C-1074; C-1075; C-1076; C-1077; C-1078; C-1079; C-1080; C-1081; C-1082; C-1083; C-1084; C-1085; C-1086; C-1087; C-1088; C-1089; C-1090; C-1091; C-1092; C-1093; C-1094; C-1095; C-1096; C-1097; C-1098; C-1099; C-1100; C-1101; C-1102; C-1103; C-1104; C-1105; C-1106; C-1107; C-1205; C-1206; C-1207; C-1208; C-1209; C-1210; C-1211; C-1212; C-1213; C-1214",
+        "tablas_exactas": "table-43-9-4-1-fichas-comparativas-por-grado-de-integracion",
+        "fuentes_exactas": "S210; S225; S226; S227; S231; S232; S233; S234; S235; S236; S237; S238; S239; S240; S241; S242; S243; S244; S245; S246; S247; S248; S249; S250; S251; S252; S253; S254; S255; S256; S257; S258; S259; S260; S261; S262; S263; S264; S265; S266; S267; S268; S301; S302; S303; S455; S511; S512; S515",
+        "busquedas_negativas_exactas": "n/a",
+        "busquedas_ejecutadas_exactas": "n/a",
+        "control_o_rollup": "CONTROL::R-0200::9_CAMPOS_POR_CASO_ASOCIACION",
+        "artefacto_control": "docs/auditorias/controles_requisitos/R-0200.csv",
+        "alcance_o_censo": "PENDIENTE",
+        "comando_o_consulta": "PENDIENTE",
+        "resultado_control": "PENDIENTE",
+        "huella_control_sha256": "PENDIENTE",
+        "accion": "Pendiente de prueba nominal automatizada o revisión manual independiente; conservar CONTROL_DEFINIDO."
+      },
+      "alcance": "Sólo sustitución de referencias retiradas; no estado, no cierre, no aprobación de requisito.",
+      "sha256_antes_json_lf": "d93844afb437352cfe5557186da084a211cb9d657d43ec4490e35c42585c8e0d",
+      "sha256_despues_json_lf": "0f704275d69c58e716f70acadea02d87814a7beeea66dd09d126066bbe951038"
+    }
+  ],
+  "mapeos_propuestos": [
+    {
+      "antes": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "socio",
+        "contenido_sha256": "18a640bde870035a0a06cb195972aadc03cdad5cb160e6a62c7ca7a13c0df984",
+        "contenido": "*Candidatus Kinetoplastibacterium*",
+        "afirmaciones": "C-1028",
+        "base_semantica": "Afirmación+SPO+Motivo",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Cotejo semántico explícito: C-1028 cubre esta celda concreta mediante Afirmación+SPO+Motivo; sin herencia de fila ni correspondencia léxica."
+      },
+      "despues": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "socio",
+        "contenido_sha256": "25abba236b5aaa998454db17a7dfae51a24302a23840da07196a09914bf3d0f1",
+        "contenido": "*Candidatus Kinetoplastibacterium crithidii* [C-2913]",
+        "afirmaciones": "C-2913",
+        "base_semantica": "Afirmación+SPO+Motivo; cotejo nominal por componentes",
+        "estado_revision": "PENDIENTE",
+        "nota_adjudicacion": "Propuesta autoral de correspondencias nominales; requiere adjudicación ajena de contenido, soporte y límites. No hereda REVISADA ni usa registros retirados."
+      },
+      "requiere_revision_independiente": true,
+      "sha256_antes_json_lf": "7967aca7d990d5f3e5e66f57e510128d726be7fae041d5c4a2989ccf357a9f56",
+      "sha256_despues_json_lf": "701b151fc5a4f7a54cc97c12b4eccc55d4724826c09e93b6cd0c29577ba295da"
+    },
+    {
+      "antes": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "aporte documentado del hospedador; aporte documentado del socio",
+        "contenido_sha256": "8f25fa3da3eb44da08c6040bc2bede91ea346f3e577a9ab95fe734a6e4839f0d",
+        "contenido": "Hospedador: ETP9 y proteínas para controlar división; socio: funciones metabólicas y OCD ancestral transferida.",
+        "afirmaciones": "C-2700",
+        "base_semantica": "cotejo_literal_C_atomica_por_celda",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+      },
+      "despues": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "aporte documentado del hospedador; aporte documentado del socio",
+        "contenido_sha256": "1952f4a21f8b0280593c9019693f2e628c0f0a5e78ba9d2c4a08391b82a74bf7",
+        "contenido": "Hospedador: ETP9 controla la división del endosimbionte; ello no demuestra importación al interior bacteriano [C-1032]. Socio: S239 atribuye a Kinetoplastibacteria aportes de hemo [C-2919], purinas [C-2920], vitaminas [C-2921] y aminoácidos [C-2922], como síntesis de trabajos previos y no nuevos ensayos de flujo. EGT: recoge una transferencia documentada del gen OCD al núcleo; no es una medida de aporte metabólico actual [C-2923].",
+        "afirmaciones": "C-1032; C-2919; C-2920; C-2921; C-2922; C-2923",
+        "base_semantica": "Afirmación+SPO+Motivo; cotejo nominal por componentes",
+        "estado_revision": "PENDIENTE",
+        "nota_adjudicacion": "Propuesta autoral de correspondencias nominales; requiere adjudicación ajena de contenido, soporte y límites. No hereda REVISADA ni usa registros retirados."
+      },
+      "requiere_revision_independiente": true,
+      "sha256_antes_json_lf": "16eb309258e53e218fabf65beed84ff1357ffcfa65da64439e21d16b6fe52a1f",
+      "sha256_despues_json_lf": "d1d3cc4080797dddc967ae1c211cbff9475339e76446228c9ba0b3aa6d922317"
+    },
+    {
+      "antes": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "antigüedad estimada del inicio",
+        "contenido_sha256": "1436becb5ed6dc141426168eb9d3857e4595b1ee72e8eed4d56c00f157d5a0c0",
+        "contenido": "NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+        "afirmaciones": "C-2701",
+        "base_semantica": "cotejo_literal_C_atomica_por_celda",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+      },
+      "despues": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "antigüedad estimada del inicio",
+        "contenido_sha256": "d739d277790dd48032e60185059aa915ad1648d310bd43067aceaa59183418cd",
+        "contenido": "Posiciones atribuidas sobre el origen ancestral, no fechas directas de captura de la pareja experimental: Cretácico tardío, probablemente, según la posición recogida por Alves et al. [C-2916]; alrededor de 40 a 120 millones de años según la recogida por Maurya et al. [C-2918]. No son dos dataciones nuevas, no se combinan y sus originales citados no se cotejaron en este lote.",
+        "afirmaciones": "C-2916; C-2918",
+        "base_semantica": "Afirmación+SPO+Motivo; cotejo nominal por componentes",
+        "estado_revision": "PENDIENTE",
+        "nota_adjudicacion": "Propuesta autoral de correspondencias nominales; requiere adjudicación ajena de contenido, soporte y límites. No hereda REVISADA ni usa registros retirados."
+      },
+      "requiere_revision_independiente": true,
+      "sha256_antes_json_lf": "bd500ce24f6a013f2849884a81b70998acd6a27d27e84fe1c1bf6537f2c32b5e",
+      "sha256_despues_json_lf": "2ec5a67a96ab21ae6e12792a0f0e8ec1335bcf3ceaaa47d5069a1da2341543c8"
+    },
+    {
+      "antes": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "transmisión",
+        "contenido_sha256": "509a0ba5bab9bcc727052bb36b44dc5a09772c78f6e1622ecf698d7443f2cc32",
+        "contenido": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-469]",
+        "afirmaciones": "C-2702",
+        "base_semantica": "cotejo_literal_C_atomica_por_celda",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+      },
+      "despues": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "transmisión",
+        "contenido_sha256": "929f73a8e9e5a21138e121b5fbba5d9cae12eb19f00ba2e14d8058107533cf8c",
+        "contenido": "En la reconstrucción de etapas del ciclo celular de A. deanei ATCC PRA-265 mediante >1000 células fijadas, cada célula hija contiene un endosimbionte al acabar la citocinesis; no es seguimiento de una misma célula viva ni ensayo de transmisión entre hospedadores [C-2927]. BN-469 conserva la consulta literal histórica, no demuestra ausencia biológica ni se usa como apoyo positivo.",
+        "afirmaciones": "C-2927",
+        "base_semantica": "Afirmación+SPO+Motivo; cotejo nominal por componentes",
+        "estado_revision": "PENDIENTE",
+        "nota_adjudicacion": "Propuesta autoral de correspondencias nominales; requiere adjudicación ajena de contenido, soporte y límites. No hereda REVISADA ni usa registros retirados."
+      },
+      "requiere_revision_independiente": true,
+      "sha256_antes_json_lf": "2f348af0d2f0ddf7cce0230cae9c70c32d7def7aa15e2d9bf63d20531f38ee73",
+      "sha256_despues_json_lf": "6b4fefc4d0dbd9ec27a4deb260a035103e290a818905cebcd77625fffe244751"
+    },
+    {
+      "antes": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "genoma del socio comparado con parientes de vida libre",
+        "contenido_sha256": "f67b02f8c3e4e4c6557602b43ac3201c29e76111642e5a191eea817e78105e50",
+        "contenido": "aprox. 0,8 Mb y pérdida de genes bacterianos de división; comparación cuantitativa con pariente libre NO LOCALIZADA",
+        "afirmaciones": "C-1030",
+        "base_semantica": "Afirmación+SPO+Motivo",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Revisión cruzada independiente celda→C: cada C indicada cubre literalmente esta celda completa; no se heredó el campo filas."
+      },
+      "despues": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "genoma del socio comparado con parientes de vida libre",
+        "contenido_sha256": "cc273e0ddbab63a7f1d0b7f152dbc555bfa40184b7df2468bc6b95f5fc5963a9",
+        "contenido": "Caso muestreado: *Candidatus Kinetoplastibacterium crithidii* en *Angomonas deanei* [C-2913]. Table 1 consigna para CKcri el literal «821,932» en Genome length, sin unidad impresa en la cabecera o fila; no se añade bp [C-2917]. El conjunto de cinco genomas tiene longitudes publicadas de 810–833 kbp, no un intervalo individual de CKcri [C-2911]. Comparando seleccionado como representante de vida libre: *Achromobacter xylosoxidans* [C-2914], 7.36 Mbp con secuencias plasmídicas incluidas [C-2915]. S239 interpreta la pérdida de casi todo el divisoma en los Kinetoplastibacteria de su análisis [C-2912]. La unidad del dato individual y el método específico del ensamblaje comparando mantienen los límites del registro; no se calcula un cociente.",
+        "afirmaciones": "C-2911; C-2912; C-2913; C-2914; C-2915; C-2917",
+        "base_semantica": "Afirmación+SPO+Motivo; cotejo nominal por componentes",
+        "estado_revision": "PENDIENTE",
+        "nota_adjudicacion": "Propuesta autoral de correspondencias nominales; requiere adjudicación ajena de contenido, soporte y límites. No hereda REVISADA ni usa registros retirados."
+      },
+      "requiere_revision_independiente": true,
+      "sha256_antes_json_lf": "f53aedcf07b2e5f82ac2dc1819f78e8a0b937cf8483a3ac2896d48a62cb40ae6",
+      "sha256_despues_json_lf": "6c604a2f0c2ee91000034a0797a4c9895e2b904ebbde99064bc51c6a503b0afc"
+    },
+    {
+      "antes": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "EGT al núcleo; importación de proteínas de vuelta",
+        "contenido_sha256": "d0340472471a0ae79daa472703beea58fcbf7c02eaf64e8e8d2af6892e4254b5",
+        "contenido": "EGT: OCD al núcleo; importación: proteínas nucleares regresan para controlar división, pero OCD no fue detectada dentro del endosimbionte",
+        "afirmaciones": "C-2703",
+        "base_semantica": "cotejo_literal_C_atomica_por_celda",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+      },
+      "despues": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "EGT al núcleo; importación de proteínas de vuelta",
+        "contenido_sha256": "1823801f4db11f53184863596d504108ceaa97e749b0ce73b96fa41ae500ad1d",
+        "contenido": "EGT: S239 recoge una transferencia documentada de OCD al núcleo [C-2923]. La localización glicosomal [C-2924] y la no importación de OCD de vuelta [C-2925] son posiciones publicadas de su introducción, atribuida al ensayo previo cuyo texto completo no se recuperó. Para los componentes nucleares de división, S239 declara desconocida la penetración al periplasma [C-2926] y, separadamente, al citosol bacteriano [C-2931]; el anillo de localización no se convierte en demostración de retorno.",
+        "afirmaciones": "C-2923; C-2924; C-2925; C-2926; C-2931",
+        "base_semantica": "Afirmación+SPO+Motivo; cotejo nominal por componentes",
+        "estado_revision": "PENDIENTE",
+        "nota_adjudicacion": "Propuesta autoral de correspondencias nominales; requiere adjudicación ajena de contenido, soporte y límites. No hereda REVISADA ni usa registros retirados."
+      },
+      "requiere_revision_independiente": true,
+      "sha256_antes_json_lf": "4104ed0bf8b5d40cb187cc80d1dd5c9c6694b32b776ed5ef6e504c28e3b03652",
+      "sha256_despues_json_lf": "56aaa4b9eb9c56bfa2560bb32d24695e514d5d79f8386e35df9807d5f2e43c65"
+    },
+    {
+      "antes": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "estado obligado, facultativo o reversible",
+        "contenido_sha256": "2d4b13290b06845503ea6f8ac27fbccf0f02d6660ebf3985358db1a9329ee655",
+        "contenido": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-470]",
+        "afirmaciones": "C-2704",
+        "base_semantica": "cotejo_literal_C_atomica_por_celda",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+      },
+      "despues": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "estado obligado, facultativo o reversible",
+        "contenido_sha256": "d337000609adf38dfe74744a6ee64979ec747d1e092aaac9b8d51e11d327e8f8",
+        "contenido": "Cepas distintas: ATCC 30969 aposimbiótica se mantuvo en BHI con hemina y suero de caballo [C-2928]. En ATCC PRA-265 falló el aislamiento/cultivo de mutantes etp9 que habían perdido el simbionte en los medios ensayados [C-2929]; S239 interpreta ese resultado como apoyo al carácter obligado del simbionte en esa cepa [C-2930]. No se generaliza a toda la especie ni se demuestra readquisición/reversibilidad. BN-470 conserva la consulta literal histórica.",
+        "afirmaciones": "C-2928; C-2929; C-2930",
+        "base_semantica": "Afirmación+SPO+Motivo; cotejo nominal por componentes",
+        "estado_revision": "PENDIENTE",
+        "nota_adjudicacion": "Propuesta autoral de correspondencias nominales; requiere adjudicación ajena de contenido, soporte y límites. No hereda REVISADA ni usa registros retirados."
+      },
+      "requiere_revision_independiente": true,
+      "sha256_antes_json_lf": "774d4d7e10e7dd098cca8d33d3fd18531cf672fa7b7513ab07eee2c23facfcf0",
+      "sha256_despues_json_lf": "cb5ff1b6f8e7ab3ce65517168e76a6248c3811fe1f9e2e0881b060ddb3cfbc55"
+    }
+  ],
+  "correcciones_objetivos": [
+    {
+      "target_historico": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "aporte documentado del hospedador; aporte documentado del socio",
+        "contenido_sha256": "8f25fa3da3eb44da08c6040bc2bede91ea346f3e577a9ab95fe734a6e4839f0d",
+        "contenido": "Hospedador: ETP9 y proteínas para controlar división; socio: funciones metabólicas y OCD ancestral transferida.",
+        "afirmaciones_previas": "C-1032",
+        "claim_id": "C-2700",
+        "revisor_origen": "Codex D (segunda revisión independiente)",
+        "evidencia_dictamen": "La C describe la asociación o un rasgo positivo, pero la celda añade campos negativos (transmisión, genoma, EGT/importación, obligación, fecha o comparación) sin C literal. Cotejo: C-1032: Una proteína nuclear denominada ETP9 controla la división del endosimbionte de Angomonas deanei. Localizadores: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:aporte documentado del hospedador; aporte documentado del socio; data/auditoria/mapeo_celdas_afirmaciones.csv:data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv|6|aporte documentado del hospedador; aporte documentado del socio; data/afirmaciones/09.csv:C-1032"
+      },
+      "correccion": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "aporte documentado del hospedador; aporte documentado del socio",
+        "claim_id": "C-2700",
+        "contenido_previo_sha256": "8f25fa3da3eb44da08c6040bc2bede91ea346f3e577a9ab95fe734a6e4839f0d",
+        "contenido_previo": "Hospedador: ETP9 y proteínas para controlar división; socio: funciones metabólicas y OCD ancestral transferida.",
+        "contenido_corregido_sha256": "1952f4a21f8b0280593c9019693f2e628c0f0a5e78ba9d2c4a08391b82a74bf7",
+        "contenido_corregido": "Hospedador: ETP9 controla la división del endosimbionte; ello no demuestra importación al interior bacteriano [C-1032]. Socio: S239 atribuye a Kinetoplastibacteria aportes de hemo [C-2919], purinas [C-2920], vitaminas [C-2921] y aminoácidos [C-2922], como síntesis de trabajos previos y no nuevos ensayos de flujo. EGT: recoge una transferencia documentada del gen OCD al núcleo; no es una medida de aporte metabólico actual [C-2923].",
+        "autor_correccion": "/root/inspeccion_relojes",
+        "evidencia_correccion": "docs/auditorias/EVIDENCIA_AUTOR_CONSUMIDORES_C1030_FASE2_2026-09-27.json"
+      },
+      "sha256_target_historico_json_lf": "cb6aa9cbbb5a3b8101aef2f18a5570d1716071d9ad62c1e26a03f64372de8d5e",
+      "sha256_correccion_json_lf": "3cc7722bc121397fb4ed55eae79d7d13ca0d504bc4b358744c7dcbe59840e003"
+    },
+    {
+      "target_historico": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "antigüedad estimada del inicio",
+        "contenido_sha256": "1436becb5ed6dc141426168eb9d3857e4595b1ee72e8eed4d56c00f157d5a0c0",
+        "contenido": "NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+        "afirmaciones_previas": "C-1987",
+        "claim_id": "C-2701",
+        "revisor_origen": "Codex D (segunda revisión independiente)",
+        "evidencia_dictamen": "La C de glosa solo declara cobertura parcial o huecos agregados del catálogo; no identifica literalmente este objeto, fila y campo ni todos los detalles de la celda. Cotejo: C-1987: La búsqueda BN-134 localizó antigüedad de inicio y tamaño genómico solo para subconjuntos del catálogo de asociaciones de la tabla 43, no para cada asociación bajo un método y comparando homogéneos. Localizadores: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:antigüedad estimada del inicio; data/auditoria/mapeo_celdas_afirmaciones.csv:data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv|6|antigüedad estimada del inicio; data/afirmaciones/15.csv:C-1987"
+      },
+      "correccion": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "antigüedad estimada del inicio",
+        "claim_id": "C-2701",
+        "contenido_previo_sha256": "1436becb5ed6dc141426168eb9d3857e4595b1ee72e8eed4d56c00f157d5a0c0",
+        "contenido_previo": "NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+        "contenido_corregido_sha256": "d739d277790dd48032e60185059aa915ad1648d310bd43067aceaa59183418cd",
+        "contenido_corregido": "Posiciones atribuidas sobre el origen ancestral, no fechas directas de captura de la pareja experimental: Cretácico tardío, probablemente, según la posición recogida por Alves et al. [C-2916]; alrededor de 40 a 120 millones de años según la recogida por Maurya et al. [C-2918]. No son dos dataciones nuevas, no se combinan y sus originales citados no se cotejaron en este lote.",
+        "autor_correccion": "/root/inspeccion_relojes",
+        "evidencia_correccion": "docs/auditorias/EVIDENCIA_AUTOR_CONSUMIDORES_C1030_FASE2_2026-09-27.json"
+      },
+      "sha256_target_historico_json_lf": "49f8def10ba367cd3671cb3e4240839ad3d5a4ecec62565f662004630532c01e",
+      "sha256_correccion_json_lf": "c2504b70c8f414c0bbf6b3a967e33da623a6ffc78b4f5552496fbe873e57931f"
+    },
+    {
+      "target_historico": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "transmisión",
+        "contenido_sha256": "509a0ba5bab9bcc727052bb36b44dc5a09772c78f6e1622ecf698d7443f2cc32",
+        "contenido": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-469]",
+        "afirmaciones_previas": "C-1029",
+        "claim_id": "C-2702",
+        "revisor_origen": "Codex D (segunda revisión independiente)",
+        "evidencia_dictamen": "La C describe la asociación o un rasgo positivo, pero la celda añade campos negativos (transmisión, genoma, EGT/importación, obligación, fecha o comparación) sin C literal. Cotejo: C-1029: La división de Kinetoplastibacterium está sincronizada con el ciclo celular de Angomonas deanei. Localizadores: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:transmisión; data/auditoria/mapeo_celdas_afirmaciones.csv:data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv|6|transmisión; data/afirmaciones/09.csv:C-1029 Corrección de autor v3: valor positivo retirado tras rerevisión; hueco nominal pendiente de nueva revisión independiente."
+      },
+      "correccion": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "transmisión",
+        "claim_id": "C-2702",
+        "contenido_previo_sha256": "509a0ba5bab9bcc727052bb36b44dc5a09772c78f6e1622ecf698d7443f2cc32",
+        "contenido_previo": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-469]",
+        "contenido_corregido_sha256": "929f73a8e9e5a21138e121b5fbba5d9cae12eb19f00ba2e14d8058107533cf8c",
+        "contenido_corregido": "En la reconstrucción de etapas del ciclo celular de A. deanei ATCC PRA-265 mediante >1000 células fijadas, cada célula hija contiene un endosimbionte al acabar la citocinesis; no es seguimiento de una misma célula viva ni ensayo de transmisión entre hospedadores [C-2927]. BN-469 conserva la consulta literal histórica, no demuestra ausencia biológica ni se usa como apoyo positivo.",
+        "autor_correccion": "/root/inspeccion_relojes",
+        "evidencia_correccion": "docs/auditorias/EVIDENCIA_AUTOR_CONSUMIDORES_C1030_FASE2_2026-09-27.json"
+      },
+      "sha256_target_historico_json_lf": "deed751327bc931c265668a6d0e7db1c5ef2ed7e14814ba807d9a0c6c8c62d80",
+      "sha256_correccion_json_lf": "cb06121e037b327286e83a5ffc83850a532c8b5d665e4736e0ced58d9bf37d6f"
+    },
+    {
+      "target_historico": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "EGT al núcleo; importación de proteínas de vuelta",
+        "contenido_sha256": "d0340472471a0ae79daa472703beea58fcbf7c02eaf64e8e8d2af6892e4254b5",
+        "contenido": "EGT: OCD al núcleo; importación: proteínas nucleares regresan para controlar división, pero OCD no fue detectada dentro del endosimbionte",
+        "afirmaciones_previas": "C-1033; C-1032",
+        "claim_id": "C-2703",
+        "revisor_origen": "Codex D (segunda revisión independiente)",
+        "evidencia_dictamen": "La C describe la asociación o un rasgo positivo, pero la celda añade campos negativos (transmisión, genoma, EGT/importación, obligación, fecha o comparación) sin C literal. Cotejo: C-1033: Un gen de ornitina ciclodeaminasa fue transferido desde el endosimbionte al núcleo de Angomonas. | C-1032: Una proteína nuclear denominada ETP9 controla la división del endosimbionte de Angomonas deanei. Localizadores: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:EGT al núcleo; importación de proteínas de vuelta; data/auditoria/mapeo_celdas_afirmaciones.csv:data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv|6|EGT al núcleo; importación de proteínas de vuelta; data/afirmaciones/09.csv:C-1033; data/afirmaciones/09.csv:C-1032"
+      },
+      "correccion": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "EGT al núcleo; importación de proteínas de vuelta",
+        "claim_id": "C-2703",
+        "contenido_previo_sha256": "d0340472471a0ae79daa472703beea58fcbf7c02eaf64e8e8d2af6892e4254b5",
+        "contenido_previo": "EGT: OCD al núcleo; importación: proteínas nucleares regresan para controlar división, pero OCD no fue detectada dentro del endosimbionte",
+        "contenido_corregido_sha256": "1823801f4db11f53184863596d504108ceaa97e749b0ce73b96fa41ae500ad1d",
+        "contenido_corregido": "EGT: S239 recoge una transferencia documentada de OCD al núcleo [C-2923]. La localización glicosomal [C-2924] y la no importación de OCD de vuelta [C-2925] son posiciones publicadas de su introducción, atribuida al ensayo previo cuyo texto completo no se recuperó. Para los componentes nucleares de división, S239 declara desconocida la penetración al periplasma [C-2926] y, separadamente, al citosol bacteriano [C-2931]; el anillo de localización no se convierte en demostración de retorno.",
+        "autor_correccion": "/root/inspeccion_relojes",
+        "evidencia_correccion": "docs/auditorias/EVIDENCIA_AUTOR_CONSUMIDORES_C1030_FASE2_2026-09-27.json"
+      },
+      "sha256_target_historico_json_lf": "3f0fe7f8b86ad29a231b9090ab8014b2c109d0f29e8e796998b7da54362b749e",
+      "sha256_correccion_json_lf": "c098c64d2cfa9acd2bc62970ce4a9910691da10036244ae09e82f06156789f35"
+    },
+    {
+      "target_historico": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "estado obligado, facultativo o reversible",
+        "contenido_sha256": "2d4b13290b06845503ea6f8ac27fbccf0f02d6660ebf3985358db1a9329ee655",
+        "contenido": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-470]",
+        "afirmaciones_previas": "C-1032; C-1029",
+        "claim_id": "C-2704",
+        "revisor_origen": "Codex D (segunda revisión independiente)",
+        "evidencia_dictamen": "La C describe la asociación o un rasgo positivo, pero la celda añade campos negativos (transmisión, genoma, EGT/importación, obligación, fecha o comparación) sin C literal. Cotejo: C-1032: Una proteína nuclear denominada ETP9 controla la división del endosimbionte de Angomonas deanei. | C-1029: La división de Kinetoplastibacterium está sincronizada con el ciclo celular de Angomonas deanei. Localizadores: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:estado obligado, facultativo o reversible; data/auditoria/mapeo_celdas_afirmaciones.csv:data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv|6|estado obligado, facultativo o reversible; data/afirmaciones/09.csv:C-1032; data/afirmaciones/09.csv:C-1029 Corrección de autor v3: valor positivo retirado tras rerevisión; hueco nominal pendiente de nueva revisión independiente."
+      },
+      "correccion": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "6",
+        "columna": "estado obligado, facultativo o reversible",
+        "claim_id": "C-2704",
+        "contenido_previo_sha256": "2d4b13290b06845503ea6f8ac27fbccf0f02d6660ebf3985358db1a9329ee655",
+        "contenido_previo": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-470]",
+        "contenido_corregido_sha256": "d337000609adf38dfe74744a6ee64979ec747d1e092aaac9b8d51e11d327e8f8",
+        "contenido_corregido": "Cepas distintas: ATCC 30969 aposimbiótica se mantuvo en BHI con hemina y suero de caballo [C-2928]. En ATCC PRA-265 falló el aislamiento/cultivo de mutantes etp9 que habían perdido el simbionte en los medios ensayados [C-2929]; S239 interpreta ese resultado como apoyo al carácter obligado del simbionte en esa cepa [C-2930]. No se generaliza a toda la especie ni se demuestra readquisición/reversibilidad. BN-470 conserva la consulta literal histórica.",
+        "autor_correccion": "/root/inspeccion_relojes",
+        "evidencia_correccion": "docs/auditorias/EVIDENCIA_AUTOR_CONSUMIDORES_C1030_FASE2_2026-09-27.json"
+      },
+      "sha256_target_historico_json_lf": "c1025bffb866666aaa0a4ccf68d450129f06e231160c79c909582be7525dd9e1",
+      "sha256_correccion_json_lf": "07d5be3096f71ee57819bb1d8f8de59cc57a4ff02b1ac4e4bbf729b5892824f5"
+    }
+  ],
+  "disposiciones_pendientes": [
+    {
+      "claim_id": "C-2702",
+      "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+      "fila": "6",
+      "columna": "transmisión",
+      "bn": "BN-469",
+      "sha256_residual": "a3b67580a2f736ba0b9c1ef5f204eb6392cdf0ef6ef2cd9f145fbbb6c737ef93",
+      "contenido_previo": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-469]",
+      "sha256_previo": "509a0ba5bab9bcc727052bb36b44dc5a09772c78f6e1622ecf698d7443f2cc32",
+      "contenido_nuevo": "En la reconstrucción de etapas del ciclo celular de A. deanei ATCC PRA-265 mediante >1000 células fijadas, cada célula hija contiene un endosimbionte al acabar la citocinesis; no es seguimiento de una misma célula viva ni ensayo de transmisión entre hospedadores [C-2927]. BN-469 conserva la consulta literal histórica, no demuestra ausencia biológica ni se usa como apoyo positivo.",
+      "sha256_nuevo": "929f73a8e9e5a21138e121b5fbba5d9cae12eb19f00ba2e14d8058107533cf8c",
+      "autor": "/root/inspeccion_relojes",
+      "fecha_utc": "2026-09-27T18:59:04Z",
+      "componentes": [
+        "reparto_endosimbionte_hijas_reconstruido",
+        "limite_celulas_fijadas_no_seguimiento",
+        "consulta_historica_no_ausencia"
+      ],
+      "limites_pendientes": "No seguimiento temporal individual ni transferencia entre hospedadores. No se usa BN como ausencia.",
+      "afirmaciones_soporte": {
+        "C-2927": "79034a754cea11400381f94e97100db243dd0f452ae0f2cab5b69771cfdafad8"
+      },
+      "artefactos_soporte": {
+        "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f"
+      },
+      "evidencia_autor": {
+        "ruta": "docs/auditorias/EVIDENCIA_AUTOR_CONSUMIDORES_C1030_FASE2_2026-09-27.json",
+        "sha256": "034d10899aac8ab66fca6e8fea1cbe2cc8598963a51f72991b48b4c18f5c0914"
+      },
+      "revision_independiente": null,
+      "identidad_fila": {
+        "caso ordenado por grado de integración": "Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*"
+      }
+    },
+    {
+      "claim_id": "C-2704",
+      "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+      "fila": "6",
+      "columna": "estado obligado, facultativo o reversible",
+      "bn": "BN-470",
+      "sha256_residual": "d2ab1434034a36374eeaa8c83af2c8a1e20160b8e145c99ef604a9fbe0c01ac9",
+      "contenido_previo": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-470]",
+      "sha256_previo": "2d4b13290b06845503ea6f8ac27fbccf0f02d6660ebf3985358db1a9329ee655",
+      "contenido_nuevo": "Cepas distintas: ATCC 30969 aposimbiótica se mantuvo en BHI con hemina y suero de caballo [C-2928]. En ATCC PRA-265 falló el aislamiento/cultivo de mutantes etp9 que habían perdido el simbionte en los medios ensayados [C-2929]; S239 interpreta ese resultado como apoyo al carácter obligado del simbionte en esa cepa [C-2930]. No se generaliza a toda la especie ni se demuestra readquisición/reversibilidad. BN-470 conserva la consulta literal histórica.",
+      "sha256_nuevo": "d337000609adf38dfe74744a6ee64979ec747d1e092aaac9b8d51e11d327e8f8",
+      "autor": "/root/inspeccion_relojes",
+      "fecha_utc": "2026-09-27T18:59:04Z",
+      "componentes": [
+        "cultivo_aposimbiotico_30969",
+        "fracaso_cultivo_mutantes_PRA265",
+        "interpretacion_dependencia_restringida_PRA265",
+        "limite_no_generalizar_ni_readquisicion",
+        "consulta_historica_no_ausencia"
+      ],
+      "limites_pendientes": "No generalización entre cepas ni demostración de readquisición/reversibilidad; no ausencia desde BN.",
+      "afirmaciones_soporte": {
+        "C-2928": "90c9362566425f7134abbb283509f52d26f085d4b5a27ed130e01848a082d01e",
+        "C-2929": "30af639deecbed99a6db261a64b835598da85db87dfaa009217bf895a94df1ba",
+        "C-2930": "ec87bf229fbd5894998a994086ae880892d21e4efd55ee97711d484b4d9d5030"
+      },
+      "artefactos_soporte": {
+        "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f"
+      },
+      "evidencia_autor": {
+        "ruta": "docs/auditorias/EVIDENCIA_AUTOR_CONSUMIDORES_C1030_FASE2_2026-09-27.json",
+        "sha256": "034d10899aac8ab66fca6e8fea1cbe2cc8598963a51f72991b48b4c18f5c0914"
+      },
+      "revision_independiente": null,
+      "identidad_fila": {
+        "caso ordenado por grado de integración": "Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*"
+      }
+    }
+  ],
+  "prosa_cambios": [
+    {
+      "ruta": "docs/secciones/010-09-9-asociacion-el-catalogo-de-desenlaces.md",
+      "antes": "Los genomas de Kinetoplastibacterium estudiados rondan 0,8 Mb y han perdido genes bacterianos de división. [C-1030; S237 resultados; S239 introducción; expresa]",
+      "despues": "Alves y colaboradores publicaron longitudes de 810–833 kbp para los cinco genomas de Kinetoplastibacterium secuenciados en su estudio. [C-2911; S237 §Results and Discussion → Overall Genomic Content, segundo párrafo: «being between 810 and 833 kbp in length»; S237 §Materials and Methods → Genome Sequencing and Analysis, and Gene Calling and Annotation, primer párrafo; expresa]\n\nMaurya y colaboradores interpretan una pérdida de casi todo el divisoma en los Kinetoplastibacteria de su análisis. [C-2912; S239 §DISCUSSION → Gene losses in Kinetoplastibacteria imply loss of autonomous division capacity, primer párrafo: «the divisome is nearly completely lost in the Kinetoplastibacteria» y «loss of the nearly entire core divisome appears to have occurred»; S239 §RESULTS → Kinetoplastibacteria lack most essential bacterial cell division genes, quinto párrafo: «almost all core divisome proteins besides FtsZ are missing»; expresa]\n\nS237 identifica a Candidatus Kinetoplastibacterium crithidii como endosimbionte de Angomonas deanei en el muestreo de Alves y colaboradores. [C-2913; S237 §Introduction, cuarto párrafo, lista de cinco simbiontes y hospedadores terminada en «respectively»; S237 §Materials and Methods → Organisms and Growth Conditions, primer párrafo; expresa]\n\nAlves y colaboradores seleccionaron Achromobacter xylosoxidans como representante de vida libre de Alcaligenaceae para la comparación genómica. [C-2914; S237 §Introduction, cuarto párrafo: «a free-living representative in the family»; expresa]\n\nAlves y colaboradores publicaron un tamaño genómico de 7.36 Mbp para Achromobacter xylosoxidans en su comparación. [C-2915; S237 §Results and Discussion → Overall Genomic Content, tercer párrafo: «a 7.36 Mbp genome»; S237 Table 1, nota a: «numbers include plasmid-located sequences»; requiere inspección humana; expresa]\n\nAlves y colaboradores sitúan probablemente en el Cretácico tardío la asociación ancestral entre tripanosomátidos y Betaproteobacteria, según trabajos previos. [C-2916; S237 §Results and Discussion → Overall Genomic Content, primer párrafo: «As previously suggested» y «was probably the result of a single event that occurred in the late Cretaceous Period», con citas a Du et al. 1994 y Teixeira et al. 2011; expresa]\n\nLa fila Genome length de la Table 1 de S237 consigna el literal «821,932» en la columna CKcri, correspondiente a Candidatus Kinetoplastibacterium crithidii. [C-2917; S237 §Results and Discussion → Overall Genomic Content, Table 1 Comparative Genome Statistics, fila Genome length, columna CKcri y nota de abreviaturas; requiere inspección humana; expresa]\n\nMaurya y colaboradores recogen una edad aproximada de 40 a 120 millones de años para el origen de la endosimbiosis de Kinetoplastibacteria. [C-2918; S239 §INTRODUCTION, párrafo 4: «likely originated from a single endosymbiosis event around 40 to 120 million years ago», con cita a Du et al. 1994; expresa]",
+      "sha256_antes_utf8_lf": "62bccaac1d57a96bbc6784bb29fd50c80869b9aa80a34a812c9fd28cd35e7455",
+      "sha256_despues_utf8_lf": "f2ab1ee0d841be4ba76a67bec3849d1f4e8dc2ae28de28b802099f1e8d0fa6dd"
+    },
+    {
+      "ruta": "docs/secciones/010-09-9-asociacion-el-catalogo-de-desenlaces.md",
+      "antes": "**Mecanismo del corredor: control hospedador de la división endosimbionte.** [C-1028–C-1035] Caso: *Angomonas deanei*–*Kinetoplastibacterium*. [C-1028–C-1035] La ficha nominal única es la quinta fila y enlaza C-1028–C-1035.",
+      "despues": "**Mecanismo del corredor: control hospedador de la división endosimbionte.** [C-1032; S239 §DISCUSSION → ETP9 is a nucleus-encoded effector essential for endosymbiont division, párrafos 1–2] Caso muestreado por Alves et al.: *Angomonas deanei*–*Candidatus Kinetoplastibacterium crithidii*. [C-2913; S237 §Introduction, párrafo 4] La ficha comparativa conserva las distinciones entre muestreo genómico, cepas experimentales y posiciones publicadas. [C-2911; C-2913; C-2927; C-2928; C-2930; glosa documental]",
+      "sha256_antes_utf8_lf": "0b8e69ca22dd2fdb409a8bc376252d05a3bd8b53b58be5012a9e522fd3f49fdb",
+      "sha256_despues_utf8_lf": "9265ff94130297ee491a97aba7c8288fe63f98b646fa87ffdb6ba63ba8fc539d"
+    },
+    {
+      "ruta": "docs/secciones/010-09-9-asociacion-el-catalogo-de-desenlaces.md",
+      "antes": "Una proteína nuclear denominada ETP9 controla la división del endosimbionte de Angomonas deanei. [C-1032; S239 resumen y resultados; expresa]",
+      "despues": "Una proteína nuclear denominada ETP9 controla la división del endosimbionte de Angomonas deanei. [C-1032; S239 §DISCUSSION → ETP9 is a nucleus-encoded effector essential for endosymbiont division, párrafos 1–2: «ETP9 as a nuclear effector protein that is essential for endosymbiont division»; §RESULTS → ETP9 knockdowns resulted in filamentous endosymbionts in distorted host cells, párrafos 1–3; expresa]",
+      "sha256_antes_utf8_lf": "b7b426aa201f7d2f3af9690bffdbfe255cea7747e96312a846fc6f5a6f730d4c",
+      "sha256_despues_utf8_lf": "2d21b0b497e5c74b185c9484a245bafe6417213c543f015023b6292db109e7fe"
+    },
+    {
+      "ruta": "docs/secciones/010-09-9-asociacion-el-catalogo-de-desenlaces.md",
+      "antes": "La proteína OCD transferida se localiza en el glicosoma y no fue detectada dentro del endosimbionte. [C-1034; S238 resultados; expresa]",
+      "despues": "Maurya y colaboradores recogen la localización glicosomal de la proteína OCD de origen endosimbiótico en Angomonas deanei. [C-2924; S239 §INTRODUCTION, párrafo 3: «has acquired glycosomal localization», referencia 25 (Morales et al. 2023); expresa]\n\nMaurya y colaboradores indican que la proteína OCD de origen endosimbiótico no se importa de vuelta al endosimbionte de Angomonas deanei. [C-2925; S239 §INTRODUCTION, párrafo 3: «is not imported back into the endosymbiont», referencia 25 (Morales et al. 2023); expresa]",
+      "sha256_antes_utf8_lf": "675755e5099d29af8f218b0f730c9875cf6e203443a0941cafb8fde260bdefe8",
+      "sha256_despues_utf8_lf": "c1bf85a0fbceeeaa10e56e22d37f08657d22ea1d9d382e940872ae15121117b4"
+    },
+    {
+      "ruta": "docs/secciones/010-09-9-asociacion-el-catalogo-de-desenlaces.md",
+      "antes": "La transferencia de un gen no implica que su producto regrese al compartimento donante. [C-1035; S238; sintesis(C-1033, C-1034)]",
+      "despues": "La transferencia de un gen no implica que su producto regrese al compartimento donante. [C-1035; n/a; dependencias canónicas C-2923; C-2925; sintesis(C-2923, C-2925)]\n\nMaurya y colaboradores atribuyen a Kinetoplastibacteria el aporte de hemo al hospedador flagelado. [C-2919; S239 §INTRODUCTION, párrafo 3: «supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids», referencias 21–24; expresa]\n\nMaurya y colaboradores atribuyen a Kinetoplastibacteria el aporte de purinas al hospedador flagelado. [C-2920; S239 §INTRODUCTION, párrafo 3: «supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids», referencias 21–24; expresa]\n\nMaurya y colaboradores atribuyen a Kinetoplastibacteria el aporte de vitaminas al hospedador flagelado. [C-2921; S239 §INTRODUCTION, párrafo 3: «supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids», referencias 21–24; expresa]\n\nMaurya y colaboradores atribuyen a Kinetoplastibacteria el aporte de aminoácidos al hospedador flagelado. [C-2922; S239 §INTRODUCTION, párrafo 3: «supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids», referencias 21–24; expresa]\n\nMaurya y colaboradores recogen una transferencia documentada de un gen de ornitina ciclodeaminasa desde el endosimbionte al núcleo de Angomonas deanei. [C-2923; S239 §INTRODUCTION, párrafo 3: «a single transfer of an endosymbiont gene to the nucleus has been documented» y «the gene product, an ornithine cyclodeaminase», referencia 22; expresa]\n\nMaurya y colaboradores declaran desconocido si los componentes nucleares de la maquinaria de división penetran en el periplasma del endosimbionte. [C-2926; S239 §DISCUSSION → Kinetoplastibacteria are in the gray zone between endosymbiont and organelle, párrafo 1: «Whether the nucleus-encoded components interact with the endosymbiont exclusively from the outside, as assumed for ETP9, or penetrate also into the periplasm (possibly the predicted PG hydrolase ETP7) or the bacterial cytosol is currently unknown»; expresa]\n\nMaurya y colaboradores declaran desconocido si los componentes nucleares de la maquinaria de división penetran en el citosol del endosimbionte. [C-2931; S239 §DISCUSSION → Kinetoplastibacteria are in the gray zone between endosymbiont and organelle, párrafo 1: «Whether the nucleus-encoded components interact with the endosymbiont exclusively from the outside, as assumed for ETP9, or penetrate also into the periplasm (possibly the predicted PG hydrolase ETP7) or the bacterial cytosol is currently unknown»; expresa]\n\nEn la reconstrucción del ciclo celular de Angomonas deanei de Maurya y colaboradores, cada célula hija contiene un endosimbionte al finalizar la citocinesis. [C-2927; S239 §RESULTS → FtsZ and ETP9 show cell cycle–dependent localization at the ESDS, párrafos 1–2: «reconstructed from epifluorescence microscopic analysis of >1000 fixed cells» y «At the end of this process, both protist cells contain one nucleus, one kinetoplast, and one endosymbiont again»; S239 §MATERIALS AND METHODS → Microbial strains and growth conditions, párrafo 1; expresa]\n\nMaurya y colaboradores mantuvieron la cepa aposimbiótica Angomonas deanei ATCC 30969 en medio BHI suplementado con hemina y suero de caballo. [C-2928; S239 §RESULTS → Symbiotic cells with reduced ETP9 levels show a weak division phenotype, párrafo 2: «it can be maintained in brain heart infusion (BHI) medium containing hemin and horse serum»; S239 §MATERIALS AND METHODS → Microbial strains and growth conditions, párrafo 1; expresa]\n\nLos intentos de Maurya y colaboradores de aislar y cultivar mutantes heterocigotos etp9 de Angomonas deanei ATCC PRA-265 que habían perdido el endosimbionte fallaron en los medios ensayados. [C-2929; S239 §RESULTS → Symbiotic cells with reduced ETP9 levels show a weak division phenotype, párrafo 6: «All attempts to isolate and cultivate heterozygous etp9 deletion mutants that lost the endosymbiont by limiting dilutions» y «failed»; S239 §MATERIALS AND METHODS → Microbial strains and growth conditions, párrafo 1; expresa]\n\nMaurya y colaboradores interpretan sus ensayos como apoyo adicional al carácter obligado del endosimbionte en Angomonas deanei ATCC PRA-265. [C-2930; S239 §RESULTS → Symbiotic cells with reduced ETP9 levels show a weak division phenotype, párrafo 6: «further supporting the obligate nature of the endosymbiont in A. deanei strain ATCC-PRA 265»; párrafos 1–2; expresa]",
+      "sha256_antes_utf8_lf": "0b5a5862e6c93c2c213039e611adcd0b5343fc6907ac15c58587aad72a9ef37e",
+      "sha256_despues_utf8_lf": "c26ca029ec10add14a20f9a5f5650186e6b87bb0e0c1f826fd27212e1a938cf2"
+    }
+  ],
+  "vista_documental_retiradas": {
+    "destino": "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md, §0.0.4",
+    "operacion": "append de frases literales de las siete retiradas con [C-id; glosa documental], después de la vista de quince sucesiones ya preparada por raíz; no sobrescribir la sección",
+    "lineas": [
+      "La clave C-1030 se conserva como registro de retirada por sucesión; sus dos proposiciones se registran separadamente en C-2911 y C-2912. [C-1030; glosa documental]",
+      "La clave C-1034 se conserva como registro de retirada por sucesión; su contenido operativo se sustituye por C-2924; C-2925. [C-1034; glosa documental]",
+      "La clave C-2700 se conserva como registro de retirada por sucesión; su contenido operativo se sustituye por C-1032; C-2919; C-2920; C-2921; C-2922; C-2923. [C-2700; glosa documental]",
+      "La clave C-2701 se conserva como registro de retirada por sucesión; su contenido operativo se sustituye por C-2916; C-2918. [C-2701; glosa documental]",
+      "La clave C-2702 se conserva como registro de retirada por sucesión; su contenido operativo se sustituye por C-2927. [C-2702; glosa documental]",
+      "La clave C-2703 se conserva como registro de retirada por sucesión; su contenido operativo se sustituye por C-2923; C-2925; C-2926; C-2931. [C-2703; glosa documental]",
+      "La clave C-2704 se conserva como registro de retirada por sucesión; su contenido operativo se sustituye por C-2928; C-2929; C-2930. [C-2704; glosa documental]"
+    ]
+  },
+  "reservas": {
+    "usadas": "C-2911–C-2931",
+    "libres": "C-2932–C-2940"
+  },
+  "dictamen_autoral": "Propuesta motivada por lectura primaria local y resultados independientes de fase1; NO constituye aprobación independiente ni cierre del lote. Se solicita adjudicación por objeto, con especial revisión de fuentes introductorias y distinción entre observación, reconstrucción y apoyo a dependencia.",
+  "fase1_cambios_delimitados": [
+    "C2916: periodo nominal → intervalo temporal nominal en Motivo; no cambio de edad.",
+    "C2917: apartado contenedor añadido y Motivo explícito de constancia documental; nueva F con campo ausente honesto.",
+    "F2915: comparación publicada, sin atribuir secuenciación del comparando a S237.",
+    "B: FtsZ proteína; divisoma maquinaria de división bacteriana.",
+    "D2916: intervalo temporal nominal; no clasificación ICS inventada.",
+    "C1030 retirada fase1 conservada exactamente; no sustituye más que sus dos proposiciones."
+  ],
+  "B_limites": {
+    "divisoma": "La primera mención prospectiva es documental en el Motivo del registro retirado C1030. B sólo indexa la aparición textual; no la usa como evidencia científica. La proposición científica está en C2912."
+  },
+  "A_correcciones": [
+    {
+      "ruta": "data/apendices/A_fuentes.csv",
+      "antes": {
+        "clave": "S237",
+        "autores": "Alves et al.",
+        "año": "2013",
+        "título": "Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastibacterium, the Betaproteobacterial Endosymbionts of Strigomonas and Angomonas",
+        "publicación o repositorio": "Genome Biology and Evolution 5:338–350",
+        "DOI en forma https://doi.org/10.xxxx/... o URL resoluble si no hay DOI": "https://doi.org/10.1093/gbe/evt012",
+        "tipo": "investigación primaria",
+        "notas de calidad": "Genomas completos de endosimbiontes de tripanosomátidos. [USO EN UNA SOLA C] C-1030.",
+        "fecha de consulta": "2026-08-08"
+      },
+      "despues": {
+        "clave": "S237",
+        "autores": "Alves et al.",
+        "año": "2013",
+        "título": "Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastibacterium, the Betaproteobacterial Endosymbionts of Strigomonas and Angomonas",
+        "publicación o repositorio": "Genome Biology and Evolution 5:338–350",
+        "DOI en forma https://doi.org/10.xxxx/... o URL resoluble si no hay DOI": "https://doi.org/10.1093/gbe/evt012",
+        "tipo": "investigación primaria",
+        "notas de calidad": "Genomas completos de cinco endosimbiontes de tripanosomátidos y comparación con genomas citados. El valor grupal810–833kbp no es medida individual de CKcri; Table1 no imprime unidad en Genome length. [SOPORTE ÚNICO] Es la única fuente citada por 6 afirmaciones en el estado prospectivo de este lote; no se confunde uso de fuente con validación de cada C.",
+        "fecha de consulta": "2026-09-27"
+      },
+      "sha256_antes_json_lf": "cb85b8f02e0c0e866b15e805fb090d79d75abb37ed6dbbc999bc52a714877e13",
+      "sha256_despues_json_lf": "323f9d0d6c15cb65c8236940b90d117fce498b6e373e8c293b45ebeac8e4e4d8"
+    },
+    {
+      "ruta": "data/apendices/A_fuentes.csv",
+      "antes": {
+        "clave": "S238",
+        "autores": "Morales et al.",
+        "año": "2023",
+        "título": "Host-symbiont interactions in Angomonas deanei include the evolution of a host-derived dynamin ring around the endosymbiont division site",
+        "publicación o repositorio": "Current Biology 33:28–40.e7",
+        "DOI en forma https://doi.org/10.xxxx/... o URL resoluble si no hay DOI": "https://doi.org/10.1016/j.cub.2022.11.020",
+        "tipo": "investigación primaria",
+        "notas de calidad": "Proteómica subcelular y localización de proteínas nucleares dirigidas al endosimbionte. [SOPORTE ÚNICO] En el corte inicial es la única fuente citada por 6 afirmaciones; la condición se calcula por afirmación y no significa que la fuente se use una sola vez.",
+        "fecha de consulta": "2026-08-08"
+      },
+      "despues": {
+        "clave": "S238",
+        "autores": "Morales et al.",
+        "año": "2023",
+        "título": "Host-symbiont interactions in Angomonas deanei include the evolution of a host-derived dynamin ring around the endosymbiont division site",
+        "publicación o repositorio": "Current Biology 33:28–40.e7",
+        "DOI en forma https://doi.org/10.xxxx/... o URL resoluble si no hay DOI": "https://doi.org/10.1016/j.cub.2022.11.020",
+        "tipo": "investigación primaria",
+        "notas de calidad": "Proteómica subcelular y localización de proteínas nucleares dirigidas al endosimbionte. En este lote se recuperaron el resumen y metadatos editoriales, no el texto completo; no se recertifican sus resultados no leídos. [SOPORTE ÚNICO] Es la única fuente citada por 4 afirmaciones en el estado prospectivo de este lote.",
+        "fecha de consulta": "2026-09-27"
+      },
+      "sha256_antes_json_lf": "c7f2b89879355e587898df0690adf8a42f20d700cc783b43621a963a4774f33a",
+      "sha256_despues_json_lf": "aabca0a192dd76ea8e17115c6bebb68f4a1a5a89bcc4e31d9a9ac72ee01624ac"
+    },
+    {
+      "ruta": "data/apendices/A_fuentes.csv",
+      "antes": {
+        "clave": "S239",
+        "autores": "Maurya et al.",
+        "año": "2025",
+        "título": "A nucleus-encoded dynamin-like protein controls endosymbiont division in the trypanosomatid Angomonas deanei",
+        "publicación o repositorio": "Science Advances",
+        "DOI en forma https://doi.org/10.xxxx/... o URL resoluble si no hay DOI": "https://doi.org/10.1126/sciadv.adp8518",
+        "tipo": "investigación primaria",
+        "notas de calidad": "Intervención genética sobre una proteína del hospedador que controla la división bacteriana. [SOPORTE ÚNICO] En el corte inicial es la única fuente citada por 1 afirmación; la condición se calcula por afirmación y no significa que la fuente se use una sola vez.",
+        "fecha de consulta": "2026-08-08"
+      },
+      "despues": {
+        "clave": "S239",
+        "autores": "Maurya et al.",
+        "año": "2025",
+        "título": "A nucleus-encoded dynamin-like protein controls endosymbiont division in the trypanosomatid Angomonas deanei",
+        "publicación o repositorio": "Science Advances",
+        "DOI en forma https://doi.org/10.xxxx/... o URL resoluble si no hay DOI": "https://doi.org/10.1126/sciadv.adp8518",
+        "tipo": "investigación primaria",
+        "notas de calidad": "Intervención genética sobre ETP9, reconstrucción de fases con células fijadas y ensayos de cepas PRA-265/30969. Se distinguen resultados propios de las posiciones introductorias atribuidas a trabajos previos. [SOPORTE ÚNICO] Es la única fuente citada por 16 afirmaciones en el estado prospectivo de este lote.",
+        "fecha de consulta": "2026-09-27"
+      },
+      "sha256_antes_json_lf": "f1ddf9f440100366b3dd1f737324461e1c4c4ca3dd67e56b0c5f3ac9db613fd4",
+      "sha256_despues_json_lf": "36555f8f91b44e9f0bedc6c5730cc1cdcc7b9956a6f54e56d0ce1ee49e953033"
+    }
+  ],
+  "pruebas_autorales_pendientes": [
+    "Revisión científica y editorial ajena por objeto; las verificaciones autorales de integridad no la sustituyen.",
+    "Adjudicación ajena de mapeos y disposiciones. No se ejecuta build canónico con propuestas sin firmas."
+  ],
+  "huellas_anexos": {
+    "F_propuestas": [
+      "b14b06fcda07b59cbb82d27685a2b1cc760047fafb8de0f5ce79a678ff9bbd01",
+      "ceef99f30f7900b4b8f7be7b2a18c17eb15a9fb333c50375779a236b2a07a7b8",
+      "2cac52a09d0491e30530f56cf1462378e070307143c94594015f4488216257eb",
+      "e519743c994593c4f5e327bc5edac03023d651a24851f0e201b8337264d79a88",
+      "59f2903ae51fb06fce199b95109a9307cc35085da34d67d861f2f9efcf4a82e7",
+      "8cf0429fbedb2ad551a997e6471e430938989f4805557e6aebbc6e8e21e3e83e",
+      "d085f1c91a9e02043e189243f279b70965798c0f6325cde292dd164676098ec9",
+      "505efbae806aa46556ed280d84dd64e35a766bb51da90a8f29603d8a21e2e39b"
+    ],
+    "D_propuestas": [
+      "30a1072e391afd240600807252855f72ab4dda6552cdcb923ea993557790b24b",
+      "92f25ac453b3f0b55b912c4873fc1840696976ebe0bfac2a0b4f494e6ec6fc8f"
+    ],
+    "B_altas_propuestas": [
+      "42e7319b277993cb7ce9ecb22a65274df44186b234f69c5362e2585d71324894",
+      "e408fe9b139cfb052c8665382a87f78a5991e074422463d099d4e379db21d555",
+      "d625823123d533017c4e52bfff729adb3659c2b795a544c2a70b96c54aa9e56d",
+      "1dc2bc80f5117183a99f82ed89805ed695712825a01a2476202e71315f95a5cc",
+      "bf32c7639c8b6e4c974d1463e709e4fcc049a76b13ce9ab3b5aadb22a1e18bc9",
+      "66ce29f08b7aae14d91a86523446aff6cc220c533202f7a0ba13610781a68385",
+      "cf12566eef7eadd603280b46db753cd2b2606e6b4df708a6ac462d138ba6e8d5",
+      "8c82ea11be1fed500be4eaa3319813e528bd85b84d560ebeb4f6be4179bcaf6c",
+      "4bd7b6d458ff9d493ca89d50ee21c50b9a6693c26aa5749e2b3d965cce065142",
+      "4007aa687dc0a689deec6530b13c7c25fa8dd0879aeab05e6d277b65cd258ff7",
+      "fc172eedd562e7bb563a2b6df7d9debddfe21ac3708ba09680b13a2606eb30b7",
+      "967ffc5a77ce68d133eff41e9b02fcda62205460859229fc84769853783b6cd0",
+      "8206dbe24a86554dab1eaff10be35823d127711a6d577140d1af95d66deb8484",
+      "68a84ada5e3d4bd772bf05cd588bb88bba6e70ae8189659a533f33cf475cd3e1",
+      "4c3c4f07cb69d3f285a921c137e23739efb5eb5897ca40af4062246104fabd81",
+      "2ad15def741b8856e959d7930d8e019e6986f81c93b769aabb3581df9625a071",
+      "6c937c782b1deab36ec66476c121251f63a469007ad306d1d9afb483ee80b0e6",
+      "9675e96fb6d80ac33b3a0f5651d43d5ec30551fb1ed19ea7b44174cf528882fc",
+      "11f3e4cadd16ccfa33d90866aa9caadc39889ddb3c97f3756a3394976ddfc12b",
+      "e12d1478ede6ec9c917c7768d06c3cc16e73ac08d560c957a94e4a7b501301d2",
+      "91b889b0873943b7204f53f4240c89076885578dad3a53239b6a7ca23ec52b49",
+      "35347175277c555936e997efc9321c41205aeb7f78b2759747de1a5c49b66da0",
+      "eddddb060b89530a4d37d4314a2893b70f2dbef2e73083c6ccdc7ffdcb59ec7c",
+      "e489ea045f3f0ef64f3d775c83062ba29eda0227bcc3d7a55a38c29b27d06317",
+      "e558ee7dc1fd991b5d80773db40f9b9878a81ea3fcdc647b1bbb7be7952bef08",
+      "b1ecc4bc262fba10bcb2e08216ce29492228c20a8fb9b79b5cbe2185f586a74e",
+      "28e0d151d9f7b176432e507ed93ffdf0d4271185c708b0bfab0c2f6733a40e42",
+      "850e2c27c083da397ee3fe08bdc77703b329be3534c52b979b0dd153bf9bb49f",
+      "8e6612fa887b3f8e9a7607dca84a770163711bf171889c21fcab51641ea4f016",
+      "665a16f08711cee2ede303834ad2dd6f4ec42388393a471fff0e475494e95581",
+      "019618846c5fbb0052bd3b286dc9698e59b6b050a55f87d2e8e3e4755cb4f6da",
+      "857d3e86fcb0231420250cb70b62e66bf16b931a4628c29108e5520283fa7c44",
+      "c446a6a76a82aad5a895c4870cc33a6489b21c7ac9f5248e81b889b956a55473"
+    ]
+  },
+  "huella_F_retirada_json_lf": "752c86302e67f7db231196db04dc6f965dc7223d1ec5c865b80f7ef9a0d7a87a",
+  "normalizaciones": {
+    "fila": "JSON UTF-8 claves ordenadas; ensure_ascii=False; separadores compactos; LF final",
+    "celda": "blancos normalizados; UTF-8; LF final",
+    "pasaje": "ver evidencia primaria, texto XML con blancos normalizados sin LF",
+    "historia": "CSV de 12 campos en orden canónico; QUOTE_ALL; UTF-8; LF"
+  }
+}

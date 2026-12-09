@@ -1,0 +1,2348 @@
+{
+  "tipo": "COTEJO_INDEPENDIENTE_CONSUMIDORES_C1030_FASE2_NO_CIERRE_GLOBAL",
+  "revisor": "/root/verificacion_fuentes_nuevas",
+  "inicio_utc": "2026-09-27T19:10:10Z",
+  "fin_utc": "2026-09-27T19:10:13Z",
+  "propuesta_sha256": "7118316febd8575887fa98609996fafa4e3757a38c452b70f7ee97be6d354fc3",
+  "fixture_sha256": "c0fb53d6443d1d8ef2c33012d54110a32a5a4ff2eba268471bcf21b003a9192c",
+  "entradas_sha256": {
+    "docs/auditorias/PROPUESTA_AUTOR_CONSUMIDORES_C1030_FASE2_2026-09-27.json": "7118316febd8575887fa98609996fafa4e3757a38c452b70f7ee97be6d354fc3",
+    "data/afirmaciones/09.csv": "7ec957bfd4da870da206afd0b92374608e9b83de2502a2406eec642706f27029",
+    "data/afirmaciones/15.csv": "5a1f0e29b6c3eb3bcc0ee524728336cf1df157e1b814304e101222c2ed69f25b",
+    "data/apendices/A_fuentes.csv": "39b64fbd736232ad4df24f0c20cb960f56f089624126f87f835f0bd768a27f85",
+    "data/apendices/B_entidades.csv": "3ce227040a6434278089ac585af06c379ba8cb7257a92282679914fef15fab49",
+    "data/apendices/C_eventos.csv": "18a99c58b691248347ae5218e74393a736eade54a93b7ee3888f15a643caf34b",
+    "data/apendices/D_fechas.csv": "b665a6731127fa11fde0eec87be6c9285cfd56f35bff8ef18a12be5ba5bfab17",
+    "data/apendices/F_magnitudes.csv": "2108bd3fd8e6aac0b58ae80a739580c75af8e0539e41ff9826dcb2faf509316b",
+    "data/auditoria/mapeo_celdas_afirmaciones.csv": "bea4829aa9be16f892def0cb6dbff7de0f9711d7e8a330ef2e28fad3be185219",
+    "data/auditoria/requisitos_disposiciones.csv": "c04218f8e9ae6ca619382cb6ff43767cd1ec2c1be7244e755cc729a6d7172bd8",
+    "data/auditoria/sucesiones_afirmaciones.csv": "5ab7ebc2ad92eb713f39debd4a0048c0b38a849437b1d7c345bf2802589a6027",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+    "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv": "09f4cd90cb615f60edcb2de8752aa1d9e57a31c521d5f27cbff84788a591d983",
+    "docs/secciones/010-09-9-asociacion-el-catalogo-de-desenlaces.md": "afeca32ba70d088f72aea377bdefccbec2e3bc9171e8d39fba2956a2810d3c7a",
+    "docs/auditorias/PROPUESTA_AUTOR_PARTICION_C1030_S237_S239_FASE1_2026-09-27.json": "d333f9c29e33e57bb053eda3fa7eb085e2987582296dc736de1168e0d70ee329",
+    "docs/auditorias/REVISION_INDEPENDIENTE_NUCLEO_C1030_FASE1_2026-09-27.json": "d0fcff2fee97755fab529b671db6638cc45b3c67ad746de6dadd8194c5f9b1a9",
+    "docs/auditorias/EVIDENCIA_AUTOR_CONSUMIDORES_C1030_FASE2_2026-09-27.json": "034d10899aac8ab66fca6e8fea1cbe2cc8598963a51f72991b48b4c18f5c0914",
+    "scripts/build_content_trace.py": "f6f808cf1102901616ca8e77984f4c4e5db11493d902169b0e35ca334f1f3854",
+    "scripts/residual_semantic_dispositions.py": "222a9dd383dc904a08ccb881fd8122abd9b337e24a062e0b5c84cc32b3a593d4",
+    "data/afirmaciones/00.csv": "f50b35b608ae2fc64719c64c83a5bac8c07b0ab4e0aed44a69e2aef326f53ebf",
+    "data/afirmaciones/01.csv": "38de749941d4f51521128aeda668bf763cee96cdb513fd3a6636e2c95bc6cd81",
+    "data/afirmaciones/02.csv": "123e3d0fab797c360f3dd42acaeaf13e13d04303e133aa865a9ded6930161e96",
+    "data/afirmaciones/03.csv": "505032b2984240f59946c1c9fdbd1f2e7c73608a6bce1ff9d79d02a25630302a",
+    "data/afirmaciones/04.csv": "d7a20a2ef232c72fc8ad30a48b4f32db74d70ffd0c055a4518f9fff5b2a4aa70",
+    "data/afirmaciones/05.csv": "9e729fabdb7357cf6af1089b70f0887563d32c44ff3df933aba9fdd5ad91b29d",
+    "data/afirmaciones/06.csv": "864b16d4e79c51d8a9df1d29fb91de585aeb0ae902a0a7faf85582cae065e902",
+    "data/afirmaciones/07.csv": "8c129adcd24e778637936a7f8f7f10f941120ce3a109363b2b071033dc2bdea7",
+    "data/afirmaciones/08.csv": "1a23e72fcc1061e9a7cfe28c68f8d922e8f7d852e220852e882e0e4db064f306",
+    "data/afirmaciones/10.csv": "2293d4e86dba99c1374537ba31b7579e0b26a2979fc42e11c39a2f0c55202585",
+    "data/afirmaciones/11.csv": "d9c744bd6293f9c5128d5667e79dbc49ff645bcdd78202ba7a9fe2a31aa2ee02",
+    "data/afirmaciones/12.csv": "36d732a921fb49df6485e6881c4a53f6636a55f728db9cef2a10ede755018781",
+    "data/afirmaciones/13.csv": "e20339ab8c8120d8b3a179790ee5008f0d2786a9685ffe14a7e5b9ec0e8862eb",
+    "data/afirmaciones/14.csv": "251b70fc87f3a748113c5edef2360e7cad06bef8c34f3ebb0515b4e7d586b207",
+    "data/auditoria/residuales_trazabilidad_no_conformes_v3.csv": "8a33be0a189a42fe8a6c4b14ae5e36aa8df9da89aa312c045c6fd99de3c3f355",
+    "data/busquedas_negativas/15_5_15-5-asociacion-integracion-y-transferencia.csv": "ec0c8acfcbfba10a62d7f71715850f58530ca1b0284a75b897c6a5bd5a4be1c3",
+    "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+    "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml": "de1bae161ed09fc8e1930bc529114213272d7513fea484c3b9869305f8620021",
+    "data/apendices/E_hipotesis.csv": "63db374ae20cd249cad54b63379a4828f361137be148ca70091bcae003da0e80",
+    "data/auditoria/integracion_material_g.csv": "074954cc5ca1c763e018a9e65212df569534250fab0f8c8a04987339b5144610"
+  },
+  "total": 368,
+  "fallos": [],
+  "comprobaciones": [
+    {
+      "id": "propuesta_fija",
+      "pass": true
+    },
+    {
+      "id": "snapshot:data/afirmaciones/09.csv",
+      "pass": true
+    },
+    {
+      "id": "snapshot:data/afirmaciones/15.csv",
+      "pass": true
+    },
+    {
+      "id": "snapshot:data/apendices/A_fuentes.csv",
+      "pass": true
+    },
+    {
+      "id": "snapshot:data/apendices/B_entidades.csv",
+      "pass": true
+    },
+    {
+      "id": "snapshot:data/apendices/C_eventos.csv",
+      "pass": true
+    },
+    {
+      "id": "snapshot:data/apendices/D_fechas.csv",
+      "pass": true
+    },
+    {
+      "id": "snapshot:data/apendices/F_magnitudes.csv",
+      "pass": true
+    },
+    {
+      "id": "snapshot:data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "pass": true
+    },
+    {
+      "id": "snapshot:data/auditoria/requisitos_disposiciones.csv",
+      "pass": true
+    },
+    {
+      "id": "snapshot:data/auditoria/sucesiones_afirmaciones.csv",
+      "pass": true
+    },
+    {
+      "id": "snapshot:data/auditoria/celdas_no_conformes_trazabilidad_v2.csv",
+      "pass": true
+    },
+    {
+      "id": "snapshot:data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+      "pass": true
+    },
+    {
+      "id": "snapshot:docs/secciones/010-09-9-asociacion-el-catalogo-de-desenlaces.md",
+      "pass": true
+    },
+    {
+      "id": "referencia:docs/auditorias/PROPUESTA_AUTOR_PARTICION_C1030_S237_S239_FASE1_2026-09-27.json",
+      "pass": true
+    },
+    {
+      "id": "referencia:docs/auditorias/REVISION_INDEPENDIENTE_NUCLEO_C1030_FASE1_2026-09-27.json",
+      "pass": true
+    },
+    {
+      "id": "referencia:docs/auditorias/EVIDENCIA_AUTOR_CONSUMIDORES_C1030_FASE2_2026-09-27.json",
+      "pass": true
+    },
+    {
+      "id": "C-2911:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2911:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2911:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2912:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2912:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2912:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2913:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2913:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2913:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2914:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2914:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2914:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2915:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2915:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2915:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2916:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2916:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2916:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2917:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2917:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2917:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2918:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2918:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2918:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2919:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2919:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2919:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2920:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2920:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2920:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2921:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2921:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2921:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2922:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2922:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2922:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2923:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2923:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2923:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2924:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2924:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2924:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2925:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2925:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2925:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2926:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2926:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2926:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2927:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2927:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2927:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2928:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2928:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2928:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2929:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2929:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2929:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2930:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2930:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2930:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2931:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2931:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2931:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-1032:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-1032:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-1032:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-1035:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-1035:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-1035:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-1030:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-1030:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-1030:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-1034:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-1034:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-1034:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2700:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2700:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2700:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2701:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2701:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2701:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2702:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2702:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2702:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2703:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2703:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2703:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "C-2704:preimagen",
+      "pass": true
+    },
+    {
+      "id": "C-2704:huella_antes",
+      "pass": true
+    },
+    {
+      "id": "C-2704:huella_despues",
+      "pass": true
+    },
+    {
+      "id": "21altas_continuas",
+      "pass": true
+    },
+    {
+      "id": "C-1030:historia_original_completa",
+      "pass": true
+    },
+    {
+      "id": "C-1030:historia_hashes",
+      "pass": true
+    },
+    {
+      "id": "C-1030:sucesion_no_fechada",
+      "pass": true
+    },
+    {
+      "id": "C-1030:sustitutas_vivas",
+      "pass": true
+    },
+    {
+      "id": "C-1030:no_reinscribe_sucesion",
+      "pass": true
+    },
+    {
+      "id": "C-1030:vista_literal",
+      "pass": true
+    },
+    {
+      "id": "C-1034:historia_original_completa",
+      "pass": true
+    },
+    {
+      "id": "C-1034:historia_hashes",
+      "pass": true
+    },
+    {
+      "id": "C-1034:sucesion_no_fechada",
+      "pass": true
+    },
+    {
+      "id": "C-1034:sustitutas_vivas",
+      "pass": true
+    },
+    {
+      "id": "C-1034:no_reinscribe_sucesion",
+      "pass": true
+    },
+    {
+      "id": "C-1034:vista_literal",
+      "pass": true
+    },
+    {
+      "id": "C-2700:historia_original_completa",
+      "pass": true
+    },
+    {
+      "id": "C-2700:historia_hashes",
+      "pass": true
+    },
+    {
+      "id": "C-2700:sucesion_no_fechada",
+      "pass": true
+    },
+    {
+      "id": "C-2700:sustitutas_vivas",
+      "pass": true
+    },
+    {
+      "id": "C-2700:no_reinscribe_sucesion",
+      "pass": true
+    },
+    {
+      "id": "C-2700:vista_literal",
+      "pass": true
+    },
+    {
+      "id": "C-2701:historia_original_completa",
+      "pass": true
+    },
+    {
+      "id": "C-2701:historia_hashes",
+      "pass": true
+    },
+    {
+      "id": "C-2701:sucesion_no_fechada",
+      "pass": true
+    },
+    {
+      "id": "C-2701:sustitutas_vivas",
+      "pass": true
+    },
+    {
+      "id": "C-2701:no_reinscribe_sucesion",
+      "pass": true
+    },
+    {
+      "id": "C-2701:vista_literal",
+      "pass": true
+    },
+    {
+      "id": "C-2702:historia_original_completa",
+      "pass": true
+    },
+    {
+      "id": "C-2702:historia_hashes",
+      "pass": true
+    },
+    {
+      "id": "C-2702:sucesion_no_fechada",
+      "pass": true
+    },
+    {
+      "id": "C-2702:sustitutas_vivas",
+      "pass": true
+    },
+    {
+      "id": "C-2702:no_reinscribe_sucesion",
+      "pass": true
+    },
+    {
+      "id": "C-2702:vista_literal",
+      "pass": true
+    },
+    {
+      "id": "C-2703:historia_original_completa",
+      "pass": true
+    },
+    {
+      "id": "C-2703:historia_hashes",
+      "pass": true
+    },
+    {
+      "id": "C-2703:sucesion_no_fechada",
+      "pass": true
+    },
+    {
+      "id": "C-2703:sustitutas_vivas",
+      "pass": true
+    },
+    {
+      "id": "C-2703:no_reinscribe_sucesion",
+      "pass": true
+    },
+    {
+      "id": "C-2703:vista_literal",
+      "pass": true
+    },
+    {
+      "id": "C-2704:historia_original_completa",
+      "pass": true
+    },
+    {
+      "id": "C-2704:historia_hashes",
+      "pass": true
+    },
+    {
+      "id": "C-2704:sucesion_no_fechada",
+      "pass": true
+    },
+    {
+      "id": "C-2704:sustitutas_vivas",
+      "pass": true
+    },
+    {
+      "id": "C-2704:no_reinscribe_sucesion",
+      "pass": true
+    },
+    {
+      "id": "C-2704:vista_literal",
+      "pass": true
+    },
+    {
+      "id": "tabla_preimagen_fila6",
+      "pass": true
+    },
+    {
+      "id": "tabla_huellas",
+      "pass": true
+    },
+    {
+      "id": "map1:preimagen",
+      "pass": true
+    },
+    {
+      "id": "map1:huellas",
+      "pass": true
+    },
+    {
+      "id": "map1:celda_exacta",
+      "pass": true
+    },
+    {
+      "id": "map1:referencias_propias",
+      "pass": true
+    },
+    {
+      "id": "map2:preimagen",
+      "pass": true
+    },
+    {
+      "id": "map2:huellas",
+      "pass": true
+    },
+    {
+      "id": "map2:celda_exacta",
+      "pass": true
+    },
+    {
+      "id": "map2:referencias_propias",
+      "pass": true
+    },
+    {
+      "id": "map3:preimagen",
+      "pass": true
+    },
+    {
+      "id": "map3:huellas",
+      "pass": true
+    },
+    {
+      "id": "map3:celda_exacta",
+      "pass": true
+    },
+    {
+      "id": "map3:referencias_propias",
+      "pass": true
+    },
+    {
+      "id": "map4:preimagen",
+      "pass": true
+    },
+    {
+      "id": "map4:huellas",
+      "pass": true
+    },
+    {
+      "id": "map4:celda_exacta",
+      "pass": true
+    },
+    {
+      "id": "map4:referencias_propias",
+      "pass": true
+    },
+    {
+      "id": "map5:preimagen",
+      "pass": true
+    },
+    {
+      "id": "map5:huellas",
+      "pass": true
+    },
+    {
+      "id": "map5:celda_exacta",
+      "pass": true
+    },
+    {
+      "id": "map5:referencias_propias",
+      "pass": true
+    },
+    {
+      "id": "map6:preimagen",
+      "pass": true
+    },
+    {
+      "id": "map6:huellas",
+      "pass": true
+    },
+    {
+      "id": "map6:celda_exacta",
+      "pass": true
+    },
+    {
+      "id": "map6:referencias_propias",
+      "pass": true
+    },
+    {
+      "id": "map7:preimagen",
+      "pass": true
+    },
+    {
+      "id": "map7:huellas",
+      "pass": true
+    },
+    {
+      "id": "map7:celda_exacta",
+      "pass": true
+    },
+    {
+      "id": "map7:referencias_propias",
+      "pass": true
+    },
+    {
+      "id": "B_correcciones1:preimagen_unica",
+      "pass": true
+    },
+    {
+      "id": "B_correcciones1:sha_antes",
+      "pass": true
+    },
+    {
+      "id": "B_correcciones1:sha_despues",
+      "pass": true
+    },
+    {
+      "id": "B_correcciones2:preimagen_unica",
+      "pass": true
+    },
+    {
+      "id": "B_correcciones2:sha_antes",
+      "pass": true
+    },
+    {
+      "id": "B_correcciones2:sha_despues",
+      "pass": true
+    },
+    {
+      "id": "B_correcciones3:preimagen_unica",
+      "pass": true
+    },
+    {
+      "id": "B_correcciones3:sha_antes",
+      "pass": true
+    },
+    {
+      "id": "B_correcciones3:sha_despues",
+      "pass": true
+    },
+    {
+      "id": "B_correcciones4:preimagen_unica",
+      "pass": true
+    },
+    {
+      "id": "B_correcciones4:sha_antes",
+      "pass": true
+    },
+    {
+      "id": "B_correcciones4:sha_despues",
+      "pass": true
+    },
+    {
+      "id": "A_correcciones1:preimagen_unica",
+      "pass": true
+    },
+    {
+      "id": "A_correcciones1:sha_antes",
+      "pass": true
+    },
+    {
+      "id": "A_correcciones1:sha_despues",
+      "pass": true
+    },
+    {
+      "id": "A_correcciones2:preimagen_unica",
+      "pass": true
+    },
+    {
+      "id": "A_correcciones2:sha_antes",
+      "pass": true
+    },
+    {
+      "id": "A_correcciones2:sha_despues",
+      "pass": true
+    },
+    {
+      "id": "A_correcciones3:preimagen_unica",
+      "pass": true
+    },
+    {
+      "id": "A_correcciones3:sha_antes",
+      "pass": true
+    },
+    {
+      "id": "A_correcciones3:sha_despues",
+      "pass": true
+    },
+    {
+      "id": "eventos1:preimagen_unica",
+      "pass": true
+    },
+    {
+      "id": "eventos1:sha_antes",
+      "pass": true
+    },
+    {
+      "id": "eventos1:sha_despues",
+      "pass": true
+    },
+    {
+      "id": "eventos2:preimagen_unica",
+      "pass": true
+    },
+    {
+      "id": "eventos2:sha_antes",
+      "pass": true
+    },
+    {
+      "id": "eventos2:sha_despues",
+      "pass": true
+    },
+    {
+      "id": "requisitos1:preimagen_unica",
+      "pass": true
+    },
+    {
+      "id": "requisitos1:sha_antes",
+      "pass": true
+    },
+    {
+      "id": "requisitos1:sha_despues",
+      "pass": true
+    },
+    {
+      "id": "requisitos2:preimagen_unica",
+      "pass": true
+    },
+    {
+      "id": "requisitos2:sha_antes",
+      "pass": true
+    },
+    {
+      "id": "requisitos2:sha_despues",
+      "pass": true
+    },
+    {
+      "id": "requisitos3:preimagen_unica",
+      "pass": true
+    },
+    {
+      "id": "requisitos3:sha_antes",
+      "pass": true
+    },
+    {
+      "id": "requisitos3:sha_despues",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas1:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas2:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas3:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas4:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas5:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas6:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas7:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas8:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas9:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas10:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas11:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas12:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas13:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas14:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas15:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas16:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas17:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas18:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas19:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas20:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas21:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas22:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas23:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas24:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas25:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas26:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas27:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas28:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas29:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas30:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas31:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas32:huella",
+      "pass": true
+    },
+    {
+      "id": "B_altas_propuestas33:huella",
+      "pass": true
+    },
+    {
+      "id": "F_propuestas1:huella",
+      "pass": true
+    },
+    {
+      "id": "F_propuestas2:huella",
+      "pass": true
+    },
+    {
+      "id": "F_propuestas3:huella",
+      "pass": true
+    },
+    {
+      "id": "F_propuestas4:huella",
+      "pass": true
+    },
+    {
+      "id": "F_propuestas5:huella",
+      "pass": true
+    },
+    {
+      "id": "F_propuestas6:huella",
+      "pass": true
+    },
+    {
+      "id": "F_propuestas7:huella",
+      "pass": true
+    },
+    {
+      "id": "F_propuestas8:huella",
+      "pass": true
+    },
+    {
+      "id": "D_propuestas1:huella",
+      "pass": true
+    },
+    {
+      "id": "D_propuestas2:huella",
+      "pass": true
+    },
+    {
+      "id": "F_retirada_exacta",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:Roche 454",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:Newbler 2.3",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:PCR de largo alcance",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:secuenciación capilar",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:Candidatus Kinetoplastibacterium crithidii",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:Achromobacter xylosoxidans",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:Alcaligenaceae",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:divisoma",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:FtsZ",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:Cretácico tardío",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:810–833 kbp",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:7.36 Mbp",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:821,932",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:Strigomonadinae",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:hemo",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:purinas",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:vitaminas",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:aminoácidos",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:ATCC PRA-265",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:ATCC 30969",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:TCC036E",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:BHI",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:hemina",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:suero de caballo",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:mS-ETP1",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:epifluorescencia",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:diluciones límite",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:oligonucleótidos antisentido morfolino",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:ETP7",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:periplasma",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:citosol bacteriano",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:40 a 120 millones de años",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:medio condicionado",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:Candidatus Kinetoplastibacterium",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:localización glicosomal",
+      "pass": true
+    },
+    {
+      "id": "B_primera_exacta:proteína OCD de origen endosimbiótico",
+      "pass": true
+    },
+    {
+      "id": "S237:fuente_unica_declarada",
+      "pass": true
+    },
+    {
+      "id": "S238:fuente_unica_declarada",
+      "pass": true
+    },
+    {
+      "id": "S239:fuente_unica_declarada",
+      "pass": true
+    },
+    {
+      "id": "C-2700:target_historico",
+      "pass": true
+    },
+    {
+      "id": "C-2700:correccion_exacta",
+      "pass": true
+    },
+    {
+      "id": "C-2701:target_historico",
+      "pass": true
+    },
+    {
+      "id": "C-2701:correccion_exacta",
+      "pass": true
+    },
+    {
+      "id": "C-2702:target_historico",
+      "pass": true
+    },
+    {
+      "id": "C-2702:correccion_exacta",
+      "pass": true
+    },
+    {
+      "id": "C-2703:target_historico",
+      "pass": true
+    },
+    {
+      "id": "C-2703:correccion_exacta",
+      "pass": true
+    },
+    {
+      "id": "C-2704:target_historico",
+      "pass": true
+    },
+    {
+      "id": "C-2704:correccion_exacta",
+      "pass": true
+    },
+    {
+      "id": "C-2702:residual_ligado",
+      "pass": true
+    },
+    {
+      "id": "C-2702:identidad_fila",
+      "pass": true
+    },
+    {
+      "id": "C-2702:soportes_exactos",
+      "pass": true
+    },
+    {
+      "id": "C-2702:contenido_nuevo",
+      "pass": true
+    },
+    {
+      "id": "C-2702:artefacto",
+      "pass": true
+    },
+    {
+      "id": "C-2704:residual_ligado",
+      "pass": true
+    },
+    {
+      "id": "C-2704:identidad_fila",
+      "pass": true
+    },
+    {
+      "id": "C-2704:soportes_exactos",
+      "pass": true
+    },
+    {
+      "id": "C-2704:contenido_nuevo",
+      "pass": true
+    },
+    {
+      "id": "C-2704:artefacto",
+      "pass": true
+    },
+    {
+      "id": "prosa1:ancla_unica",
+      "pass": true
+    },
+    {
+      "id": "prosa1:hashes",
+      "pass": true
+    },
+    {
+      "id": "prosa2:ancla_unica",
+      "pass": true
+    },
+    {
+      "id": "prosa2:hashes",
+      "pass": true
+    },
+    {
+      "id": "prosa3:ancla_unica",
+      "pass": true
+    },
+    {
+      "id": "prosa3:hashes",
+      "pass": true
+    },
+    {
+      "id": "prosa4:ancla_unica",
+      "pass": true
+    },
+    {
+      "id": "prosa4:hashes",
+      "pass": true
+    },
+    {
+      "id": "prosa5:ancla_unica",
+      "pass": true
+    },
+    {
+      "id": "prosa5:hashes",
+      "pass": true
+    },
+    {
+      "id": "relectura:docs/auditorias/PROPUESTA_AUTOR_CONSUMIDORES_C1030_FASE2_2026-09-27.json",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/afirmaciones/09.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/afirmaciones/15.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/apendices/A_fuentes.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/apendices/B_entidades.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/apendices/C_eventos.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/apendices/D_fechas.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/apendices/F_magnitudes.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/auditoria/requisitos_disposiciones.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/auditoria/sucesiones_afirmaciones.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/auditoria/celdas_no_conformes_trazabilidad_v2.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:docs/secciones/010-09-9-asociacion-el-catalogo-de-desenlaces.md",
+      "pass": true
+    },
+    {
+      "id": "relectura:docs/auditorias/PROPUESTA_AUTOR_PARTICION_C1030_S237_S239_FASE1_2026-09-27.json",
+      "pass": true
+    },
+    {
+      "id": "relectura:docs/auditorias/REVISION_INDEPENDIENTE_NUCLEO_C1030_FASE1_2026-09-27.json",
+      "pass": true
+    },
+    {
+      "id": "relectura:docs/auditorias/EVIDENCIA_AUTOR_CONSUMIDORES_C1030_FASE2_2026-09-27.json",
+      "pass": true
+    },
+    {
+      "id": "relectura:scripts/build_content_trace.py",
+      "pass": true
+    },
+    {
+      "id": "relectura:scripts/residual_semantic_dispositions.py",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/afirmaciones/00.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/afirmaciones/01.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/afirmaciones/02.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/afirmaciones/03.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/afirmaciones/04.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/afirmaciones/05.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/afirmaciones/06.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/afirmaciones/07.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/afirmaciones/08.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/afirmaciones/10.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/afirmaciones/11.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/afirmaciones/12.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/afirmaciones/13.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/afirmaciones/14.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/auditoria/residuales_trazabilidad_no_conformes_v3.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/busquedas_negativas/15_5_15-5-asociacion-integracion-y-transferencia.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "pass": true
+    },
+    {
+      "id": "relectura:fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/apendices/E_hipotesis.csv",
+      "pass": true
+    },
+    {
+      "id": "relectura:data/auditoria/integracion_material_g.csv",
+      "pass": true
+    }
+  ],
+  "errores_consumidor_mapas": [
+    "Estado inválido en manifiesto: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:socio: 'PENDIENTE'",
+    "Celda con C explícita sin base cita_en_celda: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:socio",
+    "Estado inválido en manifiesto: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:aporte documentado del hospedador; aporte documentado del socio: 'PENDIENTE'",
+    "Celda con C explícita sin base cita_en_celda: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:aporte documentado del hospedador; aporte documentado del socio",
+    "Estado inválido en manifiesto: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:antigüedad estimada del inicio: 'PENDIENTE'",
+    "Celda con C explícita sin base cita_en_celda: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:antigüedad estimada del inicio",
+    "Estado inválido en manifiesto: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:transmisión: 'PENDIENTE'",
+    "Celda con C explícita sin base cita_en_celda: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:transmisión",
+    "Estado inválido en manifiesto: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:genoma del socio comparado con parientes de vida libre: 'PENDIENTE'",
+    "Celda con C explícita sin base cita_en_celda: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:genoma del socio comparado con parientes de vida libre",
+    "Estado inválido en manifiesto: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:EGT al núcleo; importación de proteínas de vuelta: 'PENDIENTE'",
+    "Celda con C explícita sin base cita_en_celda: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:EGT al núcleo; importación de proteínas de vuelta",
+    "Estado inválido en manifiesto: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:estado obligado, facultativo o reversible: 'PENDIENTE'",
+    "Celda con C explícita sin base cita_en_celda: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:estado obligado, facultativo o reversible"
+  ],
+  "B_primeras": [
+    {
+      "etiqueta": "Roche 454",
+      "declarada": "C-2911",
+      "primera_literal": "C-2911",
+      "fila_sha256": "42e7319b277993cb7ce9ecb22a65274df44186b234f69c5362e2585d71324894"
+    },
+    {
+      "etiqueta": "Newbler 2.3",
+      "declarada": "C-2911",
+      "primera_literal": "C-2911",
+      "fila_sha256": "e408fe9b139cfb052c8665382a87f78a5991e074422463d099d4e379db21d555"
+    },
+    {
+      "etiqueta": "PCR de largo alcance",
+      "declarada": "C-2911",
+      "primera_literal": "C-2911",
+      "fila_sha256": "d625823123d533017c4e52bfff729adb3659c2b795a544c2a70b96c54aa9e56d"
+    },
+    {
+      "etiqueta": "secuenciación capilar",
+      "declarada": "C-2911",
+      "primera_literal": "C-2911",
+      "fila_sha256": "1dc2bc80f5117183a99f82ed89805ed695712825a01a2476202e71315f95a5cc"
+    },
+    {
+      "etiqueta": "Candidatus Kinetoplastibacterium crithidii",
+      "declarada": "C-2913",
+      "primera_literal": "C-2913",
+      "fila_sha256": "bf32c7639c8b6e4c974d1463e709e4fcc049a76b13ce9ab3b5aadb22a1e18bc9"
+    },
+    {
+      "etiqueta": "Achromobacter xylosoxidans",
+      "declarada": "C-2914",
+      "primera_literal": "C-2914",
+      "fila_sha256": "66ce29f08b7aae14d91a86523446aff6cc220c533202f7a0ba13610781a68385"
+    },
+    {
+      "etiqueta": "Alcaligenaceae",
+      "declarada": "C-2914",
+      "primera_literal": "C-2914",
+      "fila_sha256": "cf12566eef7eadd603280b46db753cd2b2606e6b4df708a6ac462d138ba6e8d5"
+    },
+    {
+      "etiqueta": "divisoma",
+      "declarada": "C-1030",
+      "primera_literal": "C-1030",
+      "fila_sha256": "8c82ea11be1fed500be4eaa3319813e528bd85b84d560ebeb4f6be4179bcaf6c"
+    },
+    {
+      "etiqueta": "FtsZ",
+      "declarada": "C-2912",
+      "primera_literal": "C-2912",
+      "fila_sha256": "4bd7b6d458ff9d493ca89d50ee21c50b9a6693c26aa5749e2b3d965cce065142"
+    },
+    {
+      "etiqueta": "Cretácico tardío",
+      "declarada": "C-1061",
+      "primera_literal": "C-1061",
+      "fila_sha256": "4007aa687dc0a689deec6530b13c7c25fa8dd0879aeab05e6d277b65cd258ff7"
+    },
+    {
+      "etiqueta": "810–833 kbp",
+      "declarada": "C-2911",
+      "primera_literal": "C-2911",
+      "fila_sha256": "fc172eedd562e7bb563a2b6df7d9debddfe21ac3708ba09680b13a2606eb30b7"
+    },
+    {
+      "etiqueta": "7.36 Mbp",
+      "declarada": "C-2915",
+      "primera_literal": "C-2915",
+      "fila_sha256": "967ffc5a77ce68d133eff41e9b02fcda62205460859229fc84769853783b6cd0"
+    },
+    {
+      "etiqueta": "821,932",
+      "declarada": "C-2917",
+      "primera_literal": "C-2917",
+      "fila_sha256": "8206dbe24a86554dab1eaff10be35823d127711a6d577140d1af95d66deb8484"
+    },
+    {
+      "etiqueta": "Strigomonadinae",
+      "declarada": "C-2919",
+      "primera_literal": "C-2919",
+      "fila_sha256": "68a84ada5e3d4bd772bf05cd588bb88bba6e70ae8189659a533f33cf475cd3e1"
+    },
+    {
+      "etiqueta": "hemo",
+      "declarada": "C-118",
+      "primera_literal": "C-118",
+      "fila_sha256": "4c3c4f07cb69d3f285a921c137e23739efb5eb5897ca40af4062246104fabd81"
+    },
+    {
+      "etiqueta": "purinas",
+      "declarada": "C-2920",
+      "primera_literal": "C-2920",
+      "fila_sha256": "2ad15def741b8856e959d7930d8e019e6986f81c93b769aabb3581df9625a071"
+    },
+    {
+      "etiqueta": "vitaminas",
+      "declarada": "C-1121",
+      "primera_literal": "C-1121",
+      "fila_sha256": "6c937c782b1deab36ec66476c121251f63a469007ad306d1d9afb483ee80b0e6"
+    },
+    {
+      "etiqueta": "aminoácidos",
+      "declarada": "C-098",
+      "primera_literal": "C-098",
+      "fila_sha256": "9675e96fb6d80ac33b3a0f5651d43d5ec30551fb1ed19ea7b44174cf528882fc"
+    },
+    {
+      "etiqueta": "ATCC PRA-265",
+      "declarada": "C-1032",
+      "primera_literal": "C-1032",
+      "fila_sha256": "11f3e4cadd16ccfa33d90866aa9caadc39889ddb3c97f3756a3394976ddfc12b"
+    },
+    {
+      "etiqueta": "ATCC 30969",
+      "declarada": "C-1032",
+      "primera_literal": "C-1032",
+      "fila_sha256": "e12d1478ede6ec9c917c7768d06c3cc16e73ac08d560c957a94e4a7b501301d2"
+    },
+    {
+      "etiqueta": "TCC036E",
+      "declarada": "C-2913",
+      "primera_literal": "C-2913",
+      "fila_sha256": "91b889b0873943b7204f53f4240c89076885578dad3a53239b6a7ca23ec52b49"
+    },
+    {
+      "etiqueta": "BHI",
+      "declarada": "C-2928",
+      "primera_literal": "C-2928",
+      "fila_sha256": "35347175277c555936e997efc9321c41205aeb7f78b2759747de1a5c49b66da0"
+    },
+    {
+      "etiqueta": "hemina",
+      "declarada": "C-2928",
+      "primera_literal": "C-2928",
+      "fila_sha256": "eddddb060b89530a4d37d4314a2893b70f2dbef2e73083c6ccdc7ffdcb59ec7c"
+    },
+    {
+      "etiqueta": "suero de caballo",
+      "declarada": "C-2928",
+      "primera_literal": "C-2928",
+      "fila_sha256": "e489ea045f3f0ef64f3d775c83062ba29eda0227bcc3d7a55a38c29b27d06317"
+    },
+    {
+      "etiqueta": "mS-ETP1",
+      "declarada": "C-2927",
+      "primera_literal": "C-2927",
+      "fila_sha256": "e558ee7dc1fd991b5d80773db40f9b9878a81ea3fcdc647b1bbb7be7952bef08"
+    },
+    {
+      "etiqueta": "epifluorescencia",
+      "declarada": "C-2927",
+      "primera_literal": "C-2927",
+      "fila_sha256": "b1ecc4bc262fba10bcb2e08216ce29492228c20a8fb9b79b5cbe2185f586a74e"
+    },
+    {
+      "etiqueta": "diluciones límite",
+      "declarada": "C-2929",
+      "primera_literal": "C-2929",
+      "fila_sha256": "28e0d151d9f7b176432e507ed93ffdf0d4271185c708b0bfab0c2f6733a40e42"
+    },
+    {
+      "etiqueta": "oligonucleótidos antisentido morfolino",
+      "declarada": "C-1032",
+      "primera_literal": "C-1032",
+      "fila_sha256": "850e2c27c083da397ee3fe08bdc77703b329be3534c52b979b0dd153bf9bb49f"
+    },
+    {
+      "etiqueta": "ETP7",
+      "declarada": "C-2926",
+      "primera_literal": "C-2926",
+      "fila_sha256": "8e6612fa887b3f8e9a7607dca84a770163711bf171889c21fcab51641ea4f016"
+    },
+    {
+      "etiqueta": "periplasma",
+      "declarada": "C-2926",
+      "primera_literal": "C-2926",
+      "fila_sha256": "665a16f08711cee2ede303834ad2dd6f4ec42388393a471fff0e475494e95581"
+    },
+    {
+      "etiqueta": "citosol bacteriano",
+      "declarada": "C-2931",
+      "primera_literal": "C-2931",
+      "fila_sha256": "019618846c5fbb0052bd3b286dc9698e59b6b050a55f87d2e8e3e4755cb4f6da"
+    },
+    {
+      "etiqueta": "40 a 120 millones de años",
+      "declarada": "C-2918",
+      "primera_literal": "C-2918",
+      "fila_sha256": "857d3e86fcb0231420250cb70b62e66bf16b931a4628c29108e5520283fa7c44"
+    },
+    {
+      "etiqueta": "medio condicionado",
+      "declarada": "C-2929",
+      "primera_literal": "C-2929",
+      "fila_sha256": "c446a6a76a82aad5a895c4870cc33a6489b21c7ac9f5248e81b889b956a55473"
+    },
+    {
+      "etiqueta": "Candidatus Kinetoplastibacterium",
+      "declarada": "C-1028",
+      "primera_literal": "C-1028",
+      "fila_sha256": "cba47f8b416ad7feef936e13782efee51da98fddd46ca98a46ab824967113f6b"
+    },
+    {
+      "etiqueta": "localización glicosomal",
+      "declarada": "C-2924",
+      "primera_literal": "C-2924",
+      "fila_sha256": "a04784b0e8fa3617bccde39844061e8d7f7f2f80695ef1413a1985d0db5dcbaf"
+    },
+    {
+      "etiqueta": "proteína OCD de origen endosimbiótico",
+      "declarada": "C-2924",
+      "primera_literal": "C-2924",
+      "fila_sha256": "476cf8a74163d51995c29cfd1b69515809fa405ef49bd31ffe6761ccd7c3661c"
+    }
+  ],
+  "A_fuente_unica": {
+    "S237": [
+      "C-2911",
+      "C-2913",
+      "C-2914",
+      "C-2915",
+      "C-2916",
+      "C-2917"
+    ],
+    "S238": [
+      "C-1028",
+      "C-1029",
+      "C-1031",
+      "C-1033"
+    ],
+    "S239": [
+      "C-1032",
+      "C-2912",
+      "C-2918",
+      "C-2919",
+      "C-2920",
+      "C-2921",
+      "C-2922",
+      "C-2923",
+      "C-2924",
+      "C-2925",
+      "C-2926",
+      "C-2927",
+      "C-2928",
+      "C-2929",
+      "C-2930",
+      "C-2931"
+    ]
+  },
+  "disposiciones": [
+    {
+      "claim_id": "C-2702",
+      "disposicion_sha256": "c228d42ec44b9b5ff6b74d99693e55901628a3a3a9f393db0e7c05eab5116595",
+      "componentes": [
+        "reparto_endosimbionte_hijas_reconstruido",
+        "limite_celulas_fijadas_no_seguimiento",
+        "consulta_historica_no_ausencia"
+      ],
+      "bn": "BN-469"
+    },
+    {
+      "claim_id": "C-2704",
+      "disposicion_sha256": "893289113f3e48dae24e825bd507dc43a07ff5b89881b534742aa0c19dd4142a",
+      "componentes": [
+        "cultivo_aposimbiotico_30969",
+        "fracaso_cultivo_mutantes_PRA265",
+        "interpretacion_dependencia_restringida_PRA265",
+        "limite_no_generalizar_ni_readquisicion",
+        "consulta_historica_no_ausencia"
+      ],
+      "bn": "BN-470"
+    }
+  ],
+  "prosa": [
+    {
+      "operacion": 1,
+      "fuentes_en_cada_parrafo": [
+        {
+          "texto": "Alves y colaboradores publicaron longitudes de 810–833 kbp para los cinco genomas de Kinetoplastibacterium secuenciados en su estudio. [C-2911; S237 §Results and Discussion → Overall Genomic Content, segundo párrafo: «being between 810 and 833 kbp in length»; S237 §Materials and Methods → Genome Sequencing and Analysis, and Gene Calling and Annotation, primer párrafo; expresa]",
+          "C": [
+            "C-2911"
+          ],
+          "S": [
+            "S237"
+          ]
+        },
+        {
+          "texto": "Maurya y colaboradores interpretan una pérdida de casi todo el divisoma en los Kinetoplastibacteria de su análisis. [C-2912; S239 §DISCUSSION → Gene losses in Kinetoplastibacteria imply loss of autonomous division capacity, primer párrafo: «the divisome is nearly completely lost in the Kinetoplastibacteria» y «loss of the nearly entire core divisome appears to have occurred»; S239 §RESULTS → Kinetoplastibacteria lack most essential bacterial cell division genes, quinto párrafo: «almost all core divisome proteins besides FtsZ are missing»; expresa]",
+          "C": [
+            "C-2912"
+          ],
+          "S": [
+            "S239"
+          ]
+        },
+        {
+          "texto": "S237 identifica a Candidatus Kinetoplastibacterium crithidii como endosimbionte de Angomonas deanei en el muestreo de Alves y colaboradores. [C-2913; S237 §Introduction, cuarto párrafo, lista de cinco simbiontes y hospedadores terminada en «respectively»; S237 §Materials and Methods → Organisms and Growth Conditions, primer párrafo; expresa]",
+          "C": [
+            "C-2913"
+          ],
+          "S": [
+            "S237"
+          ]
+        },
+        {
+          "texto": "Alves y colaboradores seleccionaron Achromobacter xylosoxidans como representante de vida libre de Alcaligenaceae para la comparación genómica. [C-2914; S237 §Introduction, cuarto párrafo: «a free-living representative in the family»; expresa]",
+          "C": [
+            "C-2914"
+          ],
+          "S": [
+            "S237"
+          ]
+        },
+        {
+          "texto": "Alves y colaboradores publicaron un tamaño genómico de 7.36 Mbp para Achromobacter xylosoxidans en su comparación. [C-2915; S237 §Results and Discussion → Overall Genomic Content, tercer párrafo: «a 7.36 Mbp genome»; S237 Table 1, nota a: «numbers include plasmid-located sequences»; requiere inspección humana; expresa]",
+          "C": [
+            "C-2915"
+          ],
+          "S": [
+            "S237"
+          ]
+        },
+        {
+          "texto": "Alves y colaboradores sitúan probablemente en el Cretácico tardío la asociación ancestral entre tripanosomátidos y Betaproteobacteria, según trabajos previos. [C-2916; S237 §Results and Discussion → Overall Genomic Content, primer párrafo: «As previously suggested» y «was probably the result of a single event that occurred in the late Cretaceous Period», con citas a Du et al. 1994 y Teixeira et al. 2011; expresa]",
+          "C": [
+            "C-2916"
+          ],
+          "S": [
+            "S237"
+          ]
+        },
+        {
+          "texto": "La fila Genome length de la Table 1 de S237 consigna el literal «821,932» en la columna CKcri, correspondiente a Candidatus Kinetoplastibacterium crithidii. [C-2917; S237 §Results and Discussion → Overall Genomic Content, Table 1 Comparative Genome Statistics, fila Genome length, columna CKcri y nota de abreviaturas; requiere inspección humana; expresa]",
+          "C": [
+            "C-2917"
+          ],
+          "S": [
+            "S237"
+          ]
+        },
+        {
+          "texto": "Maurya y colaboradores recogen una edad aproximada de 40 a 120 millones de años para el origen de la endosimbiosis de Kinetoplastibacteria. [C-2918; S239 §INTRODUCTION, párrafo 4: «likely originated from a single endosymbiosis event around 40 to 120 million years ago», con cita a Du et al. 1994; expresa]",
+          "C": [
+            "C-2918"
+          ],
+          "S": [
+            "S239"
+          ]
+        }
+      ]
+    },
+    {
+      "operacion": 2,
+      "fuentes_en_cada_parrafo": [
+        {
+          "texto": "**Mecanismo del corredor: control hospedador de la división endosimbionte.** [C-1032; S239 §DISCUSSION → ETP9 is a nucleus-encoded effector essential for endosymbiont division, párrafos 1–2] Caso muestreado por Alves et al.: *Angomonas deanei*–*Candidatus Kinetoplastibacterium crithidii*. [C-2913; S237 §Introduction, párrafo 4] La ficha comparativa conserva las distinciones entre muestreo genómico, cepas experimentales y posiciones publicadas. [C-2911; C-2913; C-2927; C-2928; C-2930; glosa documental]",
+          "C": [
+            "C-1032",
+            "C-2911",
+            "C-2913",
+            "C-2927",
+            "C-2928",
+            "C-2930"
+          ],
+          "S": [
+            "S239",
+            "S237"
+          ]
+        }
+      ]
+    },
+    {
+      "operacion": 3,
+      "fuentes_en_cada_parrafo": [
+        {
+          "texto": "Una proteína nuclear denominada ETP9 controla la división del endosimbionte de Angomonas deanei. [C-1032; S239 §DISCUSSION → ETP9 is a nucleus-encoded effector essential for endosymbiont division, párrafos 1–2: «ETP9 as a nuclear effector protein that is essential for endosymbiont division»; §RESULTS → ETP9 knockdowns resulted in filamentous endosymbionts in distorted host cells, párrafos 1–3; expresa]",
+          "C": [
+            "C-1032"
+          ],
+          "S": [
+            "S239"
+          ]
+        }
+      ]
+    },
+    {
+      "operacion": 4,
+      "fuentes_en_cada_parrafo": [
+        {
+          "texto": "Maurya y colaboradores recogen la localización glicosomal de la proteína OCD de origen endosimbiótico en Angomonas deanei. [C-2924; S239 §INTRODUCTION, párrafo 3: «has acquired glycosomal localization», referencia 25 (Morales et al. 2023); expresa]",
+          "C": [
+            "C-2924"
+          ],
+          "S": [
+            "S239"
+          ]
+        },
+        {
+          "texto": "Maurya y colaboradores indican que la proteína OCD de origen endosimbiótico no se importa de vuelta al endosimbionte de Angomonas deanei. [C-2925; S239 §INTRODUCTION, párrafo 3: «is not imported back into the endosymbiont», referencia 25 (Morales et al. 2023); expresa]",
+          "C": [
+            "C-2925"
+          ],
+          "S": [
+            "S239"
+          ]
+        }
+      ]
+    },
+    {
+      "operacion": 5,
+      "fuentes_en_cada_parrafo": [
+        {
+          "texto": "La transferencia de un gen no implica que su producto regrese al compartimento donante. [C-1035; n/a; dependencias canónicas C-2923; C-2925; sintesis(C-2923, C-2925)]",
+          "C": [
+            "C-1035",
+            "C-2923",
+            "C-2925"
+          ],
+          "S": []
+        },
+        {
+          "texto": "Maurya y colaboradores atribuyen a Kinetoplastibacteria el aporte de hemo al hospedador flagelado. [C-2919; S239 §INTRODUCTION, párrafo 3: «supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids», referencias 21–24; expresa]",
+          "C": [
+            "C-2919"
+          ],
+          "S": [
+            "S239"
+          ]
+        },
+        {
+          "texto": "Maurya y colaboradores atribuyen a Kinetoplastibacteria el aporte de purinas al hospedador flagelado. [C-2920; S239 §INTRODUCTION, párrafo 3: «supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids», referencias 21–24; expresa]",
+          "C": [
+            "C-2920"
+          ],
+          "S": [
+            "S239"
+          ]
+        },
+        {
+          "texto": "Maurya y colaboradores atribuyen a Kinetoplastibacteria el aporte de vitaminas al hospedador flagelado. [C-2921; S239 §INTRODUCTION, párrafo 3: «supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids», referencias 21–24; expresa]",
+          "C": [
+            "C-2921"
+          ],
+          "S": [
+            "S239"
+          ]
+        },
+        {
+          "texto": "Maurya y colaboradores atribuyen a Kinetoplastibacteria el aporte de aminoácidos al hospedador flagelado. [C-2922; S239 §INTRODUCTION, párrafo 3: «supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids», referencias 21–24; expresa]",
+          "C": [
+            "C-2922"
+          ],
+          "S": [
+            "S239"
+          ]
+        },
+        {
+          "texto": "Maurya y colaboradores recogen una transferencia documentada de un gen de ornitina ciclodeaminasa desde el endosimbionte al núcleo de Angomonas deanei. [C-2923; S239 §INTRODUCTION, párrafo 3: «a single transfer of an endosymbiont gene to the nucleus has been documented» y «the gene product, an ornithine cyclodeaminase», referencia 22; expresa]",
+          "C": [
+            "C-2923"
+          ],
+          "S": [
+            "S239"
+          ]
+        },
+        {
+          "texto": "Maurya y colaboradores declaran desconocido si los componentes nucleares de la maquinaria de división penetran en el periplasma del endosimbionte. [C-2926; S239 §DISCUSSION → Kinetoplastibacteria are in the gray zone between endosymbiont and organelle, párrafo 1: «Whether the nucleus-encoded components interact with the endosymbiont exclusively from the outside, as assumed for ETP9, or penetrate also into the periplasm (possibly the predicted PG hydrolase ETP7) or the bacterial cytosol is currently unknown»; expresa]",
+          "C": [
+            "C-2926"
+          ],
+          "S": [
+            "S239"
+          ]
+        },
+        {
+          "texto": "Maurya y colaboradores declaran desconocido si los componentes nucleares de la maquinaria de división penetran en el citosol del endosimbionte. [C-2931; S239 §DISCUSSION → Kinetoplastibacteria are in the gray zone between endosymbiont and organelle, párrafo 1: «Whether the nucleus-encoded components interact with the endosymbiont exclusively from the outside, as assumed for ETP9, or penetrate also into the periplasm (possibly the predicted PG hydrolase ETP7) or the bacterial cytosol is currently unknown»; expresa]",
+          "C": [
+            "C-2931"
+          ],
+          "S": [
+            "S239"
+          ]
+        },
+        {
+          "texto": "En la reconstrucción del ciclo celular de Angomonas deanei de Maurya y colaboradores, cada célula hija contiene un endosimbionte al finalizar la citocinesis. [C-2927; S239 §RESULTS → FtsZ and ETP9 show cell cycle–dependent localization at the ESDS, párrafos 1–2: «reconstructed from epifluorescence microscopic analysis of >1000 fixed cells» y «At the end of this process, both protist cells contain one nucleus, one kinetoplast, and one endosymbiont again»; S239 §MATERIALS AND METHODS → Microbial strains and growth conditions, párrafo 1; expresa]",
+          "C": [
+            "C-2927"
+          ],
+          "S": [
+            "S239"
+          ]
+        },
+        {
+          "texto": "Maurya y colaboradores mantuvieron la cepa aposimbiótica Angomonas deanei ATCC 30969 en medio BHI suplementado con hemina y suero de caballo. [C-2928; S239 §RESULTS → Symbiotic cells with reduced ETP9 levels show a weak division phenotype, párrafo 2: «it can be maintained in brain heart infusion (BHI) medium containing hemin and horse serum»; S239 §MATERIALS AND METHODS → Microbial strains and growth conditions, párrafo 1; expresa]",
+          "C": [
+            "C-2928"
+          ],
+          "S": [
+            "S239"
+          ]
+        },
+        {
+          "texto": "Los intentos de Maurya y colaboradores de aislar y cultivar mutantes heterocigotos etp9 de Angomonas deanei ATCC PRA-265 que habían perdido el endosimbionte fallaron en los medios ensayados. [C-2929; S239 §RESULTS → Symbiotic cells with reduced ETP9 levels show a weak division phenotype, párrafo 6: «All attempts to isolate and cultivate heterozygous etp9 deletion mutants that lost the endosymbiont by limiting dilutions» y «failed»; S239 §MATERIALS AND METHODS → Microbial strains and growth conditions, párrafo 1; expresa]",
+          "C": [
+            "C-2929"
+          ],
+          "S": [
+            "S239"
+          ]
+        },
+        {
+          "texto": "Maurya y colaboradores interpretan sus ensayos como apoyo adicional al carácter obligado del endosimbionte en Angomonas deanei ATCC PRA-265. [C-2930; S239 §RESULTS → Symbiotic cells with reduced ETP9 levels show a weak division phenotype, párrafo 6: «further supporting the obligate nature of the endosymbiont in A. deanei strain ATCC-PRA 265»; párrafos 1–2; expresa]",
+          "C": [
+            "C-2930"
+          ],
+          "S": [
+            "S239"
+          ]
+        }
+      ]
+    }
+  ],
+  "lectura_primaria_directa": [
+    {
+      "fuente": "S237",
+      "artefacto": "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml",
+      "sha256_artefacto": "de1bae161ed09fc8e1930bc529114213272d7513fea484c3b9869305f8620021",
+      "apartado": "Introduction",
+      "parrafo": 4,
+      "sha256_pasaje_sinLF": "fcb152b9eeb0ba094bcfcb22fc0f1e6bc52860e247b0187e56e5b8e70bf94eba",
+      "pasaje": "Presently, six trypanosomatid species are known to harbor symbionts (Teixeira et al. 2011). They are referred to as SHTs (symbiont-harboring trypanosomatids) in contrast to regular trypanosomatids lacking symbionts. In this work, we sequenced and analyzed the entire genomes of the betaproteobacterial endosymbionts Candidatus Kinetoplastibacterium oncopeltii, Ca. K. blastocrithidii, Ca. K. galatii, Ca. K. desouzaii, and Ca. K. crithidii, which are referred to as TPEs (trypanosomatid proteobacterial endosymbionts) (Teixeira et al. 2011), and found in association with five SHTs: S. oncopelti, S. culicis, S. galati, Angomonas desouzai, and A. deanei, respectively. We have extensively annotated and analyzed the completed genome sequences of the five TPEs above, performing phylogenomic analyses with all sequenced betaproteobacterial genomes available to date (including two highly reduced and fast evolving genomes of endosymbionts from insects (McCutcheon and Moran 2010; Lopez-Madrigal et al. 2011), and three organisms each from the Alpha- and Gammaproteobacteria as outgroups. We also report the comparison of the TPE genomes with those of two of their relatives from the Alcaligenaceae family, that is, Taylorella equigenitalis, which is a pathogen of the equine genital tract (Hebert et al. 2011), and Achromobacter xylosoxidans, a free-living bacterium that is commonly found on human skin and gut, but can also be an opportunistic pathogen (Holmes et al. 1977; Strnad et al. 2011). These latter bacteria were chosen for being, respectively, the closest known relative of the TPEs and a free-living representative in the family."
+    },
+    {
+      "fuente": "S237",
+      "artefacto": "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml",
+      "sha256_artefacto": "de1bae161ed09fc8e1930bc529114213272d7513fea484c3b9869305f8620021",
+      "apartado": "Organisms and Growth Conditions",
+      "parrafo": 1,
+      "sha256_pasaje_sinLF": "3dec2016e70a27fc5d5827133ef8b770f700d261a8cb9a414e50178cd71cf670",
+      "pasaje": "As the endosymbionts cannot be grown outside of their trypanosomatid host, we proceeded to shotgun sequence the mixture of host and bacterial DNA directly from the cultures, without any enrichment or separation of cells or DNA. The genomes of the following organisms and their endosymbionts were sequenced (numbers are culture identifiers from the Trypanosomatid Culture Collection of the University of São Paulo): A. deanei (TCC036E), A. desouzai (TCC079E), S. culicis (TCC012E), S. galati (TCC219), S. oncopelti (TCC290E). Organisms were grown in LIT media (Camargo 1964) supplemented with 2% fetal bovine serum."
+    },
+    {
+      "fuente": "S237",
+      "artefacto": "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml",
+      "sha256_artefacto": "de1bae161ed09fc8e1930bc529114213272d7513fea484c3b9869305f8620021",
+      "apartado": "Genome Sequencing and Analysis, and Gene Calling and Annotation",
+      "parrafo": 1,
+      "sha256_pasaje_sinLF": "5ed6a9c2f00c249102c1fcbd7c18ed8bfc4d8bace54ec677c9f1e11cd71eadae",
+      "pasaje": "Five micrograms of total kDNA-depleted genomic DNA was sequenced using standard pyrosequencing shotgun methodology according to Roche 454 protocols. Reads were assembled using Newbler software (Roche, version 2.3). Resulting contigs were initially segregated into endosymbiont- or host-derived sets by similarity of their sequences to currently available betaproteobacterial genomes. Bacterial chromosome sequence closing was performed by multiplex long-range polymerase chain reaction using primers designed based on contig ends, followed by capillary sequencing of the resulting products and manual gap closing. Genome atlases were drawn using DNAplotter (Carver et al. 2009). Dot plot comparisons were performed using the mummerplot program from MUMmer3 (Kurtz et al. 2004). Genes from TPEs were called using Glimmer (Delcher et al. 1999), and manually checked for completeness and adequate translation start and stop sites in comparison with previously characterized bacterial genes. Genes missed by Glimmer but identified by BLAST similarity searches were also added when shown to be complete. Ribosomal clusters were identified by similarity compared with their homologs from other Betaproteobacteria. Transfer RNAs were predicted using tRNAscan (Lowe and Eddy 1997) and predictions were refined using TFAM (Ardell and Andersson 2006) and its bacterial tRNA models and two of three previously described methodologies (Silva et al. 2006), namely the phenogram analysis and the comparison with the three precompiled fMet (X), Met (M), and Ile (I) tRNA profiles. For the phenogram method, the PHYLIP (Felsenstein 2005) package was used to calculate Jukes–Cantor distances and build the neighbor-joining tree. Prediction of cellular localization for proteins was done by SecretomeP (Bendtsen et al. 2005). Metabolic reconstruction and functional classification were performed by running ASGARD (Alves and Buck 2007), using as general databases both KEGG (Ogata et al. 1999) and UniRef100 (Suzek et al. 2007). Further Clusters of Orthologous Genes (COG) comparisons with other Alcaligenaceae bacteria were done using RPSBLAST (Altschul et al. 1997) against the COG database (Tatusov et al. 1997), and significant P values were calculated using Ca. K. blastocrithidii as the representative TPE. All searches were performed using an E value cutoff of 1E−6."
+    },
+    {
+      "fuente": "S237",
+      "artefacto": "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml",
+      "sha256_artefacto": "de1bae161ed09fc8e1930bc529114213272d7513fea484c3b9869305f8620021",
+      "apartado": "Overall Genomic Content",
+      "parrafo": 1,
+      "sha256_pasaje_sinLF": "0c348e206cb536db77fa1ab514b0d53842a7aee65e94e139df2fec885f42364f",
+      "pasaje": "In this work, we sequence and characterize the genomes of five endosymbionts from trypanosomatid hosts. As previously suggested, the symbiotic association between ancestral trypanosomatids and Betaproteobacteria was probably the result of a single event that occurred in the late Cretaceous Period (Du et al. 1994; Teixeira et al. 2011), leading to tens of millions of years of symbiont and host co-evolution. Figure 1 presents the genome maps of Ca. K. crithidii and Ca. K. blastocrithidii, showing the typical bacterial features of GC skew and differential distribution of the protein-coding genes in the two chromosomal strands. As determined by comparing the 652 genes used for natural selection pressure analysis (discussed later), the genomes of the TPEs from Strigomonas hosts are quite similar and exhibit overall approximately 83% base sequence identity (with the highest similarity being ∼85%, between Ca. K. oncopeltii and Ca. K. galatii). The genomes of TPEs from Angomonas species exhibit lower, approximately 73% base sequence identity. However, the base sequences of the Strigomonas TPEs exhibit only approximately 65% identity to those of the Angomonas TPEs. All these findings are concordant with these organisms’ positioning and branch lengths in the phylogeny (fig. 2). Fig. 1.—Genomic atlas of Candidatus Kinetoplastibacterium crithidii (A) and Ca. K. blastocrithidii (B). Tracks represent, from the outside to inside: genomic coordinates, in kbp; genes in the plus strand (defined as the strand where dnaA is located, blue); genes in the minus strand (red); rRNA genes in the plus strand; rRNA genes in the minus strand; tRNA genes in the plus strand; tRNA genes in the minus strand; GC content above or below average; GC skew. Fig. 2.—Maximum likelihood supermatrix phylogeny (233 concatenated orthologs) of the Betaproteobacteria class, with Alpha- and Gammaproteobacteria as outgroups. For the Betaproteobacteria, families are indicated on the right of each clade. Numbers on branches represent bootstrap support (only support of 50 or greater shown). Black circles with white numbers mark the different betaproteobacterial orders: 1, Neisseriales; 2, Nitrosomonadales; 3, Gallionellales; 4, Methylophilales; 5, Hydrogenophilales; 6, Burkholderiales; 7, Rhodocyclales. The five endosymbionts sequenced in this work are represented in bold."
+    },
+    {
+      "fuente": "S237",
+      "artefacto": "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml",
+      "sha256_artefacto": "de1bae161ed09fc8e1930bc529114213272d7513fea484c3b9869305f8620021",
+      "apartado": "Overall Genomic Content",
+      "parrafo": 2,
+      "sha256_pasaje_sinLF": "ca96cb4e6cfa670deec3ee057e525db469825ed94ac97a2ad30019f3f3fb07e9",
+      "pasaje": "The genomes of the TPEs are markedly reduced in size compared with their closest nonendosymbiotic relatives, being between 810 and 833 kbp in length and presenting 693–742 protein-coding genes, 43 (or 44, in Ca. K. crithidii) tRNA genes, 9 ribosomal RNA genes and 4, 7, and 20 pseudogenes in Ca. K. galatii, Ca. K. blastocrithidii, and Ca. K. oncopeltii, respectively; only one pseudogene was identified in each of the endosymbionts from Angomonas (table 1). In comparison, the genome of T. equigenitalis, the closest known relative of Ca. Kinetoplastibacterium (fig. 2), is over twice the size and bears over twice as many protein-coding genes as the TPE genomes. However, the number of structural RNA genes in the endosymbionts and T. equigenitalis is similar (∼40 tRNA genes and 3 rRNA clusters). The three CAT anti-codon tRNAs identified by tRNAscan could be confidently annotated as the initiator (fMet or X) tRNA, the elongator (Met or M), and a modified tRNA that is charged with isoleucine (Ile) instead of methionine, by using previously described methods (Silva et al. 2006). The presence of this modified tRNA is consistent with the presence in the genome of TilS (tRNA(Ile)-lysidine synthase), the enzyme responsible for the modification of a cytidine to lysidine. This modification is important because it allows the decoding of the AUA codon, for which no other tRNA was found in our predictions. These results were achieved unambiguously by the phenogram method, where the three different CAT tRNAs from the TPEs cluster deep within each of the three sequence types (data not shown); comparison of the TPE sequences with the three profiles available from Silva et al. were not as definitive when it came to the distinction of the Ile and Met CAT tRNAs, although the distinction of fMet was very clear, as already observed by those authors for other organisms. Besides these three cases, all other tRNAscan predictions have been confirmed by matches to the corresponding bacterial TFAM profiles, which could also more easily distinguish the Ile and Met CAT tRNAs. Other noncoding RNAs were also found, that is, transfer-messenger, RNAse P class A, CspA thermoregulator, small signal recognition particle, SucA motif, and alpha operon ribosome-binding site RNA. The CspA thermoregulator RNA was found in two copies, associated with the corresponding CspA family beta-ribbon cold shock proteins (two different orthologs), except in Ca. K. desouzaii where only the second CspA thermoregulator was predicted. Given that this species also presents both CspA protein orthologs, it is likely that the prediction failed—some of the other CspA-associated RNAs had scores very close to the minimum cutoff for prediction. Table 1Comparative Genome StatisticsCKblaCKcriCKdesCKgalCKoncTequiAxyloaGenome length820,029821,932833,125822,140810,1721,695,8607,359,146Overall GC %32.5530.9630.1732.3631.2337.4265.78Protein-coding genes7237307427266931,5566,815% of genome in genesb92.0391.9091.6891.8590.9293.4591.57rRNA genesc99999910tRNA genes43444343433860Other noncoding RNAs77677NDNDPseudogenes71142000Average gene lengthd1,0041,0101,0071,0121,0171,008986Average intergenic lengthb84858786968294Note.—CKbla, Candidatus Kinetoplastibacterium blastocrithidii; CKcri, Ca. K. crithidii; CKdes, Ca. K. desouzaii; CKonc, Ca. K. oncopeltii; Tequi, Taylorella equigenitalis; Axylo, Achromobacter xylosoxidans; ND, not determined.aAchromobacter xylosoxidans numbers include plasmid-located sequences.bIncludes protein-coding and RNA genes, and pseudogenes.cArranged in three identical clusters of the 16S, 23S, and 5S rRNA genes (except for A. xylosoxidans, where one of the clusters has a duplicated 5S gene).dOnly protein-coding genes."
+    },
+    {
+      "fuente": "S237",
+      "artefacto": "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml",
+      "sha256_artefacto": "de1bae161ed09fc8e1930bc529114213272d7513fea484c3b9869305f8620021",
+      "apartado": "Overall Genomic Content",
+      "parrafo": 3,
+      "sha256_pasaje_sinLF": "b6855eeed38ae8ac8361c8cbc027649cde041757f3b387cfee0149c887a9860f",
+      "pasaje": "The difference in genome size is much more marked in comparison with the free-living A. xylosoxidans, which presents a 7.36 Mbp genome with 6,815 protein-coding genes (both ∼9 times larger than the respective endosymbiont numbers), 10 rRNA (distributed in three clusters), and 60 tRNA genes. In contrast to many other bacteria, for example, Xu et al. (2007), the tRNA genes of the TPEs are not concentrated in large clusters. The distribution of the tRNA genes in the TPE genomes is nearly identical, with only one additional tRNA for proline present in Ca. K. crithidii, located isolated and starting at position 328,161 (fig. 1). Average gene and intergenic region lengths (∼1,000 and 82–96 bases, respectively) and amount of gene overlap are similar in all organisms analyzed, regardless of life-style. Almost all TPE protein-coding genes are single-copy. The exception—the EF-Tu gene—is duplicated in the TPE genomes. In Ca. K. galatii one of the copies (ST1E_0192) is present as a pseudogene, whereas both copies seem functional in the remaining four TPE genomes. It is not clear why the endosymbionts, in all other genomic aspects so reduced, would maintain two identical copies of this gene—although it would be tempting to speculate that these bacteria, which have also maintained the three ribosomal cluster copies customary in Betaproteobacteria and a high proportion of translation genes, still need to maintain high protein synthesis efficiency during at least part of their life cycle. The fact that one of them, the pseudogene in Ca. K. galatii, seems to be in the process of being lost suggests that this redundancy might not be essential."
+    },
+    {
+      "fuente": "S237",
+      "artefacto": "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml",
+      "sha256_artefacto": "de1bae161ed09fc8e1930bc529114213272d7513fea484c3b9869305f8620021",
+      "apartado": "Table 1 Comparative Genome Statistics",
+      "sha256_pasaje_sinLF": "380a6d95108b4560ad691be6cc34edad416f4bdce2bf45a55a3c03dd1a9323f0",
+      "filas": [
+        [
+          "",
+          "CKbla",
+          "CKcri",
+          "CKdes",
+          "CKgal",
+          "CKonc",
+          "Tequi",
+          "Axyloa"
+        ],
+        [
+          "Genome length",
+          "820,029",
+          "821,932",
+          "833,125",
+          "822,140",
+          "810,172",
+          "1,695,860",
+          "7,359,146"
+        ],
+        [
+          "Overall GC %",
+          "32.55",
+          "30.96",
+          "30.17",
+          "32.36",
+          "31.23",
+          "37.42",
+          "65.78"
+        ],
+        [
+          "Protein-coding genes",
+          "723",
+          "730",
+          "742",
+          "726",
+          "693",
+          "1,556",
+          "6,815"
+        ],
+        [
+          "% of genome in genesb",
+          "92.03",
+          "91.90",
+          "91.68",
+          "91.85",
+          "90.92",
+          "93.45",
+          "91.57"
+        ],
+        [
+          "rRNA genesc",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "9",
+          "10"
+        ],
+        [
+          "tRNA genes",
+          "43",
+          "44",
+          "43",
+          "43",
+          "43",
+          "38",
+          "60"
+        ],
+        [
+          "Other noncoding RNAs",
+          "7",
+          "7",
+          "6",
+          "7",
+          "7",
+          "ND",
+          "ND"
+        ],
+        [
+          "Pseudogenes",
+          "7",
+          "1",
+          "1",
+          "4",
+          "20",
+          "0",
+          "0"
+        ],
+        [
+          "Average gene lengthd",
+          "1,004",
+          "1,010",
+          "1,007",
+          "1,012",
+          "1,017",
+          "1,008",
+          "986"
+        ],
+        [
+          "Average intergenic lengthb",
+          "84",
+          "85",
+          "87",
+          "86",
+          "96",
+          "82",
+          "94"
+        ]
+      ],
+      "notas": [
+        "Note.—CKbla, Candidatus Kinetoplastibacterium blastocrithidii; CKcri, Ca. K. crithidii; CKdes, Ca. K. desouzaii; CKonc, Ca. K. oncopeltii; Tequi, Taylorella equigenitalis; Axylo, Achromobacter xylosoxidans; ND, not determined.",
+        "aAchromobacter xylosoxidans numbers include plasmid-located sequences.",
+        "bIncludes protein-coding and RNA genes, and pseudogenes.",
+        "cArranged in three identical clusters of the 16S, 23S, and 5S rRNA genes (except for A. xylosoxidans, where one of the clusters has a duplicated 5S gene).",
+        "dOnly protein-coding genes."
+      ]
+    },
+    {
+      "fuente": "S239",
+      "artefacto": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "apartado": "INTRODUCTION",
+      "parrafo": 3,
+      "sha256_pasaje_sinLF": "f1324e9e0290e5a2eb0aad0e4e9e358ba500e6de1f96df92f7930b1b2ebc9fd9",
+      "pasaje": "Angomonas deanei is a monoxenous trypanosomatid that lives throughout its life cycle as a commensal in the digestive tract of insects. Within the trypanosomatids, A. deanei belongs to the subfamily Strigomonadinae that contains besides Angomonas, the genera Strigomonas and Kentomonas (19, 20). All members of this subfamily contain a genomically reduced, β-proteobacterial endosymbiont of the Alcaligenaceae, called Candidatus Kinetoplastibacterium spp. (hereafter collectively referred to as Kinetoplastibacteria), that supplies the flagellate host with several essential metabolites such as heme, purines, vitamins, and amino acids (21–24). In A. deanei, a single transfer of an endosymbiont gene to the nucleus has been documented (22). However, the gene product, an ornithine cyclodeaminase, is not imported back into the endosymbiont but has acquired glycosomal localization (25). Large-scale import of nucleus-encoded proteins is not observed although a few proteins might be imported into the endosymbiont (25)."
+    },
+    {
+      "fuente": "S239",
+      "artefacto": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "apartado": "INTRODUCTION",
+      "parrafo": 4,
+      "sha256_pasaje_sinLF": "96915a95a12633de5ccd884dfcaa046259713af0a214e71f394fc57dc18ebf9c",
+      "pasaje": "Kinetoplastibacteria likely originated from a single endosymbiosis event around 40 to 120 million years ago (26). The symbiont lies free in the host cytosol surrounded by a bacterial inner and outer membrane but no additional host-derived membrane (27, 28). Neither a peptidoglycan (PG) layer surrounding the cell nor a division septum is visible by transmission electron microscopy (TEM); however, treatment of different members of the Strigomonadinae, including A. deanei, with β-lactam antibiotics that interfere with PG cross-linking, results in heavily distorted endosymbionts (27, 29). These findings suggest that a reduced PG layer can be formed. Similar to the plastid in monoplastidic algae and nitroplasts in B. bigelowii (6), there is strictly one endosymbiont per Strigomonadinae host cell that duplicates just before host cell division, indicating an advanced level of cellular integration (28, 30). However, for some strains within the Strigomonadinae, artificially aposymbiotic cells can be generated by antibiotics treatment if metabolites otherwise produced by the endosymbiont are externally provided (21, 29)."
+    },
+    {
+      "fuente": "S239",
+      "artefacto": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "apartado": "FtsZ and ETP9 show cell cycle–dependent localization at the ESDS",
+      "parrafo": 1,
+      "sha256_pasaje_sinLF": "1d4001d6307b9b38808b0e4db3d19a85be3d97fb5ebf80b106923e8c04a23324",
+      "pasaje": "To test whether the localization of recombinant ETP9 at the ESDS depends on the cell cycle stage, we first characterized the A. deanei cell cycle by microscopic analysis of cells expressing the endosymbiont marker mS-ETP1 (25, 52). As no methods are available yet to synchronize the culture or immobilize division-competent cells allowing for live-cell imaging, the typical cell cycle stages were reconstructed from epifluorescence microscopic analysis of >1000 fixed cells from an actively growing culture (Fig. 3, A and B)."
+    },
+    {
+      "fuente": "S239",
+      "artefacto": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "apartado": "FtsZ and ETP9 show cell cycle–dependent localization at the ESDS",
+      "parrafo": 2,
+      "sha256_pasaje_sinLF": "701c3466471e45e03fd9d859454a59ec8d19dcd0dcf57a5c99d9dcd31125afe4",
+      "pasaje": "Almost 90% of these cells showed the “normal state” containing one nucleus, one kinetoplast, and one endosymbiont (1N1K1S). Initially, the endosymbiont appears compact and peanut shaped (stage 1). Then, it becomes slightly elongated (stage 2). Next, the endosymbiont divides (1N1K2S; stage 3). Although the two endosymbionts still touch each other, this stage can be identified by a very strong apparent constriction between the two symbionts and/or a slightly tilted position of two symbionts toward each other. In stage 4, the kinetoplast divides and the nucleus increases in size. Cells with two completely separated kinetoplasts were never observed in this stage; however, its shape changes from spherical to two overlapping spheres or a rod. In stage 5, the nucleus divides. When cells reach stage 6, they take on a “heart shape” and complete separation of the two kinetoplasts starts, concomitantly moving to the posterior end of the cell through the gap between the two nuclei. In stage 7, the cells elongate again and cytokinesis proceeds from the anterior end of the cell where a second flagellum formed to the posterior end (stages 7 to 9). At the end of this process, both protist cells contain one nucleus, one kinetoplast, and one endosymbiont again."
+    },
+    {
+      "fuente": "S239",
+      "artefacto": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "apartado": "Symbiotic cells with reduced ETP9 levels show a weak division phenotype",
+      "parrafo": 1,
+      "sha256_pasaje_sinLF": "255837fd9716f58e08004402d9243138d78bf8c1d579acf102e20d9553757d05",
+      "pasaje": "To test the hypothesis that ETP9 is functionally involved in endosymbiont division, we tried earlier to generate ETP9 null mutants. However, although heterozygous etp9 deletion mutants (Δetp9/etp9) could be obtained, generation of homozygous null mutants (Δetp9/Δetp9) failed (25). Also changing the strategy using the gene sequence of the remaining etp9 copy instead of its flanking regions (fr) for homologous recombination (resulting in premature stop codons after amino acid position 372 or 357 of the 680–amino acid protein; see maps in Fig. 4A and fig. S3) did not result in homozygous null mutants. We have shown before that the endosymbiont appears essential for A. deanei strain ATCC PRA-265 and generation of aposymbiotic cells by antibiotics treatment failed under all growth conditions tested. Together, these data suggest that ETP9 is essential for endosymbiont maintenance and hence, for survival of the protist."
+    },
+    {
+      "fuente": "S239",
+      "artefacto": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "apartado": "Symbiotic cells with reduced ETP9 levels show a weak division phenotype",
+      "parrafo": 2,
+      "sha256_pasaje_sinLF": "2db04cfd941a3131128a8d6607542f322989c773369464ecc442c77992e11610",
+      "pasaje": "However, previously an aposymbiotic A. deanei strain has been generated from a parental strain apparently less dependent on the endosymbiont (21). We obtained this aposymbiotic strain, ATCC 30969, from the American Type Culture Collection (ATCC). Although it grows slower than the symbiotic strain, it can be maintained in brain heart infusion (BHI) medium containing hemin and horse serum (fig. S3). We argued that if loss of ETP9 is lethal because it is essential for endosymbiont maintenance, it should be dispensable in the aposymbiotic strain. Using the same transfection strategy that remained futile for the symbiotic strain readily yielded homozygous etp9 null mutants (Δetp9hyg/Δetp9neo) for the aposymbiotic strain (Fig. 4, A and B), which appeared by light microscopy identical to the aposymbiotic Wt (fig. S3)."
+    },
+    {
+      "fuente": "S239",
+      "artefacto": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "apartado": "Symbiotic cells with reduced ETP9 levels show a weak division phenotype",
+      "parrafo": 6,
+      "sha256_pasaje_sinLF": "dfda25256dae23945a83a263bc1ee97dd1a5ec8499c63e70e89f2eb59d31e293",
+      "pasaje": "All attempts to isolate and cultivate heterozygous etp9 deletion mutants that lost the endosymbiont by limiting dilutions in BHI medium supplemented with hemin and horse serum or a 1:1 mixture of the same medium with spent medium or spent medium only (produced using symbiotic Wt culture) failed, further supporting the obligate nature of the endosymbiont in A. deanei strain ATCC-PRA 265."
+    },
+    {
+      "fuente": "S239",
+      "artefacto": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "apartado": "ETP9 is a nucleus-encoded effector essential for endosymbiont division",
+      "parrafo": 1,
+      "sha256_pasaje_sinLF": "148f3f5449cbb2484ca33bc93b068e3c97ecf769d2f8ba5955d5685144073775",
+      "pasaje": "In a previous study, we identified the Strigomonadinae-specific DLP, ETP9, as a candidate protein to be involved in endosymbiont division (25). Here, we present several lines of evidence that unambiguously characterize ETP9 as a nuclear effector protein that is essential for endosymbiont division. This claim is based on the following findings."
+    },
+    {
+      "fuente": "S239",
+      "artefacto": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "apartado": "ETP9 is a nucleus-encoded effector essential for endosymbiont division",
+      "parrafo": 2,
+      "sha256_pasaje_sinLF": "3f6b2118d3c8b033c3c6f4e0bb4ba718b38bad46ed7d6fa81a06fe113e734bc9",
+      "pasaje": "(i) Recombinant ETP9 is recruited to the ESDS in a cell cycle–dependent manner (Fig. 3C) and appears to form a ring that constricts as endosymbiont division progresses (Fig. 2B). (ii) Homozygous etp9 deletion mutants can be readily obtained in aposymbiotic, but, using the same transfection strategy, not in symbiotic A. deanei cell lines where ETP9 appears essential (Fig. 4, A and B). (iii) In heterozygous etp9 deletion mutants in the symbiotic cell line, which contain reduced etp9 mRNA levels, a low percentage of cells shows aberrant endosymbiont numbers and/or shapes (Fig. 4, C to E). (iv) MAO-induced ETP9 depletions of symbiotic A. deanei cells result in the majority of protists in either filamentous endosymbionts or complete loss of the endosymbiont (Fig. 5, C and D, and fig. S5)."
+    },
+    {
+      "fuente": "S239",
+      "artefacto": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "apartado": "Kinetoplastibacteria are in the gray zone between endosymbiont and organelle",
+      "parrafo": 1,
+      "sha256_pasaje_sinLF": "f88030452b205122993912066f7b5688b44d89c9e55daecc6fb86fd7400a84ce",
+      "pasaje": "Together, our data characterize the Kinetoplastibacteria as an intriguing intermediate between a genetically autonomous bacterial endosymbiont and a genetically integrated organelle. Although a dedicated import system for nucleus-encoded proteins apparently has not evolved (25), Kinetoplastibacteria lost essential components of the bacterial cell division machinery that are vital for their ability to propagate. These losses are functionally compensated by at least one nucleus-encoded protein, ETP9, that became specialized for endosymbiont division and likely forms part of a more complex endosymbiont division machinery comprising endosymbiont-encoded and further nucleus-encoded components. Whether the nucleus-encoded components interact with the endosymbiont exclusively from the outside, as assumed for ETP9, or penetrate also into the periplasm (possibly the predicted PG hydrolase ETP7) or the bacterial cytosol is currently unknown."
+    },
+    {
+      "fuente": "S239",
+      "artefacto": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "apartado": "Microbial strains and growth conditions",
+      "parrafo": 1,
+      "sha256_pasaje_sinLF": "fcd626e800584f37ed6deb0cda629eef13e7d82c8d27cca2ae81e93d52860388",
+      "pasaje": "A. deanei ATCC PRA-265 (symbiotic strain) and A. deanei ATCC 30969 (aposymbiotic strain) were obtained from the ATCC (https://atcc.org/). Both strains were grown in BHI (Sigma-Aldrich) medium supplemented with hemin (10 μg/ml; Sigma-Aldrich) at 28°C. For aposymbiotic strains, the medium was additionally supplemented with 10% (v/v) horse serum (Sigma-Aldrich). Cultures were passaged twice a week, once they reached a cell density of 1 × 108 cells/ml for the symbiotic strain and 1 × 107 cells/ml for the aposymbiotic strain. Cell counting was performed with a Multisizer 4e cell counter (Beckman Coulter). For plasmid amplification, E. coli TOP10 cells were used, grown in lysogeny broth (LB) medium containing ampicillin (100 μg/ml)."
+    }
+  ],
+  "limite": "Cotejo mecánico y pasajes leídos; ningún resultado mecánico sustituye adjudicación nominal ni estado REVISADA."
+}

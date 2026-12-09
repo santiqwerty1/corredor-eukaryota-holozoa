@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "claim_id": "C-2472",
+  "fecha_revision_utc": "2026-09-27T17:18:46Z",
+  "revisor": "/root/verificacion_fuentes_nuevas",
+  "independencia": "REVISION_INDEPENDIENTE_SIN_PARTICIPACION_EN_CORRECCION",
+  "dictamen": "CONFORME",
+  "alcance": "Objeto científico completo despues y su target histórico exacto; solo presencia acotada de Hedgehog en el repertorio Metazoa. No revisión del constructor ni aprobación de toda la tabla/censo.",
+  "orden_lectura": "S435 Introduction y párrafos Results/Discussion con Hedgehog y sus contextos leídos antes de abrir la propuesta autoral; lectura previa completada a las 17:15:45Z. Después cotejo de todos los campos de la propuesta y reextracción de pasajes.",
+  "propuesta": {
+    "ruta": "docs/auditorias/PROPUESTA_AUTOR_APOYO_PRIMARIO_C2472_2026-09-27.json",
+    "sha256": "a9a15bf4b2d1d59d5590d0e45e3e234929a9de49952e332a1fd01a9946da8ba3"
+  },
+  "fila_adjudicada": {
+    "#": "C-2472",
+    "Afirmación": "Para familia o sistema «Hedgehog», el campo «Metazoa» tiene el valor literal «presente».",
+    "Sujeto": "familia o sistema «Hedgehog»",
+    "Predicado": "tiene_valor_literal_de_campo*",
+    "Objeto": "Metazoa: presente",
+    "Atribución": "expresa",
+    "Fuente": "S435 Results §Choanozoan-specific gene families: innovation and loss, párrafo 3 (JATS sec[@id='s2-4']/p[3]); §Animal-specific gene families: innovation and loss, párrafo 1 (sec[@id='s2-3']/p[1]); Introduction, párrafo 3 (sec[@id='s1']/p[3], límite de alcance)",
+    "Aceptación": "no evaluado",
+    "Fuerza": "alta",
+    "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:Metazoa. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Fuerza alta para la presencia de Hedgehog en el repertorio de Metazoa: S435 lo identifica expresamente como vía de señalización animal y como familia génica del linaje animal. No significa presencia en todos los animales: el propio trabajo registra su pérdida en C. elegans. No acredita función experimental en cada especie ni ausencia en todos los no metazoos; no toma fuerza ni evidencia de C-1581.",
+    "Resolución": "resuelta",
+    "Vigencia": "vigente"
+  },
+  "sha256_fila_sin_lf": "a1129c1248597a82e4a5e7374f5425d37cec1b63bda03524bd1adc0be0bf27b4",
+  "sha256_fila_con_lf": "67679f8f6659f654b02d5bd26501bb15c4c992905995b158b9b48f1a8b524052",
+  "target_historico": {
+    "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+    "fila": "7",
+    "columna": "Metazoa",
+    "contenido_sha256": "5ccdfa7edbe69aaeec74305710af19af3b4d915a86861c9281b8e4b47bc7b15e",
+    "contenido": "presente",
+    "afirmaciones_previas": "C-1581",
+    "claim_id": "C-2472",
+    "revisor_origen": "Codex-Revisor-A",
+    "evidencia_dictamen": "La celda afirma «presente», pero las C asignadas no cubren la presencia en este linaje o dejan sin sostén una cláusula sobre criterio, función, matriz completa o alcance. C cotejadas: C-1581: Suga et al. no localizaron receptores ni ligandos de la vía Hedgehog en Capsaspora owczarzaki ni Monosiga brevicollis. Localizadores: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:Metazoa;C-1581 Corrección de autor v3: valor positivo retirado tras rerevisión; hueco nominal pendiente de nueva revisión independiente. Corrección de autor v3: pasaje positivo nominal localizado; pendiente de nueva revisión independiente."
+  },
+  "ruta_target_historico": "data/auditoria/celdas_no_conformes_trazabilidad_v1.csv",
+  "sha256_target_sin_lf": "194e5184ffa86c5b548eccc94094cd5b660f80f0082a46a6047474632afd63e8",
+  "sha256_target_con_lf": "30009654c2380c1b39bc3130d5d19cf02b388b599a34995011896d785b857613",
+  "sha256_fila_tabla_con_lf": "12cf9c8dd03be0bfe569271c71230056d1deeb4182cb7cea59c10cb5bd83ef8c",
+  "sha256_mapeo_con_lf": "ff4806912138c1d19e0c396663e8b2cdbfe3ac83ba5d8045ab1315a8759c60f3",
+  "normalizacion": "Objetos JSON compacto, claves ordenadas, UTF-8; se consignan con/sin LF. Pasajes: join(itertext) y blancos colapsados; se consignan con/sin LF. La propuesta usa sin LF.",
+  "componentes": [
+    {
+      "id": "identidad_y_target",
+      "dictamen": "CONFORME",
+      "motivo": "C-2472 corresponde exactamente a tabla54, fila CSV7, identidad Hedgehog, columna Metazoa, contenido presente. Target histórico v1 y mapeo vivo coinciden; se preserva el rechazo de C-1581 como apoyo insuficiente.",
+      "evidencia": [
+        "target_historico",
+        "celda_viva",
+        "mapeo_vivo"
+      ]
+    },
+    {
+      "id": "proposicion_atomica_y_SPO",
+      "dictamen": "CONFORME",
+      "motivo": "Una sola presencia del repertorio Hedgehog en el grupo indicado; Afirmación y SPO expresan esa misma relación de campo. No se adjudican además cuatro ausencias, una prevalencia, la completitud de cada vía o su actividad experimental. El predicado literal no es la razón de aprobación: también se coteja su contenido científico.",
+      "evidencia": [
+        ".//sec[@id='s2-3']/p[1]",
+        ".//sec[@id='s2-4']/p[3]",
+        "definicion_predicado_§0"
+      ]
+    },
+    {
+      "id": "sujeto_alcance_taxonomico",
+      "dictamen": "CONFORME",
+      "motivo": "Results s2-3/p1 incluye Hedgehog entre familias específicas animales; s2-4/p3 lo nombra como vía de señalización animal. Presencia en el repertorio Metazoa no equivale a presencia en cada especie de Metazoa, y Motivo lo delimita expresamente.",
+      "evidencia": [
+        ".//sec[@id='s2-3']/p[1]",
+        ".//sec[@id='s2-4']/p[3]"
+      ]
+    },
+    {
+      "id": "atribucion_expresa",
+      "dictamen": "CONFORME",
+      "motivo": "Las dos secciones Results afirman directamente la clasificación de Hedgehog. No se deduce presencia animal de una falta de detección en Capsaspora/Monosiga ni se toma el hecho de C-1581. No son dos fuentes independientes: son dos pasajes de S435.",
+      "evidencia": [
+        ".//sec[@id='s2-3']/p[1]",
+        ".//sec[@id='s2-4']/p[3]"
+      ]
+    },
+    {
+      "id": "fuente_y_localizadores",
+      "dictamen": "CONFORME",
+      "motivo": "S435 XML local contiene exactamente los tres párrafos, con títulos, ordinals y XPath reproducibles. No se usa tesis general, acceso o metadatos como sustituto del pasaje.",
+      "evidencia": [
+        ".//sec[@id='s1']/p[3]",
+        ".//sec[@id='s2-3']/p[1]",
+        ".//sec[@id='s2-4']/p[3]"
+      ]
+    },
+    {
+      "id": "fuerza_alta_y_motivo",
+      "dictamen": "CONFORME",
+      "motivo": "La fuerza alta se limita a la presencia de Hedgehog en el repertorio animal, afirmada positivamente por los resultados y coherente con el contexto de conservación/pérdida. No califica universalidad, función por especie, exclusividad de todos los componentes o reconstrucción ancestral exacta. No equivale a confianza estadística cuantificada ni a varias replicaciones independientes. Es valoración nominal de esta evidencia, no herencia de otra C.",
+      "evidencia": [
+        ".//sec[@id='s2-3']/p[1]",
+        ".//sec[@id='s2-4']/p[3]",
+        ".//sec[@id='s1']/p[3]"
+      ]
+    },
+    {
+      "id": "excepcion_y_limites",
+      "dictamen": "CONFORME",
+      "motivo": "Introduction s1/p3 expresa pérdida de Hedgehog en C. elegans; el Motivo la conserva. s2-4/p3 describe composición mosaico antigua/nueva, por lo que no justifica declarar ausencia de todos los componentes en no metazoos. Se prohíbe la extrapolación funcional experimental sin adjudicar tales ensayos.",
+      "evidencia": [
+        ".//sec[@id='s1']/p[3]",
+        ".//sec[@id='s2-4']/p[3]"
+      ]
+    },
+    {
+      "id": "aceptacion",
+      "dictamen": "CONFORME",
+      "motivo": "No evaluado no infiere consenso de un solo artículo. La fuerza no se usa para cambiar aceptación.",
+      "evidencia": [
+        "fila_adjudicada"
+      ]
+    },
+    {
+      "id": "resolucion_y_vigencia",
+      "dictamen": "CONFORME",
+      "motivo": "Resuelta/vigente corresponde solo a la presencia acotada; el dato de pérdida particular no contradice esa presencia agregada. No declara cerrados controles, otras C o toda la fila tabular.",
+      "evidencia": [
+        "fila_adjudicada",
+        ".//sec[@id='s1']/p[3]",
+        ".//sec[@id='s2-3']/p[1]"
+      ]
+    }
+  ],
+  "pasajes": [
+    {
+      "ruta": "fuentes/S435 [2018] Gene family innovation conservation and loss on the animal stem lineag.xml",
+      "sha256_artefacto": "195bca8cc8b4c253c8f7a78f2bb85b91fa0d65129e10dbec220dce78dc3d8bb2",
+      "xpath": ".//sec[@id='s1']/p[3]",
+      "sha256_pasaje_lf": "e779255ee99cb0291ffdbe34e658e110ebe384edaa03a88d8a1eb5be931ad912",
+      "sha256_pasaje_sin_lf": "d8f388799cd0cf36a41996a8272ca213015c29cfeca21683f7b478431b7042d1",
+      "fragmento_control": "Hedgehog and NF-κΒ in C. elegans",
+      "limite": "Fragmento de control, no sustituto de la lectura del párrafo y su contexto."
+    },
+    {
+      "ruta": "fuentes/S435 [2018] Gene family innovation conservation and loss on the animal stem lineag.xml",
+      "sha256_artefacto": "195bca8cc8b4c253c8f7a78f2bb85b91fa0d65129e10dbec220dce78dc3d8bb2",
+      "xpath": ".//sec[@id='s2-3']/p[1]",
+      "sha256_pasaje_lf": "8d45a498b8f3513c192a64fa6c700707dd1b10c02d9d49f474c579ece9cea9d1",
+      "sha256_pasaje_sin_lf": "c5f3d29130b5eeb6e23a23d1c90496e2d8802711d91436e99a0d04568351c29a",
+      "fragmento_control": "TGF-β, Hedgehog, Pax and Sox",
+      "limite": "Fragmento de control, no sustituto de la lectura del párrafo y su contexto."
+    },
+    {
+      "ruta": "fuentes/S435 [2018] Gene family innovation conservation and loss on the animal stem lineag.xml",
+      "sha256_artefacto": "195bca8cc8b4c253c8f7a78f2bb85b91fa0d65129e10dbec220dce78dc3d8bb2",
+      "xpath": ".//sec[@id='s2-4']/p[3]",
+      "sha256_pasaje_lf": "5c015a53b3c0cb7a7711b46edc6b9eac0cf8ae0b56adf9615ee2ede564af07f4",
+      "sha256_pasaje_sin_lf": "dfabfe26a307f8837e8c4d7e802ce9e4c41735bfc9e5a873acd0f28952f97079",
+      "fragmento_control": "several signature animal signaling pathways, such as Hedgehog",
+      "limite": "Fragmento de control, no sustituto de la lectura del párrafo y su contexto."
+    }
+  ],
+  "prueba_mecanica": {
+    "ruta": "docs/auditorias/cotejo_independiente_c2472_2026-09-27.json",
+    "comprobaciones": 16,
+    "fallos": [],
+    "entradas_estables": true,
+    "constructor_ejecutado": false
+  },
+  "historia_diagnostico": {
+    "ruta": "docs/auditorias/cotejo_independiente_c2472_LF_INICIAL_2026-09-27.json",
+    "explicacion": "Primera fixture suponía LF final como en S10. Cuatro diferencias de hash se explican exactamente por ausencia de LF en la propuesta: una fila y tres pasajes; la fila y textos son iguales. Se preserva corrida inicial y se explicitan ambos formatos. No son cuatro fallos científicos ni se cambió el objeto para hacer pasar la prueba."
+  },
+  "limites": [
+    "No se adjudican las otras celdas Hedgehog, BN329–332, la presencia/ausencia en cada no metazoo, C1581 o C2489.",
+    "No se ejecutó ni aprobó la reparación técnica de fuerza en el constructor; esta adjudicación no autoriza herencia de fuerza desde una glosa o fila mutable arbitraria.",
+    "Nueve criterios/componentes de la misma proposición revisados, no nueve nuevas afirmaciones ni nueva C.",
+    "El historial del target mantiene su rechazo original: la nueva evidencia positiva no reescribe la valoración de C1581 en ese momento.",
+    "No se transfieren estas conclusiones a versiones de C2472 distintas de las huellas adjudicadas; la materialización exacta y derivación requieren comprobación posterior.",
+    "No se ha declarado cierre global de censo C/S, segundas revisiones, controles, fuentes o make verify. No se editaron canon, POSITIVE_CLAIMS, disposiciones, fuentes o propuesta."
+  ]
+}

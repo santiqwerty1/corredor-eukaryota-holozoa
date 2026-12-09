@@ -1,0 +1,829 @@
+{
+  "rol": "REINSPECCION_TECNICA_INDEPENDIENTE_NO_ADJUDICACION_CIENTIFICA",
+  "revisor": "/root/revision_residuales/candidatos_editoriales",
+  "utc_inicio": "2026-09-27T16:09:34Z",
+  "huellas_antes": {
+    "scripts/build_atomic_cell_claims.py": "f0aca797c4fa2ae0f9deaa374ac55b3e45cb8326f9fa478e23a68132f1c71ba3",
+    "tests/test_build_atomic_cell_claims.py": "0eacd8e10332f7dc92f3b5e63e178dccc6449909b53e0abc68c1efb21ba18fc6",
+    "docs/auditorias/probe_independiente_dependencias_celda_explicita_2026-09-27.py": "156faf23a8404df3afa59908802fe30670216c1102ea17bbe93737cecc702f97",
+    "docs/auditorias/evidencia_independiente_dependencias_celda_explicita_v1_2026-09-27.json": "d531a88f970a459019e2f29a4477d740c7c388b403a69488abe0f92878d0ba69",
+    "docs/auditorias/REVISION_INDEPENDIENTE_DEPENDENCIAS_CELDA_EXPLICITA_V1_2026-09-27.md": "db89c6697fe9708760574130260c41dcb87e4b83ae2a7461ef244db31db734ce",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v1.csv": "30cd2599d1af58479a8e3e6448ca4323d366be5487d28866561e3d0063583630",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+    "data/auditoria/correcciones_celdas_semanticas_v1.csv": "5cfad5a16210d698f42d5a850e325ec9a441724ee8e9909741ec5928a180a270",
+    "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+    "data/afirmaciones/00.csv": "f50b35b608ae2fc64719c64c83a5bac8c07b0ab4e0aed44a69e2aef326f53ebf",
+    "data/afirmaciones/01.csv": "38de749941d4f51521128aeda668bf763cee96cdb513fd3a6636e2c95bc6cd81",
+    "data/afirmaciones/02.csv": "d3cb5e24eb9f17b98e2e9ee2c3f1b2cb01b816fa9eb2568041c342a16b2fb751",
+    "data/afirmaciones/03.csv": "505032b2984240f59946c1c9fdbd1f2e7c73608a6bce1ff9d79d02a25630302a",
+    "data/afirmaciones/04.csv": "d7a20a2ef232c72fc8ad30a48b4f32db74d70ffd0c055a4518f9fff5b2a4aa70",
+    "data/afirmaciones/05.csv": "9e729fabdb7357cf6af1089b70f0887563d32c44ff3df933aba9fdd5ad91b29d",
+    "data/afirmaciones/06.csv": "864b16d4e79c51d8a9df1d29fb91de585aeb0ae902a0a7faf85582cae065e902",
+    "data/afirmaciones/07.csv": "8c129adcd24e778637936a7f8f7f10f941120ce3a109363b2b071033dc2bdea7",
+    "data/afirmaciones/08.csv": "1a23e72fcc1061e9a7cfe28c68f8d922e8f7d852e220852e882e0e4db064f306",
+    "data/afirmaciones/09.csv": "dc7294444975e529f52bb9142cb13d061c768964ed0525d4a040ecd8538aabbf",
+    "data/afirmaciones/10.csv": "2293d4e86dba99c1374537ba31b7579e0b26a2979fc42e11c39a2f0c55202585",
+    "data/afirmaciones/11.csv": "d9c744bd6293f9c5128d5667e79dbc49ff645bcdd78202ba7a9fe2a31aa2ee02",
+    "data/afirmaciones/12.csv": "709d603806f38ef18d909665a1e277bd5c45d88330793f4c33994f3056f575b8",
+    "data/afirmaciones/13.csv": "bd73c68d1a6d8302e952708479b8cc3de6e321f47c59aa89cd6edcb11f18a7e9",
+    "data/afirmaciones/14.csv": "251b70fc87f3a748113c5edef2360e7cad06bef8c34f3ebb0515b4e7d586b207",
+    "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac"
+  },
+  "regresion_probe_V1": {
+    "rol": "PRUEBAS_FICTICIAS_INDEPENDIENTES_NO_REVISION_CIENTIFICA",
+    "revisor": "/root/revision_residuales/candidatos_editoriales",
+    "utc_inicio": "2026-09-27T16:09:34Z",
+    "huellas_antes": {
+      "scripts/build_atomic_cell_claims.py": "f0aca797c4fa2ae0f9deaa374ac55b3e45cb8326f9fa478e23a68132f1c71ba3",
+      "tests/test_build_atomic_cell_claims.py": "0eacd8e10332f7dc92f3b5e63e178dccc6449909b53e0abc68c1efb21ba18fc6",
+      "data/auditoria/celdas_no_conformes_trazabilidad_v1.csv": "30cd2599d1af58479a8e3e6448ca4323d366be5487d28866561e3d0063583630",
+      "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+      "data/auditoria/correcciones_celdas_semanticas_v1.csv": "5cfad5a16210d698f42d5a850e325ec9a441724ee8e9909741ec5928a180a270",
+      "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+      "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3"
+    },
+    "casos": [
+      {
+        "resultado": "ACEPTADO",
+        "salida": {
+          "claim": {
+            "#": "C-2606",
+            "Afirmación": "Para estudio «FICTICIO C-2606», el campo «dato» tiene el valor literal «nuevo [C-032]».",
+            "Sujeto": "estudio «FICTICIO C-2606»",
+            "Predicado": "tiene_valor_literal_de_campo*",
+            "Objeto": "dato: nuevo [C-032]",
+            "Atribución": "sintesis(C-032)",
+            "Fuente": "n/a; dependencias canónicas C-032",
+            "Aceptación": "no evaluado",
+            "Fuerza": "baja",
+            "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/ficticia.csv:fila 610:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+            "Resolución": "resuelta",
+            "Vigencia": "vigente"
+          },
+          "manifest": {
+            "csv_path": "data/tablas/ficticia.csv",
+            "fila": "610",
+            "columna": "dato",
+            "contenido_sha256": "2bc5b0754380e49b4fe6a13bfce57db37c20f9a723692b22adb973224feecd51",
+            "contenido": "nuevo [C-032]",
+            "afirmaciones": "C-032; C-2606",
+            "base_semantica": "cita_en_celda+manifiesto_explicito",
+            "estado_revision": "REVISADA",
+            "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+          },
+          "claims_sha256": "d1a1193caf50545e9b4a3b50b971d6cffed88716375071a859f0739d1bb49bbb",
+          "manifest_sha256": "ac0e856269b47d638721d58651720a3cedbf56c34f4601de4a848b4ed1b69aa5",
+          "count": 816
+        },
+        "caso": "correccion_explicita_generica",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "ACEPTADO",
+        "salida": {
+          "claim": {
+            "#": "C-2606",
+            "Afirmación": "Para estudio «FICTICIO C-2606», el campo «dato» tiene el valor literal «nuevo [C-029–C-032; C-032]».",
+            "Sujeto": "estudio «FICTICIO C-2606»",
+            "Predicado": "tiene_valor_literal_de_campo*",
+            "Objeto": "dato: nuevo [C-029–C-032; C-032]",
+            "Atribución": "sintesis(C-029, C-030, C-031, C-032)",
+            "Fuente": "n/a; dependencias canónicas C-029; C-030; C-031; C-032",
+            "Aceptación": "no evaluado",
+            "Fuerza": "baja",
+            "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/ficticia.csv:fila 610:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+            "Resolución": "resuelta",
+            "Vigencia": "vigente"
+          },
+          "manifest": {
+            "csv_path": "data/tablas/ficticia.csv",
+            "fila": "610",
+            "columna": "dato",
+            "contenido_sha256": "a3a70da12c74842516c406d4f70e23d43089a8151f0f22c56f7575b2ad755bd7",
+            "contenido": "nuevo [C-029–C-032; C-032]",
+            "afirmaciones": "C-029; C-030; C-031; C-032; C-2606",
+            "base_semantica": "cita_en_celda+manifiesto_explicito",
+            "estado_revision": "REVISADA",
+            "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+          },
+          "claims_sha256": "06c91f502dca245f32304a3339c0e3164b691a9fe2412514b47b82f66f209828",
+          "manifest_sha256": "a8eb33fb8da960e9639709b754088203b6415600eaad3e96be3c50e973539ee0",
+          "count": 816
+        },
+        "caso": "rango_ascendente_incluye_interiores",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "ACEPTADO",
+        "salida": {
+          "claim": {
+            "#": "C-2606",
+            "Afirmación": "Para estudio «FICTICIO C-2606», el campo «dato» tiene el valor literal «nuevo [C-032]; límite [BN-010]».",
+            "Sujeto": "estudio «FICTICIO C-2606»",
+            "Predicado": "tiene_valor_literal_de_campo*",
+            "Objeto": "dato: nuevo [C-032]; límite [BN-010]",
+            "Atribución": "sintesis(C-032)",
+            "Fuente": "n/a; dependencias canónicas C-032; BN-010 términos exactos y resultado",
+            "Aceptación": "no evaluado",
+            "Fuerza": "baja",
+            "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/ficticia.csv:fila 610:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+            "Resolución": "resuelta",
+            "Vigencia": "vigente"
+          },
+          "manifest": {
+            "csv_path": "data/tablas/ficticia.csv",
+            "fila": "610",
+            "columna": "dato",
+            "contenido_sha256": "04629a1ea3cba228cc3b533f8bb29c289946434e35933b994ccdb2bdedab5a5f",
+            "contenido": "nuevo [C-032]; límite [BN-010]",
+            "afirmaciones": "C-032; C-2606",
+            "base_semantica": "cita_en_celda+manifiesto_explicito",
+            "estado_revision": "REVISADA",
+            "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+          },
+          "claims_sha256": "b9669c5eca4631de6c3a6495be4fde033f039254d33bb25a679bdb876244eb9b",
+          "manifest_sha256": "eff30fd403270d6f7ff6f123df38eb42086d9ad527931381efac2a479f7a545e",
+          "count": 816
+        },
+        "caso": "BN_local_conservada_fila_excluida",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "ACEPTADO",
+        "salida": {
+          "claim": {
+            "#": "C-2606",
+            "Afirmación": "Para estudio «FICTICIO C-2606», el campo «dato» tiene el valor literal «nuevo sin referencia».",
+            "Sujeto": "estudio «FICTICIO C-2606»",
+            "Predicado": "tiene_valor_literal_de_campo*",
+            "Objeto": "dato: nuevo sin referencia",
+            "Atribución": "sintesis(C-029, C-1983, C-028)",
+            "Fuente": "n/a; dependencias canónicas C-029; C-1983; C-028; BN-115 términos exactos y resultado",
+            "Aceptación": "no evaluado",
+            "Fuerza": "alta",
+            "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/ficticia.csv:fila 610:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+            "Resolución": "resuelta",
+            "Vigencia": "vigente"
+          },
+          "manifest": {
+            "csv_path": "data/tablas/ficticia.csv",
+            "fila": "610",
+            "columna": "dato",
+            "contenido_sha256": "b77ff9f9f58fe8cc6713c3ca7731619baf8f9817aba792cc8ae7c187288132f3",
+            "contenido": "nuevo sin referencia",
+            "afirmaciones": "C-2606",
+            "base_semantica": "cotejo_literal_C_atomica_por_celda",
+            "estado_revision": "REVISADA",
+            "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+          },
+          "claims_sha256": "3c30f1604b5509dc55c0689515d285a1dbeb017f8108d93e2c2969467892f473",
+          "manifest_sha256": "14ee7d08e63b14f0a7c87c79f1372ee354525ff2235aac54443a911f63986657",
+          "count": 816
+        },
+        "caso": "correccion_sin_C_conserva_candidatos",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "ACEPTADO",
+        "salida": {
+          "claim": {
+            "#": "C-2606",
+            "Afirmación": "Para estudio «FICTICIO C-2606», el campo «dato» tiene el valor literal «viejo [C-029]».",
+            "Sujeto": "estudio «FICTICIO C-2606»",
+            "Predicado": "tiene_valor_literal_de_campo*",
+            "Objeto": "dato: viejo [C-029]",
+            "Atribución": "sintesis(C-029, C-1983, C-028)",
+            "Fuente": "n/a; dependencias canónicas C-029; C-1983; C-028; BN-115 términos exactos y resultado",
+            "Aceptación": "no evaluado",
+            "Fuerza": "alta",
+            "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/ficticia.csv:fila 610:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+            "Resolución": "resuelta",
+            "Vigencia": "vigente"
+          },
+          "manifest": {
+            "csv_path": "data/tablas/ficticia.csv",
+            "fila": "610",
+            "columna": "dato",
+            "contenido_sha256": "ce33699d40620b7cbe88e4741c3fa0bd8577eba7c23defbab06924ee38eb06ec",
+            "contenido": "viejo [C-029]",
+            "afirmaciones": "C-029; C-2606",
+            "base_semantica": "cita_en_celda+manifiesto_explicito",
+            "estado_revision": "REVISADA",
+            "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+          },
+          "claims_sha256": "295b9799c036b568e64baf454d888e7fccabdc770f79047252b386bdafa1b3ea",
+          "manifest_sha256": "d833c2d7030744e02233e5fb0c3324ca16a00019c424ef9d6d167a41d6435da5",
+          "count": 816
+        },
+        "caso": "objetivo_no_corregido_conserva_candidatos",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "ACEPTADO",
+        "salida": {
+          "claim": {
+            "#": "C-2009",
+            "Afirmación": "Para estudio «FICTICIO tabla06», el campo «dato» tiene el valor literal «NUEVO FICTICIO [C-032]».",
+            "Sujeto": "estudio «FICTICIO tabla06»",
+            "Predicado": "tiene_valor_literal_de_campo*",
+            "Objeto": "dato: NUEVO FICTICIO [C-032]",
+            "Atribución": "sintesis(C-032)",
+            "Fuente": "n/a; dependencias canónicas C-032",
+            "Aceptación": "no evaluado",
+            "Fuerza": "baja",
+            "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/table-06-ficticia.csv:fila 5:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+            "Resolución": "resuelta",
+            "Vigencia": "vigente"
+          },
+          "manifest": {
+            "csv_path": "data/tablas/table-06-ficticia.csv",
+            "fila": "5",
+            "columna": "dato",
+            "contenido_sha256": "9404f491d187746defe578afe34f05f130350d14db715cf1a2c6caf340f608b0",
+            "contenido": "NUEVO FICTICIO [C-032]",
+            "afirmaciones": "C-032; C-2009",
+            "base_semantica": "cita_en_celda+manifiesto_explicito",
+            "estado_revision": "REVISADA",
+            "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+          },
+          "claims_sha256": "2295e90b5ab84a48c8686ef45346b5df3e83910339396804d850599fe4f7052e",
+          "manifest_sha256": "0075f22db5d014599ea4eeda4dacc4b4a8a399432643c849e6d83129e9e622df",
+          "count": 816
+        },
+        "caso": "rama_directa_C-2009",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "ACEPTADO",
+        "salida": {
+          "claim": {
+            "#": "C-2029",
+            "Afirmación": "Para estudio «FICTICIO tabla06», el campo «dato» tiene el valor literal «NUEVO FICTICIO [C-032]».",
+            "Sujeto": "estudio «FICTICIO tabla06»",
+            "Predicado": "tiene_valor_literal_de_campo*",
+            "Objeto": "dato: NUEVO FICTICIO [C-032]",
+            "Atribución": "sintesis(C-032)",
+            "Fuente": "n/a; dependencias canónicas C-032",
+            "Aceptación": "no evaluado",
+            "Fuerza": "baja",
+            "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/table-06-ficticia.csv:fila 25:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+            "Resolución": "resuelta",
+            "Vigencia": "vigente"
+          },
+          "manifest": {
+            "csv_path": "data/tablas/table-06-ficticia.csv",
+            "fila": "25",
+            "columna": "dato",
+            "contenido_sha256": "9404f491d187746defe578afe34f05f130350d14db715cf1a2c6caf340f608b0",
+            "contenido": "NUEVO FICTICIO [C-032]",
+            "afirmaciones": "C-032; C-2029",
+            "base_semantica": "cita_en_celda+manifiesto_explicito",
+            "estado_revision": "REVISADA",
+            "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+          },
+          "claims_sha256": "6be940b086d0937a9a5f38264886de0d554defe819df4377c5d6cd8451976fb3",
+          "manifest_sha256": "dcb8d579e1ec12dd9995f633f6c254fb67c866d413b8720b82000c58d1969007",
+          "count": 816
+        },
+        "caso": "rama_directa_C-2029",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "ACEPTADO",
+        "salida": {
+          "claim": {
+            "#": "C-2472",
+            "Afirmación": "Para estudio «FICTICIO C-2472», el campo «dato» tiene el valor literal «NUEVO FICTICIO [C-032]».",
+            "Sujeto": "estudio «FICTICIO C-2472»",
+            "Predicado": "tiene_valor_literal_de_campo*",
+            "Objeto": "dato: NUEVO FICTICIO [C-032]",
+            "Atribución": "sintesis(C-032)",
+            "Fuente": "n/a; dependencias canónicas C-032",
+            "Aceptación": "no evaluado",
+            "Fuerza": "baja",
+            "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/ficticia.csv:fila 478:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+            "Resolución": "resuelta",
+            "Vigencia": "vigente"
+          },
+          "manifest": {
+            "csv_path": "data/tablas/ficticia.csv",
+            "fila": "478",
+            "columna": "dato",
+            "contenido_sha256": "9404f491d187746defe578afe34f05f130350d14db715cf1a2c6caf340f608b0",
+            "contenido": "NUEVO FICTICIO [C-032]",
+            "afirmaciones": "C-032; C-2472",
+            "base_semantica": "cita_en_celda+manifiesto_explicito",
+            "estado_revision": "REVISADA",
+            "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+          },
+          "claims_sha256": "eea29fa4168ead28f127a472187afcd4cc9d289a768ad922f0d6daf46abe0591",
+          "manifest_sha256": "3e13280735cb13dc58650f0541e7f184219c32ec13664bbe030f61d9e4ce3516",
+          "count": 816
+        },
+        "caso": "rama_directa_C-2472",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "ACEPTADO",
+        "salida": {
+          "claim": {
+            "#": "C-2489",
+            "Afirmación": "Para estudio «FICTICIO C-2489», el campo «dato» tiene el valor literal «NUEVO FICTICIO [C-032]».",
+            "Sujeto": "estudio «FICTICIO C-2489»",
+            "Predicado": "tiene_valor_literal_de_campo*",
+            "Objeto": "dato: NUEVO FICTICIO [C-032]",
+            "Atribución": "sintesis(C-032)",
+            "Fuente": "n/a; dependencias canónicas C-032",
+            "Aceptación": "no evaluado",
+            "Fuerza": "baja",
+            "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/ficticia.csv:fila 495:dato. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+            "Resolución": "resuelta",
+            "Vigencia": "vigente"
+          },
+          "manifest": {
+            "csv_path": "data/tablas/ficticia.csv",
+            "fila": "495",
+            "columna": "dato",
+            "contenido_sha256": "9404f491d187746defe578afe34f05f130350d14db715cf1a2c6caf340f608b0",
+            "contenido": "NUEVO FICTICIO [C-032]",
+            "afirmaciones": "C-032; C-2489",
+            "base_semantica": "cita_en_celda+manifiesto_explicito",
+            "estado_revision": "REVISADA",
+            "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+          },
+          "claims_sha256": "51dbc3d8dfcf2b906c98b37c929cd0ced12a9dee8f413a28cb214032d75b7937",
+          "manifest_sha256": "d00523f45e4cf9a9e9966ada85981b059d70e7ada1641a3880afa1bc1347c6c1",
+          "count": 816
+        },
+        "caso": "rama_directa_C-2489",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "C-2606: autocita en soporte corregido",
+        "caso": "autocita",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "C-2606: autocita en soporte corregido",
+        "caso": "autocita_en_rango",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "C-2606: rango C invertido en corrección",
+        "caso": "rango_inverso",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "C-2606: rango C invertido en corrección",
+        "caso": "rango_inverso_mixto",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "C-2606: dependencia inexistente C-999",
+        "caso": "dependencia_ausente",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "La corrección no enlaza el dictamen original exacto: ('data/tablas/ficticia.csv', 610, 'dato', 'C-2606')",
+        "caso": "hash_previo_invalido",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "Corrección sin autor/evidencia: ('data/tablas/ficticia.csv', 610, 'dato', 'C-2606')",
+        "caso": "evidencia_autoral_vacia",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "Correcciones sin objetivo original: [('data/tablas/ficticia.csv', 610, 'dato', 'C-9999')]",
+        "caso": "correccion_huerfana",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "Disposición semántica residual: correcciones residuales sin disposición revisada: ['C-2708']",
+        "caso": "residual_con_C_sin_disposicion",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "Entradas cambiaron durante materialización atómica",
+        "caso": "mutacion_tabla_durante_build",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "Entradas cambiaron durante materialización atómica",
+        "caso": "mutacion_Csoporte_fuera_15_durante_build",
+        "historia_objetivos_intacta": true
+      },
+      {
+        "resultado": "RECHAZADO",
+        "clase": "RuntimeError",
+        "error": "Entradas cambiaron durante materialización atómica",
+        "caso": "mutacion_semantica_Fuerza_C032_fuera_15_durante_build",
+        "historia_objetivos_intacta": true
+      }
+    ],
+    "determinismo_fixture_dos_builds": true,
+    "huellas_despues": {
+      "scripts/build_atomic_cell_claims.py": "f0aca797c4fa2ae0f9deaa374ac55b3e45cb8326f9fa478e23a68132f1c71ba3",
+      "tests/test_build_atomic_cell_claims.py": "0eacd8e10332f7dc92f3b5e63e178dccc6449909b53e0abc68c1efb21ba18fc6",
+      "data/auditoria/celdas_no_conformes_trazabilidad_v1.csv": "30cd2599d1af58479a8e3e6448ca4323d366be5487d28866561e3d0063583630",
+      "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+      "data/auditoria/correcciones_celdas_semanticas_v1.csv": "5cfad5a16210d698f42d5a850e325ec9a441724ee8e9909741ec5928a180a270",
+      "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+      "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3"
+    },
+    "canon_historia_codigo_tests_intactos": true,
+    "utc_fin": "2026-09-27T16:09:37Z"
+  },
+  "adversarios_nuevos": [
+    {
+      "accion": "alta_no_citada",
+      "fase": "antes_catalogo",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [
+        "baja"
+      ],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Membresía del catálogo C cambió durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "alta_C_duplicada",
+      "fase": "antes_catalogo",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [
+        "baja"
+      ],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Membresía del catálogo C cambió durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "baja_no_citada",
+      "fase": "antes_catalogo",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [
+        "baja"
+      ],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Membresía del catálogo C cambió durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "baja_soporte",
+      "fase": "antes_catalogo",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [
+        "baja"
+      ],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Membresía del catálogo C cambió durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "renombre_misma_cantidad",
+      "fase": "antes_catalogo",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [
+        "baja"
+      ],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Membresía del catálogo C cambió durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "reemplazo_bytes_identicos",
+      "fase": "antes_catalogo",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [
+        "baja"
+      ],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Entradas cambiaron durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "symlink_archivo",
+      "fase": "antes_catalogo",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [
+        "baja"
+      ],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Entrada con symlink: /tmp/revision-celda-v2-ov3gozq1/data/afirmaciones/00.csv",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "symlink_directorio",
+      "fase": "antes_catalogo",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [
+        "baja"
+      ],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Entrada con symlink: /tmp/revision-celda-v2-ri8x56th/data/afirmaciones",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "bytes_semanticos",
+      "fase": "antes_catalogo",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [
+        "baja"
+      ],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Entradas cambiaron durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "ABA_bytes_semanticos",
+      "fase": "antes_catalogo",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [
+        "baja"
+      ],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Entradas cambiaron durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true,
+      "captura_usada_sin_estado_intermedio": true
+    },
+    {
+      "accion": "intercambio_archivos_mismos_nombres",
+      "fase": "antes_catalogo",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [
+        "baja"
+      ],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Entradas cambiaron durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "alta_no_citada",
+      "fase": "durante_generacion",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Membresía del catálogo C cambió durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "alta_C_duplicada",
+      "fase": "durante_generacion",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Membresía del catálogo C cambió durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "baja_no_citada",
+      "fase": "durante_generacion",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Membresía del catálogo C cambió durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "baja_soporte",
+      "fase": "durante_generacion",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Membresía del catálogo C cambió durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "renombre_misma_cantidad",
+      "fase": "durante_generacion",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Membresía del catálogo C cambió durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "reemplazo_bytes_identicos",
+      "fase": "durante_generacion",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Entradas cambiaron durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "symlink_archivo",
+      "fase": "durante_generacion",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Entrada con symlink: /tmp/revision-celda-v2-9rrufifr/data/afirmaciones/00.csv",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "symlink_directorio",
+      "fase": "durante_generacion",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Entrada con symlink: /tmp/revision-celda-v2-a9f10drp/data/afirmaciones",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "bytes_semanticos",
+      "fase": "durante_generacion",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Entradas cambiaron durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "ABA_bytes_semanticos",
+      "fase": "durante_generacion",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Entradas cambiaron durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    },
+    {
+      "accion": "intercambio_archivos_mismos_nombres",
+      "fase": "durante_generacion",
+      "esperado": "RECHAZADO",
+      "catalogo_consumido": [],
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Entradas cambiaron durante materialización atómica",
+      "historia_intacta": true,
+      "expectativa_cumplida": true
+    }
+  ],
+  "faltantes_ramas_directas": [
+    {
+      "claim_id_ficticio": "C-2009",
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2009: dependencia inexistente C-999"
+    },
+    {
+      "claim_id_ficticio": "C-2029",
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2029: dependencia inexistente C-999"
+    },
+    {
+      "claim_id_ficticio": "C-2472",
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2472: dependencia inexistente C-999"
+    },
+    {
+      "claim_id_ficticio": "C-2489",
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "C-2489: dependencia inexistente C-999"
+    }
+  ],
+  "positivos_residuales_no_corregibles": [
+    {
+      "claim_id_ficticio": "C-2472",
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Disposición semántica residual: correcciones residuales sin disposición revisada: ['C-2472']"
+    },
+    {
+      "claim_id_ficticio": "C-2489",
+      "resultado": "RECHAZADO",
+      "clase": "RuntimeError",
+      "error": "Disposición semántica residual: correcciones residuales sin disposición revisada: ['C-2489']"
+    }
+  ],
+  "determinismo_sin_escritura": true,
+  "fixture_intacta_dos_builds": true,
+  "idempotencia_despues_materializacion_tmp": true,
+  "huellas_despues": {
+    "scripts/build_atomic_cell_claims.py": "f0aca797c4fa2ae0f9deaa374ac55b3e45cb8326f9fa478e23a68132f1c71ba3",
+    "tests/test_build_atomic_cell_claims.py": "0eacd8e10332f7dc92f3b5e63e178dccc6449909b53e0abc68c1efb21ba18fc6",
+    "docs/auditorias/probe_independiente_dependencias_celda_explicita_2026-09-27.py": "156faf23a8404df3afa59908802fe30670216c1102ea17bbe93737cecc702f97",
+    "docs/auditorias/evidencia_independiente_dependencias_celda_explicita_v1_2026-09-27.json": "d531a88f970a459019e2f29a4477d740c7c388b403a69488abe0f92878d0ba69",
+    "docs/auditorias/REVISION_INDEPENDIENTE_DEPENDENCIAS_CELDA_EXPLICITA_V1_2026-09-27.md": "db89c6697fe9708760574130260c41dcb87e4b83ae2a7461ef244db31db734ce",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v1.csv": "30cd2599d1af58479a8e3e6448ca4323d366be5487d28866561e3d0063583630",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+    "data/auditoria/correcciones_celdas_semanticas_v1.csv": "5cfad5a16210d698f42d5a850e325ec9a441724ee8e9909741ec5928a180a270",
+    "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+    "data/afirmaciones/00.csv": "f50b35b608ae2fc64719c64c83a5bac8c07b0ab4e0aed44a69e2aef326f53ebf",
+    "data/afirmaciones/01.csv": "38de749941d4f51521128aeda668bf763cee96cdb513fd3a6636e2c95bc6cd81",
+    "data/afirmaciones/02.csv": "d3cb5e24eb9f17b98e2e9ee2c3f1b2cb01b816fa9eb2568041c342a16b2fb751",
+    "data/afirmaciones/03.csv": "505032b2984240f59946c1c9fdbd1f2e7c73608a6bce1ff9d79d02a25630302a",
+    "data/afirmaciones/04.csv": "d7a20a2ef232c72fc8ad30a48b4f32db74d70ffd0c055a4518f9fff5b2a4aa70",
+    "data/afirmaciones/05.csv": "9e729fabdb7357cf6af1089b70f0887563d32c44ff3df933aba9fdd5ad91b29d",
+    "data/afirmaciones/06.csv": "864b16d4e79c51d8a9df1d29fb91de585aeb0ae902a0a7faf85582cae065e902",
+    "data/afirmaciones/07.csv": "8c129adcd24e778637936a7f8f7f10f941120ce3a109363b2b071033dc2bdea7",
+    "data/afirmaciones/08.csv": "1a23e72fcc1061e9a7cfe28c68f8d922e8f7d852e220852e882e0e4db064f306",
+    "data/afirmaciones/09.csv": "dc7294444975e529f52bb9142cb13d061c768964ed0525d4a040ecd8538aabbf",
+    "data/afirmaciones/10.csv": "2293d4e86dba99c1374537ba31b7579e0b26a2979fc42e11c39a2f0c55202585",
+    "data/afirmaciones/11.csv": "d9c744bd6293f9c5128d5667e79dbc49ff645bcdd78202ba7a9fe2a31aa2ee02",
+    "data/afirmaciones/12.csv": "709d603806f38ef18d909665a1e277bd5c45d88330793f4c33994f3056f575b8",
+    "data/afirmaciones/13.csv": "bd73c68d1a6d8302e952708479b8cc3de6e321f47c59aa89cd6edcb11f18a7e9",
+    "data/afirmaciones/14.csv": "251b70fc87f3a748113c5edef2360e7cad06bef8c34f3ebb0515b4e7d586b207",
+    "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac"
+  },
+  "v1_codigo_tests_historia_canon_intactos": true,
+  "utc_fin": "2026-09-27T16:09:40Z",
+  "dictamen_independiente": {
+    "fecha_utc": "2026-09-27T16:10:12Z",
+    "dictamen": "CONFORME_ALCANCE_REPARACION_TECNICA",
+    "alcance": "Reparaciones DEP-EXPLICITA-01 y DEP-EXPLICITA-02 sobre la versión f0aca797; precedencia, captura consumida, membresía y controles de estabilidad. No aprobación científica S10 ni cierre global.",
+    "v1_conservada": true
+  },
+  "regresion_disponible": {
+    "comando": "python3 -m unittest tests.test_build_atomic_cell_claims tests.test_residual_semantic_dispositions tests.test_remediate_trace_residuals",
+    "exit_code": 0,
+    "resultado": "Ran 60 tests in 8.006s; OK",
+    "limite": "Se reejecutaron pero no sustituyen adversarios propios."
+  },
+  "verificacion_viva": {
+    "comando": "python3 scripts/build_atomic_cell_claims.py",
+    "exit_code": 0,
+    "resultado": "Afirmaciones atómicas exactas: 816 (C-1996..C-2813).",
+    "dos_builds_independientes_identicos": true,
+    "payload_C_igual_vivo": true,
+    "payload_mapeo_igual_vivo": true,
+    "correcciones_vivas": 15,
+    "correcciones_con_C_propia": 0,
+    "hashes_antes_despues_iguales": true
+  },
+  "limites": [
+    "Las fixtures nuevas reutilizan sólo la infraestructura propia V1, nunca los fixtures del autor.",
+    "Los casos positivos C2472/C2489 aislados prueban prioridad interna; los controles añadidos con identidad residual demuestran que no quedan habilitadas correcciones de positivos sin disposición.",
+    "Los archivos de /tmp se generan y retiran al terminar cada contexto; no hay firmas científicas fingidas.",
+    "El manifiesto técnico mantiene nota pendiente rerevisión ajena. Estado REVISADA no se interpreta como conformidad científica.",
+    "La comprobación de estabilidad es durante la construcción; no se atribuye a este código una transacción global ni un bloqueo de escritores externos posterior a devolver payloads.",
+    "Sin make verify global, sin fuentes ni canónicos modificados. Las aprobaciones científicas, firmas, derivados y otros controles siguen pendientes."
+  ]
+}

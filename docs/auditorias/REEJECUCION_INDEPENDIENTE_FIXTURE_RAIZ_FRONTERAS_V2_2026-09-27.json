@@ -1,0 +1,100 @@
+{
+  "tipo": "REEJECUCION_INDEPENDIENTE_DE_FIXTURE_RAIZ_SIN_REETIQUETAR_AUTORIA",
+  "ejecutor": "/root/verificacion_fuentes_nuevas",
+  "autor_fixture": "/root",
+  "codigo_sha256": "66db11c8fcb359ca5e162ebec2d31a9b99d750e735677f7f00ac29282854f574",
+  "comando": "PYTHONPATH=. python3 docs/auditorias/fixtures/revision_raiz_fronteras_v1_20260927.py",
+  "exit_code": 0,
+  "resultado_original": {
+    "tipo": "REVISION_TECNICA_INDEPENDIENTE_FICCIONES_NO_CIENCIA",
+    "revisor": "/root",
+    "inicio_utc": "2026-09-27T19:02:26Z",
+    "fin_utc": "2026-09-27T19:02:27Z",
+    "codigo_sha256": "66db11c8fcb359ca5e162ebec2d31a9b99d750e735677f7f00ac29282854f574",
+    "segmentador_sha256": "f6f808cf1102901616ca8e77984f4c4e5db11493d902169b0e35ca334f1f3854",
+    "casos": [
+      {
+        "caso": "baseline",
+        "aceptado": true,
+        "debe_aceptar": true,
+        "conforme_esperado": true,
+        "bloques_devueltos": 1,
+        "error": null,
+        "mutacion_ejecutada": false,
+        "lecturas_nota": 2
+      },
+      {
+        "caso": "prose_during_last_read",
+        "aceptado": false,
+        "debe_aceptar": false,
+        "conforme_esperado": true,
+        "bloques_devueltos": 0,
+        "error": "Entrada cambió durante relecturas: docs/secciones/ficticia.md",
+        "mutacion_ejecutada": true,
+        "lecturas_nota": 2
+      },
+      {
+        "caso": "prose_ABA_during_last_read",
+        "aceptado": false,
+        "debe_aceptar": false,
+        "conforme_esperado": true,
+        "bloques_devueltos": 0,
+        "error": "Entrada cambió durante relecturas: docs/secciones/ficticia.md",
+        "mutacion_ejecutada": true,
+        "lecturas_nota": 2
+      },
+      {
+        "caso": "code_during_last_read",
+        "aceptado": false,
+        "debe_aceptar": false,
+        "conforme_esperado": true,
+        "bloques_devueltos": 0,
+        "error": "Entrada cambió durante relecturas: scripts/build_content_trace.py",
+        "mutacion_ejecutada": true,
+        "lecturas_nota": 2
+      },
+      {
+        "caso": "missing_text_author",
+        "aceptado": false,
+        "debe_aceptar": false,
+        "conforme_esperado": true,
+        "bloques_devueltos": 0,
+        "error": "autor del texto: marcador explícito de ausencia o pendiente",
+        "mutacion_ejecutada": false,
+        "lecturas_nota": 0
+      },
+      {
+        "caso": "missing_proposal_author",
+        "aceptado": false,
+        "debe_aceptar": false,
+        "conforme_esperado": true,
+        "bloques_devueltos": 0,
+        "error": "autor de la propuesta: marcador explícito de ausencia o pendiente",
+        "mutacion_ejecutada": false,
+        "lecturas_nota": 0
+      },
+      {
+        "caso": "missing_reviewer",
+        "aceptado": false,
+        "debe_aceptar": false,
+        "conforme_esperado": true,
+        "bloques_devueltos": 0,
+        "error": "revisor: marcador explícito de ausencia o pendiente",
+        "mutacion_ejecutada": false,
+        "lecturas_nota": 0
+      },
+      {
+        "caso": "missing_reason",
+        "aceptado": false,
+        "debe_aceptar": false,
+        "conforme_esperado": true,
+        "bloques_devueltos": 0,
+        "error": "motivo del revisor: marcador explícito de ausencia o pendiente",
+        "mutacion_ejecutada": false,
+        "lecturas_nota": 0
+      }
+    ],
+    "canon_intacto": true
+  },
+  "limites": "Los ocho casos son ficticios; el campo revisor de la salida pertenece al autor de la fixture, no se modifica. Esta ejecución independiente no adjudica corpus."
+}

@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "autor": "/root",
+  "fecha_utc": "2026-09-27T17:32:17Z",
+  "estado": "PROPUESTA_ACCESO_NO_INTEGRADA_PENDIENTE_REVISION",
+  "ruta": "exports/acceso_fuentes.csv",
+  "cambios": [
+    {
+      "antes": {
+        "clave": "S517",
+        "año": "2016",
+        "título": "Independent origins of parasitism in Animalia",
+        "doi": "10.1098/rsbl.2016.0324",
+        "acceso": "bronze",
+        "vía": "openalex",
+        "url_pdf": "https://royalsocietypublishing.org/doi/pdf/10.1098/rsbl.2016.0324",
+        "fichero": "",
+        "resultado": "error",
+        "detalle": "HTTP 403; 2 alternativas sin éxito",
+        "sha256": "",
+        "obtenido_el": "",
+        "identidad": "",
+        "afirmaciones_que_la_citan": "1",
+        "de_las_cuales_fuente_unica": "0"
+      },
+      "despues": {
+        "clave": "S517",
+        "año": "2016",
+        "título": "Independent origins of parasitism in Animalia",
+        "doi": "10.1098/rsbl.2016.0324",
+        "acceso": "copia de autores",
+        "vía": "sitio institucional del grupo de autores (UCSB)",
+        "url_pdf": "https://parasitology.msi.ucsb.edu/sites/default/files/docs/publications/Weinstein%26Kuris2016BioLett.pdf",
+        "fichero": "S517 [2016] Independent origins of parasitism in Animalia - copia de autores.pdf",
+        "resultado": "descargado",
+        "detalle": "PDF de 5 páginas recuperado en esta sesión del sitio del grupo de autores; título, autores, año y DOI cotejados en p. 1. La marca impresa de descarga de 2016 no es la fecha de obtención local. Sustituye el resultado histórico HTTP 403 sin borrar el registro previo, conservado en esta propuesta y en Git.",
+        "sha256": "61955ee69452e0303df9d90382515529529cefeb3513141d485f926711d5a247",
+        "obtenido_el": "2026-09-27",
+        "identidad": "coincide título autores año y DOI del PDF; copia alojada por autores, no nueva comprobación editorial",
+        "afirmaciones_que_la_citan": null,
+        "de_las_cuales_fuente_unica": null
+      }
+    },
+    {
+      "antes": null,
+      "despues": {
+        "clave": "S563",
+        "año": "2016",
+        "título": "Kinetoplastid Phylogenomics Reveals the Evolutionary Innovations Associated with the Origins of Parasitism",
+        "doi": "10.1016/j.cub.2015.11.055",
+        "acceso": "gold",
+        "vía": "Europe PMC",
+        "url_pdf": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4728078/fullTextXML",
+        "fichero": "S563 [2016] Kinetoplastid Phylogenomics Reveals the Evolutionary Innovations Associated with the Origins of Parasitism.xml",
+        "resultado": "descargado",
+        "detalle": "Texto completo JATS PMC4728078 recuperado y leído; metadatos de título, autores, DOI y fecha 2016-01-25 cotejados, licencia CC BY declarada en el JATS. No se infiere fecha de publicación del año 2015 del DOI.",
+        "sha256": "bef0178c91ff7ad19da896857bb861fc1dc2bf60ce02da5a99b7febc2df29094",
+        "obtenido_el": "2026-09-27",
+        "identidad": "coincide título autores DOI y año JATS; no certifica revisión editorial exhaustiva",
+        "afirmaciones_que_la_citan": null,
+        "de_las_cuales_fuente_unica": null
+      }
+    }
+  ],
+  "convencion_impactos": "Los dos campos de impacto null son marcadores prospectivos, NO valores de CSV. Al materializar se calculan desde TODAS las C canónicas finales mediante expand_source_refs, deduplicadas por C, para TODAS las fuentes del índice; el informe y listado se regeneran después. No inventar recuentos ni conservar los del canon anterior.",
+  "preservaciones": [
+    "No se alteran recuperación, estado, identidad, URL, hash ni fecha de las otras 526 fuentes; únicamente sus dos impactos derivados se recalcularán.",
+    "La copia durable a fuentes/ fue 16:54:50–16:57:55Z; es un acto distinto de la recuperación previa documentada en propuestas de esta sesión.",
+    "El antiguo error HTTP 403 S517 se conserva íntegro en antes. No se afirma que desapareciera el bloqueo del editor.",
+    "S10 y S352 ya tenían acceso; sus suplementos se registran en el inventario de455 y no duplican filas de acceso.",
+    "No se adjudica ciencia por el resultado descargado ni por un DOI coincidente."
+  ],
+  "evidencia": "docs/auditorias/integracion_fuentes_s10_s352_s517_s563_2026-09-27.json",
+  "primarias_leidas": [
+    "S517 PDF p.1: título, Sara B. Weinstein/Armand M. Kuris, Biol. Lett.12:20160324, DOI10.1098/rsbl.2016.0324, marca histórica2016 separada.",
+    "S563 JATS article-meta: título, Jackson Andrew P y colaboradores, DOI10.1016/j.cub.2015.11.055, pub-date25/1/2016; permissions/license CC BY."
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "version": 1,
+  "fecha_utc": "2026-09-27T17:03:41Z",
+  "alcance": "COTEJO_DOCUMENTAL_NO_REVISION_PRIMARIA_NUEVA",
+  "inputs_before": {
+    "data/afirmaciones/00.csv": "f50b35b608ae2fc64719c64c83a5bac8c07b0ab4e0aed44a69e2aef326f53ebf",
+    "data/afirmaciones/01.csv": "38de749941d4f51521128aeda668bf763cee96cdb513fd3a6636e2c95bc6cd81",
+    "data/afirmaciones/02.csv": "d3cb5e24eb9f17b98e2e9ee2c3f1b2cb01b816fa9eb2568041c342a16b2fb751",
+    "data/afirmaciones/03.csv": "505032b2984240f59946c1c9fdbd1f2e7c73608a6bce1ff9d79d02a25630302a",
+    "data/afirmaciones/04.csv": "d7a20a2ef232c72fc8ad30a48b4f32db74d70ffd0c055a4518f9fff5b2a4aa70",
+    "data/afirmaciones/05.csv": "9e729fabdb7357cf6af1089b70f0887563d32c44ff3df933aba9fdd5ad91b29d",
+    "data/afirmaciones/06.csv": "864b16d4e79c51d8a9df1d29fb91de585aeb0ae902a0a7faf85582cae065e902",
+    "data/afirmaciones/07.csv": "8c129adcd24e778637936a7f8f7f10f941120ce3a109363b2b071033dc2bdea7",
+    "data/afirmaciones/08.csv": "1a23e72fcc1061e9a7cfe28c68f8d922e8f7d852e220852e882e0e4db064f306",
+    "data/afirmaciones/09.csv": "dc7294444975e529f52bb9142cb13d061c768964ed0525d4a040ecd8538aabbf",
+    "data/afirmaciones/10.csv": "2293d4e86dba99c1374537ba31b7579e0b26a2979fc42e11c39a2f0c55202585",
+    "data/afirmaciones/11.csv": "d9c744bd6293f9c5128d5667e79dbc49ff645bcdd78202ba7a9fe2a31aa2ee02",
+    "data/afirmaciones/12.csv": "709d603806f38ef18d909665a1e277bd5c45d88330793f4c33994f3056f575b8",
+    "data/afirmaciones/13.csv": "bd73c68d1a6d8302e952708479b8cc3de6e321f47c59aa89cd6edcb11f18a7e9",
+    "data/afirmaciones/14.csv": "251b70fc87f3a748113c5edef2360e7cad06bef8c34f3ebb0515b4e7d586b207",
+    "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+    "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+    "data/auditoria/requisitos_disposiciones.csv": "1a4bb9ecbbd31e1ecf38999a4b0f3c759185767f7777191915084db2a5d19053",
+    "docs/auditorias/ADENDA_AUTOR_SUCESION_C1664_2026-09-27.json": "c5bebb5244b87ab30467d08f29b2bddabb261774352f82ed9e01b7bbe5a577b5",
+    "docs/auditorias/PROPUESTA_REPARACION_C1664_C1642_C1121_V4_2026-09-27.json": "f617976321c0cc1d784812d57d7d08ff533c178e65ddea1877cdfe434126b7d4",
+    "docs/auditorias/dictamenes_reinspeccion_c1664_c1642_c1121_v4_2026-09-27.csv": "be67d41a37f32b022a3a34c33809e628371f6465aa4d9b8149f5f6a139ab60ea",
+    "docs/auditorias/fixtures/cotejo_independiente_sucesion_c1664_20260927.py": "d27dac4df21a417ff400e88a20aaa3337db7093c34f6cf6b18bbb544ba35e0c6",
+    "docs/auditorias/mapa_claves_inicial_final_2026-08-08.csv": "577cad247f7502949141ec544042d89ce78c7a1b8607d6e3393578e97b66eafd"
+  },
+  "inputs_after": {
+    "data/afirmaciones/00.csv": "f50b35b608ae2fc64719c64c83a5bac8c07b0ab4e0aed44a69e2aef326f53ebf",
+    "data/afirmaciones/01.csv": "38de749941d4f51521128aeda668bf763cee96cdb513fd3a6636e2c95bc6cd81",
+    "data/afirmaciones/02.csv": "d3cb5e24eb9f17b98e2e9ee2c3f1b2cb01b816fa9eb2568041c342a16b2fb751",
+    "data/afirmaciones/03.csv": "505032b2984240f59946c1c9fdbd1f2e7c73608a6bce1ff9d79d02a25630302a",
+    "data/afirmaciones/04.csv": "d7a20a2ef232c72fc8ad30a48b4f32db74d70ffd0c055a4518f9fff5b2a4aa70",
+    "data/afirmaciones/05.csv": "9e729fabdb7357cf6af1089b70f0887563d32c44ff3df933aba9fdd5ad91b29d",
+    "data/afirmaciones/06.csv": "864b16d4e79c51d8a9df1d29fb91de585aeb0ae902a0a7faf85582cae065e902",
+    "data/afirmaciones/07.csv": "8c129adcd24e778637936a7f8f7f10f941120ce3a109363b2b071033dc2bdea7",
+    "data/afirmaciones/08.csv": "1a23e72fcc1061e9a7cfe28c68f8d922e8f7d852e220852e882e0e4db064f306",
+    "data/afirmaciones/09.csv": "dc7294444975e529f52bb9142cb13d061c768964ed0525d4a040ecd8538aabbf",
+    "data/afirmaciones/10.csv": "2293d4e86dba99c1374537ba31b7579e0b26a2979fc42e11c39a2f0c55202585",
+    "data/afirmaciones/11.csv": "d9c744bd6293f9c5128d5667e79dbc49ff645bcdd78202ba7a9fe2a31aa2ee02",
+    "data/afirmaciones/12.csv": "709d603806f38ef18d909665a1e277bd5c45d88330793f4c33994f3056f575b8",
+    "data/afirmaciones/13.csv": "bd73c68d1a6d8302e952708479b8cc3de6e321f47c59aa89cd6edcb11f18a7e9",
+    "data/afirmaciones/14.csv": "251b70fc87f3a748113c5edef2360e7cad06bef8c34f3ebb0515b4e7d586b207",
+    "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+    "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+    "data/auditoria/requisitos_disposiciones.csv": "1a4bb9ecbbd31e1ecf38999a4b0f3c759185767f7777191915084db2a5d19053",
+    "docs/auditorias/ADENDA_AUTOR_SUCESION_C1664_2026-09-27.json": "c5bebb5244b87ab30467d08f29b2bddabb261774352f82ed9e01b7bbe5a577b5",
+    "docs/auditorias/PROPUESTA_REPARACION_C1664_C1642_C1121_V4_2026-09-27.json": "f617976321c0cc1d784812d57d7d08ff533c178e65ddea1877cdfe434126b7d4",
+    "docs/auditorias/dictamenes_reinspeccion_c1664_c1642_c1121_v4_2026-09-27.csv": "be67d41a37f32b022a3a34c33809e628371f6465aa4d9b8149f5f6a139ab60ea",
+    "docs/auditorias/fixtures/cotejo_independiente_sucesion_c1664_20260927.py": "d27dac4df21a417ff400e88a20aaa3337db7093c34f6cf6b18bbb544ba35e0c6",
+    "docs/auditorias/mapa_claves_inicial_final_2026-08-08.csv": "577cad247f7502949141ec544042d89ce78c7a1b8607d6e3393578e97b66eafd"
+  },
+  "inputs_stable": true,
+  "n_comprobaciones": 66,
+  "comprobaciones": [
+    {
+      "tipo": "adenda_fija",
+      "id": "docs/auditorias/ADENDA_AUTOR_SUCESION_C1664_2026-09-27.json",
+      "pass": true
+    },
+    {
+      "tipo": "base_V4_fija",
+      "id": "docs/auditorias/PROPUESTA_REPARACION_C1664_C1642_C1121_V4_2026-09-27.json",
+      "pass": true
+    },
+    {
+      "tipo": "base_viva",
+      "id": "data/afirmaciones/13.csv",
+      "pass": true
+    },
+    {
+      "tipo": "base_viva",
+      "id": "data/afirmaciones/15.csv",
+      "pass": true
+    },
+    {
+      "tipo": "original_preservado",
+      "id": "C-1664",
+      "pass": true
+    },
+    {
+      "tipo": "V4_separada_no_canonica",
+      "id": "C-1664",
+      "pass": true
+    },
+    {
+      "tipo": "11_campos_cientificos_identicos",
+      "id": "C-2910",
+      "pass": true
+    },
+    {
+      "tipo": "alta_ID_nuevo",
+      "id": "C-2910",
+      "pass": true
+    },
+    {
+      "tipo": "retirada_glosa_superada",
+      "id": "C-1664",
+      "pass": true
+    },
+    {
+      "tipo": "fechas_no_fingidas",
+      "id": "C-1664",
+      "pass": true
+    },
+    {
+      "tipo": "antecedente_review_objeto_exacto",
+      "id": "C-1664_V4",
+      "pass": true
+    },
+    {
+      "tipo": "sucesion_componentes_exactos",
+      "id": "C-1664",
+      "pass": true
+    },
+    {
+      "tipo": "sucesora_V4_hash_y_review",
+      "id": "C-2879",
+      "pass": true
+    },
+    {
+      "tipo": "sucesora_V4_hash_y_review",
+      "id": "C-2880",
+      "pass": true
+    },
+    {
+      "tipo": "sucesora_V4_hash_y_review",
+      "id": "C-2881",
+      "pass": true
+    },
+    {
+      "tipo": "sucesora_V4_hash_y_review",
+      "id": "C-2882",
+      "pass": true
+    },
+    {
+      "tipo": "sucesora_V4_hash_y_review",
+      "id": "C-2883",
+      "pass": true
+    },
+    {
+      "tipo": "antes_V4_exacto",
+      "id": "F_sustituciones/0/nuevas/0",
+      "pass": true
+    },
+    {
+      "tipo": "delta_solo_ID",
+      "id": "F_sustituciones/0/nuevas/0",
+      "pass": true
+    },
+    {
+      "tipo": "hash_delta",
+      "id": "F_sustituciones/0/nuevas/0",
+      "pass": true
+    },
+    {
+      "tipo": "antes_V4_exacto",
+      "id": "B_altas/0",
+      "pass": true
+    },
+    {
+      "tipo": "delta_solo_ID",
+      "id": "B_altas/0",
+      "pass": true
+    },
+    {
+      "tipo": "hash_delta",
+      "id": "B_altas/0",
+      "pass": true
+    },
+    {
+      "tipo": "antes_V4_exacto",
+      "id": "prosa/0/propuesta",
+      "pass": true
+    },
+    {
+      "tipo": "delta_solo_ID",
+      "id": "prosa/0/propuesta",
+      "pass": true
+    },
+    {
+      "tipo": "hash_delta",
+      "id": "prosa/0/propuesta",
+      "pass": true
+    },
+    {
+      "tipo": "antes_V4_exacto",
+      "id": "prosa/1/propuesta",
+      "pass": true
+    },
+    {
+      "tipo": "delta_solo_ID",
+      "id": "prosa/1/propuesta",
+      "pass": true
+    },
+    {
+      "tipo": "hash_delta",
+      "id": "prosa/1/propuesta",
+      "pass": true
+    },
+    {
+      "tipo": "antes_V4_exacto",
+      "id": "C_correcciones/3/propuesta",
+      "pass": true
+    },
+    {
+      "tipo": "delta_solo_ID",
+      "id": "C_correcciones/3/propuesta",
+      "pass": true
+    },
+    {
+      "tipo": "hash_delta",
+      "id": "C_correcciones/3/propuesta",
+      "pass": true
+    },
+    {
+      "tipo": "antes_V4_exacto",
+      "id": "tablas_correcciones/0/propuesta",
+      "pass": true
+    },
+    {
+      "tipo": "delta_solo_ID",
+      "id": "tablas_correcciones/0/propuesta",
+      "pass": true
+    },
+    {
+      "tipo": "hash_delta",
+      "id": "tablas_correcciones/0/propuesta",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_base",
+      "id": "2257",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_hash_y_texto",
+      "id": "2257",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_no_retirada",
+      "id": "2257",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_base",
+      "id": "2258",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_hash_y_texto",
+      "id": "2258",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_no_retirada",
+      "id": "2258",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_base",
+      "id": "2259",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_hash_y_texto",
+      "id": "2259",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_no_retirada",
+      "id": "2259",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_base",
+      "id": "2260",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_hash_y_texto",
+      "id": "2260",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_no_retirada",
+      "id": "2260",
+      "pass": true
+    },
+    {
+      "tipo": "control_base",
+      "id": "R-0271",
+      "pass": true
+    },
+    {
+      "tipo": "control_solo_cobertura",
+      "id": "R-0271",
+      "pass": true
+    },
+    {
+      "tipo": "control_hash_cobertura",
+      "id": "R-0271",
+      "pass": true
+    },
+    {
+      "tipo": "control_base",
+      "id": "R-0281",
+      "pass": true
+    },
+    {
+      "tipo": "control_solo_cobertura",
+      "id": "R-0281",
+      "pass": true
+    },
+    {
+      "tipo": "control_hash_cobertura",
+      "id": "R-0281",
+      "pass": true
+    },
+    {
+      "tipo": "control_base",
+      "id": "R-0286",
+      "pass": true
+    },
+    {
+      "tipo": "control_solo_cobertura",
+      "id": "R-0286",
+      "pass": true
+    },
+    {
+      "tipo": "control_hash_cobertura",
+      "id": "R-0286",
+      "pass": true
+    },
+    {
+      "tipo": "control_base",
+      "id": "R-0287",
+      "pass": true
+    },
+    {
+      "tipo": "control_solo_cobertura",
+      "id": "R-0287",
+      "pass": true
+    },
+    {
+      "tipo": "control_hash_cobertura",
+      "id": "R-0287",
+      "pass": true
+    },
+    {
+      "tipo": "dependiente_antes_vivo",
+      "id": "C-1666",
+      "pass": true
+    },
+    {
+      "tipo": "dependiente_solo_fuente_y_atribucion",
+      "id": "C-1666",
+      "pass": true
+    },
+    {
+      "tipo": "dependiente_delta_premisas",
+      "id": "C-1666",
+      "pass": true
+    },
+    {
+      "tipo": "dependiente_hash",
+      "id": "C-1666",
+      "pass": true
+    },
+    {
+      "tipo": "no_premisa_cientifica_retirada",
+      "id": "catalogo_prospectivo",
+      "pass": true
+    },
+    {
+      "tipo": "alias_initial1582_final1664",
+      "id": "C-1664",
+      "pass": true
+    },
+    {
+      "tipo": "no_confundir_initial1664_final1759",
+      "id": "C-1664",
+      "pass": true
+    }
+  ],
+  "fallos": [],
+  "ejecucion_integracion": false
+}

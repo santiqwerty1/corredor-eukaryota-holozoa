@@ -1,0 +1,862 @@
+{
+  "tipo": "EVIDENCIA_AUTORAL_SIETE_C_PROPUESTAS_C1030_NO_APROBACION",
+  "autor": "/root/inspeccion_relojes",
+  "fecha_utc": "2026-09-27T18:37:21Z",
+  "huellas_siete_C": {
+    "C-2911": "a6002bb800c654e82fa0c99a4c69856352a79c9cae973ac644c8a95a01251958",
+    "C-2912": "6f43038fcb05af916e71684333bfe640106c422bf052656d8fafa63915b2451d",
+    "C-2913": "5acbd7a3a3ee6414d3590fa45b2204da239ecc4aa5b58dcdc1a5d94cb703123f",
+    "C-2914": "3d80ed062546d0fceb8e7077f7e816099cb041378522a8e0eb29e90c0881e4bf",
+    "C-2915": "56eea0e81ce8a9117bc1854c3461f4728b8920f4c1047267d7608f074d416228",
+    "C-2916": "84edf62cf77cab6fd676f9f3c2db9fe4a8b81fcf4a163fe378ea3637acae7bc1",
+    "C-2917": "25d56573c481cc5d5d4551e6d48401e99b2c2e47d7a696ce385674b1ee372a01"
+  },
+  "filas_siete_C": [
+    {
+      "#": "C-2911",
+      "Afirmación": "Alves y colaboradores publicaron longitudes de 810–833 kbp para los cinco genomas de Kinetoplastibacterium secuenciados en su estudio.",
+      "Sujeto": "conjunto de cinco genomas de Kinetoplastibacterium secuenciados por Alves et al. 2013",
+      "Predicado": "tiene_longitud_ensamblada*",
+      "Objeto": "810–833 kbp en el conjunto de cinco genomas",
+      "Atribución": "expresa",
+      "Fuente": "S237 §Results and Discussion → Overall Genomic Content, segundo párrafo: «being between 810 and 833 kbp in length»; S237 §Materials and Methods → Genome Sequencing and Analysis, and Gene Calling and Annotation, primer párrafo",
+      "Aceptación": "no evaluado",
+      "Fuerza": "alta",
+      "Motivo": "tiene_longitud_ensamblada* relaciona ensamblajes identificados con su longitud publicada; aquí el intervalo corresponde al conjunto de cinco, no a una medida individual. Roche 454, Newbler 2.3 y cierre mediante PCR de largo alcance, secuenciación capilar y cierre manual reconstruyeron las secuencias. No se convierte la unidad publicada ni se identifica longitud ensamblada con una medición citométrica.",
+      "Resolución": "resuelta",
+      "Vigencia": "vigente"
+    },
+    {
+      "#": "C-2912",
+      "Afirmación": "Maurya y colaboradores interpretan una pérdida de casi todo el divisoma en los Kinetoplastibacteria de su análisis.",
+      "Sujeto": "Kinetoplastibacteria incluidos en el análisis genómico de Maurya et al. 2025",
+      "Predicado": "pierde_rasgo",
+      "Objeto": "casi todo el divisoma según la interpretación comparativa de Maurya et al. 2025",
+      "Atribución": "expresa",
+      "Fuente": "S239 §DISCUSSION → Gene losses in Kinetoplastibacteria imply loss of autonomous division capacity, primer párrafo: «the divisome is nearly completely lost in the Kinetoplastibacteria» y «loss of the nearly entire core divisome appears to have occurred»; S239 §RESULTS → Kinetoplastibacteria lack most essential bacterial cell division genes, quinto párrafo: «almost all core divisome proteins besides FtsZ are missing»",
+      "Aceptación": "no evaluado",
+      "Fuerza": "media",
+      "Motivo": "Interpretación de pérdida a partir de la comparación genómica; no observación temporal directa. Conserva los calificadores «nearly», «almost all» y «appears» y las excepciones del párrafo de resultados; no equivale a desaparición de todos los componentes ni registra aquí pérdida de autonomía funcional o una fecha de pérdida.",
+      "Resolución": "parcialmente resuelta",
+      "Vigencia": "vigente"
+    },
+    {
+      "#": "C-2913",
+      "Afirmación": "S237 identifica a Candidatus Kinetoplastibacterium crithidii como endosimbionte de Angomonas deanei en el muestreo de Alves y colaboradores.",
+      "Sujeto": "Angomonas deanei del muestreo de Alves et al. 2013",
+      "Predicado": "es_huesped_de",
+      "Objeto": "Candidatus Kinetoplastibacterium crithidii",
+      "Atribución": "expresa",
+      "Fuente": "S237 §Introduction, cuarto párrafo, lista de cinco simbiontes y hospedadores terminada en «respectively»; S237 §Materials and Methods → Organisms and Growth Conditions, primer párrafo",
+      "Aceptación": "no evaluado",
+      "Fuerza": "alta",
+      "Motivo": "La correspondencia está enumerada explícitamente por los autores; el cultivo del hospedador se identifica como TCC036E. Se limita al par muestreado, sin asignar a esta especie el intervalo completo como valor individual.",
+      "Resolución": "resuelta",
+      "Vigencia": "vigente"
+    },
+    {
+      "#": "C-2914",
+      "Afirmación": "Alves y colaboradores seleccionaron Achromobacter xylosoxidans como representante de vida libre de Alcaligenaceae para la comparación genómica.",
+      "Sujeto": "Achromobacter xylosoxidans en el estudio de Alves et al. 2013",
+      "Predicado": "seleccionado_como_comparando*",
+      "Objeto": "representante de vida libre de Alcaligenaceae",
+      "Atribución": "expresa",
+      "Fuente": "S237 §Introduction, cuarto párrafo: «a free-living representative in the family»",
+      "Aceptación": "no evaluado",
+      "Fuerza": "media",
+      "Motivo": "seleccionado_como_comparando* relaciona un organismo con el papel que los autores le asignan en una comparación publicada; ejemplo: Achromobacter xylosoxidans como representante de vida libre. El papel no equivale a pariente más próximo ni excluye otros modos de vida; no se extrapola a una reconstrucción del estado ancestral.",
+      "Resolución": "resuelta",
+      "Vigencia": "vigente"
+    },
+    {
+      "#": "C-2915",
+      "Afirmación": "Alves y colaboradores publicaron un tamaño genómico de 7.36 Mbp para Achromobacter xylosoxidans en su comparación.",
+      "Sujeto": "genoma de Achromobacter xylosoxidans comparado por Alves et al. 2013",
+      "Predicado": "tiene_longitud_ensamblada*",
+      "Objeto": "7.36 Mbp",
+      "Atribución": "expresa",
+      "Fuente": "S237 §Results and Discussion → Overall Genomic Content, tercer párrafo: «a 7.36 Mbp genome»; S237 Table 1, nota a: «numbers include plasmid-located sequences»; requiere inspección humana",
+      "Aceptación": "no evaluado",
+      "Fuerza": "media",
+      "Motivo": "Valor de secuencia genómica incorporado a la comparación, incluidas secuencias plasmídicas según la nota a. No es una nueva secuenciación de este comparando declarada en este registro ni una medida citométrica. Se conserva la precisión original; el protocolo específico de ensamblaje del comparando no se ha cotejado aquí.",
+      "Resolución": "resuelta",
+      "Vigencia": "vigente"
+    },
+    {
+      "#": "C-2916",
+      "Afirmación": "Alves y colaboradores sitúan probablemente en el Cretácico tardío la asociación ancestral entre tripanosomátidos y Betaproteobacteria, según trabajos previos.",
+      "Sujeto": "evento ancestral de asociación entre tripanosomátidos y Betaproteobacteria recogido por Alves et al. 2013",
+      "Predicado": "tiene_edad_estimada",
+      "Objeto": "Cretácico tardío, según la posición atribuida en S237",
+      "Atribución": "expresa",
+      "Fuente": "S237 §Results and Discussion → Overall Genomic Content, primer párrafo: «As previously suggested» y «was probably the result of a single event that occurred in the late Cretaceous Period», con citas a Du et al. 1994 y Teixeira et al. 2011",
+      "Aceptación": "no evaluado",
+      "Fuerza": "baja",
+      "Motivo": "Se registra sólo la ubicación temporal atribuida, no un recuento de orígenes ni un reloj nuevo realizado por S237. Tampoco es fecha directa de captura de la pareja individual. Los originales citados y sus calibraciones no se han inspeccionado en este lote. Se conserva «probably» y el periodo nominal sin convertirlo en Ma.",
+      "Resolución": "parcialmente resuelta",
+      "Vigencia": "vigente"
+    },
+    {
+      "#": "C-2917",
+      "Afirmación": "La fila Genome length de la Table 1 de S237 consigna el literal «821,932» en la columna CKcri, correspondiente a Candidatus Kinetoplastibacterium crithidii.",
+      "Sujeto": "columna CKcri de la Table 1 de S237",
+      "Predicado": "tiene_valor_literal_de_campo*",
+      "Objeto": "Genome length: «821,932»",
+      "Atribución": "expresa",
+      "Fuente": "S237 Table 1 Comparative Genome Statistics, fila Genome length, columna CKcri y nota de abreviaturas; requiere inspección humana",
+      "Aceptación": "no evaluado",
+      "Fuerza": "media",
+      "Motivo": "tiene_valor_literal_de_campo* registra exclusivamente el contenido literal de esta celda identificada, no una magnitud convertida. La cabecera y la fila no imprimen unidad; esta transcripción no añade bp ni transforma el intervalo grupal de la prosa en medida individual. La adjudicación de una magnitud con unidad exacta permanece pendiente.",
+      "Resolución": "parcialmente resuelta",
+      "Vigencia": "vigente"
+    }
+  ],
+  "normalizacion_fila": "SHA-256 JSON UTF-8 claves ordenadas, ensure_ascii=False, separadores compactos coma/dos puntos, LF final",
+  "captura_consumidores": {
+    "fecha_utc": "2026-09-27T18:28:30Z",
+    "filas": [
+      {
+        "ruta": "data/afirmaciones/09.csv",
+        "fila_csv_logica": 60,
+        "antes": {
+          "#": "C-1030",
+          "Afirmación": "Los genomas de Kinetoplastibacterium estudiados rondan 0,8 Mb y han perdido genes bacterianos de división.",
+          "Sujeto": "Candidatus Kinetoplastibacterium",
+          "Predicado": "tiene_valor_medido",
+          "Objeto": "aproximadamente 0,8 Mb",
+          "Atribución": "expresa",
+          "Fuente": "S237 resultados; S239 introducción",
+          "Aceptación": "no evaluado",
+          "Fuerza": "alta",
+          "Motivo": "Los tamaños y ausencias proceden de genomas completos.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "sha256_antes_json_lf": "d24e99c99a55cd5af39541037d7ad93c1054985282d40dea522de92492b11b65",
+        "referencias_por_campo": {
+          "#": [
+            "C-1030"
+          ]
+        }
+      },
+      {
+        "ruta": "data/afirmaciones/15.csv",
+        "fila_csv_logica": 804,
+        "antes": {
+          "#": "C-2700",
+          "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «aporte documentado del hospedador; aporte documentado del socio» tiene el valor literal «Hospedador: ETP9 y proteínas para controlar división; socio: funciones metabólicas y OCD ancestral transferida.».",
+          "Sujeto": "caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»",
+          "Predicado": "tiene_valor_literal_de_campo*",
+          "Objeto": "aporte documentado del hospedador; aporte documentado del socio: Hospedador: ETP9 y proteínas para controlar división; socio: funciones metabólicas y OCD ancestral transferida.",
+          "Atribución": "sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035)",
+          "Fuente": "n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; BN-111 términos exactos y resultado",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:aporte documentado del hospedador; aporte documentado del socio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "sha256_antes_json_lf": "3ce47cbb297e9a555ecd93edc03b2fd62adfc972a22e8cb7e6d98c0d7a5f78a6",
+        "referencias_por_campo": {
+          "#": [
+            "C-2700"
+          ],
+          "Atribución": [
+            "C-1030"
+          ],
+          "Fuente": [
+            "C-1030"
+          ]
+        }
+      },
+      {
+        "ruta": "data/afirmaciones/15.csv",
+        "fila_csv_logica": 805,
+        "antes": {
+          "#": "C-2701",
+          "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «antigüedad estimada del inicio» tiene el valor literal «NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación».",
+          "Sujeto": "caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»",
+          "Predicado": "tiene_valor_literal_de_campo*",
+          "Objeto": "antigüedad estimada del inicio: NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+          "Atribución": "sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035, C-1987)",
+          "Fuente": "n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; C-1987; BN-111 términos exactos y resultado",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:antigüedad estimada del inicio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "sha256_antes_json_lf": "380a1a9fdfa613fdc0b83180525362973e78e9a3af3c544808b705b8b653811a",
+        "referencias_por_campo": {
+          "#": [
+            "C-2701"
+          ],
+          "Atribución": [
+            "C-1030"
+          ],
+          "Fuente": [
+            "C-1030"
+          ]
+        }
+      },
+      {
+        "ruta": "data/afirmaciones/15.csv",
+        "fila_csv_logica": 806,
+        "antes": {
+          "#": "C-2702",
+          "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «transmisión» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-469]».",
+          "Sujeto": "caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»",
+          "Predicado": "tiene_valor_literal_de_campo*",
+          "Objeto": "transmisión: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-469]",
+          "Atribución": "sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035)",
+          "Fuente": "n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; BN-469; BN-111 términos exactos y resultado",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:transmisión. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "sha256_antes_json_lf": "c3d19c1871b85eeaaf11e9fec0f24f6750767c1441390df2f1ef4d6d111261f0",
+        "referencias_por_campo": {
+          "#": [
+            "C-2702"
+          ],
+          "Atribución": [
+            "C-1030"
+          ],
+          "Fuente": [
+            "C-1030"
+          ]
+        }
+      },
+      {
+        "ruta": "data/afirmaciones/15.csv",
+        "fila_csv_logica": 807,
+        "antes": {
+          "#": "C-2703",
+          "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «EGT al núcleo; importación de proteínas de vuelta» tiene el valor literal «EGT: OCD al núcleo; importación: proteínas nucleares regresan para controlar división, pero OCD no fue detectada dentro del endosimbionte».",
+          "Sujeto": "caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»",
+          "Predicado": "tiene_valor_literal_de_campo*",
+          "Objeto": "EGT al núcleo; importación de proteínas de vuelta: EGT: OCD al núcleo; importación: proteínas nucleares regresan para controlar división, pero OCD no fue detectada dentro del endosimbionte",
+          "Atribución": "sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035)",
+          "Fuente": "n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; BN-111 términos exactos y resultado",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:EGT al núcleo; importación de proteínas de vuelta. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "sha256_antes_json_lf": "bcd93dcb7684be0c5fa66ee63f33825b7a72772ef6e895fd8378043978fc1449",
+        "referencias_por_campo": {
+          "#": [
+            "C-2703"
+          ],
+          "Atribución": [
+            "C-1030"
+          ],
+          "Fuente": [
+            "C-1030"
+          ]
+        }
+      },
+      {
+        "ruta": "data/afirmaciones/15.csv",
+        "fila_csv_logica": 808,
+        "antes": {
+          "#": "C-2704",
+          "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*», el campo «estado obligado, facultativo o reversible» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-470]».",
+          "Sujeto": "caso ordenado por grado de integración «Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*»",
+          "Predicado": "tiene_valor_literal_de_campo*",
+          "Objeto": "estado obligado, facultativo o reversible: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-470]",
+          "Atribución": "sintesis(C-1028, C-1029, C-1030, C-1031, C-1032, C-1033, C-1034, C-1035)",
+          "Fuente": "n/a; dependencias canónicas C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; BN-470; BN-111 términos exactos y resultado",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 6:estado obligado, facultativo o reversible. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        "sha256_antes_json_lf": "b487dd4ec01184c26855312b52eb94d1f846b641e120ac6ae7349c26e9be1244",
+        "referencias_por_campo": {
+          "#": [
+            "C-2704"
+          ],
+          "Atribución": [
+            "C-1030"
+          ],
+          "Fuente": [
+            "C-1030"
+          ]
+        }
+      },
+      {
+        "ruta": "data/apendices/A_fuentes.csv",
+        "fila_csv_logica": 232,
+        "antes": {
+          "clave": "S237",
+          "autores": "Alves et al.",
+          "año": "2013",
+          "título": "Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastibacterium, the Betaproteobacterial Endosymbionts of Strigomonas and Angomonas",
+          "publicación o repositorio": "Genome Biology and Evolution 5:338–350",
+          "DOI en forma https://doi.org/10.xxxx/... o URL resoluble si no hay DOI": "https://doi.org/10.1093/gbe/evt012",
+          "tipo": "investigación primaria",
+          "notas de calidad": "Genomas completos de endosimbiontes de tripanosomátidos. [USO EN UNA SOLA C] C-1030.",
+          "fecha de consulta": "2026-08-08"
+        },
+        "sha256_antes_json_lf": "cb85b8f02e0c0e866b15e805fb090d79d75abb37ed6dbbc999bc52a714877e13",
+        "referencias_por_campo": {
+          "notas de calidad": [
+            "C-1030"
+          ]
+        }
+      },
+      {
+        "ruta": "data/apendices/B_entidades.csv",
+        "fila_csv_logica": 390,
+        "antes": {
+          "etiqueta preferida": "aproximadamente 0,8 Mb",
+          "tipo": "magnitud o conjunto de datos",
+          "sinónimos y grafías alternativas": "n/a",
+          "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+          "# de la fila del registro donde aparece por primera vez": "C-1030"
+        },
+        "sha256_antes_json_lf": "f242720210fe822529a4b43f3f85ab9a67ed025f3d4c2d813042ebb4d736419c",
+        "referencias_por_campo": {
+          "# de la fila del registro donde aparece por primera vez": [
+            "C-1030"
+          ]
+        }
+      },
+      {
+        "ruta": "data/apendices/B_entidades.csv",
+        "fila_csv_logica": 391,
+        "antes": {
+          "etiqueta preferida": "Candidatus Kinetoplastibacterium",
+          "tipo": "concepto o entidad biológica",
+          "sinónimos y grafías alternativas": "n/a",
+          "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+          "# de la fila del registro donde aparece por primera vez": "C-1030"
+        },
+        "sha256_antes_json_lf": "54ac1209e17db28a8041ebedbe0de3ff71a11fe7efb1c652a227297c3eb90aa6",
+        "referencias_por_campo": {
+          "# de la fila del registro donde aparece por primera vez": [
+            "C-1030"
+          ]
+        }
+      },
+      {
+        "ruta": "data/apendices/C_eventos.csv",
+        "fila_csv_logica": 57,
+        "antes": {
+          "clave": "E57",
+          "tipo": "endosimbiosis",
+          "participantes con su papel": "*Angomonas deanei* (hospedador); *Candidatus Kinetoplastibacterium* (endosimbionte)",
+          "entidad resultante si la hay": "asociación heredable de una bacteria por célula",
+          "intervalo temporal": "origen: no consta en la fuente recuperada",
+          "# de las filas que lo sostienen": "C-1028–C-1032",
+          "qué fuente lo describe como evento": "S237, S238, S239",
+          "desenlace": "integración heredable"
+        },
+        "sha256_antes_json_lf": "a1204ba6dac6adcb0233a646bd3c6816048cababf55c7a9a18d1c3c227bf2b35",
+        "referencias_por_campo": {
+          "# de las filas que lo sostienen": [
+            "C-1030"
+          ]
+        }
+      },
+      {
+        "ruta": "data/apendices/F_magnitudes.csv",
+        "fila_csv_logica": 245,
+        "antes": {
+          "magnitud": "tamaño de genoma de *Kinetoplastibacterium*",
+          "valor tal como lo publica la fuente": "aprox. 0,8",
+          "unidad original": "Mb",
+          "organismo, nodo o intervalo al que se aplica": "*Kinetoplastibacterium*",
+          "método o proxy": "secuenciación genómica",
+          "incertidumbre publicada": "según cepa; detalle en S237",
+          "observado o inferido": "observado",
+          "fuente con localizador": "S237 resultados",
+          "#": "C-1030"
+        },
+        "sha256_antes_json_lf": "752c86302e67f7db231196db04dc6f965dc7223d1ec5c865b80f7ef9a0d7a87a",
+        "referencias_por_campo": {
+          "#": [
+            "C-1030"
+          ]
+        }
+      },
+      {
+        "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+        "fila_csv_logica": 1649,
+        "antes": {
+          "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+          "fila": "6",
+          "columna": "aporte documentado del hospedador; aporte documentado del socio",
+          "contenido_sha256": "8f25fa3da3eb44da08c6040bc2bede91ea346f3e577a9ab95fe734a6e4839f0d",
+          "contenido": "Hospedador: ETP9 y proteínas para controlar división; socio: funciones metabólicas y OCD ancestral transferida.",
+          "afirmaciones": "C-2700",
+          "base_semantica": "cotejo_literal_C_atomica_por_celda",
+          "estado_revision": "REVISADA",
+          "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+        },
+        "sha256_antes_json_lf": "16eb309258e53e218fabf65beed84ff1357ffcfa65da64439e21d16b6fe52a1f",
+        "referencias_por_campo": {
+          "afirmaciones": [
+            "C-2700"
+          ]
+        }
+      },
+      {
+        "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+        "fila_csv_logica": 1650,
+        "antes": {
+          "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+          "fila": "6",
+          "columna": "antigüedad estimada del inicio",
+          "contenido_sha256": "1436becb5ed6dc141426168eb9d3857e4595b1ee72e8eed4d56c00f157d5a0c0",
+          "contenido": "NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+          "afirmaciones": "C-2701",
+          "base_semantica": "cotejo_literal_C_atomica_por_celda",
+          "estado_revision": "REVISADA",
+          "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+        },
+        "sha256_antes_json_lf": "bd500ce24f6a013f2849884a81b70998acd6a27d27e84fe1c1bf6537f2c32b5e",
+        "referencias_por_campo": {
+          "afirmaciones": [
+            "C-2701"
+          ]
+        }
+      },
+      {
+        "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+        "fila_csv_logica": 1651,
+        "antes": {
+          "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+          "fila": "6",
+          "columna": "transmisión",
+          "contenido_sha256": "509a0ba5bab9bcc727052bb36b44dc5a09772c78f6e1622ecf698d7443f2cc32",
+          "contenido": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-469]",
+          "afirmaciones": "C-2702",
+          "base_semantica": "cotejo_literal_C_atomica_por_celda",
+          "estado_revision": "REVISADA",
+          "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+        },
+        "sha256_antes_json_lf": "2f348af0d2f0ddf7cce0230cae9c70c32d7def7aa15e2d9bf63d20531f38ee73",
+        "referencias_por_campo": {
+          "afirmaciones": [
+            "C-2702"
+          ]
+        }
+      },
+      {
+        "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+        "fila_csv_logica": 1652,
+        "antes": {
+          "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+          "fila": "6",
+          "columna": "genoma del socio comparado con parientes de vida libre",
+          "contenido_sha256": "f67b02f8c3e4e4c6557602b43ac3201c29e76111642e5a191eea817e78105e50",
+          "contenido": "aprox. 0,8 Mb y pérdida de genes bacterianos de división; comparación cuantitativa con pariente libre NO LOCALIZADA",
+          "afirmaciones": "C-1030",
+          "base_semantica": "Afirmación+SPO+Motivo",
+          "estado_revision": "REVISADA",
+          "nota_adjudicacion": "Revisión cruzada independiente celda→C: cada C indicada cubre literalmente esta celda completa; no se heredó el campo filas."
+        },
+        "sha256_antes_json_lf": "f53aedcf07b2e5f82ac2dc1819f78e8a0b937cf8483a3ac2896d48a62cb40ae6",
+        "referencias_por_campo": {
+          "afirmaciones": [
+            "C-1030"
+          ]
+        }
+      },
+      {
+        "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+        "fila_csv_logica": 1653,
+        "antes": {
+          "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+          "fila": "6",
+          "columna": "EGT al núcleo; importación de proteínas de vuelta",
+          "contenido_sha256": "d0340472471a0ae79daa472703beea58fcbf7c02eaf64e8e8d2af6892e4254b5",
+          "contenido": "EGT: OCD al núcleo; importación: proteínas nucleares regresan para controlar división, pero OCD no fue detectada dentro del endosimbionte",
+          "afirmaciones": "C-2703",
+          "base_semantica": "cotejo_literal_C_atomica_por_celda",
+          "estado_revision": "REVISADA",
+          "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+        },
+        "sha256_antes_json_lf": "4104ed0bf8b5d40cb187cc80d1dd5c9c6694b32b776ed5ef6e504c28e3b03652",
+        "referencias_por_campo": {
+          "afirmaciones": [
+            "C-2703"
+          ]
+        }
+      },
+      {
+        "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+        "fila_csv_logica": 1654,
+        "antes": {
+          "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+          "fila": "6",
+          "columna": "estado obligado, facultativo o reversible",
+          "contenido_sha256": "2d4b13290b06845503ea6f8ac27fbccf0f02d6660ebf3985358db1a9329ee655",
+          "contenido": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-470]",
+          "afirmaciones": "C-2704",
+          "base_semantica": "cotejo_literal_C_atomica_por_celda",
+          "estado_revision": "REVISADA",
+          "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+        },
+        "sha256_antes_json_lf": "774d4d7e10e7dd098cca8d33d3fd18531cf672fa7b7513ab07eee2c23facfcf0",
+        "referencias_por_campo": {
+          "afirmaciones": [
+            "C-2704"
+          ]
+        }
+      },
+      {
+        "ruta": "data/auditoria/requisitos_disposiciones.csv",
+        "fila_csv_logica": 192,
+        "antes": {
+          "id_requisito": "R-0191",
+          "tipo": "CONTROL_ESTRUCTURAL",
+          "estado_disposicion": "CONTROL_DEFINIDO",
+          "afirmaciones_exactas": "C-993; C-994; C-995; C-996; C-997; C-998; C-999; C-1000; C-1001; C-1002; C-1003; C-1004; C-1005; C-1006; C-1007; C-1008; C-1009; C-1010; C-1011; C-1012; C-1013; C-1014; C-1015; C-1016; C-1017; C-1018; C-1019; C-1020; C-1021; C-1022; C-1023; C-1024; C-1025; C-1026; C-1027; C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; C-1043; C-1044; C-1045; C-1046; C-1047; C-1048; C-1049; C-1050; C-1051; C-1052; C-1053; C-1054; C-1055; C-1056; C-1057; C-1058; C-1059; C-1060; C-1061; C-1062; C-1063; C-1064; C-1065; C-1066; C-1067; C-1068; C-1069; C-1070; C-1071; C-1072; C-1073; C-1074; C-1075; C-1076; C-1077; C-1078; C-1079; C-1080; C-1081; C-1082; C-1083; C-1084; C-1085; C-1086; C-1087; C-1088; C-1089; C-1090; C-1091; C-1092; C-1093; C-1094; C-1095; C-1096; C-1097; C-1098; C-1099; C-1100; C-1101; C-1102; C-1103; C-1104; C-1105; C-1106; C-1107; C-1205; C-1206; C-1207; C-1208; C-1209; C-1210; C-1211; C-1212; C-1213; C-1214",
+          "tablas_exactas": "table-43-9-4-1-fichas-comparativas-por-grado-de-integracion",
+          "fuentes_exactas": "S210; S225; S226; S227; S231; S232; S233; S234; S235; S236; S237; S238; S239; S240; S241; S242; S243; S244; S245; S246; S247; S248; S249; S250; S251; S252; S253; S254; S255; S256; S257; S258; S259; S260; S261; S262; S263; S264; S265; S266; S267; S268; S301; S302; S303; S455; S511; S512; S515",
+          "busquedas_negativas_exactas": "n/a",
+          "busquedas_ejecutadas_exactas": "n/a",
+          "control_o_rollup": "CONTROL::R-0191::ORDEN_INTEGRACION_PARRAFO_MECANISMO",
+          "artefacto_control": "docs/auditorias/controles_requisitos/R-0191.csv",
+          "alcance_o_censo": "PENDIENTE",
+          "comando_o_consulta": "PENDIENTE",
+          "resultado_control": "PENDIENTE",
+          "huella_control_sha256": "PENDIENTE",
+          "accion": "Pendiente de prueba nominal automatizada o revisión manual independiente; conservar CONTROL_DEFINIDO."
+        },
+        "sha256_antes_json_lf": "b6fcbbde45a5f1f2a6b800433a1e57d1530898b466927f6676fc66735220f61a",
+        "referencias_por_campo": {
+          "afirmaciones_exactas": [
+            "C-1030"
+          ]
+        }
+      },
+      {
+        "ruta": "data/auditoria/requisitos_disposiciones.csv",
+        "fila_csv_logica": 194,
+        "antes": {
+          "id_requisito": "R-0193",
+          "tipo": "CIENTIFICO",
+          "estado_disposicion": "CUBIERTO",
+          "afirmaciones_exactas": "C-1014; C-1015; C-1016; C-1017; C-1018; C-1019; C-1020; C-1021; C-1022; C-1023; C-1024; C-1025; C-1026; C-1027; C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035",
+          "tablas_exactas": "table-40-8-3-depredadores-holozoos-obazoa-holomycota-y-amoebozoa; table-42-9-1-1-tipologia-cerrada; table-43-9-4-1-fichas-comparativas-por-grado-de-integracion",
+          "fuentes_exactas": "S231; S232; S233; S234; S235; S236; S237; S238; S239",
+          "busquedas_negativas_exactas": "n/a",
+          "busquedas_ejecutadas_exactas": "n/a",
+          "control_o_rollup": "n/a",
+          "artefacto_control": "n/a",
+          "alcance_o_censo": "n/a",
+          "comando_o_consulta": "n/a",
+          "resultado_control": "n/a",
+          "huella_control_sha256": "n/a",
+          "accion": "Pelomyxa, ciliados y tripanosomátidos."
+        },
+        "sha256_antes_json_lf": "58e38c19fde4892589e508061d8752d236a709539d99baf5634d10cbe8b43e7c",
+        "referencias_por_campo": {
+          "afirmaciones_exactas": [
+            "C-1030"
+          ]
+        }
+      },
+      {
+        "ruta": "data/auditoria/requisitos_disposiciones.csv",
+        "fila_csv_logica": 201,
+        "antes": {
+          "id_requisito": "R-0200",
+          "tipo": "CONTROL_ESTRUCTURAL",
+          "estado_disposicion": "CONTROL_DEFINIDO",
+          "afirmaciones_exactas": "C-993; C-994; C-995; C-996; C-997; C-998; C-999; C-1000; C-1001; C-1002; C-1003; C-1004; C-1005; C-1006; C-1007; C-1008; C-1009; C-1010; C-1011; C-1012; C-1013; C-1014; C-1015; C-1016; C-1017; C-1018; C-1019; C-1020; C-1021; C-1022; C-1023; C-1024; C-1025; C-1026; C-1027; C-1028; C-1029; C-1030; C-1031; C-1032; C-1033; C-1034; C-1035; C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; C-1043; C-1044; C-1045; C-1046; C-1047; C-1048; C-1049; C-1050; C-1051; C-1052; C-1053; C-1054; C-1055; C-1056; C-1057; C-1058; C-1059; C-1060; C-1061; C-1062; C-1063; C-1064; C-1065; C-1066; C-1067; C-1068; C-1069; C-1070; C-1071; C-1072; C-1073; C-1074; C-1075; C-1076; C-1077; C-1078; C-1079; C-1080; C-1081; C-1082; C-1083; C-1084; C-1085; C-1086; C-1087; C-1088; C-1089; C-1090; C-1091; C-1092; C-1093; C-1094; C-1095; C-1096; C-1097; C-1098; C-1099; C-1100; C-1101; C-1102; C-1103; C-1104; C-1105; C-1106; C-1107; C-1205; C-1206; C-1207; C-1208; C-1209; C-1210; C-1211; C-1212; C-1213; C-1214",
+          "tablas_exactas": "table-43-9-4-1-fichas-comparativas-por-grado-de-integracion",
+          "fuentes_exactas": "S210; S225; S226; S227; S231; S232; S233; S234; S235; S236; S237; S238; S239; S240; S241; S242; S243; S244; S245; S246; S247; S248; S249; S250; S251; S252; S253; S254; S255; S256; S257; S258; S259; S260; S261; S262; S263; S264; S265; S266; S267; S268; S301; S302; S303; S455; S511; S512; S515",
+          "busquedas_negativas_exactas": "n/a",
+          "busquedas_ejecutadas_exactas": "n/a",
+          "control_o_rollup": "CONTROL::R-0200::9_CAMPOS_POR_CASO_ASOCIACION",
+          "artefacto_control": "docs/auditorias/controles_requisitos/R-0200.csv",
+          "alcance_o_censo": "PENDIENTE",
+          "comando_o_consulta": "PENDIENTE",
+          "resultado_control": "PENDIENTE",
+          "huella_control_sha256": "PENDIENTE",
+          "accion": "Pendiente de prueba nominal automatizada o revisión manual independiente; conservar CONTROL_DEFINIDO."
+        },
+        "sha256_antes_json_lf": "d93844afb437352cfe5557186da084a211cb9d657d43ec4490e35c42585c8e0d",
+        "referencias_por_campo": {
+          "afirmaciones_exactas": [
+            "C-1030"
+          ]
+        }
+      },
+      {
+        "ruta": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila_csv_logica": 6,
+        "antes": {
+          "caso ordenado por grado de integración": "Mecanismo: control hospedador de la división endosimbionte — *Angomonas deanei*–*Kinetoplastibacterium*",
+          "hospedador": "*Angomonas deanei*",
+          "socio": "*Candidatus Kinetoplastibacterium*",
+          "aporte documentado del hospedador; aporte documentado del socio": "Hospedador: ETP9 y proteínas para controlar división; socio: funciones metabólicas y OCD ancestral transferida.",
+          "antigüedad estimada del inicio": "NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+          "transmisión": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-469]",
+          "genoma del socio comparado con parientes de vida libre": "aprox. 0,8 Mb y pérdida de genes bacterianos de división; comparación cuantitativa con pariente libre NO LOCALIZADA",
+          "EGT al núcleo; importación de proteínas de vuelta": "EGT: OCD al núcleo; importación: proteínas nucleares regresan para controlar división, pero OCD no fue detectada dentro del endosimbionte",
+          "estado obligado, facultativo o reversible": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-470]",
+          "filas": "C-1028–C-1035; BN-111"
+        },
+        "sha256_antes_json_lf": "48cd7223c0b61009bef66392148160e6514779814f3425a44824c2b94011dbfa",
+        "referencias_por_campo": {
+          "filas": [
+            "C-1030"
+          ]
+        }
+      }
+    ],
+    "prosa": [
+      {
+        "ruta": "docs/secciones/010-09-9-asociacion-el-catalogo-de-desenlaces.md",
+        "linea": 133,
+        "antes": "Los genomas de Kinetoplastibacterium estudiados rondan 0,8 Mb y han perdido genes bacterianos de división. [C-1030; S237 resultados; S239 introducción; expresa]",
+        "sha256_antes_utf8_lf": "62bccaac1d57a96bbc6784bb29fd50c80869b9aa80a34a812c9fd28cd35e7455"
+      },
+      {
+        "ruta": "docs/secciones/010-09-9-asociacion-el-catalogo-de-desenlaces.md",
+        "linea": 237,
+        "antes": "**Mecanismo del corredor: control hospedador de la división endosimbionte.** [C-1028–C-1035] Caso: *Angomonas deanei*–*Kinetoplastibacterium*. [C-1028–C-1035] La ficha nominal única es la quinta fila y enlaza C-1028–C-1035.",
+        "sha256_antes_utf8_lf": "0b8e69ca22dd2fdb409a8bc376252d05a3bd8b53b58be5012a9e522fd3f49fdb"
+      }
+    ],
+    "auxiliares": {
+      "data/apendices/A_fuentes.csv": {
+        "header": [
+          "clave",
+          "autores",
+          "año",
+          "título",
+          "publicación o repositorio",
+          "DOI en forma https://doi.org/10.xxxx/... o URL resoluble si no hay DOI",
+          "tipo",
+          "notas de calidad",
+          "fecha de consulta"
+        ],
+        "filas_seleccionadas": [
+          {
+            "clave": "S237",
+            "autores": "Alves et al.",
+            "año": "2013",
+            "título": "Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastibacterium, the Betaproteobacterial Endosymbionts of Strigomonas and Angomonas",
+            "publicación o repositorio": "Genome Biology and Evolution 5:338–350",
+            "DOI en forma https://doi.org/10.xxxx/... o URL resoluble si no hay DOI": "https://doi.org/10.1093/gbe/evt012",
+            "tipo": "investigación primaria",
+            "notas de calidad": "Genomas completos de endosimbiontes de tripanosomátidos. [USO EN UNA SOLA C] C-1030.",
+            "fecha de consulta": "2026-08-08"
+          },
+          {
+            "clave": "S239",
+            "autores": "Maurya et al.",
+            "año": "2025",
+            "título": "A nucleus-encoded dynamin-like protein controls endosymbiont division in the trypanosomatid Angomonas deanei",
+            "publicación o repositorio": "Science Advances",
+            "DOI en forma https://doi.org/10.xxxx/... o URL resoluble si no hay DOI": "https://doi.org/10.1126/sciadv.adp8518",
+            "tipo": "investigación primaria",
+            "notas de calidad": "Intervención genética sobre una proteína del hospedador que controla la división bacteriana. [SOPORTE ÚNICO] En el corte inicial es la única fuente citada por 1 afirmación; la condición se calcula por afirmación y no significa que la fuente se use una sola vez.",
+            "fecha de consulta": "2026-08-08"
+          }
+        ]
+      },
+      "data/apendices/B_entidades.csv": {
+        "header": [
+          "etiqueta preferida",
+          "tipo",
+          "sinónimos y grafías alternativas",
+          "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila",
+          "# de la fila del registro donde aparece por primera vez"
+        ],
+        "filas_seleccionadas": []
+      },
+      "data/apendices/D_fechas.csv": {
+        "header": [
+          "a qué se aplica",
+          "límite más antiguo",
+          "límite más reciente",
+          "unidad explícita",
+          "incertidumbre tal como la da la fuente",
+          "tipo",
+          "método y calibración",
+          "observado o inferido",
+          "fuente con localizador",
+          "# de la fila que la sostiene"
+        ],
+        "filas_seleccionadas": []
+      },
+      "data/apendices/F_magnitudes.csv": {
+        "header": [
+          "magnitud",
+          "valor tal como lo publica la fuente",
+          "unidad original",
+          "organismo, nodo o intervalo al que se aplica",
+          "método o proxy",
+          "incertidumbre publicada",
+          "observado o inferido",
+          "fuente con localizador",
+          "#"
+        ],
+        "filas_seleccionadas": []
+      },
+      "data/auditoria/sucesiones_afirmaciones.csv": {
+        "header": [
+          "fila_retirada",
+          "filas_sustitutas",
+          "motivo",
+          "fecha"
+        ],
+        "filas_seleccionadas": []
+      }
+    },
+    "sha_entradas": {
+      "data/afirmaciones/09.csv": "7ec957bfd4da870da206afd0b92374608e9b83de2502a2406eec642706f27029",
+      "data/afirmaciones/15.csv": "5a1f0e29b6c3eb3bcc0ee524728336cf1df157e1b814304e101222c2ed69f25b",
+      "data/apendices/A_fuentes.csv": "29ef22cfd795a5bb8a0a2122a123013b329b60eca1cbee90c1817713d7315b21",
+      "data/apendices/B_entidades.csv": "3ce227040a6434278089ac585af06c379ba8cb7257a92282679914fef15fab49",
+      "data/apendices/C_eventos.csv": "18a99c58b691248347ae5218e74393a736eade54a93b7ee3888f15a643caf34b",
+      "data/apendices/F_magnitudes.csv": "fef13dd65c0e6f7e5bd5f609ff7637a684df3d402e624776261048cbf27f0ce3",
+      "data/auditoria/mapeo_celdas_afirmaciones.csv": "bea4829aa9be16f892def0cb6dbff7de0f9711d7e8a330ef2e28fad3be185219",
+      "data/auditoria/requisitos_disposiciones.csv": "c04218f8e9ae6ca619382cb6ff43767cd1ec2c1be7244e755cc729a6d7172bd8",
+      "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv": "09f4cd90cb615f60edcb2de8752aa1d9e57a31c521d5f27cbff84788a591d983",
+      "docs/secciones/010-09-9-asociacion-el-catalogo-de-desenlaces.md": "afeca32ba70d088f72aea377bdefccbec2e3bc9171e8d39fba2956a2810d3c7a",
+      "data/apendices/D_fechas.csv": "b665a6731127fa11fde0eec87be6c9285cfd56f35bff8ef18a12be5ba5bfab17",
+      "data/auditoria/sucesiones_afirmaciones.csv": "5ab7ebc2ad92eb713f39debd4a0048c0b38a849437b1d7c345bf2802589a6027"
+    }
+  },
+  "pasajes": [
+    {
+      "fuente": "S237",
+      "ruta": "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml",
+      "sha256_artefacto": "de1bae161ed09fc8e1930bc529114213272d7513fea484c3b9869305f8620021",
+      "localizador": "Introduction / P4",
+      "pasaje": "Presently, six trypanosomatid species are known to harbor symbionts (Teixeira et al. 2011). They are referred to as SHTs (symbiont-harboring trypanosomatids) in contrast to regular trypanosomatids lacking symbionts. In this work, we sequenced and analyzed the entire genomes of the betaproteobacterial endosymbionts Candidatus Kinetoplastibacterium oncopeltii, Ca. K. blastocrithidii, Ca. K. galatii, Ca. K. desouzaii, and Ca. K. crithidii, which are referred to as TPEs (trypanosomatid proteobacterial endosymbionts) (Teixeira et al. 2011), and found in association with five SHTs: S. oncopelti, S. culicis, S. galati, Angomonas desouzai, and A. deanei, respectively. We have extensively annotated and analyzed the completed genome sequences of the five TPEs above, performing phylogenomic analyses with all sequenced betaproteobacterial genomes available to date (including two highly reduced and fast evolving genomes of endosymbionts from insects (McCutcheon and Moran 2010; Lopez-Madrigal et al. 2011), and three organisms each from the Alpha- and Gammaproteobacteria as outgroups. We also report the comparison of the TPE genomes with those of two of their relatives from the Alcaligenaceae family, that is, Taylorella equigenitalis, which is a pathogen of the equine genital tract (Hebert et al. 2011), and Achromobacter xylosoxidans, a free-living bacterium that is commonly found on human skin and gut, but can also be an opportunistic pathogen (Holmes et al. 1977; Strnad et al. 2011). These latter bacteria were chosen for being, respectively, the closest known relative of the TPEs and a free-living representative in the family.",
+      "sha256_pasaje_utf8": "fcb152b9eeb0ba094bcfcb22fc0f1e6bc52860e247b0187e56e5b8e70bf94eba"
+    },
+    {
+      "fuente": "S237",
+      "ruta": "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml",
+      "sha256_artefacto": "de1bae161ed09fc8e1930bc529114213272d7513fea484c3b9869305f8620021",
+      "localizador": "Organisms and Growth Conditions / P1",
+      "pasaje": "As the endosymbionts cannot be grown outside of their trypanosomatid host, we proceeded to shotgun sequence the mixture of host and bacterial DNA directly from the cultures, without any enrichment or separation of cells or DNA. The genomes of the following organisms and their endosymbionts were sequenced (numbers are culture identifiers from the Trypanosomatid Culture Collection of the University of São Paulo): A. deanei (TCC036E), A. desouzai (TCC079E), S. culicis (TCC012E), S. galati (TCC219), S. oncopelti (TCC290E). Organisms were grown in LIT media (Camargo 1964) supplemented with 2% fetal bovine serum.",
+      "sha256_pasaje_utf8": "3dec2016e70a27fc5d5827133ef8b770f700d261a8cb9a414e50178cd71cf670"
+    },
+    {
+      "fuente": "S237",
+      "ruta": "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml",
+      "sha256_artefacto": "de1bae161ed09fc8e1930bc529114213272d7513fea484c3b9869305f8620021",
+      "localizador": "Genome Sequencing and Analysis, and Gene Calling and Annotation / P1",
+      "pasaje": "Five micrograms of total kDNA-depleted genomic DNA was sequenced using standard pyrosequencing shotgun methodology according to Roche 454 protocols. Reads were assembled using Newbler software (Roche, version 2.3). Resulting contigs were initially segregated into endosymbiont- or host-derived sets by similarity of their sequences to currently available betaproteobacterial genomes. Bacterial chromosome sequence closing was performed by multiplex long-range polymerase chain reaction using primers designed based on contig ends, followed by capillary sequencing of the resulting products and manual gap closing. Genome atlases were drawn using DNAplotter (Carver et al. 2009). Dot plot comparisons were performed using the mummerplot program from MUMmer3 (Kurtz et al. 2004). Genes from TPEs were called using Glimmer (Delcher et al. 1999), and manually checked for completeness and adequate translation start and stop sites in comparison with previously characterized bacterial genes. Genes missed by Glimmer but identified by BLAST similarity searches were also added when shown to be complete. Ribosomal clusters were identified by similarity compared with their homologs from other Betaproteobacteria. Transfer RNAs were predicted using tRNAscan (Lowe and Eddy 1997) and predictions were refined using TFAM (Ardell and Andersson 2006) and its bacterial tRNA models and two of three previously described methodologies (Silva et al. 2006), namely the phenogram analysis and the comparison with the three precompiled fMet (X), Met (M), and Ile (I) tRNA profiles. For the phenogram method, the PHYLIP (Felsenstein 2005) package was used to calculate Jukes–Cantor distances and build the neighbor-joining tree. Prediction of cellular localization for proteins was done by SecretomeP (Bendtsen et al. 2005). Metabolic reconstruction and functional classification were performed by running ASGARD (Alves and Buck 2007), using as general databases both KEGG (Ogata et al. 1999) and UniRef100 (Suzek et al. 2007). Further Clusters of Orthologous Genes (COG) comparisons with other Alcaligenaceae bacteria were done using RPSBLAST (Altschul et al. 1997) against the COG database (Tatusov et al. 1997), and significant P values were calculated using Ca. K. blastocrithidii as the representative TPE. All searches were performed using an E value cutoff of 1E−6.",
+      "sha256_pasaje_utf8": "5ed6a9c2f00c249102c1fcbd7c18ed8bfc4d8bace54ec677c9f1e11cd71eadae"
+    },
+    {
+      "fuente": "S237",
+      "ruta": "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml",
+      "sha256_artefacto": "de1bae161ed09fc8e1930bc529114213272d7513fea484c3b9869305f8620021",
+      "localizador": "Overall Genomic Content / P1",
+      "pasaje": "In this work, we sequence and characterize the genomes of five endosymbionts from trypanosomatid hosts. As previously suggested, the symbiotic association between ancestral trypanosomatids and Betaproteobacteria was probably the result of a single event that occurred in the late Cretaceous Period (Du et al. 1994; Teixeira et al. 2011), leading to tens of millions of years of symbiont and host co-evolution. Figure 1 presents the genome maps of Ca. K. crithidii and Ca. K. blastocrithidii, showing the typical bacterial features of GC skew and differential distribution of the protein-coding genes in the two chromosomal strands. As determined by comparing the 652 genes used for natural selection pressure analysis (discussed later), the genomes of the TPEs from Strigomonas hosts are quite similar and exhibit overall approximately 83% base sequence identity (with the highest similarity being ∼85%, between Ca. K. oncopeltii and Ca. K. galatii). The genomes of TPEs from Angomonas species exhibit lower, approximately 73% base sequence identity. However, the base sequences of the Strigomonas TPEs exhibit only approximately 65% identity to those of the Angomonas TPEs. All these findings are concordant with these organisms’ positioning and branch lengths in the phylogeny (fig. 2). Fig. 1.—Genomic atlas of Candidatus Kinetoplastibacterium crithidii (A) and Ca. K. blastocrithidii (B). Tracks represent, from the outside to inside: genomic coordinates, in kbp; genes in the plus strand (defined as the strand where dnaA is located, blue); genes in the minus strand (red); rRNA genes in the plus strand; rRNA genes in the minus strand; tRNA genes in the plus strand; tRNA genes in the minus strand; GC content above or below average; GC skew. Fig. 2.—Maximum likelihood supermatrix phylogeny (233 concatenated orthologs) of the Betaproteobacteria class, with Alpha- and Gammaproteobacteria as outgroups. For the Betaproteobacteria, families are indicated on the right of each clade. Numbers on branches represent bootstrap support (only support of 50 or greater shown). Black circles with white numbers mark the different betaproteobacterial orders: 1, Neisseriales; 2, Nitrosomonadales; 3, Gallionellales; 4, Methylophilales; 5, Hydrogenophilales; 6, Burkholderiales; 7, Rhodocyclales. The five endosymbionts sequenced in this work are represented in bold.",
+      "sha256_pasaje_utf8": "0c348e206cb536db77fa1ab514b0d53842a7aee65e94e139df2fec885f42364f"
+    },
+    {
+      "fuente": "S237",
+      "ruta": "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml",
+      "sha256_artefacto": "de1bae161ed09fc8e1930bc529114213272d7513fea484c3b9869305f8620021",
+      "localizador": "Overall Genomic Content / P2",
+      "pasaje": "The genomes of the TPEs are markedly reduced in size compared with their closest nonendosymbiotic relatives, being between 810 and 833 kbp in length and presenting 693–742 protein-coding genes, 43 (or 44, in Ca. K. crithidii) tRNA genes, 9 ribosomal RNA genes and 4, 7, and 20 pseudogenes in Ca. K. galatii, Ca. K. blastocrithidii, and Ca. K. oncopeltii, respectively; only one pseudogene was identified in each of the endosymbionts from Angomonas (table 1). In comparison, the genome of T. equigenitalis, the closest known relative of Ca. Kinetoplastibacterium (fig. 2), is over twice the size and bears over twice as many protein-coding genes as the TPE genomes. However, the number of structural RNA genes in the endosymbionts and T. equigenitalis is similar (∼40 tRNA genes and 3 rRNA clusters). The three CAT anti-codon tRNAs identified by tRNAscan could be confidently annotated as the initiator (fMet or X) tRNA, the elongator (Met or M), and a modified tRNA that is charged with isoleucine (Ile) instead of methionine, by using previously described methods (Silva et al. 2006). The presence of this modified tRNA is consistent with the presence in the genome of TilS (tRNA(Ile)-lysidine synthase), the enzyme responsible for the modification of a cytidine to lysidine. This modification is important because it allows the decoding of the AUA codon, for which no other tRNA was found in our predictions. These results were achieved unambiguously by the phenogram method, where the three different CAT tRNAs from the TPEs cluster deep within each of the three sequence types (data not shown); comparison of the TPE sequences with the three profiles available from Silva et al. were not as definitive when it came to the distinction of the Ile and Met CAT tRNAs, although the distinction of fMet was very clear, as already observed by those authors for other organisms. Besides these three cases, all other tRNAscan predictions have been confirmed by matches to the corresponding bacterial TFAM profiles, which could also more easily distinguish the Ile and Met CAT tRNAs. Other noncoding RNAs were also found, that is, transfer-messenger, RNAse P class A, CspA thermoregulator, small signal recognition particle, SucA motif, and alpha operon ribosome-binding site RNA. The CspA thermoregulator RNA was found in two copies, associated with the corresponding CspA family beta-ribbon cold shock proteins (two different orthologs), except in Ca. K. desouzaii where only the second CspA thermoregulator was predicted. Given that this species also presents both CspA protein orthologs, it is likely that the prediction failed—some of the other CspA-associated RNAs had scores very close to the minimum cutoff for prediction. Table 1Comparative Genome StatisticsCKblaCKcriCKdesCKgalCKoncTequiAxyloaGenome length820,029821,932833,125822,140810,1721,695,8607,359,146Overall GC %32.5530.9630.1732.3631.2337.4265.78Protein-coding genes7237307427266931,5566,815% of genome in genesb92.0391.9091.6891.8590.9293.4591.57rRNA genesc99999910tRNA genes43444343433860Other noncoding RNAs77677NDNDPseudogenes71142000Average gene lengthd1,0041,0101,0071,0121,0171,008986Average intergenic lengthb84858786968294Note.—CKbla, Candidatus Kinetoplastibacterium blastocrithidii; CKcri, Ca. K. crithidii; CKdes, Ca. K. desouzaii; CKonc, Ca. K. oncopeltii; Tequi, Taylorella equigenitalis; Axylo, Achromobacter xylosoxidans; ND, not determined.aAchromobacter xylosoxidans numbers include plasmid-located sequences.bIncludes protein-coding and RNA genes, and pseudogenes.cArranged in three identical clusters of the 16S, 23S, and 5S rRNA genes (except for A. xylosoxidans, where one of the clusters has a duplicated 5S gene).dOnly protein-coding genes.",
+      "sha256_pasaje_utf8": "ca96cb4e6cfa670deec3ee057e525db469825ed94ac97a2ad30019f3f3fb07e9"
+    },
+    {
+      "fuente": "S237",
+      "ruta": "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml",
+      "sha256_artefacto": "de1bae161ed09fc8e1930bc529114213272d7513fea484c3b9869305f8620021",
+      "localizador": "Overall Genomic Content / P3",
+      "pasaje": "The difference in genome size is much more marked in comparison with the free-living A. xylosoxidans, which presents a 7.36 Mbp genome with 6,815 protein-coding genes (both ∼9 times larger than the respective endosymbiont numbers), 10 rRNA (distributed in three clusters), and 60 tRNA genes. In contrast to many other bacteria, for example, Xu et al. (2007), the tRNA genes of the TPEs are not concentrated in large clusters. The distribution of the tRNA genes in the TPE genomes is nearly identical, with only one additional tRNA for proline present in Ca. K. crithidii, located isolated and starting at position 328,161 (fig. 1). Average gene and intergenic region lengths (∼1,000 and 82–96 bases, respectively) and amount of gene overlap are similar in all organisms analyzed, regardless of life-style. Almost all TPE protein-coding genes are single-copy. The exception—the EF-Tu gene—is duplicated in the TPE genomes. In Ca. K. galatii one of the copies (ST1E_0192) is present as a pseudogene, whereas both copies seem functional in the remaining four TPE genomes. It is not clear why the endosymbionts, in all other genomic aspects so reduced, would maintain two identical copies of this gene—although it would be tempting to speculate that these bacteria, which have also maintained the three ribosomal cluster copies customary in Betaproteobacteria and a high proportion of translation genes, still need to maintain high protein synthesis efficiency during at least part of their life cycle. The fact that one of them, the pseudogene in Ca. K. galatii, seems to be in the process of being lost suggests that this redundancy might not be essential.",
+      "sha256_pasaje_utf8": "b6855eeed38ae8ac8361c8cbc027649cde041757f3b387cfee0149c887a9860f"
+    },
+    {
+      "fuente": "S237",
+      "ruta": "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml",
+      "sha256_artefacto": "de1bae161ed09fc8e1930bc529114213272d7513fea484c3b9869305f8620021",
+      "localizador": "Table 1 evt012-T1",
+      "xml": "<table-wrap id=\"evt012-T1\" position=\"float\" orientation=\"portrait\"><label>Table 1</label><caption><p>Comparative Genome Statistics</p></caption><table frame=\"hsides\" rules=\"groups\"><thead align=\"left\"><tr><th rowspan=\"1\" colspan=\"1\" /><th rowspan=\"1\" colspan=\"1\">CKbla</th><th rowspan=\"1\" colspan=\"1\">CKcri</th><th rowspan=\"1\" colspan=\"1\">CKdes</th><th rowspan=\"1\" colspan=\"1\">CKgal</th><th rowspan=\"1\" colspan=\"1\">CKonc</th><th rowspan=\"1\" colspan=\"1\">Tequi</th><th rowspan=\"1\" colspan=\"1\">Axylo<xref ref-type=\"table-fn\" rid=\"evt012-TF1\"><sup>a</sup></xref></th></tr></thead><tbody align=\"left\"><tr><td rowspan=\"1\" colspan=\"1\">Genome length</td><td rowspan=\"1\" colspan=\"1\">820,029</td><td rowspan=\"1\" colspan=\"1\">821,932</td><td rowspan=\"1\" colspan=\"1\">833,125</td><td rowspan=\"1\" colspan=\"1\">822,140</td><td rowspan=\"1\" colspan=\"1\">810,172</td><td rowspan=\"1\" colspan=\"1\">1,695,860</td><td rowspan=\"1\" colspan=\"1\">7,359,146</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Overall GC %</td><td rowspan=\"1\" colspan=\"1\">32.55</td><td rowspan=\"1\" colspan=\"1\">30.96</td><td rowspan=\"1\" colspan=\"1\">30.17</td><td rowspan=\"1\" colspan=\"1\">32.36</td><td rowspan=\"1\" colspan=\"1\">31.23</td><td rowspan=\"1\" colspan=\"1\">37.42</td><td rowspan=\"1\" colspan=\"1\">65.78</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Protein-coding genes</td><td rowspan=\"1\" colspan=\"1\">723</td><td rowspan=\"1\" colspan=\"1\">730</td><td rowspan=\"1\" colspan=\"1\">742</td><td rowspan=\"1\" colspan=\"1\">726</td><td rowspan=\"1\" colspan=\"1\">693</td><td rowspan=\"1\" colspan=\"1\">1,556</td><td rowspan=\"1\" colspan=\"1\">6,815</td></tr><tr><td rowspan=\"1\" colspan=\"1\">% of genome in genes<xref ref-type=\"table-fn\" rid=\"evt012-TF2\"><sup>b</sup></xref></td><td rowspan=\"1\" colspan=\"1\">92.03</td><td rowspan=\"1\" colspan=\"1\">91.90</td><td rowspan=\"1\" colspan=\"1\">91.68</td><td rowspan=\"1\" colspan=\"1\">91.85</td><td rowspan=\"1\" colspan=\"1\">90.92</td><td rowspan=\"1\" colspan=\"1\">93.45</td><td rowspan=\"1\" colspan=\"1\">91.57</td></tr><tr><td rowspan=\"1\" colspan=\"1\">rRNA genes<xref ref-type=\"table-fn\" rid=\"evt012-TF3\"><sup>c</sup></xref></td><td rowspan=\"1\" colspan=\"1\">9</td><td rowspan=\"1\" colspan=\"1\">9</td><td rowspan=\"1\" colspan=\"1\">9</td><td rowspan=\"1\" colspan=\"1\">9</td><td rowspan=\"1\" colspan=\"1\">9</td><td rowspan=\"1\" colspan=\"1\">9</td><td rowspan=\"1\" colspan=\"1\">10</td></tr><tr><td rowspan=\"1\" colspan=\"1\">tRNA genes</td><td rowspan=\"1\" colspan=\"1\">43</td><td rowspan=\"1\" colspan=\"1\">44</td><td rowspan=\"1\" colspan=\"1\">43</td><td rowspan=\"1\" colspan=\"1\">43</td><td rowspan=\"1\" colspan=\"1\">43</td><td rowspan=\"1\" colspan=\"1\">38</td><td rowspan=\"1\" colspan=\"1\">60</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Other noncoding RNAs</td><td rowspan=\"1\" colspan=\"1\">7</td><td rowspan=\"1\" colspan=\"1\">7</td><td rowspan=\"1\" colspan=\"1\">6</td><td rowspan=\"1\" colspan=\"1\">7</td><td rowspan=\"1\" colspan=\"1\">7</td><td rowspan=\"1\" colspan=\"1\">ND</td><td rowspan=\"1\" colspan=\"1\">ND</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Pseudogenes</td><td rowspan=\"1\" colspan=\"1\">7</td><td rowspan=\"1\" colspan=\"1\">1</td><td rowspan=\"1\" colspan=\"1\">1</td><td rowspan=\"1\" colspan=\"1\">4</td><td rowspan=\"1\" colspan=\"1\">20</td><td rowspan=\"1\" colspan=\"1\">0</td><td rowspan=\"1\" colspan=\"1\">0</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Average gene length<xref ref-type=\"table-fn\" rid=\"evt012-TF4\"><sup>d</sup></xref></td><td rowspan=\"1\" colspan=\"1\">1,004</td><td rowspan=\"1\" colspan=\"1\">1,010</td><td rowspan=\"1\" colspan=\"1\">1,007</td><td rowspan=\"1\" colspan=\"1\">1,012</td><td rowspan=\"1\" colspan=\"1\">1,017</td><td rowspan=\"1\" colspan=\"1\">1,008</td><td rowspan=\"1\" colspan=\"1\">986</td></tr><tr><td rowspan=\"1\" colspan=\"1\">Average intergenic length<xref ref-type=\"table-fn\" rid=\"evt012-TF2\"><sup>b</sup></xref></td><td rowspan=\"1\" colspan=\"1\">84</td><td rowspan=\"1\" colspan=\"1\">85</td><td rowspan=\"1\" colspan=\"1\">87</td><td rowspan=\"1\" colspan=\"1\">86</td><td rowspan=\"1\" colspan=\"1\">96</td><td rowspan=\"1\" colspan=\"1\">82</td><td rowspan=\"1\" colspan=\"1\">94</td></tr></tbody></table><table-wrap-foot><fn id=\"evt012-TF1\"><p>N<sc>ote</sc>.—CKbla, <italic toggle=\"yes\">Candidatus</italic> Kinetoplastibacterium blastocrithidii; CKcri, <italic toggle=\"yes\">Ca.</italic> K. crithidii; CKdes, <italic toggle=\"yes\">Ca.</italic> K. desouzaii; CKonc, <italic toggle=\"yes\">Ca.</italic> K. oncopeltii; Tequi, <italic toggle=\"yes\">Taylorella equigenitalis</italic>; Axylo, <italic toggle=\"yes\">Achromobacter xylosoxidans</italic>; ND, not determined.</p></fn><fn id=\"evt012-TF2\"><p><sup>a</sup><italic toggle=\"yes\">Achromobacter xylosoxidans</italic> numbers include plasmid-located sequences.</p></fn><fn id=\"evt012-TF3\"><p><sup>b</sup>Includes protein-coding and RNA genes, and pseudogenes.</p></fn><fn id=\"evt012-TF4\"><p><sup>c</sup>Arranged in three identical clusters of the 16S, 23S, and 5S rRNA genes (except for <italic toggle=\"yes\">A. xylosoxidans</italic>, where one of the clusters has a duplicated 5S gene).</p></fn><fn id=\"evt012-TF5\"><p><sup>d</sup>Only protein-coding genes.</p></fn></table-wrap-foot></table-wrap>",
+      "sha256_xml_utf8": "aad6bdbf0f2cc507661d0390eb4b995da243ef6e95204be168599eebc4ced40c"
+    },
+    {
+      "fuente": "S239",
+      "ruta": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "localizador": "Kinetoplastibacteria lack most essential bacterial cell division genes / P1",
+      "pasaje": "Since the ability of Kinetoplastibacteria to synthesize PG and form a division septum is uncertain, we analyzed the presence/absence of genes involved in these processes throughout the Kinetoplastibacteria and 25 other β-proteobacteria, including Ca. P. novymonadis, the endosymbiont of N. esmeraldas, plus an outgroup containing E. coli, Pseudomonas aeruginosa, Caulobacter vibrioides, and Myxococcus xanthus (Fig. 1 and table S1).",
+      "sha256_pasaje_utf8": "b2631fe3c568649342247c596f8ac54ab1aa7aa078865f3953d7d66bcd8ec901"
+    },
+    {
+      "fuente": "S239",
+      "ruta": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "localizador": "Kinetoplastibacteria lack most essential bacterial cell division genes / P2",
+      "pasaje": "All enzymes required to (i) synthesize the soluble PG precursors, uridine 5′-diphosphate (UDP)–N-acetylglucosamine and UDP-N-acetylmuramyl pentapeptide (MurA, MurB, MurC, MurD, MurE, MurF, and DdlA), (ii) attach them to undecaprenyl phosphate at the inner leaflet of the cytoplasmic membrane resulting in the PG precursor lipid II (MraY and MurG), and (iii) flip lipid II to the periplasmic side [MurJ (38)], were found to be highly conserved throughout all bacteria analyzed including the Kinetoplastibacteria.",
+      "sha256_pasaje_utf8": "c8e712662d98fe1bcabced60524607b7b5d3bc7104a71e26391c3591c8a88285"
+    },
+    {
+      "fuente": "S239",
+      "ruta": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "localizador": "Kinetoplastibacteria lack most essential bacterial cell division genes / P3",
+      "pasaje": "In rod-shaped bacteria, two distinct machineries exist to synthesize PG from lipid II during cell elongation and division, called the “elongasome” and the “divisome,” respectively (39, 40). During elongation, the dynamic filaments of the actin-like MreB serve as guides for PG synthesis at the sidewalls, locally guiding a complex of the glycosyltransferase RodA and the transpeptidase peptidoglycan-binding protein 2 (PBP2), that synthesize the glucan backbone and cross-link the peptide side chains of PG, respectively. MreC and MreD apparently regulate PG synthesis by affecting the activity of the RodA-PBP2 complex (41). RodZ helps to tether MreB filaments to the inner membrane. However, in E. coli, MreB also binds directly to the inner membrane and loss of RodZ is not lethal but results in adoption of a more spherical cell shape (42). In the Kinetoplastibacteria, all essential components of the elongasome are encoded and only RodZ is missing. The same pattern is observed for the closely related human pathogen Bordetella parapertussis. Together, the data suggest that Kinetoplastibacteria are autonomous for PG biosynthesis during cell elongation.",
+      "sha256_pasaje_utf8": "b00798aa8080ff58425c9a1892ae71d4f3ad94adfefe7d8f974a172bed5fbc0b"
+    },
+    {
+      "fuente": "S239",
+      "ruta": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "localizador": "Kinetoplastibacteria lack most essential bacterial cell division genes / P4",
+      "pasaje": "During cell division, the divisome orchestrates the coordinated invagination of the inner and outer membrane and the generation of an ingrowing annulus of septal PG that represents an integral component of the constricting septal ring. The Z-ring formed by FtsZ serves as the primary guide for divisome assembly (13–15). The position of the Z-ring is determined by the Min system, composed of the proteins MinC, MinD, and MinE (43). Both, the Min system and FtsZ are conserved throughout the Kinetoplastibacteria. However, FtsZ cannot attach to the membrane by itself and needs to bind to membrane-associated proteins to organize into the Z-ring. In E. coli, these membrane tethers include FtsA and ZipA (44). Although FtsA is present in all bacteria analyzed, it is missing in five of six Kinetoplastibacteria and is only present in Ca. K. sorsogonicusi, the endosymbiont of Kentomonas sorsogonicus (Fig. 1). ZipA is in general poorly conserved and missing in all bacteria analyzed outside of the γ-proteobacteria (table S1).",
+      "sha256_pasaje_utf8": "dd4c015539dca8e55eaffb2f2a84776bedb91c45f72850d742588bff2d05ee1d"
+    },
+    {
+      "fuente": "S239",
+      "ruta": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "localizador": "Kinetoplastibacteria lack most essential bacterial cell division genes / P5",
+      "pasaje": "In E. coli, the divisome consists of over 30 proteins. In addition to FtsZ, FtsA, and ZipA, seven of these proteins form the core division machinery (40, 44). Cells lacking any one of these core proteins form long filaments with several nucleoids before dying. These essential proteins are (i) the glycosyltransferase FtsW and the transpeptidase PBP3 that form a PG synthesizing complex (45); (ii) the proteins FtsQ, FtsL, and FtsB that form the FtsBLQ subcomplex, which recruits FtsW-PBP3 to the division septum and likely regulates its activity (46); (iii) FtsK, a multispanning transmembrane protein that coordinates chromosome segregation with cell division (47); and (iv), FtsN, the last core protein to arrive at the division septum, which helps to trigger cell constriction (48). Outside of the Kinetoplastibacteria, these essential divisome components are highly conserved throughout the β-proteobacteria with only FtsL missing in three of the analyzed free-living species. Although not well conserved in sequence, FtsN-like proteins that are structural and functional homologs of FtsN are conserved throughout proteobacteria (49). In the Kinetoplastibacteria, however, almost all core divisome proteins besides FtsZ are missing. FtsK is present in five of six Kinetoplastibacteria, missing only in Ca. K. sorsogonicusi, which, in turn, encodes copies of FtsA and an FtsN-like protein that are both missing in all other Kinetoplastibacteria. PBP1B, which is an additional PG synthase found in E. coli at the division septum (40) is missing in all bacteria analyzed outside of the γ-proteobacteria (table S1). None of the divisome genes missing in the Kinetoplastibacteria appears to be transferred into the nucleus. Blastp analyses using the Taylorella equigenitalis orthologs against proteins predicted from the A. deanei nuclear genome chromosome-level assembly (50) (E value cutoff of 1.0 × 10−6) resulted in no hits. The endosymbiont of N. esmeraldas, Ca. P. novymonadis, that divides more autonomously, has a complete set of core divisome components (Fig. 1).",
+      "sha256_pasaje_utf8": "cf72553157852cae1b46819ee6eb91a69a1133c5ae0cc74ee6ec79c676c81426"
+    },
+    {
+      "fuente": "S239",
+      "ruta": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "localizador": "Kinetoplastibacteria lack most essential bacterial cell division genes / P6",
+      "pasaje": "The division septum is finally split into two layers that become part of the two newly formed cell poles by the action of PG hydrolases. In E. coli, the most prominent proteins with this function are the N-acetylmuramyl-l-alanine amidases AmiA, AmiB, and AmiC (51). One or several amidases are conserved throughout all bacteria analyzed including the Kinetoplastibacteria.",
+      "sha256_pasaje_utf8": "1b168705598a5988d1adb8eb2c7001e12c44a897d8759253779e28c3d3b57c01"
+    },
+    {
+      "fuente": "S239",
+      "ruta": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256_artefacto": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "localizador": "DISCUSSION → Gene losses in Kinetoplastibacteria imply loss of autonomous division capacity / P1",
+      "pasaje": "In contrast to the elongasome, the divisome is nearly completely lost in the Kinetoplastibacteria (Fig. 1). Gene losses included ftsW and ftsI, which encode the PG synthase complex responsible for septal PG biosynthesis. Thus, a division septum cannot be formed by endosymbiont-encoded enzymes, strongly suggesting a loss of division autonomy. Similar genome reduction patterns are not observed in any of the remaining β-proteobacterial genomes analyzed including the genome of the endosymbiont Ca. P. novymonadis that contains a reduced, yet slightly larger genome than the Kinetoplastibacteria [~1.2 Mbp versus 0.83 to 0.74 Mbp (24, 72)] and shows a more independent division behavior inside of its trypanosomatid host. Also, the closest known relatives of the Kinetoplastibacteria, bacteria of the genus Taylorella, encode an almost complete set of core divisome components, lacking only FtsL, which does not seem to interfere with their ability to divide. Both species in this genus are pathogens populating the urogenital tract of Equidae, at least T. equigenitalis has a facultative intracellular lifestyle, and both feature relatively small genomes of ~1.6 Mbp, encoding ~1.500 proteins (73). Thus, loss of the nearly entire core divisome appears to have occurred specifically in the Strigomonadinae-associated common ancestor of the Kinetoplastibacteria with a little variation between the species. Together, these findings suggest that the host evolved nuclear factors that compensate for the loss of bacterial division genes, restoring the ability of the endosymbiont to divide inside the host cell.",
+      "sha256_pasaje_utf8": "9315d69fb80ba3bacec7f73b98443c59bec6057fd69ce881f8336f1816161e56"
+    }
+  ],
+  "comprobacion_web_misma_fuente": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3590767/",
+    "fecha": "2026-09-27",
+    "resultado": "Table1 pública coincide con la filaXML Genome length: CKcri821,932; sin unidad impresa en cabecera/fila. Lectura adicional del mismo artículo, sin archivo nuevo en fuentes/.",
+    "doi": "10.1093/gbe/evt012"
+  },
+  "observaciones_autor": [
+    "CincoTPE enS237 y seisKinetoplastibacteria en la comparaciónS239 no se equiparan.",
+    "C2912conserva interpretación de pérdida y calificadores; no se reduce a noidentificación ni se usa para afirmar desaparición completa.",
+    "C2916soloregistra ubicación temporal atribuida, no cuantifica orígenes ni convierte periodo enMa.",
+    "C2917requiere decidir si una transcripción documental sinunidad cumple contrato; por sísola no cierra magnitud del casoindividual ni provee F completa.",
+    "No se presume leída la referenciaStrnad2011 del comparando ni Du1994/Teixeira2011 de edad; están atribuidas dentroS237."
+  ],
+  "limite": "Autoría científica; no revisión independiente ni aprobación de consumidores, sieteC, B/F/D, controles, matrices o cierre."
+}

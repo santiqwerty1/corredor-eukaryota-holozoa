@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "claim_id": "C-2708",
+  "disposicion_sha256": "8a9c2ddde587874adca4ed2e9e6fa139e53a913ae0790174425b2977d2704512",
+  "revisor": "/root/revision_residuales/candidatos_editoriales",
+  "fecha_utc": "2026-09-27T16:30:22Z",
+  "dictamen": "CONFORME",
+  "independencia": "REVISION_INDEPENDIENTE_SIN_PARTICIPACION_EN_CORRECCION",
+  "cobertura": {
+    "genoma_nuclear_Perkinsela_estimado": [
+      0
+    ],
+    "genoma_Bodo_ensamblado_y_comparando_libre": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "limite_comparacion_mitocondrial_y_cociente": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "pasajes": [
+    {
+      "artefacto": "fuentes/S240 [2017] Genome sequencing reveals metabolic and cellular interdependence in an.xml",
+      "sha256_artefacto": "f48e9fa6e660c47322028ce349c68cc77429c9a45e18269023ab033a00068ad7",
+      "localizador": "Par7",
+      "fragmento_control": "The total genome size was estimated to be ~9.5 Mbp.",
+      "sha256_pasaje": "1cdc7ab7524fae2ca75884306ca21c631c09b06613ef62ea920c892d04b6e1d9"
+    },
+    {
+      "artefacto": "fuentes/S240 [2017] Genome sequencing reveals metabolic and cellular interdependence in an.xml",
+      "sha256_artefacto": "f48e9fa6e660c47322028ce349c68cc77429c9a45e18269023ab033a00068ad7",
+      "localizador": "Table 1, completa y notas",
+      "fragmento_control": "Genome size (Mbp)9.539.917.826.132.8",
+      "sha256_pasaje": "b80376e09d480ccbc539c582ba9835d66fe7716125695273ef065cf7e873644b"
+    },
+    {
+      "artefacto": "fuentes/S240 [2017] Genome sequencing reveals metabolic and cellular interdependence in an.xml",
+      "sha256_artefacto": "f48e9fa6e660c47322028ce349c68cc77429c9a45e18269023ab033a00068ad7",
+      "localizador": "Par10",
+      "fragmento_control": "the free-living kinetoplastid flagellate Bodo saltans",
+      "sha256_pasaje": "cefb555a5c85a5a23d93c7172945cd42df85ebef8193f768d5757f30be5b9a12"
+    },
+    {
+      "artefacto": "fuentes/S563 [2016] Kinetoplastid Phylogenomics Reveals the Evolutionary Innovations Associated with the Origins of Parasitism.xml",
+      "sha256_artefacto": "bef0178c91ff7ad19da896857bb861fc1dc2bf60ce02da5a99b7febc2df29094",
+      "localizador": "sec2.1",
+      "fragmento_control": "39.9",
+      "sha256_pasaje": "5685808ee9dab4d943c19d968b5172c469dff21632e289f19c0b8410e6453228"
+    },
+    {
+      "artefacto": "fuentes/S563 [2016] Kinetoplastid Phylogenomics Reveals the Evolutionary Innovations Associated with the Origins of Parasitism.xml",
+      "sha256_artefacto": "bef0178c91ff7ad19da896857bb861fc1dc2bf60ce02da5a99b7febc2df29094",
+      "localizador": "sec4.4",
+      "fragmento_control": "Sequencing gaps were closed with Gapfiller [46] and Image [47].",
+      "sha256_pasaje": "aef4b49e03b1c9990ac9a0734b43184956a163cd5fdcac2a48b59e772c61747a"
+    }
+  ],
+  "limitaciones": "Cotejo nuevo del objeto 8a9c2ddd y de C1037/C2839 exactas; no se hereda firma anterior. 9.5 Mbp es estimación nuclear de Perkinsela, 39.9 Mbp longitud reconstruida del ensamblaje nuclear de Bodo Konstanz, no medida citométrica ni razón calculada ni tamaño mitocondrial. Incluye relectura independiente del método S563; esa copia está en /tmp/S240-ref25-Jackson2016-preparacion-v2-20260927.xml, y el destino fuentes/S563 sólo es prospectivo hasta integración con el mismo SHA. No aprueba paquete C1581, C2473, C2852, controles globales ni ejecución del consumidor sobre archivos todavía ausentes."
+}

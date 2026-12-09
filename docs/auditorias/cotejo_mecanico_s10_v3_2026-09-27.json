@@ -1,0 +1,3335 @@
+{
+  "utc": "2026-09-27T16:30:20Z",
+  "rol": "COMPROBACION_MECANICA_NO_DICTAMEN_CIENTIFICO",
+  "inputs_before": {
+    "/tmp/s10-figuras-cierre-20260927.pBwbOd/EMS84653-supplement-Supplementary_information.pdf": "dfe47e4d3e8a1fb086db29ae6f423cf92d55037ef411f77bc4fa84cb4d01d6c5",
+    "data/afirmaciones/02.csv": "d3cb5e24eb9f17b98e2e9ee2c3f1b2cb01b816fa9eb2568041c342a16b2fb751",
+    "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+    "data/apendices/A_fuentes.csv": "3ca7177ccf58befcce10dbcf208da1385c4d53e5af130925e2788f9ecdabb6d8",
+    "data/apendices/B_entidades.csv": "7fd8a5fd97320a5b30d80f9f553d87cf6d3c552bc498c37d4909e947567d4a2f",
+    "data/apendices/E_hipotesis.csv": "e27f802bb37e4adafb84d097acbadb78f2de108e8eb1378ee6067777240694b1",
+    "data/apendices/F_magnitudes.csv": "5cd817e3ddda5dfba34b45e8a0ce7ecd1f1202ab1e2eaa9282a01808a54b3c77",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+    "data/auditoria/correcciones_celdas_semanticas_v1.csv": "5cfad5a16210d698f42d5a850e325ec9a441724ee8e9909741ec5928a180a270",
+    "data/auditoria/especificacion_magnitudes_por_requisito_v1.csv": "b5e8635babacf2da9b7c774c91f2b75a88d91f8dc1119068f450af2c9445fd03",
+    "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+    "data/auditoria/requisitos_disposiciones.csv": "1a4bb9ecbbd31e1ecf38999a4b0f3c759185767f7777191915084db2a5d19053",
+    "data/auditoria/residuales_trazabilidad_no_conformes_v3.csv": "8a33be0a189a42fe8a6c4b14ae5e36aa8df9da89aa312c045c6fd99de3c3f355",
+    "data/auditoria/sucesiones_afirmaciones.csv": "0844073c7b8750d3def69eb9ef8acf8e79dbc2ec1c44dcfb073200abfab0d0fa",
+    "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv": "5937b27066a0afd96d847776740cf7f3baf94604744571208d4d83e24d27524b",
+    "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json": "f9a96146662a8550dc619c23ef08a46563dbfabecb1073c84bc371071bee392f",
+    "docs/auditorias/HISTORIAL_FILAS_COMPUESTAS_S10_2026-09-27.json": "8adb6ff5edc4fde92eb2ccd995ad7d2260e095f140155c5d0f173da815ed19b3",
+    "docs/auditorias/PROPUESTA_AUTOR_S10_C028_C036_V3_2026-09-27.json": "1de85ffcd16f8c9b1a1664a59cdd3275a3bd1349a8716ce7e2ad1201ffc38c10",
+    "docs/auditorias/fixtures/cotejo_independiente_propuesta_s10_v3_20260927.py": "434d8110c08edbda9e36028766aa6f448176650ebcee315ade2333c3b91234a4",
+    "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md": "d606bac814de1d2693ee877eb0f07304caaa23f77591243a5e83ec037b86c104",
+    "docs/secciones/003-02-2-el-punto-de-partida-dos-dominios-o-tres.md": "b1d17ee64fa6685be944ddd3474b2668e6389042355c2672b6595d9695c3deb9",
+    "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.pdf": "6591a788679345020c30c61533273fa385e72d19f1297d6115f85ec3d3455768",
+    "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.xml": "7e6d524b255fe17298149e1f0295b5350413ae68b5f6242f44f3014101cb5c98"
+  },
+  "inputs_after": {
+    "/tmp/s10-figuras-cierre-20260927.pBwbOd/EMS84653-supplement-Supplementary_information.pdf": "dfe47e4d3e8a1fb086db29ae6f423cf92d55037ef411f77bc4fa84cb4d01d6c5",
+    "data/afirmaciones/02.csv": "d3cb5e24eb9f17b98e2e9ee2c3f1b2cb01b816fa9eb2568041c342a16b2fb751",
+    "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+    "data/apendices/A_fuentes.csv": "3ca7177ccf58befcce10dbcf208da1385c4d53e5af130925e2788f9ecdabb6d8",
+    "data/apendices/B_entidades.csv": "7fd8a5fd97320a5b30d80f9f553d87cf6d3c552bc498c37d4909e947567d4a2f",
+    "data/apendices/E_hipotesis.csv": "e27f802bb37e4adafb84d097acbadb78f2de108e8eb1378ee6067777240694b1",
+    "data/apendices/F_magnitudes.csv": "5cd817e3ddda5dfba34b45e8a0ce7ecd1f1202ab1e2eaa9282a01808a54b3c77",
+    "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv": "7e66d25fce873e8e91499650afaa1b751bbbab4fff477e76843663dabd648b4c",
+    "data/auditoria/correcciones_celdas_semanticas_v1.csv": "5cfad5a16210d698f42d5a850e325ec9a441724ee8e9909741ec5928a180a270",
+    "data/auditoria/especificacion_magnitudes_por_requisito_v1.csv": "b5e8635babacf2da9b7c774c91f2b75a88d91f8dc1119068f450af2c9445fd03",
+    "data/auditoria/mapeo_celdas_afirmaciones.csv": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+    "data/auditoria/requisitos_disposiciones.csv": "1a4bb9ecbbd31e1ecf38999a4b0f3c759185767f7777191915084db2a5d19053",
+    "data/auditoria/residuales_trazabilidad_no_conformes_v3.csv": "8a33be0a189a42fe8a6c4b14ae5e36aa8df9da89aa312c045c6fd99de3c3f355",
+    "data/auditoria/sucesiones_afirmaciones.csv": "0844073c7b8750d3def69eb9ef8acf8e79dbc2ec1c44dcfb073200abfab0d0fa",
+    "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv": "5937b27066a0afd96d847776740cf7f3baf94604744571208d4d83e24d27524b",
+    "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json": "f9a96146662a8550dc619c23ef08a46563dbfabecb1073c84bc371071bee392f",
+    "docs/auditorias/HISTORIAL_FILAS_COMPUESTAS_S10_2026-09-27.json": "8adb6ff5edc4fde92eb2ccd995ad7d2260e095f140155c5d0f173da815ed19b3",
+    "docs/auditorias/PROPUESTA_AUTOR_S10_C028_C036_V3_2026-09-27.json": "1de85ffcd16f8c9b1a1664a59cdd3275a3bd1349a8716ce7e2ad1201ffc38c10",
+    "docs/auditorias/fixtures/cotejo_independiente_propuesta_s10_v3_20260927.py": "434d8110c08edbda9e36028766aa6f448176650ebcee315ade2333c3b91234a4",
+    "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md": "d606bac814de1d2693ee877eb0f07304caaa23f77591243a5e83ec037b86c104",
+    "docs/secciones/003-02-2-el-punto-de-partida-dos-dominios-o-tres.md": "b1d17ee64fa6685be944ddd3474b2668e6389042355c2672b6595d9695c3deb9",
+    "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.pdf": "6591a788679345020c30c61533273fa385e72d19f1297d6115f85ec3d3455768",
+    "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.xml": "7e6d524b255fe17298149e1f0295b5350413ae68b5f6242f44f3014101cb5c98"
+  },
+  "inputs_stable": true,
+  "n_comprobaciones": 3455,
+  "fallos": [
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "log-verosimilitud de dos dominios bajo LG+G4+F|C-029",
+      "pass": false
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "p de prueba AU para dos dominios bajo LG+G4+F|C-030",
+      "pass": false
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "proteínas universales en matriz ampliada|C-034",
+      "pass": false
+    }
+  ],
+  "comprobaciones_no_censo_C": [
+    {
+      "tipo": "constructor_exacto",
+      "id": "scripts/build_atomic_cell_claims.py",
+      "pass": true
+    },
+    {
+      "tipo": "huella_base",
+      "id": "data/afirmaciones/02.csv",
+      "pass": true
+    },
+    {
+      "tipo": "huella_base",
+      "id": "data/afirmaciones/15.csv",
+      "pass": true
+    },
+    {
+      "tipo": "huella_base",
+      "id": "data/apendices/F_magnitudes.csv",
+      "pass": true
+    },
+    {
+      "tipo": "huella_base",
+      "id": "data/apendices/B_entidades.csv",
+      "pass": true
+    },
+    {
+      "tipo": "huella_base",
+      "id": "data/apendices/A_fuentes.csv",
+      "pass": true
+    },
+    {
+      "tipo": "huella_base",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "pass": true
+    },
+    {
+      "tipo": "huella_base",
+      "id": "docs/secciones/003-02-2-el-punto-de-partida-dos-dominios-o-tres.md",
+      "pass": true
+    },
+    {
+      "tipo": "huella_base",
+      "id": "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md",
+      "pass": true
+    },
+    {
+      "tipo": "huella_base",
+      "id": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "pass": true
+    },
+    {
+      "tipo": "huella_base",
+      "id": "data/auditoria/correcciones_celdas_semanticas_v1.csv",
+      "pass": true
+    },
+    {
+      "tipo": "huella_base",
+      "id": "data/auditoria/celdas_no_conformes_trazabilidad_v2.csv",
+      "pass": true
+    },
+    {
+      "tipo": "huella_base",
+      "id": "data/apendices/E_hipotesis.csv",
+      "pass": true
+    },
+    {
+      "tipo": "huella_base",
+      "id": "data/auditoria/requisitos_disposiciones.csv",
+      "pass": true
+    },
+    {
+      "tipo": "huella_base",
+      "id": "data/auditoria/especificacion_magnitudes_por_requisito_v1.csv",
+      "pass": true
+    },
+    {
+      "tipo": "huella_base",
+      "id": "data/auditoria/sucesiones_afirmaciones.csv",
+      "pass": true
+    },
+    {
+      "tipo": "huella_base",
+      "id": "docs/auditorias/HISTORIAL_FILAS_COMPUESTAS_S10_2026-09-27.json",
+      "pass": true
+    },
+    {
+      "tipo": "artefacto",
+      "id": "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.xml",
+      "pass": true
+    },
+    {
+      "tipo": "artefacto",
+      "id": "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.pdf",
+      "pass": true
+    },
+    {
+      "tipo": "artefacto",
+      "id": "/tmp/s10-figuras-cierre-20260927.pBwbOd/EMS84653-supplement-Supplementary_information.pdf",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C:C-028:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C:C-028:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C:C-028",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C:C-028",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C:C-029:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C:C-029:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C:C-029",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C:C-029",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C:C-030:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C:C-030:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C:C-030",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C:C-030",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C:C-032:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C:C-032:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C:C-032",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C:C-032",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C:C-033:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C:C-033:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C:C-033",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C:C-033",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C:C-034:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C:C-034:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C:C-034",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C:C-034",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C:C-035:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C:C-035:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C:C-035",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C:C-035",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C:C-036:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C:C-036:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C:C-036",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C:C-036",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2884:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2884:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2884",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2885:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2885:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2885",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2886:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2886:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2886",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2887:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2887:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2887",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2888:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2888:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2888",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2889:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2889:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2889",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2890:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2890:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2890",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2891:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2891:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2891",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2892:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2892:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2892",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2893:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2893:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2893",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2894:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2894:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2894",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2895:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2895:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2895",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2896:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2896:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2896",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2897:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2897:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2897",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2898:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2898:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2898",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:genes de la matriz original de Williams et al.|C-028:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:genes de la matriz original de Williams et al.|C-028:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "F:genes de la matriz original de Williams et al.|C-028",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "F:genes de la matriz original de Williams et al.|C-028",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:log-verosimilitud de dos dominios bajo LG+G4+F|C-029:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:log-verosimilitud de dos dominios bajo LG+G4+F|C-029:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "F:log-verosimilitud de dos dominios bajo LG+G4+F|C-029",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "F:log-verosimilitud de dos dominios bajo LG+G4+F|C-029",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:log-verosimilitud de tres dominios bajo LG+G4+F|C-029:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:log-verosimilitud de tres dominios bajo LG+G4+F|C-029:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "F:log-verosimilitud de tres dominios bajo LG+G4+F|C-029",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "F:log-verosimilitud de tres dominios bajo LG+G4+F|C-029",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:p de prueba AU para dos dominios bajo LG+G4+F|C-030:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:p de prueba AU para dos dominios bajo LG+G4+F|C-030:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "F:p de prueba AU para dos dominios bajo LG+G4+F|C-030",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "F:p de prueba AU para dos dominios bajo LG+G4+F|C-030",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:p de prueba AU para tres dominios bajo LG+G4+F|C-030:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:p de prueba AU para tres dominios bajo LG+G4+F|C-030:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "F:p de prueba AU para tres dominios bajo LG+G4+F|C-030",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "F:p de prueba AU para tres dominios bajo LG+G4+F|C-030",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:p de prueba AU para tres dominios bajo LG+C60+G4+F|C-031:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:p de prueba AU para tres dominios bajo LG+C60+G4+F|C-031:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "F:p de prueba AU para tres dominios bajo LG+C60+G4+F|C-031",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "F:p de prueba AU para tres dominios bajo LG+C60+G4+F|C-031",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:probabilidad posterior de dos dominios bajo CAT y SR4|C-033:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:probabilidad posterior de dos dominios bajo CAT y SR4|C-033:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "F:probabilidad posterior de dos dominios bajo CAT y SR4|C-033",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "F:probabilidad posterior de dos dominios bajo CAT y SR4|C-033",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:proteínas universales en matriz ampliada|C-034:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:proteínas universales en matriz ampliada|C-034:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "F:proteínas universales en matriz ampliada|C-034",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "F:proteínas universales en matriz ampliada|C-034",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:proteínas arqueano-eucariotas en matriz ampliada|C-034:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:proteínas arqueano-eucariotas en matriz ampliada|C-034:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "F:proteínas arqueano-eucariotas en matriz ampliada|C-034",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "F:proteínas arqueano-eucariotas en matriz ampliada|C-034",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:genomas en matrices ampliadas|C-034:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:genomas en matrices ampliadas|C-034:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "F:genomas en matrices ampliadas|C-034",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "F:genomas en matrices ampliadas|C-034",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:probabilidad posterior del clado LC3|C-036:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F:probabilidad posterior del clado LC3|C-036:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "F:probabilidad posterior del clado LC3|C-036",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "F:probabilidad posterior del clado LC3|C-036",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:probabilidad posterior de eucariotas + Heimdallarchaeota + Lokiarchaeum, 35 genes|C-032:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:probabilidad posterior de eucariotas + Heimdallarchaeota + Lokiarchaeum, 35 genes|C-032:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:probabilidad posterior de eucariotas + Heimdallarchaeota, 43 genes SR4|C-035:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:probabilidad posterior de eucariotas + Heimdallarchaeota, 43 genes SR4|C-035:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:taxones de la matriz de 35 genes reanalizada|C-2888:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:taxones de la matriz de 35 genes reanalizada|C-2888:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:taxones de la matriz arqueano-eucariota de 43 genes|C-2889:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:taxones de la matriz arqueano-eucariota de 43 genes|C-2889:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:probabilidad posterior de eucariotas + Heimdallarchaeota, 21 genes SR4|C-2890:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:probabilidad posterior de eucariotas + Heimdallarchaeota, 21 genes SR4|C-2890:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:p de prueba AU para dos dominios bajo LG+G4+F, suplemento tabla 2|C-2891:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:p de prueba AU para dos dominios bajo LG+G4+F, suplemento tabla 2|C-2891:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:p de prueba AU para tres dominios bajo LG+G4+F, suplemento tabla 2|C-2892:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:p de prueba AU para tres dominios bajo LG+G4+F, suplemento tabla 2|C-2892:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:p de prueba AU para tres dominios bajo LG+C60+G4+F, suplemento tabla 11|C-2893:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:p de prueba AU para tres dominios bajo LG+C60+G4+F, suplemento tabla 11|C-2893:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:genomas del conjunto descrito en Methods para OMA|C-2898:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:genomas del conjunto descrito en Methods para OMA|C-2898:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 7:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 7:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 7",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 7",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 8:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 8:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 8",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 8",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 9:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 9:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 9",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 9",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 10:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 10:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 10",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 10",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 11:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 11:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 11",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 11",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 12:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 12:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 12",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "TABLA_PROPUESTA_CON_DISPOSICIONES:fila CSV 12",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ALTA_PROPUESTA:LG+G4+F:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ALTA_PROPUESTA:LG+G4+F:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ALTA_PROPUESTA:LG+C60+G4+F:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ALTA_PROPUESTA:LG+C60+G4+F:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ALTA_PROPUESTA:CAT+GTR+G4:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ALTA_PROPUESTA:CAT+GTR+G4:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ALTA_PROPUESTA:OMA:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ALTA_PROPUESTA:OMA:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ALTA_PROPUESTA:log-verosimilitud:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ALTA_PROPUESTA:log-verosimilitud:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ALTA_PROPUESTA:probabilidad posterior:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ALTA_PROPUESTA:probabilidad posterior:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ALTA_PROPUESTA:Lokiarchaeum sp. GC14_75:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ALTA_PROPUESTA:Lokiarchaeum sp. GC14_75:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ALTA_PROPUESTA:Heimdallarchaeota archaeon LC_3:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ALTA_PROPUESTA:Heimdallarchaeota archaeon LC_3:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ANCLA:Heimdallarchaeia:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_ANCLA:Heimdallarchaeia:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "B_ANCLA:Heimdallarchaeia",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "B_ANCLA:Heimdallarchaeia",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:taxones de la matriz ampliada de 21 genes|C-2890:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "F_ALTA:taxones de la matriz ampliada de 21 genes|C-2890:despues",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "PROSA:párrafo Williams de §2.1.2:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "PROSA:párrafo Williams de §2.1.2:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "PROSA:párrafo Williams de §2.1.2",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "PROSA:cita posterior a tabla 01:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "PROSA:cita posterior a tabla 01:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "PROSA:cita posterior a tabla 01",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "A_NOTAS:S10:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "A_NOTAS:S10:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "A_NOTAS:S10",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "A_NOTAS:S10",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "DEFINICION_PREDICADO:difiere_documentalmente_de*:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "DEFINICION_PREDICADO:difiere_documentalmente_de*:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "DEFINICION_PREDICADO:difiere_documentalmente_de*",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2899:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2899:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2899",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2900:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2900:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2900",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2901:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2901:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2901",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2902:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2902:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2902",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2905:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2905:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2905",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2906:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2906:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2906",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2907:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ALTA:C-2907:despues",
+      "pass": true
+    },
+    {
+      "tipo": "alta_no_existente",
+      "id": "C_ALTA:C-2907",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_CAMBIO_ANCLA:prueba AU:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "B_CAMBIO_ANCLA:prueba AU:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "B_CAMBIO_ANCLA:prueba AU",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "B_CAMBIO_ANCLA:prueba AU",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "E_CAMBIO_REFERENCIAS:H02:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "E_CAMBIO_REFERENCIAS:H02:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "E_CAMBIO_REFERENCIAS:H02",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "E_CAMBIO_REFERENCIAS:H02",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "CONTROL_COBERTURA:R-0052:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "CONTROL_COBERTURA:R-0052:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "CONTROL_COBERTURA:R-0052",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "CONTROL_COBERTURA:R-0052",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "MREQ_TERMINALES:MREQ-0001:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "MREQ_TERMINALES:MREQ-0001:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "MREQ_TERMINALES:MREQ-0001",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "MREQ_TERMINALES:MREQ-0001",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2595:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2595:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2595",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2595",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2596:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2596:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2596",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2596",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2597:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2597:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2597",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2597",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2598:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2598:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2598",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2598",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2599:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2599:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2599",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2599",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2600:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2600:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2600",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2600",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2601:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2601:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2601",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2601",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2602:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2602:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2602",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2602",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2603:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2603:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2603",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2603",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2604:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2604:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2604",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2604",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2605:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2605:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2605",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2605",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2606:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2606:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2606",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2606",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2607:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2607:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2607",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2607",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2608:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2608:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2608",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2608",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2609:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2609:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2609",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2609",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2610:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2610:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2610",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2610",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2611:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2611:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2611",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2611",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2612:antes",
+      "pass": true
+    },
+    {
+      "tipo": "huella_objeto",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2612:despues",
+      "pass": true
+    },
+    {
+      "tipo": "antes_vivo",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2612",
+      "pass": true
+    },
+    {
+      "tipo": "delta_campos",
+      "id": "C_ATOMICA_VISTA_PROSPECTIVA:C-2612",
+      "pass": true
+    },
+    {
+      "tipo": "conservado",
+      "id": "C-031",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-028",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-029",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-030",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-032",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-033",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-034",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-035",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-036",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2884",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2885",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2886",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2887",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2888",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2889",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2890",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2891",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2892",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2893",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2894",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2895",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2896",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2897",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2898",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2899",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2900",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2901",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2902",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2905",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2906",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_autor_C",
+      "id": "C-2907",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|7|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|10|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|11|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|matriz",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|muestreo taxonómico",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|análisis",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|modelo",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|resultado publicado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|soporte cuantitativo tal cual",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_antes",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_texto",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "mapa_C_existe_prospectivamente",
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|límite o campo no publicado/localizado",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2595",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2596",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2597",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2598",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2599",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2600",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2601",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2602",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2603",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2604",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2605",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2606",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2607",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2608",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2609",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2610",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2611",
+      "pass": true
+    },
+    {
+      "tipo": "correccion_textos",
+      "id": "C-2612",
+      "pass": true
+    },
+    {
+      "tipo": "residual_historico",
+      "id": "C-2595",
+      "pass": true
+    },
+    {
+      "tipo": "C_soporte_prospectivo",
+      "id": "C-2595",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_ligada",
+      "id": "C-2595",
+      "pass": true
+    },
+    {
+      "tipo": "residual_historico",
+      "id": "C-2596",
+      "pass": true
+    },
+    {
+      "tipo": "C_soporte_prospectivo",
+      "id": "C-2596",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_ligada",
+      "id": "C-2596",
+      "pass": true
+    },
+    {
+      "tipo": "residual_historico",
+      "id": "C-2599",
+      "pass": true
+    },
+    {
+      "tipo": "C_soporte_prospectivo",
+      "id": "C-2599",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_ligada",
+      "id": "C-2599",
+      "pass": true
+    },
+    {
+      "tipo": "residual_historico",
+      "id": "C-2602",
+      "pass": true
+    },
+    {
+      "tipo": "C_soporte_prospectivo",
+      "id": "C-2602",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_ligada",
+      "id": "C-2602",
+      "pass": true
+    },
+    {
+      "tipo": "residual_historico",
+      "id": "C-2608",
+      "pass": true
+    },
+    {
+      "tipo": "C_soporte_prospectivo",
+      "id": "C-2608",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_ligada",
+      "id": "C-2608",
+      "pass": true
+    },
+    {
+      "tipo": "residual_historico",
+      "id": "C-2609",
+      "pass": true
+    },
+    {
+      "tipo": "C_soporte_prospectivo",
+      "id": "C-2609",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_ligada",
+      "id": "C-2609",
+      "pass": true
+    },
+    {
+      "tipo": "residual_historico",
+      "id": "C-2611",
+      "pass": true
+    },
+    {
+      "tipo": "C_soporte_prospectivo",
+      "id": "C-2611",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_ligada",
+      "id": "C-2611",
+      "pass": true
+    },
+    {
+      "tipo": "residual_historico",
+      "id": "C-2612",
+      "pass": true
+    },
+    {
+      "tipo": "C_soporte_prospectivo",
+      "id": "C-2612",
+      "pass": true
+    },
+    {
+      "tipo": "evidencia_ligada",
+      "id": "C-2612",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": "P6",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": "P7",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": "P8",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": "P10",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": "P11",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": "P17",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": "P18",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": "P19",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": "P30",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": "P31",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": "F1",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": "F3",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": "supl_pdf_3",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": "supl_pdf_12",
+      "pass": true
+    },
+    {
+      "tipo": "pasaje",
+      "id": "supl_pdf_13",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "genes de la matriz original de Williams et al.|C-028",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "log-verosimilitud de dos dominios bajo LG+G4+F|C-029",
+      "pass": false
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "log-verosimilitud de tres dominios bajo LG+G4+F|C-029",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "p de prueba AU para dos dominios bajo LG+G4+F|C-030",
+      "pass": false
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "p de prueba AU para tres dominios bajo LG+G4+F|C-030",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "p de prueba AU para tres dominios bajo LG+C60+G4+F|C-031",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "probabilidad posterior de dos dominios bajo CAT y SR4|C-033",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "proteínas universales en matriz ampliada|C-034",
+      "pass": false
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "proteínas arqueano-eucariotas en matriz ampliada|C-034",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "genomas en matrices ampliadas|C-034",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "probabilidad posterior del clado LC3|C-036",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "probabilidad posterior de eucariotas + Heimdallarchaeota + Lokiarchaeum, 35 genes|C-032",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "probabilidad posterior de eucariotas + Heimdallarchaeota, 43 genes SR4|C-035",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "taxones de la matriz de 35 genes reanalizada|C-2888",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "taxones de la matriz arqueano-eucariota de 43 genes|C-2889",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "probabilidad posterior de eucariotas + Heimdallarchaeota, 21 genes SR4|C-2890",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "p de prueba AU para dos dominios bajo LG+G4+F, suplemento tabla 2|C-2891",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "p de prueba AU para tres dominios bajo LG+G4+F, suplemento tabla 2|C-2892",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "p de prueba AU para tres dominios bajo LG+C60+G4+F, suplemento tabla 11|C-2893",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "genomas del conjunto descrito en Methods para OMA|C-2898",
+      "pass": true
+    },
+    {
+      "tipo": "F_no_remite_a_glosa_superada",
+      "id": "taxones de la matriz ampliada de 21 genes|C-2890",
+      "pass": true
+    },
+    {
+      "tipo": "B_primera_aparicion_literal_o_alias",
+      "id": "LG+G4+F",
+      "pass": true
+    },
+    {
+      "tipo": "B_primera_aparicion_literal_o_alias",
+      "id": "LG+C60+G4+F",
+      "pass": true
+    },
+    {
+      "tipo": "B_primera_aparicion_literal_o_alias",
+      "id": "CAT+GTR+G4",
+      "pass": true
+    },
+    {
+      "tipo": "B_primera_aparicion_literal_o_alias",
+      "id": "OMA",
+      "pass": true
+    },
+    {
+      "tipo": "B_primera_aparicion_literal_o_alias",
+      "id": "log-verosimilitud",
+      "pass": true
+    },
+    {
+      "tipo": "B_primera_aparicion_literal_o_alias",
+      "id": "probabilidad posterior",
+      "pass": true
+    },
+    {
+      "tipo": "B_primera_aparicion_literal_o_alias",
+      "id": "Lokiarchaeum sp. GC14_75",
+      "pass": true
+    },
+    {
+      "tipo": "B_primera_aparicion_literal_o_alias",
+      "id": "Heimdallarchaeota archaeon LC_3",
+      "pass": true
+    },
+    {
+      "tipo": "B_primera_aparicion_literal_o_alias",
+      "id": "Heimdallarchaeia",
+      "pass": true
+    },
+    {
+      "tipo": "B_primera_aparicion_literal_o_alias",
+      "id": "prueba AU",
+      "pass": true
+    },
+    {
+      "tipo": "original_integro_historia",
+      "id": "C-029",
+      "pass": true
+    },
+    {
+      "tipo": "fecha_materializacion_no_fingida",
+      "id": "C-029",
+      "pass": true
+    },
+    {
+      "tipo": "sustitutas_expresas_prospectivas",
+      "id": "C-029",
+      "pass": true
+    },
+    {
+      "tipo": "original_integro_historia",
+      "id": "C-030",
+      "pass": true
+    },
+    {
+      "tipo": "fecha_materializacion_no_fingida",
+      "id": "C-030",
+      "pass": true
+    },
+    {
+      "tipo": "sustitutas_expresas_prospectivas",
+      "id": "C-030",
+      "pass": true
+    },
+    {
+      "tipo": "original_integro_historia",
+      "id": "C-034",
+      "pass": true
+    },
+    {
+      "tipo": "fecha_materializacion_no_fingida",
+      "id": "C-034",
+      "pass": true
+    },
+    {
+      "tipo": "sustitutas_expresas_prospectivas",
+      "id": "C-034",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2595",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2595",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2596",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2596",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2597",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2597",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2598",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2598",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2599",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2599",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2600",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2600",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2601",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2601",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2602",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2602",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2603",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2603",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2604",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2604",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2605",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2605",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2606",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2606",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2607",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2607",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2608",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2608",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2609",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2609",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2610",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2610",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2611",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2611",
+      "pass": true
+    },
+    {
+      "tipo": "dependencias_atomicas_propias_exactas",
+      "id": "C-2612",
+      "pass": true
+    },
+    {
+      "tipo": "sin_bn_ni_fuentes_prestadas",
+      "id": "C-2612",
+      "pass": true
+    }
+  ],
+  "primeras_apariciones_B": [
+    {
+      "etiqueta": "LG+G4+F",
+      "formas_buscadas": [
+        "LG+G4+F"
+      ],
+      "primera_literal": "C-2884",
+      "propuesta": "C-2884",
+      "limite": "Búsqueda nominal literal, no prueba automática de sinonimia taxonómica."
+    },
+    {
+      "etiqueta": "LG+C60+G4+F",
+      "formas_buscadas": [
+        "LG+C60+G4+F"
+      ],
+      "primera_literal": "C-031",
+      "propuesta": "C-031",
+      "limite": "Búsqueda nominal literal, no prueba automática de sinonimia taxonómica."
+    },
+    {
+      "etiqueta": "CAT+GTR+G4",
+      "formas_buscadas": [
+        "CAT+GTR+G4"
+      ],
+      "primera_literal": "C-032",
+      "propuesta": "C-032",
+      "limite": "Búsqueda nominal literal, no prueba automática de sinonimia taxonómica."
+    },
+    {
+      "etiqueta": "OMA",
+      "formas_buscadas": [
+        "OMA"
+      ],
+      "primera_literal": "C-2886",
+      "propuesta": "C-2886",
+      "limite": "Búsqueda nominal literal, no prueba automática de sinonimia taxonómica."
+    },
+    {
+      "etiqueta": "log-verosimilitud",
+      "formas_buscadas": [
+        "log-verosimilitud",
+        "log-verosimilitudes",
+        "log likelihood",
+        "lnL"
+      ],
+      "primera_literal": "C-2884",
+      "propuesta": "C-2884",
+      "limite": "Búsqueda nominal literal, no prueba automática de sinonimia taxonómica."
+    },
+    {
+      "etiqueta": "probabilidad posterior",
+      "formas_buscadas": [
+        "probabilidad posterior",
+        "PP"
+      ],
+      "primera_literal": "C-032",
+      "propuesta": "C-032",
+      "limite": "Búsqueda nominal literal, no prueba automática de sinonimia taxonómica."
+    },
+    {
+      "etiqueta": "Lokiarchaeum sp. GC14_75",
+      "formas_buscadas": [
+        "Lokiarchaeum sp. GC14_75"
+      ],
+      "primera_literal": "C-032",
+      "propuesta": "C-032",
+      "limite": "Búsqueda nominal literal, no prueba automática de sinonimia taxonómica."
+    },
+    {
+      "etiqueta": "Heimdallarchaeota archaeon LC_3",
+      "formas_buscadas": [
+        "Heimdallarchaeota archaeon LC_3"
+      ],
+      "primera_literal": "C-036",
+      "propuesta": "C-036",
+      "limite": "Búsqueda nominal literal, no prueba automática de sinonimia taxonómica."
+    },
+    {
+      "etiqueta": "Heimdallarchaeia",
+      "formas_buscadas": [
+        "Heimdallarchaeia",
+        "Heimdallarchaeota"
+      ],
+      "primera_literal": "C-032",
+      "propuesta": "C-032",
+      "limite": "Búsqueda nominal literal, no prueba automática de sinonimia taxonómica."
+    },
+    {
+      "etiqueta": "prueba AU",
+      "formas_buscadas": [
+        "prueba AU",
+        "AU",
+        "AU test",
+        "approximately-unbiased test",
+        "approximately unbiased test"
+      ],
+      "primera_literal": "C-031",
+      "propuesta": "C-031",
+      "limite": "Búsqueda nominal literal, no prueba automática de sinonimia taxonómica."
+    }
+  ],
+  "disposiciones": [
+    {
+      "claim_id": "C-2595",
+      "sha256_propuesta": "97d3a1414a8136e30512afe991b63bb414ac9c0532cb94eda711f9c6b136adfe",
+      "componentes": [
+        "Estudio: reanálisis de Williams et al. de la matriz de Da Cunha et al.",
+        "Matriz: 35 genes",
+        "Muestreo: 81 taxones"
+      ]
+    },
+    {
+      "claim_id": "C-2596",
+      "sha256_propuesta": "c223861f7fe1820a18c30f63f9c3e99887e8decc1e0b1cf5d26ef4e179f00d36",
+      "componentes": [
+        "Estudio: reanálisis de Williams et al. de la matriz de Da Cunha et al.",
+        "Matriz: 35 genes",
+        "Muestreo: 81 taxones"
+      ]
+    },
+    {
+      "claim_id": "C-2599",
+      "sha256_propuesta": "95cdf9d5833ef7708443aadbd5f09e99100dc3cae787b5ed7ccfd3dab3995af2",
+      "componentes": [
+        "Estudio: reanálisis de Williams et al. de la matriz de Da Cunha et al.",
+        "Matriz: 35 genes",
+        "Muestreo: 81 taxones"
+      ]
+    },
+    {
+      "claim_id": "C-2602",
+      "sha256_propuesta": "afe0c00e864c155191b8bf6e067e1e46b561a120bd7dfad1b21cf8de7d4b6810",
+      "componentes": [
+        "Estudio: reanálisis de Williams et al. de la matriz de Da Cunha et al.",
+        "Matriz: 35 genes",
+        "Muestreo: 81 taxones"
+      ]
+    },
+    {
+      "claim_id": "C-2608",
+      "sha256_propuesta": "7e7c5819e6b0f0086972b9a82babc1dbd8a6a0d21befdef822ae08e56def700b",
+      "componentes": [
+        "Estudio: reanálisis de Williams et al. de la matriz de Da Cunha et al.",
+        "Matriz: 35 genes",
+        "Muestreo: 81 taxones"
+      ]
+    },
+    {
+      "claim_id": "C-2609",
+      "sha256_propuesta": "501d30a5fda582f004338afeba4f7131692a4db45e97ccf28368b906c3ce802c",
+      "componentes": [
+        "Alineamiento concatenado de 35 genes",
+        "Recodificación con SR4"
+      ]
+    },
+    {
+      "claim_id": "C-2611",
+      "sha256_propuesta": "1735554efa64bfaaa849d2dc1e88fdf0563df7c951b5228d0b816fcb62e472ed",
+      "componentes": [
+        "Soporte PP = 0.98",
+        "Nodo: eucariotas + Heimdallarchaeota",
+        "Condición: 35 genes recodificados con SR4 bajo CAT+GTR+G4"
+      ]
+    },
+    {
+      "claim_id": "C-2612",
+      "sha256_propuesta": "27fcaf1be692281b7d93b8116144bc21ae8184bebb2bb8ae16f28503b07dfe74",
+      "componentes": [
+        "Modelo CAT+GTR+G4 con SR4 para la matriz de 21 genes",
+        "Modelo CAT+GTR+G4 con SR4 para la matriz de 43 genes"
+      ]
+    }
+  ],
+  "suplemento_futuro_existe": false,
+  "consumidor_real_ejecutado": false
+}

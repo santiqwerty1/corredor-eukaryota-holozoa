@@ -1,0 +1,850 @@
+{
+  "revisor": "/root/revision_residuales/candidatos_editoriales",
+  "fecha_utc": "2026-09-27T16:47:38Z",
+  "archivos_fijos": {
+    "scripts/check_claim_successions.py": "e2ebc93da039cacca0ce23be4a444ae1e8c84abd3289119991cb1050593b8e80",
+    "tests/test_check_claim_successions.py": "a4b65d71319d92540ab340a79951a80512d0be3e394df750650240e178f6e59b"
+  },
+  "archivos_finales": {
+    "scripts/check_claim_successions.py": "e2ebc93da039cacca0ce23be4a444ae1e8c84abd3289119991cb1050593b8e80",
+    "tests/test_check_claim_successions.py": "a4b65d71319d92540ab340a79951a80512d0be3e394df750650240e178f6e59b"
+  },
+  "casos": [
+    {
+      "caso": "sucesión nominal válida",
+      "aceptado": true,
+      "resultado": {
+        "resultado": "INTEGRIDAD_DOCUMENTAL_VALIDA",
+        "sucesiones": 1,
+        "afirmaciones": 4,
+        "historial_original": "NO_VERIFICADO_POR_ESTE_CONTROL",
+        "aprobacion_cientifica": false,
+        "entradas_sha256": {
+          "data/afirmaciones/01.csv": "ec55ebd71b0836d83a74e987bd89d53ead7d53a3fb546c4aa489eef33e8ade89",
+          "data/afirmaciones/unused.CSV": "fda679a81b7fe563c327a114bd6055a191dc13ab4574747c3d0ec7193ccb072f",
+          "data/auditoria/sucesiones_afirmaciones.csv": "5d16ca2ef8264d6892c74dff1e4fa361a31df3348a00c12a41d50897e3f80c4d"
+        }
+      },
+      "error": null,
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "registro vacío sin retiradas",
+      "aceptado": true,
+      "resultado": {
+        "resultado": "INTEGRIDAD_DOCUMENTAL_VALIDA",
+        "sucesiones": 0,
+        "afirmaciones": 2,
+        "historial_original": "NO_VERIFICADO_POR_ESTE_CONTROL",
+        "aprobacion_cientifica": false,
+        "entradas_sha256": {
+          "data/afirmaciones/01.csv": "2c9fc4e6c8f161cca358b226ae1e3c3f2bcda6fced6e211ad1311a57d41d9399",
+          "data/afirmaciones/unused.CSV": "fda679a81b7fe563c327a114bd6055a191dc13ab4574747c3d0ec7193ccb072f",
+          "data/auditoria/sucesiones_afirmaciones.csv": "9e17db998d4c1a0a86993ced44f5544c1e7422a8e84578b01e010c1717c05efd"
+        }
+      },
+      "error": null,
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "retirada no inscrita",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Retiradas sin inscripción de sucesión: C-001",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "destino reservado pero ausente",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Sustitutas ausentes de C-001: C-003",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "retirada ausente",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Retirada ausente del catálogo: C-001",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "retirada reutilizada como ciencia",
+      "aceptado": false,
+      "resultado": null,
+      "error": "ID retirado reutilizado o sin estado de retirada: C-001",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "retirada reutilizada como síntesis",
+      "aceptado": false,
+      "resultado": null,
+      "error": "ID retirado reutilizado o sin estado de retirada: C-001",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "registro duplicado",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Sucesión duplicada: C-001",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "autocita declarada",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Autocita en sucesión: C-001",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "gramática destino C-002;C-003",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Sustitutas deben ser IDs explícitos separados por '; ': C-001",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "gramática destino C-002–C-003",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Sustitutas deben ser IDs explícitos separados por '; ': C-001",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "gramática destino C-002; C-002",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Sustituta duplicada: C-001",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "gramática destino C-0002",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Sustitutas deben ser IDs explícitos separados por '; ': C-001",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "gramática destino C-000",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Sustitutas deben ser IDs explícitos separados por '; ': C-001",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "gramática destino C-００２",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Sustitutas deben ser IDs explícitos separados por '; ': C-001",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "gramática destino C-002; C-003 ",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Sustitutas deben ser IDs explícitos separados por '; ': C-001",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "mención no explícita C-0020 C-0030",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Sustitutas no nombradas en Afirmación/Objeto de C-001: C-002, C-003",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "mención no explícita XXC-002 XXC-003",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Sustitutas no nombradas en Afirmación/Objeto de C-001: C-002, C-003",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "mención no explícita C-002_extra C-003_extra",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Sustitutas no nombradas en Afirmación/Objeto de C-001: C-002, C-003",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "campo inválido fecha2026-02-29T00:00:00Z",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Fecha UTC inválida: C-001",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "campo inválido fecha__UTC_REAL_DE_INTEGRACION__",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Fecha UTC inválida: C-001",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "campo inválido motivo ",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Motivo ausente: C-001",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "fecha futura e historia no probadas: no promete autenticidad",
+      "aceptado": true,
+      "resultado": {
+        "resultado": "INTEGRIDAD_DOCUMENTAL_VALIDA",
+        "sucesiones": 1,
+        "afirmaciones": 4,
+        "historial_original": "NO_VERIFICADO_POR_ESTE_CONTROL",
+        "aprobacion_cientifica": false,
+        "entradas_sha256": {
+          "data/afirmaciones/01.csv": "ec55ebd71b0836d83a74e987bd89d53ead7d53a3fb546c4aa489eef33e8ade89",
+          "data/afirmaciones/unused.CSV": "fda679a81b7fe563c327a114bd6055a191dc13ab4574747c3d0ec7193ccb072f",
+          "data/auditoria/sucesiones_afirmaciones.csv": "5ebc63a877f865363729af755a3035063e982684f1a8b5a576c498c28e550fcb"
+        }
+      },
+      "error": null,
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "diamante conserva intermedios",
+      "aceptado": true,
+      "resultado": {
+        "resultado": "INTEGRIDAD_DOCUMENTAL_VALIDA",
+        "sucesiones": 3,
+        "afirmaciones": 5,
+        "historial_original": "NO_VERIFICADO_POR_ESTE_CONTROL",
+        "aprobacion_cientifica": false,
+        "entradas_sha256": {
+          "data/afirmaciones/01.csv": "e838dc9063c645cc5181c3cfa9446b8330a7cf7688a2b238a696deb668926af6",
+          "data/afirmaciones/unused.CSV": "fda679a81b7fe563c327a114bd6055a191dc13ab4574747c3d0ec7193ccb072f",
+          "data/auditoria/sucesiones_afirmaciones.csv": "36670daa4aa725f322390a9c37c665e6758b502c09443201c22dfd86ff8b5000"
+        }
+      },
+      "error": null,
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "intermedio sin inscripción",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Retiradas sin inscripción de sucesión: C-002, C-003",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "ciclo distante",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Ciclo de sucesión: C-002 -> C-004 -> C-002",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "duplicado en CSV anidado ajeno",
+      "aceptado": false,
+      "resultado": null,
+      "error": "ID C duplicado: C-002",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "cabecera de CSV no usado",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Cabecera inesperada: data/afirmaciones/unused.CSV",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "FIFO no abierto",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Entrada no regular: data/afirmaciones/pipe.csv",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "symlink del catálogo",
+      "aceptado": false,
+      "resultado": null,
+      "error": "Symlink no permitido: data/afirmaciones",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "concurrencia alta",
+      "etapa": "before_capture",
+      "error": "Cambió la membresía del catálogo C",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "concurrencia baja",
+      "etapa": "before_capture",
+      "error": "Entrada ausente o inaccesible: data/afirmaciones/unused.CSV",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "concurrencia renombre",
+      "etapa": "before_capture",
+      "error": "Entrada ausente o inaccesible: data/afirmaciones/unused.CSV",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "concurrencia alta",
+      "etapa": "after_parse",
+      "error": "Cambió la membresía del catálogo C",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "concurrencia baja",
+      "etapa": "after_parse",
+      "error": "Cambió la membresía del catálogo C",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "concurrencia renombre",
+      "etapa": "after_parse",
+      "error": "Cambió la membresía del catálogo C",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "concurrencia alta",
+      "etapa": "after_reread",
+      "error": "Cambió la membresía del catálogo C durante la relectura",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "concurrencia baja",
+      "etapa": "after_reread",
+      "error": "Cambió la membresía del catálogo C durante la relectura",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "concurrencia renombre",
+      "etapa": "after_reread",
+      "error": "Cambió la membresía del catálogo C durante la relectura",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "concurrencia replace",
+      "etapa": "after_parse",
+      "error": "Entrada cambió durante la validación: data/afirmaciones/unused.CSV",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "concurrencia aba",
+      "etapa": "after_parse",
+      "error": "Entrada cambió durante la validación: data/afirmaciones/unused.CSV",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "concurrencia bytes_change",
+      "etapa": "after_parse",
+      "error": "Entrada cambió durante la validación: data/auditoria/sucesiones_afirmaciones.csv",
+      "expectativa_cumplida": true
+    },
+    {
+      "caso": "concurrencia entrada ya releída cambia después",
+      "etapa": "after_reread",
+      "error": "Entrada perdió vigencia tras su relectura: data/auditoria/sucesiones_afirmaciones.csv",
+      "expectativa_cumplida": true
+    }
+  ],
+  "oraculo": [
+    {
+      "caso": 0,
+      "ciclico": false
+    },
+    {
+      "caso": 1,
+      "ciclico": false
+    },
+    {
+      "caso": 2,
+      "ciclico": true
+    },
+    {
+      "caso": 3,
+      "ciclico": false
+    },
+    {
+      "caso": 4,
+      "ciclico": true
+    },
+    {
+      "caso": 5,
+      "ciclico": true
+    },
+    {
+      "caso": 6,
+      "ciclico": true
+    },
+    {
+      "caso": 7,
+      "ciclico": true
+    },
+    {
+      "caso": 8,
+      "ciclico": false
+    },
+    {
+      "caso": 9,
+      "ciclico": true
+    },
+    {
+      "caso": 10,
+      "ciclico": true
+    },
+    {
+      "caso": 11,
+      "ciclico": false
+    },
+    {
+      "caso": 12,
+      "ciclico": true
+    },
+    {
+      "caso": 13,
+      "ciclico": true
+    },
+    {
+      "caso": 14,
+      "ciclico": true
+    },
+    {
+      "caso": 15,
+      "ciclico": true
+    },
+    {
+      "caso": 16,
+      "ciclico": true
+    },
+    {
+      "caso": 17,
+      "ciclico": true
+    },
+    {
+      "caso": 18,
+      "ciclico": false
+    },
+    {
+      "caso": 19,
+      "ciclico": true
+    },
+    {
+      "caso": 20,
+      "ciclico": true
+    },
+    {
+      "caso": 21,
+      "ciclico": true
+    },
+    {
+      "caso": 22,
+      "ciclico": true
+    },
+    {
+      "caso": 23,
+      "ciclico": true
+    },
+    {
+      "caso": 24,
+      "ciclico": false
+    },
+    {
+      "caso": 25,
+      "ciclico": true
+    },
+    {
+      "caso": 26,
+      "ciclico": true
+    },
+    {
+      "caso": 27,
+      "ciclico": true
+    },
+    {
+      "caso": 28,
+      "ciclico": true
+    },
+    {
+      "caso": 29,
+      "ciclico": true
+    },
+    {
+      "caso": 30,
+      "ciclico": true
+    },
+    {
+      "caso": 31,
+      "ciclico": true
+    },
+    {
+      "caso": 32,
+      "ciclico": false
+    },
+    {
+      "caso": 33,
+      "ciclico": false
+    },
+    {
+      "caso": 34,
+      "ciclico": true
+    },
+    {
+      "caso": 35,
+      "ciclico": true
+    },
+    {
+      "caso": 36,
+      "ciclico": false
+    },
+    {
+      "caso": 37,
+      "ciclico": false
+    },
+    {
+      "caso": 38,
+      "ciclico": true
+    },
+    {
+      "caso": 39,
+      "ciclico": true
+    },
+    {
+      "caso": 40,
+      "ciclico": true
+    },
+    {
+      "caso": 41,
+      "ciclico": false
+    },
+    {
+      "caso": 42,
+      "ciclico": true
+    },
+    {
+      "caso": 43,
+      "ciclico": true
+    },
+    {
+      "caso": 44,
+      "ciclico": true
+    },
+    {
+      "caso": 45,
+      "ciclico": true
+    },
+    {
+      "caso": 46,
+      "ciclico": true
+    },
+    {
+      "caso": 47,
+      "ciclico": true
+    },
+    {
+      "caso": 48,
+      "ciclico": true
+    },
+    {
+      "caso": 49,
+      "ciclico": false
+    },
+    {
+      "caso": 50,
+      "ciclico": false
+    },
+    {
+      "caso": 51,
+      "ciclico": true
+    },
+    {
+      "caso": 52,
+      "ciclico": false
+    },
+    {
+      "caso": 53,
+      "ciclico": true
+    },
+    {
+      "caso": 54,
+      "ciclico": false
+    },
+    {
+      "caso": 55,
+      "ciclico": false
+    },
+    {
+      "caso": 56,
+      "ciclico": true
+    },
+    {
+      "caso": 57,
+      "ciclico": false
+    },
+    {
+      "caso": 58,
+      "ciclico": true
+    },
+    {
+      "caso": 59,
+      "ciclico": true
+    },
+    {
+      "caso": 60,
+      "ciclico": false
+    },
+    {
+      "caso": 61,
+      "ciclico": false
+    },
+    {
+      "caso": 62,
+      "ciclico": true
+    },
+    {
+      "caso": 63,
+      "ciclico": true
+    },
+    {
+      "caso": 64,
+      "ciclico": false
+    },
+    {
+      "caso": 65,
+      "ciclico": true
+    },
+    {
+      "caso": 66,
+      "ciclico": false
+    },
+    {
+      "caso": 67,
+      "ciclico": true
+    },
+    {
+      "caso": 68,
+      "ciclico": false
+    },
+    {
+      "caso": 69,
+      "ciclico": true
+    },
+    {
+      "caso": 70,
+      "ciclico": false
+    },
+    {
+      "caso": 71,
+      "ciclico": true
+    },
+    {
+      "caso": 72,
+      "ciclico": false
+    },
+    {
+      "caso": 73,
+      "ciclico": true
+    },
+    {
+      "caso": 74,
+      "ciclico": true
+    },
+    {
+      "caso": 75,
+      "ciclico": true
+    },
+    {
+      "caso": 76,
+      "ciclico": false
+    },
+    {
+      "caso": 77,
+      "ciclico": false
+    },
+    {
+      "caso": 78,
+      "ciclico": false
+    },
+    {
+      "caso": 79,
+      "ciclico": true
+    },
+    {
+      "caso": 80,
+      "ciclico": true
+    },
+    {
+      "caso": 81,
+      "ciclico": true
+    },
+    {
+      "caso": 82,
+      "ciclico": true
+    },
+    {
+      "caso": 83,
+      "ciclico": false
+    },
+    {
+      "caso": 84,
+      "ciclico": false
+    },
+    {
+      "caso": 85,
+      "ciclico": true
+    },
+    {
+      "caso": 86,
+      "ciclico": false
+    },
+    {
+      "caso": 87,
+      "ciclico": true
+    },
+    {
+      "caso": 88,
+      "ciclico": false
+    },
+    {
+      "caso": 89,
+      "ciclico": false
+    },
+    {
+      "caso": 90,
+      "ciclico": false
+    },
+    {
+      "caso": 91,
+      "ciclico": false
+    },
+    {
+      "caso": 92,
+      "ciclico": true
+    },
+    {
+      "caso": 93,
+      "ciclico": true
+    },
+    {
+      "caso": 94,
+      "ciclico": true
+    },
+    {
+      "caso": 95,
+      "ciclico": true
+    },
+    {
+      "caso": 96,
+      "ciclico": false
+    },
+    {
+      "caso": 97,
+      "ciclico": false
+    },
+    {
+      "caso": 98,
+      "ciclico": false
+    },
+    {
+      "caso": 99,
+      "ciclico": true
+    },
+    {
+      "caso": 100,
+      "ciclico": true
+    },
+    {
+      "caso": 101,
+      "ciclico": true
+    },
+    {
+      "caso": 102,
+      "ciclico": false
+    },
+    {
+      "caso": 103,
+      "ciclico": true
+    },
+    {
+      "caso": 104,
+      "ciclico": false
+    },
+    {
+      "caso": 105,
+      "ciclico": true
+    },
+    {
+      "caso": 106,
+      "ciclico": true
+    },
+    {
+      "caso": 107,
+      "ciclico": false
+    },
+    {
+      "caso": 108,
+      "ciclico": false
+    },
+    {
+      "caso": 109,
+      "ciclico": true
+    },
+    {
+      "caso": 110,
+      "ciclico": true
+    },
+    {
+      "caso": 111,
+      "ciclico": true
+    },
+    {
+      "caso": 112,
+      "ciclico": false
+    },
+    {
+      "caso": 113,
+      "ciclico": true
+    },
+    {
+      "caso": 114,
+      "ciclico": true
+    },
+    {
+      "caso": 115,
+      "ciclico": true
+    },
+    {
+      "caso": 116,
+      "ciclico": true
+    },
+    {
+      "caso": 117,
+      "ciclico": true
+    },
+    {
+      "caso": 118,
+      "ciclico": false
+    },
+    {
+      "caso": 119,
+      "ciclico": false
+    }
+  ],
+  "cli_tres_semillas_igual_y_no_escritura": true,
+  "limite": "No se verifica conservación de original ni fecha real ni ciencia; el caso futuro/historia ausente explicita ese límite declarado. No garantía transaccional después de retornar.",
+  "fecha_dictamen_utc": "2026-09-27T16:48:36Z",
+  "dictamen": "CONFORME",
+  "independencia": "REVISION_INDEPENDIENTE_SIN_PARTICIPACION_EN_CORRECCION",
+  "alcance": "Sólo contrato de integridad documental declarado por check_claim_successions; no aprobación del protocolo completo ni ciencia ni fecha auténtica/historia.",
+  "tests_disponibles_repetidos": {
+    "chunk_id": "10015f",
+    "wall_time_seconds": 0.901244117,
+    "exit_code": 0,
+    "original_token_count": 32,
+    "output": ".............................\n----------------------------------------------------------------------\nRan 29 tests in 0.782s\n\nOK\n"
+  },
+  "cli_vivo": {
+    "chunk_id": "dbba08",
+    "wall_time_seconds": 0.130746149,
+    "exit_code": 0,
+    "original_token_count": 483,
+    "output": "{\n  \"afirmaciones\": 2838,\n  \"aprobacion_cientifica\": false,\n  \"entradas_sha256\": {\n    \"data/afirmaciones/00.csv\": \"f50b35b608ae2fc64719c64c83a5bac8c07b0ab4e0aed44a69e2aef326f53ebf\",\n    \"data/afirmaciones/01.csv\": \"38de749941d4f51521128aeda668bf763cee96cdb513fd3a6636e2c95bc6cd81\",\n    \"data/afirmaciones/02.csv\": \"d3cb5e24eb9f17b98e2e9ee2c3f1b2cb01b816fa9eb2568041c342a16b2fb751\",\n    \"data/afirmaciones/03.csv\": \"505032b2984240f59946c1c9fdbd1f2e7c73608a6bce1ff9d79d02a25630302a\",\n    \"data/afirmaciones/04.csv\": \"d7a20a2ef232c72fc8ad30a48b4f32db74d70ffd0c055a4518f9fff5b2a4aa70\",\n    \"data/afirmaciones/05.csv\": \"9e729fabdb7357cf6af1089b70f0887563d32c44ff3df933aba9fdd5ad91b29d\",\n    \"data/afirmaciones/06.csv\": \"864b16d4e79c51d8a9df1d29fb91de585aeb0ae902a0a7faf85582cae065e902\",\n    \"data/afirmaciones/07.csv\": \"8c129adcd24e778637936a7f8f7f10f941120ce3a109363b2b071033dc2bdea7\",\n    \"data/afirmaciones/08.csv\": \"1a23e72fcc1061e9a7cfe28c68f8d922e8f7d852e220852e882e0e4db064f306\",\n    \"data/afirmaciones/09.csv\": \"dc7294444975e529f52bb9142cb13d061c768964ed0525d4a040ecd8538aabbf\",\n    \"data/afirmaciones/10.csv\": \"2293d4e86dba99c1374537ba31b7579e0b26a2979fc42e11c39a2f0c55202585\",\n    \"data/afirmaciones/11.csv\": \"d9c744bd6293f9c5128d5667e79dbc49ff645bcdd78202ba7a9fe2a31aa2ee02\",\n    \"data/afirmaciones/12.csv\": \"709d603806f38ef18d909665a1e277bd5c45d88330793f4c33994f3056f575b8\",\n    \"data/afirmaciones/13.csv\": \"bd73c68d1a6d8302e952708479b8cc3de6e321f47c59aa89cd6edcb11f18a7e9\",\n    \"data/afirmaciones/14.csv\": \"251b70fc87f3a748113c5edef2360e7cad06bef8c34f3ebb0515b4e7d586b207\",\n    \"data/afirmaciones/15.csv\": \"e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac\",\n    \"data/auditoria/sucesiones_afirmaciones.csv\": \"0844073c7b8750d3def69eb9ef8acf8e79dbc2ec1c44dcfb073200abfab0d0fa\"\n  },\n  \"historial_original\": \"NO_VERIFICADO_POR_ESTE_CONTROL\",\n  \"resultado\": \"INTEGRIDAD_DOCUMENTAL_VALIDA\",\n  \"sucesiones\": 1\n}\n"
+  },
+  "probe_sha256": "c3b8d51410cddf160b0c9d831dfc8459133b799de1a15ccfd38cb91aa62f7080",
+  "integracion": "Búsqueda exacta de check_claim_successions en Makefile/build_atomic_cell_claims/validate/audit_full sin coincidencias en el estado inspeccionado; revisión del cableado posterior pendiente."
+}

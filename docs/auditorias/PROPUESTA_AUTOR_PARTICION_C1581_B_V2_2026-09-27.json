@@ -1,0 +1,299 @@
+{
+  "tipo": "PROPUESTA_AUTORAL_PARTICION_C1581_Y_REPARACION_B_DELTA",
+  "version": 2,
+  "autor": "/root/inspeccion_relojes",
+  "fecha_utc": "2026-09-27T16:40:38Z",
+  "estado": "PENDIENTE_REVISION_INDEPENDIENTE_NO_INTEGRADA",
+  "v1_inmutable": {
+    "ruta": "docs/auditorias/PROPUESTA_AUTOR_PARTICION_C1581_B_2026-09-27.json",
+    "sha256": "ba7c1615d7ca124c7c55f9893b79c1fb40de713df697d1a79e89edf434502c9f"
+  },
+  "evidencia_autor": {
+    "ruta": "docs/auditorias/EVIDENCIA_AUTOR_PARTICION_C1581_B_V2_2026-09-27.json",
+    "sha256": "d74026fd77c0f73dee4d7d76557c3b78928ba4ed28de7a1a1db0a076f461d673"
+  },
+  "orden_overlay": [
+    "docs/auditorias/PROPUESTA_AUTOR_6_CELDAS_S240_S352_V2_2026-09-27.json",
+    "docs/auditorias/PROPUESTA_AUTOR_ADENDA_S240_S352_V2_2026-09-27.json",
+    "docs/auditorias/PROPUESTA_AUTOR_PARTICION_C1581_B_2026-09-27.json",
+    "docs/auditorias/PROPUESTA_AUTOR_PARTICION_C1581_B_V2_2026-09-27.json"
+  ],
+  "instrucciones": [
+    "V2 es delta sobre V1, no reemplazo de ciencia conforme ni autorización para integrar V1 íntegra.",
+    "Aplicar estos objetos sólo después de su nueva revisión independiente, conservando todas las versiones anteriores.",
+    "Materializar corrección C2473 ligada al target intacto; no editar el target histórico ni GENERATED_MARKER.",
+    "No hay altas nuevas ni cambios B/F/las cuatro sustitutas/C2839/historia/sucesión/R0267/G.",
+    "C2850 cambia sólo Objeto; conserva contraevidencia C2845 en Afirmación y Atribución, sin relajar AF120.",
+    "La fecha de sucesión sigue pendiente de UTC real de integración; no usar esta fecha de propuesta.",
+    "El mapeo pendiente no es operativo; requiere adjudicación independiente, no tolerancia nueva del validador."
+  ],
+  "C_reemplazos_desde_v1": [
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes_v1": {
+        "#": "C-2473",
+        "Afirmación": "Para familia o sistema «Hedgehog», el campo «límite» tiene el valor literal «las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes».",
+        "Sujeto": "familia o sistema «Hedgehog»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite: las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes",
+        "Atribución": "sintesis(C-2843, C-2844, C-2903, C-2904)",
+        "Fuente": "n/a; dependencias canónicas propuestas C-2843, C-2844, C-2903, C-2904",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Resumen del alcance documental compartido por las cuatro posiciones textuales, no una negativa universal ni una premisa tomada de la glosa C-1581. Se distingue la atribución publicada de la contraevidencia nominal C-2850 y de la cuestión funcional no resuelta. Celda de tabla54, fila7, límite.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_v1": "ebb5d44c68f0d1297a8684a503de4698a86b8d5a2a8b485903cf4701832ce072",
+      "despues_v2": {
+        "#": "C-2473",
+        "Afirmación": "Para familia o sistema «Hedgehog», el campo «límite» tiene el valor literal «las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes [C-2843; C-2844; C-2903; C-2904]».",
+        "Sujeto": "familia o sistema «Hedgehog»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite: las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes [C-2843; C-2844; C-2903; C-2904]",
+        "Atribución": "sintesis(C-2843, C-2844, C-2903, C-2904)",
+        "Fuente": "n/a; dependencias canónicas C-2843; C-2844; C-2903; C-2904",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:límite. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_despues_v2": "bd896efcac49ea14a1c53fe5461130cf90f12e104004635df62c6ba9a148b545",
+      "alcance": "Fila exacta del constructor vivo con marker; corrección ligada al target histórico intacto.",
+      "revision_independiente": null
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes_v1": {
+        "#": "C-2852",
+        "Afirmación": "La descripción de dominios Hedge y Hog en proteínas distintas de C-2849 no equivale documentalmente a la identificación de un ligando Hedgehog completo.",
+        "Sujeto": "C-2849",
+        "Predicado": "no_equivale_documentalmente_a*",
+        "Objeto": "identificación documental de un ligando Hedgehog completo",
+        "Atribución": "glosa",
+        "Fuente": "n/a; contraste documental acotado de C-2847, C-2848 y C-2849 propuestas, con sus huellas fijadas en la adenda; no nueva afirmación científica atribuida a S352",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "no_equivale_documentalmente_a* Distingue el contenido explícito de una descripción documental de otra identificación que esa descripción no enuncia; no establece una ausencia biológica ni refuta una afirmación diferente. C-2847 y C-2848 describen similitud de partes/dominios; C-2849 documenta su distribución en proteínas distintas. Esta glosa delimita lo que esas filas dicen, no la existencia, inexistencia ni función de un ligando. La formulación original de C-1581 conservada íntegra en data/auditoria/historial_afirmaciones/C-1581_2026-09-27.csv sólo atribuye falta de receptores y ligandos, no falta de cualquier componente semejante: esta fila no constituye contraevidencia a esa formulación ni la aprueba; C-1581 activa es ahora una glosa de sucesión. Las tres filas de dominio conservan su contenido y su evidencia primaria.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_v1": "633d0f0e22555a7fe44ce73de8de1eeab2b6c3027f97f3fc72a53dc9da6b9a92",
+      "despues_v2": {
+        "#": "C-2852",
+        "Afirmación": "La descripción de dominios Hedge y Hog en proteínas distintas de C-2849 no equivale documentalmente a la identificación de un ligando Hedgehog completo.",
+        "Sujeto": "C-2849",
+        "Predicado": "no_equivale_documentalmente_a*",
+        "Objeto": "identificación documental de un ligando Hedgehog completo",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "no_equivale_documentalmente_a* Distingue el contenido explícito de una descripción documental de otra identificación que esa descripción no enuncia; no establece una ausencia biológica ni refuta una afirmación diferente. C-2847 y C-2848 describen similitud de partes/dominios; C-2849 documenta su distribución en proteínas distintas. Esta glosa delimita lo que esas filas dicen, no la existencia, inexistencia ni función de un ligando. La formulación original de C-1581 conservada íntegra en data/auditoria/historial_afirmaciones/C-1581_2026-09-27.csv sólo atribuye falta de receptores y ligandos, no falta de cualquier componente semejante: esta fila no constituye contraevidencia a esa formulación ni la aprueba; C-1581 activa es ahora una glosa de sucesión. Las tres filas de dominio conservan su contenido y su evidencia primaria. Contraste documental acotado de C-2847, C-2848 y C-2849, con sus huellas fijadas en el expediente; la referencia a S352 describe la procedencia de esas filas, no una atribución bibliográfica de esta glosa.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_despues_v2": "b6a29c681d4275c498316bddb9508b44c95f04e63fc6dbd3cae02bfcc4cdd694",
+      "alcance": "Fuente n/a y contexto documental trasladado a Motivo; proposición sin cambio.",
+      "revision_independiente": null
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes_v1": {
+        "#": "C-2850",
+        "Afirmación": "La posición sobre ausencia de receptores de Monosiga en C-2843 queda cuestionada por la representación de Patched en C-2845.",
+        "Sujeto": "C-2843",
+        "Predicado": "cuestionado_por",
+        "Objeto": "C-2845",
+        "Atribución": "sintesis(C-2843, C-2845)",
+        "Fuente": "S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Contraevidencia contextual explícita: impide usar la generalización como negación genómica indiferenciada. El componente representado no prueba por sí mismo función receptora canónica. Se conserva C-2843 sin suavizarla.",
+        "Resolución": "sin resolver",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_v1": "3891cdaedefd8c956de1355dbb470be682f26d2ddfde589950db7f694a8cf2a5",
+      "despues_v2": {
+        "#": "C-2850",
+        "Afirmación": "La posición sobre ausencia de receptores de Monosiga en C-2843 queda cuestionada por la representación de Patched en C-2845.",
+        "Sujeto": "C-2843",
+        "Predicado": "cuestionado_por",
+        "Objeto": "representación de Patched como componente presente en Monosiga brevicollis en Fig. 4",
+        "Atribución": "sintesis(C-2843, C-2845)",
+        "Fuente": "S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Contraevidencia contextual explícita: impide usar la generalización como negación genómica indiferenciada. El componente representado no prueba por sí mismo función receptora canónica. Se conserva C-2843 sin suavizarla.",
+        "Resolución": "sin resolver",
+        "Vigencia": "vigente"
+      },
+      "sha256_despues_v2": "14d38098ad130c5982430901a5f6da6801d9930116ed23818a208a092c0aa0fc",
+      "alcance": "Sólo Objeto: describir la contraevidencia; Sujeto conserva único destino C2843 y C2845 sigue en Afirmación/Atribución.",
+      "revision_independiente": null
+    }
+  ],
+  "correccion_celda_alta_prospectiva": {
+    "ruta": "data/auditoria/correcciones_celdas_semanticas_v1.csv",
+    "sha256_archivo_previo": "5cfad5a16210d698f42d5a850e325ec9a441724ee8e9909741ec5928a180a270",
+    "fila": {
+      "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+      "fila": "7",
+      "columna": "límite",
+      "claim_id": "C-2473",
+      "contenido_previo_sha256": "5d953365bec796acd75c9a9a7109b131e25566c776006e1c8e869bba6e1533bc",
+      "contenido_previo": "no se extiende la ausencia a otros linajes",
+      "contenido_corregido_sha256": "9e01e2abc6f2cf613ad48f5439e34008d9b89f26d363bcb5d31bc58de399a7b9",
+      "contenido_corregido": "las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes [C-2843; C-2844; C-2903; C-2904]",
+      "autor_correccion": "/root/inspeccion_relojes",
+      "evidencia_correccion": "docs/auditorias/EVIDENCIA_AUTOR_PARTICION_C1581_B_V2_2026-09-27.json; delta autoral V2 tras PART-C2473-01; pendiente de revisión independiente"
+    },
+    "sha256_fila": "293a512d337a79bb8cd57d3c941221f0973b6d0789c86f109be46fbded3a3a87",
+    "revision_independiente": null
+  },
+  "tabla54_fila7_delta": {
+    "ruta": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+    "antes_v1": {
+      "familia o sistema": "Hedgehog",
+      "Monosiga": "Posición textual de Suga et al.: falta de receptores [C-2843] y, por separado, de ligandos [C-2844] del sistema Hedgehog en Monosiga brevicollis. Componentes publicados: Patched [C-2845], Dispatched [C-2846], parte Hint/Hog [C-2847] y dominio Hedge [C-2848]; Hedge y Hog se sitúan en proteínas diferentes [C-2849]. Límite: se preservan ambas descripciones; la función de una vía Hedgehog completa queda no resuelta y no se equipara a la presencia de componentes.",
+      "Capsaspora": "En Capsaspora owczarzaki, Suga et al. no identificaron Hh [C-2853], Dispatched [C-2854], Patched [C-2855], Smoothened [C-2856], el dominio Hint/Hog [C-2857] ni el dominio Hedge [C-2858]. La ortología bona fide de CAOG_06541 respecto de Gli queda no resuelta [C-2859]. Límite: resultados del análisis genómico publicado, no una ausencia universal por clado ni ensayo de función.",
+      "otros choanoflagelados": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-331]",
+      "otros holozoos unicelulares": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-332]",
+      "Metazoa": "presente",
+      "criterio de presencia/ausencia": "Posiciones textuales separadas por organismo y objeto [C-2843; C-2844; C-2903; C-2904]; contraevidencia contextual de Patched preservada [C-2850].",
+      "límite": "las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes",
+      "#": "C-2472; C-2473; C-2843; C-2844; C-2845; C-2846; C-2847; C-2848; C-2849; C-2850; C-2851; C-2852; C-2853; C-2854; C-2855; C-2856; C-2857; C-2858; C-2859; C-2903; C-2904"
+    },
+    "sha256_antes_v1": "59e758124393aa090d1433990d2f9c8605c334d67b1f4a8838275b56e313884f",
+    "despues_v2": {
+      "familia o sistema": "Hedgehog",
+      "Monosiga": "Posición textual de Suga et al.: falta de receptores [C-2843] y, por separado, de ligandos [C-2844] del sistema Hedgehog en Monosiga brevicollis. Componentes publicados: Patched [C-2845], Dispatched [C-2846], parte Hint/Hog [C-2847] y dominio Hedge [C-2848]; Hedge y Hog se sitúan en proteínas diferentes [C-2849]. Límite: se preservan ambas descripciones; la función de una vía Hedgehog completa queda no resuelta y no se equipara a la presencia de componentes.",
+      "Capsaspora": "En Capsaspora owczarzaki, Suga et al. no identificaron Hh [C-2853], Dispatched [C-2854], Patched [C-2855], Smoothened [C-2856], el dominio Hint/Hog [C-2857] ni el dominio Hedge [C-2858]. La ortología bona fide de CAOG_06541 respecto de Gli queda no resuelta [C-2859]. Límite: resultados del análisis genómico publicado, no una ausencia universal por clado ni ensayo de función.",
+      "otros choanoflagelados": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-331]",
+      "otros holozoos unicelulares": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-332]",
+      "Metazoa": "presente",
+      "criterio de presencia/ausencia": "Posiciones textuales separadas por organismo y objeto [C-2843; C-2844; C-2903; C-2904]; contraevidencia contextual de Patched preservada [C-2850].",
+      "límite": "las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes [C-2843; C-2844; C-2903; C-2904]",
+      "#": "C-2472; C-2473; C-2843; C-2844; C-2845; C-2846; C-2847; C-2848; C-2849; C-2850; C-2851; C-2852; C-2853; C-2854; C-2855; C-2856; C-2857; C-2858; C-2859; C-2903; C-2904"
+    },
+    "sha256_despues_v2": "7cedf111ad73ed7671cb3eb385c695099f7fcd39312e5c4188c7b928dd812491",
+    "alcance": "Sólo límite: C científicas propias explícitas.",
+    "revision_independiente": null
+  },
+  "mapeo_limite_no_operativo": {
+    "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+    "antes_v1": {
+      "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+      "fila": "7",
+      "columna": "límite",
+      "contenido_sha256": "5f7ba10611232d364040940af131d07e604d30cbf4f83c53e376fb03709be8a8",
+      "contenido": "las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes",
+      "afirmaciones": "C-2473",
+      "base_semantica": "propuesta_cotejo_nominal_sucesion_C1581",
+      "estado_revision": "PENDIENTE_REVISION_INDEPENDIENTE",
+      "nota_adjudicacion": "Propuesta autoral no operativa; el revisor debe adjudicar el mapeo exacto. No heredar REVISADA del contenido anterior."
+    },
+    "sha256_antes_v1": "c275d2aa7c6af40b954ada1dbfcd1ef567600accd44d6cb83554568306059181",
+    "despues_v2": {
+      "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+      "fila": "7",
+      "columna": "límite",
+      "contenido_sha256": "9e01e2abc6f2cf613ad48f5439e34008d9b89f26d363bcb5d31bc58de399a7b9",
+      "contenido": "las posiciones textuales se acotan a los dos genomas analizados; no se extrapolan a otros linajes [C-2843; C-2844; C-2903; C-2904]",
+      "afirmaciones": "C-2473",
+      "base_semantica": "propuesta_cotejo_nominal_sucesion_C1581",
+      "estado_revision": "PENDIENTE_REVISION_INDEPENDIENTE",
+      "nota_adjudicacion": "Propuesta autoral no operativa; el revisor debe adjudicar el mapeo exacto. No heredar REVISADA del contenido anterior."
+    },
+    "sha256_despues_v2": "59c36e8e1caa504ab997afe8a7246ac0f58722f355c1428ded11fe24fbc0eaaa",
+    "alcance": "Nueva celda/huella y C2473 exacta; no heredar revisión anterior.",
+    "revision_independiente": null
+  },
+  "prosa_delta": {
+    "ruta": "docs/secciones/013-12-12-multicelularidad-y-el-repertorio-preanimal.md",
+    "antes_v1": {
+      "ruta": "docs/secciones/013-12-12-multicelularidad-y-el-repertorio-preanimal.md",
+      "antes": "En una comparación distinta y acotada a dos genomas, Suga et al. no localizaron receptores ni ligandos de la vía Hedgehog en *Capsaspora owczarzaki* ni *Monosiga brevicollis*. [C-1581; S352 §Signalling pathways]",
+      "despues": "La formulación compuesta original de C-1581 queda retirada del registro científico activo y sustituida por C-2843, C-2844, C-2903 y C-2904. [C-1581; glosa de registro; original íntegro en data/auditoria/historial_afirmaciones/C-1581_2026-09-27.csv]\n\nEl párrafo general de Suga et al. atribuye a Monosiga brevicollis la falta de receptores del sistema Hedgehog. [C-2843; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «lack receptors and ligands»; expresa]\n\nEl párrafo general de Suga et al. atribuye a Monosiga brevicollis la falta de ligandos del sistema Hedgehog. [C-2844; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «lack receptors and ligands»; expresa]\n\nEl párrafo general de Suga et al. atribuye a Capsaspora owczarzaki la falta de receptores del sistema Hedgehog. [C-2903; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «Both Capsaspora and M. brevicollis lack receptors and ligands»; el párrafo enumera «Hedgehog»; Methods, §Gene family analysis, «we inferred»; expresa]\n\nEl párrafo general de Suga et al. atribuye a Capsaspora owczarzaki la falta de ligandos del sistema Hedgehog. [C-2904; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «Both Capsaspora and M. brevicollis lack receptors and ligands»; el párrafo enumera «Hedgehog»; Methods, §Gene family analysis, «we inferred»; expresa]\n\nSuga et al. representan Patched como componente presente en Monosiga brevicollis en Fig. 4. [C-2845; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; leyenda: «greyed when M. brevicollis has them»; expresa]\n\nSuga et al. representan Dispatched como componente presente en Monosiga brevicollis en Fig. 4. [C-2846; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; leyenda: «greyed when M. brevicollis has them»; expresa]\n\nSuga et al. describen en Monosiga brevicollis una proteína con similitud a la parte C-terminal Hint o Hog de Hedgehog. [C-2847; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; expresa]\n\nSuga et al. describen en Monosiga brevicollis una proteína que contiene la parte N-terminal Hedge de Hedgehog. [C-2848; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; expresa]\n\nSuga et al. sitúan los dominios Hedge y Hog de Monosiga brevicollis en proteínas diferentes. [C-2849; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; leyenda: «two domains hedge and hog are found in different proteins»; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; expresa]\n\nLa posición sobre ausencia de receptores de Monosiga en C-2843 queda cuestionada por la representación de Patched en C-2845. [C-2850; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; sintesis(C-2843, C-2845)]\n\nLa contraevidencia contextual al componente sobre receptores de Monosiga de la formulación original de C-1581 queda enlazada a su sustituta C-2843 mediante C-2850. [C-2851; n/a; cotejo documental del original íntegro en data/auditoria/historial_afirmaciones/C-1581_2026-09-27.csv (fila SHA-256 9bdb1a21bbf293aed15a0e5a71b4bc62ac893567a672da0f7a356d3fd3f0ce16) y de C-2843, C-2845 y C-2850; glosa]\n\nLa descripción de dominios Hedge y Hog en proteínas distintas de C-2849 no equivale documentalmente a la identificación de un ligando Hedgehog completo. [C-2852; n/a; contraste documental acotado de C-2847, C-2848 y C-2849 propuestas, con sus huellas fijadas en la adenda; no nueva afirmación científica atribuida a S352; glosa]\n\nSuga et al. no identificaron Hedgehog (Hh) en el genoma de Capsaspora owczarzaki analizado. [C-2853; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «does not have»; expresa]\n\nSuga et al. no identificaron Dispatched en el genoma de Capsaspora owczarzaki analizado. [C-2854; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «does not have»; expresa]\n\nSuga et al. no identificaron Patched en el genoma de Capsaspora owczarzaki analizado. [C-2855; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «does not have»; expresa]\n\nSuga et al. no identificaron Smoothened en el genoma de Capsaspora owczarzaki analizado. [C-2856; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «does not have»; expresa]\n\nSuga et al. no identificaron el dominio Hint o Hog en el genoma de Capsaspora owczarzaki analizado. [C-2857; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «neither Hint»; expresa]\n\nSuga et al. no identificaron el dominio Hedge en el genoma de Capsaspora owczarzaki analizado. [C-2858; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «nor Hedge domain»; expresa]\n\nSuga et al. dejan sin resolver si CAOG_06541 de Capsaspora owczarzaki es un ortólogo bona fide de Gli. [C-2859; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; p. 96, fragmento original: «remains unclear»; expresa]",
+      "alcance": "Partición autorizada; cuatro posiciones y contraevidencia conservadas. No firma de ciencia, glosas o componentes por arrastre.",
+      "sha256_antes": "92cc65db8986675c118464efbde91eaf883a700fa1095e77eeff3b5c62360b1d",
+      "sha256_despues": "3fa6ab1759237b55cc8b3cd47dbb544bfc08e348ff5c2f6b1e972ca51663d96a"
+    },
+    "sha256_antes_v1": "4b235be314fcb6cff4614b17150f8850e409334ed77c2871da4ceb02c8fd4b44",
+    "despues_v2": {
+      "ruta": "docs/secciones/013-12-12-multicelularidad-y-el-repertorio-preanimal.md",
+      "antes": "En una comparación distinta y acotada a dos genomas, Suga et al. no localizaron receptores ni ligandos de la vía Hedgehog en *Capsaspora owczarzaki* ni *Monosiga brevicollis*. [C-1581; S352 §Signalling pathways]",
+      "despues": "La formulación compuesta original de C-1581 queda retirada del registro científico activo y sustituida por C-2843, C-2844, C-2903 y C-2904. [C-1581; glosa de registro; original íntegro en data/auditoria/historial_afirmaciones/C-1581_2026-09-27.csv]\n\nEl párrafo general de Suga et al. atribuye a Monosiga brevicollis la falta de receptores del sistema Hedgehog. [C-2843; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «lack receptors and ligands»; expresa]\n\nEl párrafo general de Suga et al. atribuye a Monosiga brevicollis la falta de ligandos del sistema Hedgehog. [C-2844; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «lack receptors and ligands»; expresa]\n\nEl párrafo general de Suga et al. atribuye a Capsaspora owczarzaki la falta de receptores del sistema Hedgehog. [C-2903; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «Both Capsaspora and M. brevicollis lack receptors and ligands»; el párrafo enumera «Hedgehog»; Methods, §Gene family analysis, «we inferred»; expresa]\n\nEl párrafo general de Suga et al. atribuye a Capsaspora owczarzaki la falta de ligandos del sistema Hedgehog. [C-2904; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «Both Capsaspora and M. brevicollis lack receptors and ligands»; el párrafo enumera «Hedgehog»; Methods, §Gene family analysis, «we inferred»; expresa]\n\nSuga et al. representan Patched como componente presente en Monosiga brevicollis en Fig. 4. [C-2845; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; leyenda: «greyed when M. brevicollis has them»; expresa]\n\nSuga et al. representan Dispatched como componente presente en Monosiga brevicollis en Fig. 4. [C-2846; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; leyenda: «greyed when M. brevicollis has them»; expresa]\n\nSuga et al. describen en Monosiga brevicollis una proteína con similitud a la parte C-terminal Hint o Hog de Hedgehog. [C-2847; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; expresa]\n\nSuga et al. describen en Monosiga brevicollis una proteína que contiene la parte N-terminal Hedge de Hedgehog. [C-2848; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; expresa]\n\nSuga et al. sitúan los dominios Hedge y Hog de Monosiga brevicollis en proteínas diferentes. [C-2849; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; leyenda: «two domains hedge and hog are found in different proteins»; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; expresa]\n\nLa posición sobre ausencia de receptores de Monosiga en C-2843 queda cuestionada por la representación de Patched en C-2845. [C-2850; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; sintesis(C-2843, C-2845)]\n\nLa contraevidencia contextual al componente sobre receptores de Monosiga de la formulación original de C-1581 queda enlazada a su sustituta C-2843 mediante C-2850. [C-2851; n/a; cotejo documental del original íntegro en data/auditoria/historial_afirmaciones/C-1581_2026-09-27.csv (fila SHA-256 9bdb1a21bbf293aed15a0e5a71b4bc62ac893567a672da0f7a356d3fd3f0ce16) y de C-2843, C-2845 y C-2850; glosa]\n\nLa descripción de dominios Hedge y Hog en proteínas distintas de C-2849 no equivale documentalmente a la identificación de un ligando Hedgehog completo. [C-2852; n/a; glosa documental de C-2847, C-2848 y C-2849]\n\nSuga et al. no identificaron Hedgehog (Hh) en el genoma de Capsaspora owczarzaki analizado. [C-2853; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «does not have»; expresa]\n\nSuga et al. no identificaron Dispatched en el genoma de Capsaspora owczarzaki analizado. [C-2854; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «does not have»; expresa]\n\nSuga et al. no identificaron Patched en el genoma de Capsaspora owczarzaki analizado. [C-2855; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «does not have»; expresa]\n\nSuga et al. no identificaron Smoothened en el genoma de Capsaspora owczarzaki analizado. [C-2856; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «does not have»; expresa]\n\nSuga et al. no identificaron el dominio Hint o Hog en el genoma de Capsaspora owczarzaki analizado. [C-2857; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «neither Hint»; expresa]\n\nSuga et al. no identificaron el dominio Hedge en el genoma de Capsaspora owczarzaki analizado. [C-2858; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «nor Hedge domain»; expresa]\n\nSuga et al. dejan sin resolver si CAOG_06541 de Capsaspora owczarzaki es un ortólogo bona fide de Gli. [C-2859; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; p. 96, fragmento original: «remains unclear»; expresa]",
+      "alcance": "Partición autorizada; cuatro posiciones y contraevidencia conservadas. No firma de ciencia, glosas o componentes por arrastre.",
+      "sha256_antes": "92cc65db8986675c118464efbde91eaf883a700fa1095e77eeff3b5c62360b1d",
+      "sha256_despues": "1f43fbd597336c1713d61475b8ddd54cccc443a8b184178399270b97f0e8d559"
+    },
+    "sha256_despues_v2": "92dab92dec9e2fc37f60afae5a235fcabe2be2661d6487e99275afb02f65e671",
+    "alcance": "Sólo anotación documental de C2852; resto byte a byte.",
+    "revision_independiente": null
+  },
+  "disposiciones_exactas_preservadas": [
+    {
+      "claim_id": "C-2708",
+      "sha256_sin_revision": "8a9c2ddde587874adca4ed2e9e6fa139e53a913ae0790174425b2977d2704512",
+      "sha256_registro": "4cdc0e8a35974ef784491f2a170942f0315951100bdcae999f140ba0b39da749",
+      "soportes_inalterados": {
+        "C-1037": "58ccfa35bf952f266fc3e77239bc24347428d2a4b87285fd82c7e763c75c4ae8",
+        "C-2839": "1433f1df7f1faa5101d6961aa7870d516c50a47ba978f4d3d7ad7ce8a45d5a7c"
+      },
+      "revision_existente_inalterada": {
+        "ruta": "docs/auditorias/revision_independiente_disposicion_c2708_particion_c1581_b_2026-09-27.json",
+        "sha256": "bb1fb445b855c6ed27307f75f45a5996a823588d2eb7e92adb3fb87c60e758be"
+      },
+      "alcance": "Referencia a objeto exacto ajeno preservado; no nueva firma ni revisión del autor."
+    },
+    {
+      "claim_id": "C-2468",
+      "sha256_sin_revision": "775775003059623ba0f1c2e817624a94d4f3d041148afefb0e995d000b2a6fda",
+      "sha256_registro": "58c4d9fd915ea798a7e8da328633aadb12a46576172b33d5a91ed390b3ae2a7e",
+      "soportes_inalterados": {
+        "C-2843": "cbccb5de575df180dfa0909e26a36322ca8fc753839db01bafe6a6170fc604b1",
+        "C-2844": "da6b0c4e0c04e5cc6c10a7e1e3f9718d6fcbca51baaf908250509616684af376",
+        "C-2845": "b155ea1f86ca430f675c2c28a22e76ea5983eb1fc51365e6fa5a2d78e28a4421",
+        "C-2846": "73b6bbc20eec7edcb5a72b35a63c702365320484f694f387cd51d6300f7fd4e0",
+        "C-2847": "180c16e4e726f4937643c8f73eae1a4546525ea65b0761d7f774b1ad00d4e808",
+        "C-2848": "0cd33c4ec6504cb6aea0b9f5c729f6fc6ed0bb490ec1d8a8d5acdefbfc611434",
+        "C-2849": "c295db6b7a87c8d338e2f3e1fb97525c9401492ec1d5287767a63678774e5fd2"
+      },
+      "revision_existente_inalterada": {
+        "ruta": "docs/auditorias/revision_independiente_disposicion_c2468_particion_c1581_b_2026-09-27.json",
+        "sha256": "c97cf0141e6389a05fe77b665a26b0c6461f8e67a844fc66761bd706aa6c46ac"
+      },
+      "alcance": "Referencia a objeto exacto ajeno preservado; no nueva firma ni revisión del autor."
+    }
+  ],
+  "objetos_v1_no_modificados": {
+    "historial_propuesto": "fdbdfce854992f5be7e2b9dcf5168552a145e73020d4478472a7f6f66abf0e84",
+    "sucesion_prospectiva": "3fb3d0a8b67b17f39bfff559e0b5efc8c90e2ad193029298ec0dbd6576f48990",
+    "C_altas": "ab1a6772f375cded81f0b16da53dff91fe50a3629f5247975c18ab427a18962c",
+    "B_reparaciones": "7941b2eb4f1f1b16544d77ccae67764cf25bc213bb2e5d4bd2dc8e0dc8262f95",
+    "B_altas": "632cec2903536eddc0dccb5fb6f5612d853822a9adf9a0ace7da67e760ba6e83",
+    "B_C1581_preservadas": "e18b94c9929e9f49e3b87221c0c194ef9a4ad86e195769c5db6f1a7490e8512c",
+    "B_otras_cuatro_anclas_con_nueva_huella_C": "daac3e47be6d25eec7b9cf30c120851de95afe751711129fa3a71192e079010a",
+    "R0267": "71b746bf3cf725b63950494886107a4896635b936efe2592e1a9184331420c3d",
+    "G_fuente": "b512245554c099d0a60b4bf759679052fcf810f3b966c938a1d2d7a338a555b9",
+    "integracion_material_g": "b1cdbc34819285286db3be6bb379cb12c4a217a8584da2e2c3d683abc9b144ad"
+  },
+  "C_v1_no_modificadas": {
+    "C-1581": "5137db81b58899e83933d2f19a25471c05efdf06aad0f6bc8df563a584b31c83",
+    "C-2843": "cbccb5de575df180dfa0909e26a36322ca8fc753839db01bafe6a6170fc604b1",
+    "C-2844": "da6b0c4e0c04e5cc6c10a7e1e3f9718d6fcbca51baaf908250509616684af376",
+    "C-2851": "e136fec686ce61e2a886e192bd01e208165354f16ccb7ee0dfe9059e0aac8dcb",
+    "C-2839": "1433f1df7f1faa5101d6961aa7870d516c50a47ba978f4d3d7ad7ce8a45d5a7c"
+  },
+  "mapeo_criterio_preservado": "126909ad322f97a185078b38ceca5ae22d0c58642fefad8422e3f3657bdd7833",
+  "consumidores_de_C2850_sin_cambio_de_bytes": {
+    "C2851": "e136fec686ce61e2a886e192bd01e208165354f16ccb7ee0dfe9059e0aac8dcb",
+    "criterio_tabla54": "8f219542ad900c419771ad58db50b85ab0cc9e9f5dbeb830a883c5bf65cf3650",
+    "R0267": "f01d092e3250872602650b659be7c6e1c9d85863da33832427c26bd669f8d2cb",
+    "G_fuente": "8d7d5b804810fcc760961b89df5fbd325e565088d446c09cbdb5b9fa15aeb9bb",
+    "alcance": "La proposición, Afirmación, Motivo y dependencias de C2850 no cambian; Objeto sí. Identificar nueva huella en reinspección sin trasladar firma del objeto previo."
+  },
+  "dictamen_autoral": "REPARACION_PROPUESTA_NO_APROBATORIA; requiere reinspección exacta y resolución independiente de condiciones operativas"
+}

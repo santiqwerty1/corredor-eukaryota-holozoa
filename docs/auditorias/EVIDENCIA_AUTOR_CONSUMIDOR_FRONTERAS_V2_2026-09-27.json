@@ -1,0 +1,143 @@
+{
+  "version": 2,
+  "tipo": "EVIDENCIA_AUTORAL_NO_REVISION_INDEPENDIENTE",
+  "autor": "/root/revision_residuales/candidatos_editoriales",
+  "captura_utc": "2026-09-27T18:52:29Z",
+  "objetos_sha256": {
+    "scripts/reviewed_sentence_spans.py": "66db11c8fcb359ca5e162ebec2d31a9b99d750e735677f7f00ac29282854f574",
+    "tests/test_reviewed_sentence_spans.py": "e03fbcefaea5f35f42a6928da386c76abf25dbc32a8ff0b7d0eb5106daa6abf7",
+    "docs/auditorias/CONTRATO_AUTOR_CONSUMIDOR_FRONTERAS_V2_2026-09-27.md": "c6a9cfeb6618d554de0aba683ee85ee1258288c7e0394c9b4e3aa87959cf0fb5",
+    "scripts/build_content_trace.py": "f6f808cf1102901616ca8e77984f4c4e5db11493d902169b0e35ca334f1f3854",
+    "tests/test_content_trace_sentence_boundaries.py": "9d1a9545f7f2bd39e436de7c9d451eec4fc3551a65f65a354c015d43f5264296",
+    "docs/auditorias/fixtures/revision_raiz_fronteras_v1_20260927.py": "11df3e02680512fbd7e2f78d53e597f40fa0a0003fe68be61bc1af186ff47217",
+    "docs/auditorias/REVISION_INDEPENDIENTE_FRONTERAS_V1_NC_2026-09-27.md": "204450896c3fbac00cf76a9e45e34cc229d5d7c250eeb9da3a5886bcfbc5d826",
+    "docs/auditorias/EVIDENCIA_INDEPENDIENTE_FRONTERAS_V1_NC_2026-09-27.json": "86a7b090fced27b5cd22a91d3950448ab10a59ad6882aea0772205401619fbf7",
+    "docs/auditorias/fixtures/reviewed_sentence_spans_v1_fc640bc_20260927.py": "fc640bcbd7a2a5be20d82320203cbf0a7ce13f6d39457437191a5f105f5b7444",
+    "docs/auditorias/fixtures/test_reviewed_sentence_spans_v1_b23fbdd_20260927.py": "b23fbdd623b4951c831406bb524734571b595626d24e0f7134c09303ee5ccc4f",
+    "docs/auditorias/fixtures/contrato_consumidor_fronteras_v1_0c991b1_20260927.md": "0c991b157cfa9f32fe0e790757273b482e94f3ea15876a544e74cef0850e85a9"
+  },
+  "objetos_inmutables_durante_corridas": true,
+  "ejecuciones": [
+    {
+      "comando": [
+        "python3",
+        "-m",
+        "unittest",
+        "tests.test_reviewed_sentence_spans",
+        "tests.test_content_trace_sentence_boundaries"
+      ],
+      "inicio_utc": "2026-09-27T18:52:22Z",
+      "fin_utc": "2026-09-27T18:52:29Z",
+      "duracion_monotonic_segundos": 7.011872,
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "..........................................................................\n----------------------------------------------------------------------\nRan 74 tests in 6.843s\n\nOK\n"
+    },
+    {
+      "comando": [
+        "python3",
+        "docs/auditorias/fixtures/revision_raiz_fronteras_v1_20260927.py"
+      ],
+      "inicio_utc": "2026-09-27T18:52:29Z",
+      "fin_utc": "2026-09-27T18:52:29Z",
+      "duracion_monotonic_segundos": 0.490462,
+      "exit_code": 0,
+      "stderr": "",
+      "naturaleza": "REEJECUCION_AUTORAL_DE_FIXTURE_AJENA; NO_NUEVO_DICTAMEN_DE_RAIZ",
+      "resultado_fixture": {
+        "tipo": "REVISION_TECNICA_INDEPENDIENTE_FICCIONES_NO_CIENCIA",
+        "revisor": "/root",
+        "inicio_utc": "2026-09-27T18:52:29Z",
+        "fin_utc": "2026-09-27T18:52:29Z",
+        "codigo_sha256": "66db11c8fcb359ca5e162ebec2d31a9b99d750e735677f7f00ac29282854f574",
+        "segmentador_sha256": "f6f808cf1102901616ca8e77984f4c4e5db11493d902169b0e35ca334f1f3854",
+        "casos": [
+          {
+            "caso": "baseline",
+            "aceptado": true,
+            "debe_aceptar": true,
+            "conforme_esperado": true,
+            "bloques_devueltos": 1,
+            "error": null,
+            "mutacion_ejecutada": false,
+            "lecturas_nota": 2
+          },
+          {
+            "caso": "prose_during_last_read",
+            "aceptado": false,
+            "debe_aceptar": false,
+            "conforme_esperado": true,
+            "bloques_devueltos": 0,
+            "error": "Entrada cambió durante relecturas: docs/secciones/ficticia.md",
+            "mutacion_ejecutada": true,
+            "lecturas_nota": 2
+          },
+          {
+            "caso": "prose_ABA_during_last_read",
+            "aceptado": false,
+            "debe_aceptar": false,
+            "conforme_esperado": true,
+            "bloques_devueltos": 0,
+            "error": "Entrada cambió durante relecturas: docs/secciones/ficticia.md",
+            "mutacion_ejecutada": true,
+            "lecturas_nota": 2
+          },
+          {
+            "caso": "code_during_last_read",
+            "aceptado": false,
+            "debe_aceptar": false,
+            "conforme_esperado": true,
+            "bloques_devueltos": 0,
+            "error": "Entrada cambió durante relecturas: scripts/build_content_trace.py",
+            "mutacion_ejecutada": true,
+            "lecturas_nota": 2
+          },
+          {
+            "caso": "missing_text_author",
+            "aceptado": false,
+            "debe_aceptar": false,
+            "conforme_esperado": true,
+            "bloques_devueltos": 0,
+            "error": "autor del texto: marcador explícito de ausencia o pendiente",
+            "mutacion_ejecutada": false,
+            "lecturas_nota": 0
+          },
+          {
+            "caso": "missing_proposal_author",
+            "aceptado": false,
+            "debe_aceptar": false,
+            "conforme_esperado": true,
+            "bloques_devueltos": 0,
+            "error": "autor de la propuesta: marcador explícito de ausencia o pendiente",
+            "mutacion_ejecutada": false,
+            "lecturas_nota": 0
+          },
+          {
+            "caso": "missing_reviewer",
+            "aceptado": false,
+            "debe_aceptar": false,
+            "conforme_esperado": true,
+            "bloques_devueltos": 0,
+            "error": "revisor: marcador explícito de ausencia o pendiente",
+            "mutacion_ejecutada": false,
+            "lecturas_nota": 0
+          },
+          {
+            "caso": "missing_reason",
+            "aceptado": false,
+            "debe_aceptar": false,
+            "conforme_esperado": true,
+            "bloques_devueltos": 0,
+            "error": "motivo del revisor: marcador explícito de ausencia o pendiente",
+            "mutacion_ejecutada": false,
+            "lecturas_nota": 0
+          }
+        ],
+        "canon_intacto": true
+      }
+    }
+  ],
+  "firmas_reales": 0,
+  "integracion_pipeline": false,
+  "aprobacion_independiente": false
+}

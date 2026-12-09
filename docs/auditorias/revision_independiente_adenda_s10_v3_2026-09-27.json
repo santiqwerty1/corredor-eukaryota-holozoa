@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "fecha_revision_utc": "2026-09-27T16:55:46Z",
+  "revisor": "/root/verificacion_fuentes_nuevas",
+  "independencia": "REVISION_INDEPENDIENTE_SIN_PARTICIPACION_EN_CORRECCION",
+  "dictamen": "CONFORME_EN_ALCANCE_NOMINAL_DE_LA_ADENDA_NO_INTEGRACION",
+  "propuesta": {
+    "ruta": "docs/auditorias/ADENDA_AUTOR_S10_V3_2026-09-27.json",
+    "sha256": "14e8801162fc15592de8bcfc655a8db2c129b354ee5a1130bd0e2f971ff2894e"
+  },
+  "evidencia_autor": {
+    "ruta": "docs/auditorias/EVIDENCIA_AUTOR_ADENDA_S10_V3_2026-09-27.json",
+    "sha256": "a8e6aa8f6bd1f33ff7d98605b56bf49ec3534be804480ee29f654c198a2d4438"
+  },
+  "antecedente_independiente": {
+    "ruta": "docs/auditorias/revision_independiente_propuesta_s10_v3_2026-09-27.json",
+    "sha256": "dc694dd87f85e016f2dbb2fbabb4720f06c944f4e6abcc539a55c85d6bab24c5"
+  },
+  "objetos": [
+    {
+      "id": "objeto_V3_24",
+      "tipo": "F",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "identidad": "log-verosimilitud de dos dominios bajo LG+G4+F|C-029",
+      "sha256_objeto": "7b3b308c00d6e1c670c14d1e317175982256ba15d46f3e7977094104d1badeac",
+      "dictamen": "CONFORME_EN_ALCANCE_DEL_DELTA",
+      "motivo": "El único cambio es # de C-029 (registro de retirada) a C-2905, que expresa la log-verosimilitud aproximada de 2D bajo LG+G4+F. Se conservan ≈, unidad, topología y localizador P8.",
+      "limite": "Propuesta prospectiva; pendiente materialización exacta y comprobación de integración."
+    },
+    {
+      "id": "objeto_V3_26",
+      "tipo": "F",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "identidad": "p de prueba AU para dos dominios bajo LG+G4+F|C-030",
+      "sha256_objeto": "dadbe52c36379ecfc73ed4c0ec402d1e1bb83a39271e93bc7a33ff04048054c6",
+      "dictamen": "CONFORME_EN_ALCANCE_DEL_DELTA",
+      "motivo": "El único cambio es # de C-030 a C-2906, la transcripción AU 0.771 para 2D en P8. No se sustituye por 0.767 de ST2 ni se declara resuelta la discrepancia.",
+      "limite": "Propuesta prospectiva; pendiente materialización exacta y comprobación de integración."
+    },
+    {
+      "id": "objeto_V3_30",
+      "tipo": "F",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "identidad": "proteínas universales en matriz ampliada|C-034",
+      "sha256_objeto": "9b4430022bce26fe6a7c3301c373a6ce02e405e20837893fc970326e25c46ed3",
+      "dictamen": "CONFORME_EN_ALCANCE_DEL_DELTA",
+      "motivo": "El único cambio es # de C-034 a C-2907, el recuento de 21 genes del diseño ampliado en P18. No presta el muestreo de 125 taxones al análisis de 43 genes.",
+      "limite": "Propuesta prospectiva; pendiente materialización exacta y comprobación de integración."
+    },
+    {
+      "id": "objeto_V3_48",
+      "tipo": "TABLA_PROPUESTA_CON_DISPOSICIONES",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "identidad": "fila CSV 12",
+      "sha256_objeto": "a3b993ba47ed55e5c890e94c9e1f0938828477ae1c9e1216a4e769d1103eaadb",
+      "dictamen": "CONFORME_EN_ALCANCE_DEL_DELTA",
+      "motivo": "Las celdas análisis y modelo enlazan ahora dos proposiciones distintas que expresan inferencia bayesiana, CAT+GTR+G4 y SR4 para cada panel. Las otras seis dimensiones científicas de la fila V3 no cambian. La metadata general preservada no adjudica BN-115 ni convierte su repetición C-035 en apoyo adicional.",
+      "limite": "Propuesta prospectiva; pendiente materialización exacta y comprobación de integración."
+    },
+    {
+      "id": "objeto_V3_60",
+      "tipo": "PROSA",
+      "ruta": "docs/secciones/003-02-2-el-punto-de-partida-dos-dominios-o-tres.md",
+      "identidad": "cita posterior a tabla 01",
+      "sha256_objeto": "15ead57c7b78a64a8bec1461fcaf1c75326b7d3349fc5637704bc754e66f5ef1",
+      "dictamen": "CONFORME_EN_ALCANCE_DEL_DELTA",
+      "motivo": "Añade C-2908/C-2909 y P31 a la cita de la tabla, sin alterar el texto científico. No constituye por sí sola aprobación de densidad por oración de toda la prosa.",
+      "limite": "Propuesta prospectiva; pendiente materialización exacta y comprobación de integración."
+    },
+    {
+      "id": "objeto_V3_71",
+      "tipo": "E_CAMBIO_REFERENCIAS",
+      "ruta": "data/apendices/E_hipotesis.csv",
+      "identidad": "H02",
+      "sha256_objeto": "2312f6b1e4ca66c7b08fcb0e0c42b0899d789c284e039a1ceac6b5aa1bb78c07",
+      "dictamen": "CONFORME_EN_ALCANCE_DEL_DELTA",
+      "motivo": "H02 incorpora dos métodos pertinentes como integrantes documentales; no cambia hipótesis, supuestos, fuentes contrarias ni falsador. No se aprueba integralmente H02 ni sus restantes C.",
+      "limite": "Propuesta prospectiva; pendiente materialización exacta y comprobación de integración."
+    },
+    {
+      "id": "objeto_V3_72",
+      "tipo": "CONTROL_COBERTURA",
+      "ruta": "data/auditoria/requisitos_disposiciones.csv",
+      "identidad": "R-0052",
+      "sha256_objeto": "a50c80d36d13ef325e19da0769f30577e4c10b755ebc77dafc4008b472362932",
+      "dictamen": "CONFORME_EN_ALCANCE_DEL_DELTA",
+      "motivo": "R-0052 incluye métodos nuevos y registros retirados para cobertura auditable; CONTROL_DEFINIDO y los campos PENDIENTE permanecen. No certifica el control.",
+      "limite": "Propuesta prospectiva; pendiente materialización exacta y comprobación de integración."
+    },
+    {
+      "id": "C-2908",
+      "tipo": "C_ALTA",
+      "ruta": "data/afirmaciones/15.csv",
+      "identidad": "C-2908",
+      "sha256_objeto": "bbbe25bbd4113c795d4ff575c9f7f2082a445cf5cf56c6cfe4b5550ea1efb438",
+      "dictamen": "CONFORME",
+      "motivo": "F3a identifica la filogenia bayesiana de 21 proteínas concatenadas bajo CAT+GTR+G4; el cierre de F3 identifica recodificación de cuatro estados. ST11 p13 identifica por separado el caso 21 genes/125 taxones con SR4. P31 corrobora el procedimiento. La relación análisis–método es única: modelo y recodificación son condiciones del procedimiento identificado, no resultados o tamaños añadidos.",
+      "limite": "Solo el método del panel identificado. No certifica todos los análisis del artículo, PP añadidas, corrección editorial ni igualdad de los muestreos."
+    },
+    {
+      "id": "C-2909",
+      "tipo": "C_ALTA",
+      "ruta": "data/afirmaciones/15.csv",
+      "identidad": "C-2909",
+      "sha256_objeto": "b17f0c9e61572fdced785169b9b711e81590c4da7264423a4d54502e18426d79",
+      "dictamen": "CONFORME",
+      "motivo": "F3b identifica la filogenia bayesiana de 43 genes bajo CAT+GTR+G4; el cierre de F3 identifica recodificación de cuatro estados. ST11 p13 distingue explícitamente 43 genes/92 taxones con SR4; P30 y el título de ST11 confirman concatenación. No se atribuye raíz global a este árbol sin grupo externo ni se lo confunde con 35 genes/125 taxones.",
+      "limite": "Solo el método del panel identificado. No certifica todos los análisis del artículo, PP añadidas, corrección editorial ni igualdad de los muestreos."
+    },
+    {
+      "id": "retirada_C-2598",
+      "tipo": "RETIRADA_DOCUMENTAL",
+      "ruta": "data/afirmaciones/15.csv",
+      "identidad": "C-2598",
+      "sha256_objeto": "58724a940f388ac3156d2c363348c631e6a9c4c51793df69d02c56a69fb4e6a1",
+      "dictamen": "CONFORME_DOCUMENTAL_PROSPECTIVA",
+      "motivo": "Conserva el original canónico y, aparte, el contenedor compuesto V3 nunca integrado. C-2894 y C-2895 conservan por separado las dos discrepancias numéricas (AU 2D y 3D); no se elige un AU ni se declara errata.",
+      "limite": "Fecha null es correcta antes de materializar. Se requiere que constructor e integración preserven la retirada; no se certifica aquí ese código."
+    },
+    {
+      "id": "retirada_C-2601",
+      "tipo": "RETIRADA_DOCUMENTAL",
+      "ruta": "data/afirmaciones/15.csv",
+      "identidad": "C-2601",
+      "sha256_objeto": "0521257c8e3503465d3cafe96419206c705db32419935bcc56d618c9c61dcac6",
+      "dictamen": "CONFORME_DOCUMENTAL_PROSPECTIVA",
+      "motivo": "Preserva original y propuesta rechazada por separado. C-031 conserva rechazo condicionado y AU 0.036 de P10, C-2893 el AU 0.0036 de ST11, C-2896 su diferencia documental. C-031 ya existe y no se reutiliza una clave retirada ni se duplica artificialmente la misma proposición.",
+      "limite": "Fecha null es correcta antes de materializar. Se requiere que constructor e integración preserven la retirada; no se certifica aquí ese código."
+    },
+    {
+      "id": "retirada_C-2612",
+      "tipo": "RETIRADA_DOCUMENTAL",
+      "ruta": "data/afirmaciones/15.csv",
+      "identidad": "C-2612",
+      "sha256_objeto": "93cd1aba9c592c9189b3298703d4e6cd9a5ae5f21d9c6b9e22a723055c24ca15",
+      "dictamen": "CONFORME_DOCUMENTAL_PROSPECTIVA",
+      "motivo": "El original histórico de hueco y el contenedor V3 de dos métodos se preservan separadamente. C-2908 y C-2909 individualizan los procedimientos; la glosa superada no puede funcionar como soporte científico de la celda.",
+      "limite": "Fecha null es correcta antes de materializar. Se requiere que constructor e integración preserven la retirada; no se certifica aquí ese código."
+    },
+    {
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|límite o campo no publicado/localizado",
+      "tipo": "MAPEO_CELDA",
+      "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|límite o campo no publicado/localizado",
+      "sha256_objeto": "db1255a65e9f35387d7a297a3ffd1c142f8db542667258c640da3bc5fd4640ab",
+      "dictamen": "CONFORME",
+      "motivo": "Enlaza solo C-2894/C-2895, una por discrepancia; retira C-2598 como premisa científica.",
+      "limite": "Cotejo del contenido y enlaces prospectivos, no del estado REVISADA producido por el autor ni de la ejecución del consumidor."
+    },
+    {
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|límite o campo no publicado/localizado",
+      "tipo": "MAPEO_CELDA",
+      "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|límite o campo no publicado/localizado",
+      "sha256_objeto": "ea223abc0c4b753ed39d6654731859921240a05a3d59a648de54ed23c352cd8d",
+      "dictamen": "CONFORME",
+      "motivo": "Enlaza C-031/C-2893/C-2896 y elimina el contenedor C-2601; conserva ambas transcripciones y el contraste documental.",
+      "limite": "Cotejo del contenido y enlaces prospectivos, no del estado REVISADA producido por el autor ni de la ejecución del consumidor."
+    },
+    {
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|análisis",
+      "tipo": "MAPEO_CELDA",
+      "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|análisis",
+      "sha256_objeto": "93c58cc8314f02023687a638a1bcdc6a95fe49c1bb40ce24b5b11ae5d4acdad6",
+      "dictamen": "CONFORME",
+      "motivo": "Ambas C nuevas expresan el método bayesiano y sus condiciones para un único panel; cada una cubre su propio componente de la celda. No se utiliza C-2612 retirada ni se depende del Motivo de una C que no lo afirmaba.",
+      "limite": "Cotejo del contenido y enlaces prospectivos, no del estado REVISADA producido por el autor ni de la ejecución del consumidor."
+    },
+    {
+      "id": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|modelo",
+      "tipo": "MAPEO_CELDA",
+      "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|modelo",
+      "sha256_objeto": "77281c2202071e7420ba407b96a55edce7b730b4b41395e5c1f2fbd5d17f4727",
+      "dictamen": "CONFORME",
+      "motivo": "Ambas C nuevas expresan el método bayesiano y sus condiciones para un único panel; cada una cubre su propio componente de la celda. No se utiliza C-2612 retirada ni se depende del Motivo de una C que no lo afirmaba.",
+      "limite": "Cotejo del contenido y enlaces prospectivos, no del estado REVISADA producido por el autor ni de la ejecución del consumidor."
+    },
+    {
+      "id": "correccion_C-2612",
+      "tipo": "CORRECCION_CELDA",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "identidad": "12|modelo",
+      "sha256_objeto": "8435265ea22e2f6a7e87c664119304d68739b8efa8985ebca8f640a539bb5458",
+      "dictamen": "CONFORME",
+      "motivo": "Conserva texto y SHA previos y liga el nuevo texto exacto a C-2908/C-2909. La consulta negativa histórica no se convierte en prueba de ausencia ni se reescribe.",
+      "limite": "Aplicación futura junto a la disposición revisada y retirada del contenedor."
+    },
+    {
+      "id": "disposicion_C-2612",
+      "tipo": "DISPOSICION_DOS_COMPONENTES",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "identidad": "12|modelo",
+      "sha256_objeto": "98c304251a86ece4d5448e4d2ef9e792ff000a4a775449e7a6750bbcfd874689",
+      "dictamen": "CONFORME",
+      "motivo": "Los dos componentes tienen apoyo primario separado: F3a/P31/ST11 para 21 genes y F3b/P31/ST11 para 43. La afirmación histórica C-2612 no se aprueba como proposición compuesta: el identificador de la disposición identifica la transición de celda histórica.",
+      "limite": "No permite resucitar C-2612 científica; la sucesión a dos C atómicas y materialización del suplemento exacto son requisitos de integración."
+    }
+  ],
+  "fuentes": {
+    "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.xml": {
+      "sha256": "7e6d524b255fe17298149e1f0295b5350413ae68b5f6242f44f3014101cb5c98",
+      "bytes": 151030
+    },
+    "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.pdf": {
+      "sha256": "6591a788679345020c30c61533273fa385e72d19f1297d6115f85ec3d3455768",
+      "bytes": 374804
+    },
+    "/tmp/s10-figuras-cierre-20260927.pBwbOd/EMS84653-supplement-Supplementary_information.pdf": {
+      "sha256": "dfe47e4d3e8a1fb086db29ae6f423cf92d55037ef411f77bc4fa84cb4d01d6c5",
+      "bytes": 10820718
+    }
+  },
+  "pasajes": {
+    "F3": "4c296222944ee435ef50ce13f0bf15482786c51c4388f098a9fbafca7e3baa71",
+    "P30": "833dae4983b7f185e4fbb9763514ed98a1d17defafaae7cec59f0ec7bcd5febf",
+    "P31": "b09dce5a96c86240ea0e72cfe5d481bbef2b35a7c873279c3345619891c3d268",
+    "supl_pdf_13": "cf2f6039ae71e5bdec64451bc5482abf255e951783670e2eea38d88edee9e847"
+  },
+  "normalizacion": "join(itertext) JATS / página completa pdftotext -layout; colapso de blancos y LF final",
+  "comprobacion": {
+    "ruta": "docs/auditorias/cotejo_independiente_adenda_s10_2026-09-27.json",
+    "n_comprobaciones": 2972,
+    "n_comprobaciones_sin_recorrido_dependencias": 110,
+    "fallos": [],
+    "entradas_estables": true,
+    "consumidor_real_ejecutado": false
+  },
+  "inventario": {
+    "ruta": "docs/auditorias/inventario_consumidores_adenda_s10_2026-09-27.json",
+    "rutas": 415,
+    "registros": 32,
+    "fecha_snapshot_utc": "2026-09-27T16:48:13Z",
+    "estable": true
+  },
+  "revision_disposicion_nueva": "docs/auditorias/revision_disposicion_s10_adenda_C2612_2026-09-27.json",
+  "firmas_V3_preservadas": {
+    "docs/auditorias/revision_disposicion_s10_v3_C2595_2026-09-27.json": "bae968c4284d0b7f428f49977de0d44bf2286584eed4a39d1d39ebb66d413157",
+    "docs/auditorias/revision_disposicion_s10_v3_C2596_2026-09-27.json": "4f30bb2b19afecd063e9c921a126369dd9bdf92f5021cb7a3031d737288d391b",
+    "docs/auditorias/revision_disposicion_s10_v3_C2599_2026-09-27.json": "11666506012c9b3514388ce84d273f7bcb8ad1eb16dc877aee037a600b20391f",
+    "docs/auditorias/revision_disposicion_s10_v3_C2602_2026-09-27.json": "f286ddf131cda6314db7ed28cdd90e852ad2348400dd9ee2fce5f35c0bd9ed47",
+    "docs/auditorias/revision_disposicion_s10_v3_C2608_2026-09-27.json": "aec03440deadcc086b7c32f297bb511a7f763eefef17bd8f1c5c063d0ce54cd1",
+    "docs/auditorias/revision_disposicion_s10_v3_C2609_2026-09-27.json": "aac3067fa85bd5a9aac9e5c2cb0fb11761274933891f370f17d1f6778d172aba",
+    "docs/auditorias/revision_disposicion_s10_v3_C2611_2026-09-27.json": "91b12634a6c550760028deb7b041677060a65c528beae2c9c35b3e2abbfb06f4"
+  },
+  "limites": [
+    "Revisión independiente de la transición nominal de celda y sus dos componentes, no aprobación de la C-2612 compuesta ni del código. C-2612 debe materializarse como glosa superada y ambas C-2908/C-2909 como proposiciones separadas con estas huellas; ningún constructor puede resucitar el contenedor. El suplemento se leyó en /tmp/s10-figuras-cierre-20260927.pBwbOd/EMS84653-supplement-Supplementary_information.pdf con la SHA aquí consignada; la ruta fuentes/ es destino futuro y aún no existe. No se ha ejecutado el consumidor real ni se aprueba integración, BN-435, todos los modelos de S10, fuentes, censo, controles o cierre global. No se equiparan los muestreos 21/125 y 43/92. Huellas de pasajes: texto completo del nodo JATS o página PDF, blancos colapsados y LF final. Las siete firmas V3 previas permanecen intactas.",
+    "Se reparan prospectivamente las siete NC de V3, pero se preserva aquel NO_CONFORME: era correcto para su objeto/hash. No se reemiten siete firmas ni se aprueban sus componentes otra vez por arrastre.",
+    "Los cuatro FAIL de la primera fixture propia eran un error de su contrato: exigía expresa a contrastes documentales sintesis ya revisados. Se preserva esa corrida y se corrige sólo la fixture del revisor, no producción ni validadores; no se confunden con NC de la adenda.",
+    "La transición registra varias proposiciones mediante C separadas; tiene_metodo* representa una relación análisis–procedimiento condicionado, no una exención de atomicidad para toda celda.",
+    "Constructor y aplicación real requieren comprobación técnica independiente, sucesión fechada realmente y regeneración; ninguna prueba de este expediente certifica censo C/S, segundas globales, R0052 o make verify."
+  ]
+}

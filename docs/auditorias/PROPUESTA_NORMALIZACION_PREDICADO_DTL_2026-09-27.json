@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "autor": "/root",
+  "fecha_utc": "2026-09-27T17:05:37Z",
+  "estado": "PROPUESTA_EDITORIAL_NO_INTEGRADA_PENDIENTE_REVISION",
+  "motivo": "AF110: el vocabulario admite predicados personalizados en minúsculas. Se normaliza únicamente la grafía DTL del nombre del predicado a dtl, no la sigla científica en la prosa. No se amplía la regex ni se altera ciencia, atribución, fuerza, fuente, cifras o incertidumbres.",
+  "archivos_base": {
+    "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+    "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md": "d606bac814de1d2693ee877eb0f07304caaa23f77591243a5e83ec037b86c104"
+  },
+  "C_deltas": [
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": {
+        "#": "C-2836",
+        "Afirmación": "Forni et al. publicaron una mediana de 0,592, con desviación estándar 0,21, del parámetro DTL de pérdida para las ramas donde se infiere el establecimiento de endosimbiosis.",
+        "Sujeto": "parámetro DTL de pérdida en ramas de establecimiento de endosimbiosis de Forni y colaboradores",
+        "Predicado": "tiene_parametro_DTL*",
+        "Objeto": "0,592 ± 0,21 (mediana ± desviación estándar; parámetro por rama)",
+        "Atribución": "expresa",
+        "Fuente": "S512 Results, Gene duplication, transfer, and loss patterns in endosymbionts and free-living species, pp. 2–3; Methods, Inference of gene families duplication, transfer, and loss, p. 8",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Parámetro de probabilidad no normalizada por rama, definido en C-1120; no es una tasa por año, una proporción directa de genes perdidos ni la frecuencia por familia calculada con otra fórmula. El ± corresponde a desviación estándar, no a intervalo de confianza. El texto reproduce el contraste, sin extraer cifras exclusivamente de la figura.",
+        "Resolución": "sin resolver",
+        "Vigencia": "vigente"
+      },
+      "despues": {
+        "#": "C-2836",
+        "Afirmación": "Forni et al. publicaron una mediana de 0,592, con desviación estándar 0,21, del parámetro DTL de pérdida para las ramas donde se infiere el establecimiento de endosimbiosis.",
+        "Sujeto": "parámetro DTL de pérdida en ramas de establecimiento de endosimbiosis de Forni y colaboradores",
+        "Predicado": "tiene_parametro_dtl*",
+        "Objeto": "0,592 ± 0,21 (mediana ± desviación estándar; parámetro por rama)",
+        "Atribución": "expresa",
+        "Fuente": "S512 Results, Gene duplication, transfer, and loss patterns in endosymbionts and free-living species, pp. 2–3; Methods, Inference of gene families duplication, transfer, and loss, p. 8",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Parámetro de probabilidad no normalizada por rama, definido en C-1120; no es una tasa por año, una proporción directa de genes perdidos ni la frecuencia por familia calculada con otra fórmula. El ± corresponde a desviación estándar, no a intervalo de confianza. El texto reproduce el contraste, sin extraer cifras exclusivamente de la figura.",
+        "Resolución": "sin resolver",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes": "ae2ee2ba4b2ffa003b14762e806608b5698a0c3fabf36cf8bda880423519b587",
+      "sha256_despues": "eab11d02867a46a51680ee186682d199c0e0d2b62531f27e43e21db530def2d0"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "antes": {
+        "#": "C-2837",
+        "Afirmación": "Forni et al. publicaron una mediana de 0,185, con desviación estándar 0,123, del parámetro DTL de pérdida para las tres ramas anteriores y posteriores a la transición.",
+        "Sujeto": "parámetro DTL de pérdida en ramas adyacentes a la transición de Forni y colaboradores",
+        "Predicado": "tiene_parametro_DTL*",
+        "Objeto": "0,185 ± 0,123 (mediana ± desviación estándar; parámetro por rama)",
+        "Atribución": "expresa",
+        "Fuente": "S512 Results, Gene duplication, transfer, and loss patterns in endosymbionts and free-living species, pp. 2–3; Methods, Inference of gene families duplication, transfer, and loss, p. 8",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Parámetro de probabilidad no normalizada por rama, definido en C-1120; no es una tasa por año, una proporción directa de genes perdidos ni la frecuencia por familia calculada con otra fórmula. El ± corresponde a desviación estándar, no a intervalo de confianza. El texto reproduce el contraste, sin extraer cifras exclusivamente de la figura.",
+        "Resolución": "sin resolver",
+        "Vigencia": "vigente"
+      },
+      "despues": {
+        "#": "C-2837",
+        "Afirmación": "Forni et al. publicaron una mediana de 0,185, con desviación estándar 0,123, del parámetro DTL de pérdida para las tres ramas anteriores y posteriores a la transición.",
+        "Sujeto": "parámetro DTL de pérdida en ramas adyacentes a la transición de Forni y colaboradores",
+        "Predicado": "tiene_parametro_dtl*",
+        "Objeto": "0,185 ± 0,123 (mediana ± desviación estándar; parámetro por rama)",
+        "Atribución": "expresa",
+        "Fuente": "S512 Results, Gene duplication, transfer, and loss patterns in endosymbionts and free-living species, pp. 2–3; Methods, Inference of gene families duplication, transfer, and loss, p. 8",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Parámetro de probabilidad no normalizada por rama, definido en C-1120; no es una tasa por año, una proporción directa de genes perdidos ni la frecuencia por familia calculada con otra fórmula. El ± corresponde a desviación estándar, no a intervalo de confianza. El texto reproduce el contraste, sin extraer cifras exclusivamente de la figura.",
+        "Resolución": "sin resolver",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes": "38341dc4fea9995302f5917ef422215f286e954d57df955b088ebdfec565d8a5",
+      "sha256_despues": "243a98e0a7792ae6fb3c12fe9094815fede7100f71e5b5d5ab23205f79f90288"
+    }
+  ],
+  "definicion": {
+    "ruta": "docs/secciones/001-00-0-convenciones-probatorias-y-taxonomicas.md",
+    "antes": "`tiene_parametro_DTL*` relaciona un conjunto de ramas filogenéticas con el parámetro publicado de duplicación, transferencia o pérdida estimado para ellas, conservando el estadístico y su dispersión. [C-2836–C-2837] Ejemplo: C-2836 registra la mediana y desviación estándar del parámetro de pérdida en ramas de establecimiento de endosimbiosis; no significa genes por año. [C-1120; C-2836]",
+    "despues": "`tiene_parametro_dtl*` relaciona un conjunto de ramas filogenéticas con el parámetro publicado de duplicación, transferencia o pérdida estimado para ellas, conservando el estadístico y su dispersión. [C-2836–C-2837] Ejemplo: C-2836 registra la mediana y desviación estándar del parámetro de pérdida en ramas de establecimiento de endosimbiosis; no significa genes por año. [C-1120; C-2836]"
+  },
+  "limites": [
+    "No reescribir evidencias o dictámenes antiguos: sus hashes describen su versión histórica. La nueva grafía necesita nueva ligadura al reconstruir el censo final.",
+    "Las filas conservan todos sus otros campos, y el predicado mantiene su misma definición. No es una revisión científica nueva.",
+    "Los derivados deben regenerarse después de integrar. No se altera audit_full.py ni su vocabulario."
+  ]
+}

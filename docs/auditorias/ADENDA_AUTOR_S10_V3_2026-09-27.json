@@ -1,0 +1,789 @@
+{
+  "version": 1,
+  "autor": "/root",
+  "fecha_utc": "2026-09-27T16:43:40Z",
+  "estado": "PROPUESTA_NO_INTEGRADA_PENDIENTE_REVISION_INDEPENDIENTE",
+  "base": {
+    "ruta": "docs/auditorias/PROPUESTA_AUTOR_S10_C028_C036_V3_2026-09-27.json",
+    "sha256": "1de85ffcd16f8c9b1a1664a59cdd3275a3bd1349a8716ce7e2ad1201ffc38c10"
+  },
+  "dictamen_base": {
+    "ruta": "docs/auditorias/revision_independiente_propuesta_s10_v3_2026-09-27.json",
+    "sha256": "dc694dd87f85e016f2dbb2fbabb4720f06c944f4e6abcc539a55c85d6bab24c5"
+  },
+  "alcance": "Delta nominal sobre V3: tres anclas F, dos métodos atómicos nuevos, retirada de tres contenedores de celda, cuatro mapeos, una corrección/disposición residual y consumidores directos. V3 contiene 22 altas C; con esta adenda serían 24. Los objetos no enumerados permanecen byte a byte como en V3.",
+  "cambios_objetos": [
+    {
+      "indice_v3": 24,
+      "tipo": "F",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "identidad": "log-verosimilitud de dos dominios bajo LG+G4+F|C-029",
+      "antes_v3": {
+        "magnitud": "log-verosimilitud de dos dominios bajo LG+G4+F, texto principal",
+        "valor tal como lo publica la fuente": "≈ −684701.2",
+        "unidad original": "log-verosimilitud",
+        "organismo, nodo o intervalo al que se aplica": "topología de dos dominios",
+        "método o proxy": "LG+G4+F",
+        "incertidumbre publicada": "aproximación ~= publicada; P8 no da un intervalo de incertidumbre para este valor",
+        "observado o inferido": "inferido",
+        "fuente con localizador": "S10 Results and Discussion → Analysis of core genes consistently supports two primary domains, not three, párrafo 3 (JATS P8)",
+        "#": "C-029"
+      },
+      "despues": {
+        "magnitud": "log-verosimilitud de dos dominios bajo LG+G4+F, texto principal",
+        "valor tal como lo publica la fuente": "≈ −684701.2",
+        "unidad original": "log-verosimilitud",
+        "organismo, nodo o intervalo al que se aplica": "topología de dos dominios",
+        "método o proxy": "LG+G4+F",
+        "incertidumbre publicada": "aproximación ~= publicada; P8 no da un intervalo de incertidumbre para este valor",
+        "observado o inferido": "inferido",
+        "fuente con localizador": "S10 Results and Discussion → Analysis of core genes consistently supports two primary domains, not three, párrafo 3 (JATS P8)",
+        "#": "C-2905"
+      },
+      "motivo": "La magnitud debe enlazar la proposición cuantitativa, no su fila de registro retirada.",
+      "sha256_despues": "7b3b308c00d6e1c670c14d1e317175982256ba15d46f3e7977094104d1badeac"
+    },
+    {
+      "indice_v3": 26,
+      "tipo": "F",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "identidad": "p de prueba AU para dos dominios bajo LG+G4+F|C-030",
+      "antes_v3": {
+        "magnitud": "p de prueba AU para dos dominios bajo LG+G4+F, texto principal",
+        "valor tal como lo publica la fuente": "0.771",
+        "unidad original": "p AU",
+        "organismo, nodo o intervalo al que se aplica": "topología de dos dominios",
+        "método o proxy": "prueba approximately unbiased",
+        "incertidumbre publicada": "n/a",
+        "observado o inferido": "inferido",
+        "fuente con localizador": "S10 Results and Discussion → Analysis of core genes consistently supports two primary domains, not three, párrafo 3 (JATS P8)",
+        "#": "C-030"
+      },
+      "despues": {
+        "magnitud": "p de prueba AU para dos dominios bajo LG+G4+F, texto principal",
+        "valor tal como lo publica la fuente": "0.771",
+        "unidad original": "p AU",
+        "organismo, nodo o intervalo al que se aplica": "topología de dos dominios",
+        "método o proxy": "prueba approximately unbiased",
+        "incertidumbre publicada": "n/a",
+        "observado o inferido": "inferido",
+        "fuente con localizador": "S10 Results and Discussion → Analysis of core genes consistently supports two primary domains, not three, párrafo 3 (JATS P8)",
+        "#": "C-2906"
+      },
+      "motivo": "La magnitud debe enlazar la proposición cuantitativa, no su fila de registro retirada.",
+      "sha256_despues": "dadbe52c36379ecfc73ed4c0ec402d1e1bb83a39271e93bc7a33ff04048054c6"
+    },
+    {
+      "indice_v3": 30,
+      "tipo": "F",
+      "ruta": "data/apendices/F_magnitudes.csv",
+      "identidad": "proteínas universales en matriz ampliada|C-034",
+      "antes_v3": {
+        "magnitud": "genes marcadores en matriz ampliada con los tres dominios",
+        "valor tal como lo publica la fuente": "21",
+        "unidad original": "genes",
+        "organismo, nodo o intervalo al que se aplica": "Williams et al. 2020",
+        "método o proxy": "concatenación",
+        "incertidumbre publicada": "n/a",
+        "observado o inferido": "observado",
+        "fuente con localizador": "S10 Results and Discussion → Expanded gene and taxon sampling supports a clade of eukaryotes and Asgard archaea, párrafo 2 (JATS P18)",
+        "#": "C-034"
+      },
+      "despues": {
+        "magnitud": "genes marcadores en matriz ampliada con los tres dominios",
+        "valor tal como lo publica la fuente": "21",
+        "unidad original": "genes",
+        "organismo, nodo o intervalo al que se aplica": "Williams et al. 2020",
+        "método o proxy": "concatenación",
+        "incertidumbre publicada": "n/a",
+        "observado o inferido": "observado",
+        "fuente con localizador": "S10 Results and Discussion → Expanded gene and taxon sampling supports a clade of eukaryotes and Asgard archaea, párrafo 2 (JATS P18)",
+        "#": "C-2907"
+      },
+      "motivo": "La magnitud debe enlazar la proposición cuantitativa, no su fila de registro retirada.",
+      "sha256_despues": "9b4430022bce26fe6a7c3301c373a6ce02e405e20837893fc970326e25c46ed3"
+    },
+    {
+      "indice_v3": 48,
+      "tipo": "TABLA_PROPUESTA_CON_DISPOSICIONES",
+      "ruta": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+      "identidad": "fila CSV 12",
+      "antes_v3": {
+        "estudio": "Williams et al. 2020",
+        "matriz": "21 genes con bacterias, arqueas y eucariotas; 43 genes arqueano-eucariotas",
+        "muestreo taxonómico": "21 genes: 125 taxones; 43 genes: 92 taxones",
+        "análisis": "inferencia bayesiana de matrices concatenadas recodificadas con SR4, figura 3a y 3b",
+        "modelo": "CAT+GTR+G4 con recodificación SR4 en las matrices de 21 y 43 genes [C-2890; C-035]",
+        "resultado publicado": "agrupación de eucariotas y Heimdallarchaeota; en la matriz de 43 genes, agrupación interna de eucariotas con el MAG LC_3",
+        "soporte cuantitativo tal cual": "21 genes/SR4: PP = 0.79 para eucariotas + Heimdallarchaeota; 43 genes/SR4: PP = 1 para ese clado y PP = 0.95 para eucariotas + MAG LC_3",
+        "límite o campo no publicado/localizado": "El árbol de 43 genes de la figura 3b es formalmente no enraizado por no incluir grupo externo bacteriano.",
+        "filas y fuentes": "C-2907; C-035; C-036; C-2886; C-2889; C-2890; C-2897; S10 Results and Discussion → Expanded gene and taxon sampling supports a clade of eukaryotes and Asgard archaea, párrafos 2–3 (JATS P18–P19); S10 figura 3 y leyenda (JATS F3); S10 Supplementary information → Supplementary Table 11, PDF p. 13; BN-115; C-035"
+      },
+      "despues": {
+        "estudio": "Williams et al. 2020",
+        "matriz": "21 genes con bacterias, arqueas y eucariotas; 43 genes arqueano-eucariotas",
+        "muestreo taxonómico": "21 genes: 125 taxones; 43 genes: 92 taxones",
+        "análisis": "inferencia bayesiana de matrices concatenadas recodificadas con SR4, figura 3a y 3b [C-2908; C-2909]",
+        "modelo": "CAT+GTR+G4 con recodificación SR4 en las matrices de 21 y 43 genes [C-2908; C-2909]",
+        "resultado publicado": "agrupación de eucariotas y Heimdallarchaeota; en la matriz de 43 genes, agrupación interna de eucariotas con el MAG LC_3",
+        "soporte cuantitativo tal cual": "21 genes/SR4: PP = 0.79 para eucariotas + Heimdallarchaeota; 43 genes/SR4: PP = 1 para ese clado y PP = 0.95 para eucariotas + MAG LC_3",
+        "límite o campo no publicado/localizado": "El árbol de 43 genes de la figura 3b es formalmente no enraizado por no incluir grupo externo bacteriano.",
+        "filas y fuentes": "C-2907; C-035; C-036; C-2886; C-2889; C-2890; C-2897; S10 Results and Discussion → Expanded gene and taxon sampling supports a clade of eukaryotes and Asgard archaea, párrafos 2–3 (JATS P18–P19); S10 figura 3 y leyenda (JATS F3); S10 Supplementary information → Supplementary Table 11, PDF p. 13; BN-115; C-035; C-2908; C-2909; S10 Methods → Phylogenetics (JATS P31)"
+      },
+      "motivo": "Hace nominal el método de cada matriz sin eliminar el contenido científico.",
+      "sha256_despues": "a3b993ba47ed55e5c890e94c9e1f0938828477ae1c9e1216a4e769d1103eaadb"
+    },
+    {
+      "indice_v3": 60,
+      "tipo": "PROSA",
+      "ruta": "docs/secciones/003-02-2-el-punto-de-partida-dos-dominios-o-tres.md",
+      "identidad": "cita posterior a tabla 01",
+      "antes_v3": "[C-028; C-031; C-032; C-033; C-035; C-036; C-2905; C-2906; C-2907; C-2884; C-2885; C-2886; C-2887; C-2888; C-2889; C-2890; C-2891; C-2892; C-2893; C-2894; C-2895; C-2896; C-2897; C-2898; C-2899; C-2900; C-2901; C-2902; S10 Results and Discussion → Analysis of core genes consistently supports two primary domains, not three, párrafos 3–6 (JATS P8–P11); S10 Results and Discussion → Expanded gene and taxon sampling supports a clade of eukaryotes and Asgard archaea, párrafos 1–3 (JATS P17–P19); S10 Supplementary information → Supplementary Tables 2 y 11]",
+      "despues": "[C-028; C-031; C-032; C-033; C-035; C-036; C-2905; C-2906; C-2907; C-2884; C-2885; C-2886; C-2887; C-2888; C-2889; C-2890; C-2891; C-2892; C-2893; C-2894; C-2895; C-2896; C-2897; C-2898; C-2899; C-2900; C-2901; C-2902; C-2908; C-2909; S10 Results and Discussion → Analysis of core genes consistently supports two primary domains, not three, párrafos 3–6 (JATS P8–P11); S10 Results and Discussion → Expanded gene and taxon sampling supports a clade of eukaryotes and Asgard archaea, párrafos 1–3 (JATS P17–P19); S10 Supplementary information → Supplementary Tables 2 y 11; S10 Methods → Phylogenetics (JATS P31)]",
+      "motivo": "Añade enlaces nominales de los métodos a la cita de la tabla.",
+      "sha256_despues": "15ead57c7b78a64a8bec1461fcaf1c75326b7d3349fc5637704bc754e66f5ef1"
+    },
+    {
+      "indice_v3": 71,
+      "tipo": "E_CAMBIO_REFERENCIAS",
+      "ruta": "data/apendices/E_hipotesis.csv",
+      "identidad": "H02",
+      "antes_v3": {
+        "clave": "H02",
+        "qué sostiene en una frase": "Eukaryota se ramifica dentro de Archaea y dentro de Asgardarchaeota, por lo que existen dos dominios celulares primarios.",
+        "supuestos que da por buenos": "Los modelos y marcadores usados corrigen suficientemente ramas largas, composición y transferencias; Asgard no es un artefacto de MAG quiméricos.",
+        "# de las filas que la componen": "C-019; C-020; C-021; C-025; C-026; C-027; C-028; C-031; C-032; C-033; C-035; C-036; C-042; C-043; C-044; C-045; C-046; C-047; C-2884; C-2885; C-2886; C-2887; C-2888; C-2889; C-2890; C-2891; C-2892; C-2893; C-2894; C-2895; C-2896; C-2897; C-2898; C-2899; C-2900; C-2901; C-2902; C-2905; C-2906; C-2907",
+        "fuentes a favor": "S07, S08, S09, S10; S12; S25, S26",
+        "fuentes en contra": "S11; S13",
+        "con qué otras hipótesis es incompatible y en qué punto exacto": "H01 en la posición de Eukaryota; H03 en el origen bacteriano de Neomura.",
+        "qué observación la falsaría": "Un conjunto amplio de caracteres verticales, con muestreo arqueano denso y modelos adecuados, que recuperara de forma estable monofilia arqueana excluyente falsaría su formulación actual."
+      },
+      "despues": {
+        "clave": "H02",
+        "qué sostiene en una frase": "Eukaryota se ramifica dentro de Archaea y dentro de Asgardarchaeota, por lo que existen dos dominios celulares primarios.",
+        "supuestos que da por buenos": "Los modelos y marcadores usados corrigen suficientemente ramas largas, composición y transferencias; Asgard no es un artefacto de MAG quiméricos.",
+        "# de las filas que la componen": "C-019; C-020; C-021; C-025; C-026; C-027; C-028; C-031; C-032; C-033; C-035; C-036; C-042; C-043; C-044; C-045; C-046; C-047; C-2884; C-2885; C-2886; C-2887; C-2888; C-2889; C-2890; C-2891; C-2892; C-2893; C-2894; C-2895; C-2896; C-2897; C-2898; C-2899; C-2900; C-2901; C-2902; C-2905; C-2906; C-2907; C-2908; C-2909",
+        "fuentes a favor": "S07, S08, S09, S10; S12; S25, S26",
+        "fuentes en contra": "S11; S13",
+        "con qué otras hipótesis es incompatible y en qué punto exacto": "H01 en la posición de Eukaryota; H03 en el origen bacteriano de Neomura.",
+        "qué observación la falsaría": "Un conjunto amplio de caracteres verticales, con muestreo arqueano denso y modelos adecuados, que recuperara de forma estable monofilia arqueana excluyente falsaría su formulación actual."
+      },
+      "motivo": "Cobertura de métodos publicados; ningún registro retirado constituye premisa científica.",
+      "sha256_despues": "2312f6b1e4ca66c7b08fcb0e0c42b0899d789c284e039a1ceac6b5aa1bb78c07"
+    },
+    {
+      "indice_v3": 72,
+      "tipo": "CONTROL_COBERTURA",
+      "ruta": "data/auditoria/requisitos_disposiciones.csv",
+      "identidad": "R-0052",
+      "antes_v3": {
+        "id_requisito": "R-0052",
+        "tipo": "CONTROL_ESTRUCTURAL",
+        "estado_disposicion": "CONTROL_DEFINIDO",
+        "afirmaciones_exactas": "C-022; C-023; C-024; C-025; C-026; C-027; C-028; C-029; C-030; C-031; C-032; C-033; C-034; C-035; C-036; C-037; C-038; C-039; C-040; C-041; C-120; C-121; C-122; C-123; C-124; C-125; C-126; C-127; C-128; C-129; C-130; C-2884; C-2885; C-2886; C-2887; C-2888; C-2889; C-2890; C-2891; C-2892; C-2893; C-2894; C-2895; C-2896; C-2897; C-2898; C-2899; C-2900; C-2901; C-2902; C-2905; C-2906; C-2907",
+        "tablas_exactas": "table-01-2-1-2-por-que-el-modelo-cambia-el-arbol; table-06-2-8-2-el-grupo-vivo-mas-proximo-no-esta-resuelto",
+        "fuentes_exactas": "S08; S10; S11; S25; S26; S97",
+        "busquedas_negativas_exactas": "n/a",
+        "busquedas_ejecutadas_exactas": "n/a",
+        "control_o_rollup": "CONTROL::R-0052::MODELO_MUESTREO_SOPORTE_POR_RESULTADO",
+        "artefacto_control": "docs/auditorias/controles_requisitos/R-0052.csv",
+        "alcance_o_censo": "PENDIENTE",
+        "comando_o_consulta": "PENDIENTE",
+        "resultado_control": "PENDIENTE",
+        "huella_control_sha256": "PENDIENTE",
+        "accion": "Pendiente de prueba nominal automatizada o revisión manual independiente; conservar CONTROL_DEFINIDO."
+      },
+      "despues": {
+        "id_requisito": "R-0052",
+        "tipo": "CONTROL_ESTRUCTURAL",
+        "estado_disposicion": "CONTROL_DEFINIDO",
+        "afirmaciones_exactas": "C-022; C-023; C-024; C-025; C-026; C-027; C-028; C-029; C-030; C-031; C-032; C-033; C-034; C-035; C-036; C-037; C-038; C-039; C-040; C-041; C-120; C-121; C-122; C-123; C-124; C-125; C-126; C-127; C-128; C-129; C-130; C-2884; C-2885; C-2886; C-2887; C-2888; C-2889; C-2890; C-2891; C-2892; C-2893; C-2894; C-2895; C-2896; C-2897; C-2898; C-2899; C-2900; C-2901; C-2902; C-2905; C-2906; C-2907; C-2908; C-2909; C-2598; C-2601; C-2612",
+        "tablas_exactas": "table-01-2-1-2-por-que-el-modelo-cambia-el-arbol; table-06-2-8-2-el-grupo-vivo-mas-proximo-no-esta-resuelto",
+        "fuentes_exactas": "S08; S10; S11; S25; S26; S97",
+        "busquedas_negativas_exactas": "n/a",
+        "busquedas_ejecutadas_exactas": "n/a",
+        "control_o_rollup": "CONTROL::R-0052::MODELO_MUESTREO_SOPORTE_POR_RESULTADO",
+        "artefacto_control": "docs/auditorias/controles_requisitos/R-0052.csv",
+        "alcance_o_censo": "PENDIENTE",
+        "comando_o_consulta": "PENDIENTE",
+        "resultado_control": "PENDIENTE",
+        "huella_control_sha256": "PENDIENTE",
+        "accion": "Pendiente de prueba nominal automatizada o revisión manual independiente; conservar CONTROL_DEFINIDO."
+      },
+      "motivo": "Cobertura nominal de métodos y registros retirados; el control permanece PENDIENTE.",
+      "sha256_despues": "a50c80d36d13ef325e19da0769f30577e4c10b755ebc77dafc4008b472362932"
+    }
+  ],
+  "altas_C": [
+    {
+      "tipo": "C_ALTA",
+      "ruta": "data/afirmaciones/15.csv",
+      "identidad": "C-2908",
+      "antes": null,
+      "despues": {
+        "#": "C-2908",
+        "Afirmación": "Williams et al. infirieron la filogenia de la matriz concatenada de 21 genes de la figura 3a mediante inferencia bayesiana bajo CAT+GTR+G4, con recodificación SR4.",
+        "Sujeto": "análisis de la matriz concatenada de 21 genes de Williams et al. 2020, figura 3a",
+        "Predicado": "tiene_metodo*",
+        "Objeto": "inferencia bayesiana bajo CAT+GTR+G4 con recodificación SR4",
+        "Atribución": "expresa",
+        "Fuente": "S10 figura 3a y leyenda (JATS F3; PDF físico p. 34); Methods → Phylogenetics (JATS P31). Fragmento F3: «Bayesian phylogeny of 21 concatenated proteins»; cierre de leyenda F3: «Amino acid data were recoded using the 4-state scheme of Susko and Roger»; S10 Supplementary information → Supplementary Table 11, PDF p. 13, fila 21 genes/125 taxa/CAT+GTR+G4/SR4",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Una sola relación análisis–método: modelo y recodificación califican el procedimiento del panel identificado. No atribuye ese método a todos los análisis del estudio ni añade una PP, un tamaño de muestreo o una raíz a esta proposición.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_archivo_base": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+      "pasajes": [
+        "F3",
+        "P31",
+        "supl_pdf_13"
+      ],
+      "sha256_despues": "bbbe25bbd4113c795d4ff575c9f7f2082a445cf5cf56c6cfe4b5550ea1efb438"
+    },
+    {
+      "tipo": "C_ALTA",
+      "ruta": "data/afirmaciones/15.csv",
+      "identidad": "C-2909",
+      "antes": null,
+      "despues": {
+        "#": "C-2909",
+        "Afirmación": "Williams et al. infirieron la filogenia de la matriz concatenada de 43 genes de la figura 3b mediante inferencia bayesiana bajo CAT+GTR+G4, con recodificación SR4.",
+        "Sujeto": "análisis de la matriz concatenada de 43 genes de Williams et al. 2020, figura 3b",
+        "Predicado": "tiene_metodo*",
+        "Objeto": "inferencia bayesiana bajo CAT+GTR+G4 con recodificación SR4",
+        "Atribución": "expresa",
+        "Fuente": "S10 figura 3b y leyenda (JATS F3; PDF físico p. 34); Methods → Phylogenetics (JATS P31). Fragmento F3: «Bayesian phylogeny of 43 genes»; cierre de leyenda F3: «Amino acid data were recoded using the 4-state scheme of Susko and Roger»; S10 Supplementary information → Supplementary Table 11, PDF p. 13, fila 43 genes/92 taxa/CAT+GTR+G4/SR4",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Una sola relación análisis–método: modelo y recodificación califican el procedimiento del panel identificado. No atribuye ese método a todos los análisis del estudio ni añade una PP, un tamaño de muestreo o una raíz a esta proposición.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_archivo_base": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+      "pasajes": [
+        "F3",
+        "P31",
+        "supl_pdf_13"
+      ],
+      "sha256_despues": "b17f0c9e61572fdced785169b9b711e81590c4da7264423a4d54502e18426d79"
+    }
+  ],
+  "retiradas_C": [
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "identidad": "C-2598",
+      "antes_canon": {
+        "#": "C-2598",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «límite o campo no publicado/localizado» tiene el valor literal «Valores publicados de una prueba de topología.».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite o campo no publicado/localizado: Valores publicados de una prueba de topología.",
+        "Atribución": "sintesis(C-028, C-029, C-030)",
+        "Fuente": "n/a; dependencias canónicas C-028; C-029; C-030; BN-115 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 8:límite o campo no publicado/localizado. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "propuesta_v3_no_integrada": {
+        "#": "C-2598",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «límite o campo no publicado/localizado» tiene el valor literal «Discrepancia numérica entre texto principal y pie de tabla suplementaria 2; no se adjudica un valor único [C-2894; C-2895]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite o campo no publicado/localizado: Discrepancia numérica entre texto principal y pie de tabla suplementaria 2; no se adjudica un valor único [C-2894; C-2895]",
+        "Atribución": "sintesis(C-2894, C-2895)",
+        "Fuente": "n/a; dependencias canónicas C-2894; C-2895",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 8:límite o campo no publicado/localizado. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "despues": {
+        "#": "C-2598",
+        "Afirmación": "La clave C-2598 se conserva como registro de retirada del contenedor histórico de celda; su contenido científico se descompone en C-2894; C-2895.",
+        "Sujeto": "C-2598",
+        "Predicado": "tiene_estado*",
+        "Objeto": "registro retirado por sucesión a C-2894; C-2895",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Retirada editorial autorizada: una celda no implica una sola proposición. Original canónico íntegro, huella y propuesta V3 rechazada conservados por separado en docs/auditorias/ADENDA_AUTOR_S10_V3_2026-09-27.json, historial_canónico. La propuesta V3 nunca se materializó; no se presenta como versión canónica. La fuerza sólo expresa certeza del registro documental, no de las sustitutas.",
+        "Resolución": "resuelta",
+        "Vigencia": "superada"
+      },
+      "sha256_antes_canon": "e1efedfc419bcefb289a764b67b5b26a5959d6586761d558b3db4c8ce458b4d9",
+      "sha256_archivo_base": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+      "filas_sustitutas": [
+        "C-2894",
+        "C-2895"
+      ],
+      "sha256_despues": "58724a940f388ac3156d2c363348c631e6a9c4c51793df69d02c56a69fb4e6a1"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "identidad": "C-2601",
+      "antes_canon": {
+        "#": "C-2601",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «límite o campo no publicado/localizado» tiene el valor literal «La conclusión queda condicionada al modelo indicado.».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite o campo no publicado/localizado: La conclusión queda condicionada al modelo indicado.",
+        "Atribución": "sintesis(C-029, C-028, C-031)",
+        "Fuente": "n/a; dependencias canónicas C-029; C-028; C-031; BN-115 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 9:límite o campo no publicado/localizado. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "propuesta_v3_no_integrada": {
+        "#": "C-2601",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «límite o campo no publicado/localizado» tiene el valor literal «Discrepancia numérica entre P10 y tabla suplementaria 11; el rechazo queda condicionado al modelo y no se adjudica un valor AU único [C-031; C-2893; C-2896]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite o campo no publicado/localizado: Discrepancia numérica entre P10 y tabla suplementaria 11; el rechazo queda condicionado al modelo y no se adjudica un valor AU único [C-031; C-2893; C-2896]",
+        "Atribución": "sintesis(C-031, C-2893, C-2896)",
+        "Fuente": "n/a; dependencias canónicas C-031; C-2893; C-2896",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 9:límite o campo no publicado/localizado. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "despues": {
+        "#": "C-2601",
+        "Afirmación": "La clave C-2601 se conserva como registro de retirada del contenedor histórico de celda; su contenido científico se descompone en C-031; C-2893; C-2896.",
+        "Sujeto": "C-2601",
+        "Predicado": "tiene_estado*",
+        "Objeto": "registro retirado por sucesión a C-031; C-2893; C-2896",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Retirada editorial autorizada: una celda no implica una sola proposición. Original canónico íntegro, huella y propuesta V3 rechazada conservados por separado en docs/auditorias/ADENDA_AUTOR_S10_V3_2026-09-27.json, historial_canónico. La propuesta V3 nunca se materializó; no se presenta como versión canónica. La fuerza sólo expresa certeza del registro documental, no de las sustitutas.",
+        "Resolución": "resuelta",
+        "Vigencia": "superada"
+      },
+      "sha256_antes_canon": "07a4cdebdc7a6af57948e8018f20f4ce0322eef1ae4240a6fa4455239b5c327d",
+      "sha256_archivo_base": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+      "filas_sustitutas": [
+        "C-031",
+        "C-2893",
+        "C-2896"
+      ],
+      "sha256_despues": "0521257c8e3503465d3cafe96419206c705db32419935bcc56d618c9c61dcac6"
+    },
+    {
+      "ruta": "data/afirmaciones/15.csv",
+      "identidad": "C-2612",
+      "antes_canon": {
+        "#": "C-2612",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «modelo» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-435]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "modelo: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-435]",
+        "Atribución": "sintesis(C-034, C-035, C-036)",
+        "Fuente": "n/a; dependencias canónicas C-034; C-035; C-036; BN-435; BN-115 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 12:modelo. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "propuesta_v3_no_integrada": {
+        "#": "C-2612",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «modelo» tiene el valor literal «CAT+GTR+G4 con recodificación SR4 en las matrices de 21 y 43 genes [C-2890; C-035]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "modelo: CAT+GTR+G4 con recodificación SR4 en las matrices de 21 y 43 genes [C-2890; C-035]",
+        "Atribución": "sintesis(C-2890, C-035)",
+        "Fuente": "n/a; dependencias canónicas C-2890; C-035",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 12:modelo. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "despues": {
+        "#": "C-2612",
+        "Afirmación": "La clave C-2612 se conserva como registro de retirada del contenedor histórico de celda; su contenido científico se descompone en C-2908; C-2909.",
+        "Sujeto": "C-2612",
+        "Predicado": "tiene_estado*",
+        "Objeto": "registro retirado por sucesión a C-2908; C-2909",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Retirada editorial autorizada: una celda no implica una sola proposición. Original canónico íntegro, huella y propuesta V3 rechazada conservados por separado en docs/auditorias/ADENDA_AUTOR_S10_V3_2026-09-27.json, historial_canónico. La propuesta V3 nunca se materializó; no se presenta como versión canónica. La fuerza sólo expresa certeza del registro documental, no de las sustitutas.",
+        "Resolución": "resuelta",
+        "Vigencia": "superada"
+      },
+      "sha256_antes_canon": "9194f6d35bf146ed001c502cb7919f63bbffd577722b57449c25a1e14df66054",
+      "sha256_archivo_base": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+      "filas_sustitutas": [
+        "C-2908",
+        "C-2909"
+      ],
+      "sha256_despues": "93cd1aba9c592c9189b3298703d4e6cd9a5ae5f21d9c6b9e22a723055c24ca15"
+    }
+  ],
+  "cambios_mapeos": [
+    {
+      "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|8|límite o campo no publicado/localizado",
+      "antes_v3": {
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "8",
+        "columna": "límite o campo no publicado/localizado",
+        "contenido_sha256": "5d741b3cb4678e2f3e4e8233d13426d83341e2fee68f1c6656680f27bcb7e773",
+        "contenido": "Discrepancia numérica entre texto principal y pie de tabla suplementaria 2; no se adjudica un valor único [C-2894; C-2895]",
+        "afirmaciones": "C-2894; C-2895; C-2598",
+        "base_semantica": "cita_en_celda+manifiesto_explicito",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+      },
+      "despues": {
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "8",
+        "columna": "límite o campo no publicado/localizado",
+        "contenido_sha256": "5d741b3cb4678e2f3e4e8233d13426d83341e2fee68f1c6656680f27bcb7e773",
+        "contenido": "Discrepancia numérica entre texto principal y pie de tabla suplementaria 2; no se adjudica un valor único [C-2894; C-2895]",
+        "afirmaciones": "C-2894; C-2895",
+        "base_semantica": "cita_en_celda+sucesion_documental",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Corrección autoral: enlaces a proposiciones atómicas explícitas; una fila de registro retirada no es soporte científico. Pendiente segunda revisión ajena del delta."
+      },
+      "sha256_despues": "db1255a65e9f35387d7a297a3ffd1c142f8db542667258c640da3bc5fd4640ab"
+    },
+    {
+      "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|9|límite o campo no publicado/localizado",
+      "antes_v3": {
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "9",
+        "columna": "límite o campo no publicado/localizado",
+        "contenido_sha256": "848485a0a304359d2e79cdc56d2526aa929c5d506e55c496221a8c4c3b2ec596",
+        "contenido": "Discrepancia numérica entre P10 y tabla suplementaria 11; el rechazo queda condicionado al modelo y no se adjudica un valor AU único [C-031; C-2893; C-2896]",
+        "afirmaciones": "C-031; C-2893; C-2896; C-2601",
+        "base_semantica": "cita_en_celda+manifiesto_explicito",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+      },
+      "despues": {
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "9",
+        "columna": "límite o campo no publicado/localizado",
+        "contenido_sha256": "848485a0a304359d2e79cdc56d2526aa929c5d506e55c496221a8c4c3b2ec596",
+        "contenido": "Discrepancia numérica entre P10 y tabla suplementaria 11; el rechazo queda condicionado al modelo y no se adjudica un valor AU único [C-031; C-2893; C-2896]",
+        "afirmaciones": "C-031; C-2893; C-2896",
+        "base_semantica": "cita_en_celda+sucesion_documental",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Corrección autoral: enlaces a proposiciones atómicas explícitas; una fila de registro retirada no es soporte científico. Pendiente segunda revisión ajena del delta."
+      },
+      "sha256_despues": "ea223abc0c4b753ed39d6654731859921240a05a3d59a648de54ed23c352cd8d"
+    },
+    {
+      "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|análisis",
+      "antes_v3": {
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "12",
+        "columna": "análisis",
+        "contenido_sha256": "7da77ce395a36a29b5a4464c1c8d9f5fb0be18d9c8bf877ee54742d61da4afc2",
+        "contenido": "inferencia bayesiana de matrices concatenadas recodificadas con SR4, figura 3a y 3b",
+        "afirmaciones": "C-2890; C-035",
+        "base_semantica": "Afirmación+Objeto+Motivo",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Asignación autoral propuesta en el expediente S10 v3; requiere segunda revisión nominal de la celda y sus dependencias. La etiqueta REVISADA existente no equivale a un dictamen independiente de esta propuesta."
+      },
+      "despues": {
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "12",
+        "columna": "análisis",
+        "contenido_sha256": "0d277fbb7a93a9af9c8ad71c5c50d94fdf022cef0f326219e1f5a927a7547d2a",
+        "contenido": "inferencia bayesiana de matrices concatenadas recodificadas con SR4, figura 3a y 3b [C-2908; C-2909]",
+        "afirmaciones": "C-2908; C-2909",
+        "base_semantica": "cita_en_celda+manifiesto_explicito",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Corrección autoral: enlaces a proposiciones atómicas explícitas; una fila de registro retirada no es soporte científico. Pendiente segunda revisión ajena del delta."
+      },
+      "sha256_despues": "93c58cc8314f02023687a638a1bcdc6a95fe49c1bb40ce24b5b11ae5d4acdad6"
+    },
+    {
+      "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "identidad": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv|12|modelo",
+      "antes_v3": {
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "12",
+        "columna": "modelo",
+        "contenido_sha256": "8de02bb07657b9455fcb01cdc2c016db1d7741ca3b72ce75ee3acb4df7f05ae8",
+        "contenido": "CAT+GTR+G4 con recodificación SR4 en las matrices de 21 y 43 genes [C-2890; C-035]",
+        "afirmaciones": "C-2890; C-035; C-2612",
+        "base_semantica": "cita_en_celda+manifiesto_explicito",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+      },
+      "despues": {
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "12",
+        "columna": "modelo",
+        "contenido_sha256": "8435265ea22e2f6a7e87c664119304d68739b8efa8985ebca8f640a539bb5458",
+        "contenido": "CAT+GTR+G4 con recodificación SR4 en las matrices de 21 y 43 genes [C-2908; C-2909]",
+        "afirmaciones": "C-2908; C-2909",
+        "base_semantica": "cita_en_celda+manifiesto_explicito",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Corrección autoral: enlaces a proposiciones atómicas explícitas; una fila de registro retirada no es soporte científico. Pendiente segunda revisión ajena del delta."
+      },
+      "sha256_despues": "77281c2202071e7420ba407b96a55edce7b730b4b41395e5c1f2fbd5d17f4727"
+    }
+  ],
+  "cambios_correcciones": [
+    {
+      "antes_v3": {
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "12",
+        "columna": "modelo",
+        "claim_id": "C-2612",
+        "contenido_previo_sha256": "6c9826c9ff3ac0e7e396e06c0fd6e414fc8c62ff3e68f7e397c7a3f811b94be9",
+        "contenido_previo": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-435]",
+        "contenido_corregido_sha256": "8de02bb07657b9455fcb01cdc2c016db1d7741ca3b72ce75ee3acb4df7f05ae8",
+        "contenido_corregido": "CAT+GTR+G4 con recodificación SR4 en las matrices de 21 y 43 genes [C-2890; C-035]",
+        "autor_correccion": "/root",
+        "evidencia_correccion": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json"
+      },
+      "despues": {
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "12",
+        "columna": "modelo",
+        "claim_id": "C-2612",
+        "contenido_previo_sha256": "6c9826c9ff3ac0e7e396e06c0fd6e414fc8c62ff3e68f7e397c7a3f811b94be9",
+        "contenido_previo": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-435]",
+        "contenido_corregido_sha256": "8435265ea22e2f6a7e87c664119304d68739b8efa8985ebca8f640a539bb5458",
+        "contenido_corregido": "CAT+GTR+G4 con recodificación SR4 en las matrices de 21 y 43 genes [C-2908; C-2909]",
+        "autor_correccion": "/root",
+        "evidencia_correccion": "docs/auditorias/EVIDENCIA_AUTOR_ADENDA_S10_V3_2026-09-27.json"
+      }
+    }
+  ],
+  "cambios_disposiciones": [
+    {
+      "antes_v3": {
+        "claim_id": "C-2612",
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "12",
+        "columna": "modelo",
+        "bn": "BN-435",
+        "sha256_residual": "00e637090a3850a23b459b117ec1d005c15ed319849c6731e9658036ad6373bf",
+        "contenido_previo": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-435]",
+        "sha256_previo": "6c9826c9ff3ac0e7e396e06c0fd6e414fc8c62ff3e68f7e397c7a3f811b94be9",
+        "contenido_nuevo": "CAT+GTR+G4 con recodificación SR4 en las matrices de 21 y 43 genes [C-2890; C-035]",
+        "sha256_nuevo": "8de02bb07657b9455fcb01cdc2c016db1d7741ca3b72ce75ee3acb4df7f05ae8",
+        "autor": "/root",
+        "fecha_utc": "2026-09-27T16:14:28Z",
+        "componentes": [
+          "Modelo CAT+GTR+G4 con SR4 para la matriz de 21 genes",
+          "Modelo CAT+GTR+G4 con SR4 para la matriz de 43 genes"
+        ],
+        "limites_pendientes": "Sin componente pendiente en el modelo de los paneles 3a/3b aquí identificados. No se extiende el modelo a cada análisis alternativo del suplemento; no se identifica 125 como muestreo de ambos paneles.",
+        "afirmaciones_soporte": {
+          "C-2890": "3f4fa680dc1f334c939791504619cdf3968a0c3345eae156709e8ae033aa0211",
+          "C-035": "820e53114cc9d7166991382c61917de1ec0cae542a09d03cf6e65e61c51b49dc"
+        },
+        "artefactos_soporte": {
+          "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.xml": "7e6d524b255fe17298149e1f0295b5350413ae68b5f6242f44f3014101cb5c98",
+          "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life - suplemento.pdf": "dfe47e4d3e8a1fb086db29ae6f423cf92d55037ef411f77bc4fa84cb4d01d6c5"
+        },
+        "evidencia_autor": {
+          "ruta": "docs/auditorias/EVIDENCIA_AUTOR_S10_C028_C036_V3_2026-09-27.json",
+          "sha256": "f9a96146662a8550dc619c23ef08a46563dbfabecb1073c84bc371071bee392f"
+        },
+        "revision_independiente": null,
+        "identidad_fila": {
+          "estudio": "Williams et al. 2020"
+        }
+      },
+      "despues": {
+        "claim_id": "C-2612",
+        "csv_path": "data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv",
+        "fila": "12",
+        "columna": "modelo",
+        "bn": "BN-435",
+        "sha256_residual": "00e637090a3850a23b459b117ec1d005c15ed319849c6731e9658036ad6373bf",
+        "contenido_previo": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-435]",
+        "sha256_previo": "6c9826c9ff3ac0e7e396e06c0fd6e414fc8c62ff3e68f7e397c7a3f811b94be9",
+        "contenido_nuevo": "CAT+GTR+G4 con recodificación SR4 en las matrices de 21 y 43 genes [C-2908; C-2909]",
+        "sha256_nuevo": "8435265ea22e2f6a7e87c664119304d68739b8efa8985ebca8f640a539bb5458",
+        "autor": "/root",
+        "fecha_utc": "2026-09-27T16:43:40Z",
+        "componentes": [
+          "Modelo CAT+GTR+G4 con SR4 mediante inferencia bayesiana para la matriz de 21 genes (figura 3a)",
+          "Modelo CAT+GTR+G4 con SR4 mediante inferencia bayesiana para la matriz de 43 genes (figura 3b)"
+        ],
+        "limites_pendientes": "Sin componente pendiente en el modelo de los paneles 3a/3b aquí identificados. No se extiende el modelo a cada análisis alternativo del suplemento; no se identifica 125 como muestreo de ambos paneles.",
+        "afirmaciones_soporte": {
+          "C-2908": "bbbe25bbd4113c795d4ff575c9f7f2082a445cf5cf56c6cfe4b5550ea1efb438",
+          "C-2909": "b17f0c9e61572fdced785169b9b711e81590c4da7264423a4d54502e18426d79"
+        },
+        "artefactos_soporte": {
+          "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.xml": "7e6d524b255fe17298149e1f0295b5350413ae68b5f6242f44f3014101cb5c98",
+          "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life - suplemento.pdf": "dfe47e4d3e8a1fb086db29ae6f423cf92d55037ef411f77bc4fa84cb4d01d6c5"
+        },
+        "evidencia_autor": {
+          "ruta": "docs/auditorias/EVIDENCIA_AUTOR_ADENDA_S10_V3_2026-09-27.json",
+          "sha256": "a8e6aa8f6bd1f33ff7d98605b56bf49ec3534be804480ee29f654c198a2d4438"
+        },
+        "revision_independiente": null,
+        "identidad_fila": {
+          "estudio": "Williams et al. 2020"
+        }
+      }
+    }
+  ],
+  "sucesiones_propuestas": [
+    {
+      "fila_retirada": "C-2598",
+      "filas_sustitutas": "C-2894; C-2895",
+      "motivo": "Descomposición del contenedor de celda; original y propuesta rechazada separados en docs/auditorias/ADENDA_AUTOR_S10_V3_2026-09-27.json, historial_canónico. Conserva todas las posiciones y límites.",
+      "fecha": null
+    },
+    {
+      "fila_retirada": "C-2601",
+      "filas_sustitutas": "C-031; C-2893; C-2896",
+      "motivo": "Descomposición del contenedor de celda; original y propuesta rechazada separados en docs/auditorias/ADENDA_AUTOR_S10_V3_2026-09-27.json, historial_canónico. Conserva todas las posiciones y límites.",
+      "fecha": null
+    },
+    {
+      "fila_retirada": "C-2612",
+      "filas_sustitutas": "C-2908; C-2909",
+      "motivo": "Descomposición del contenedor de celda; original y propuesta rechazada separados en docs/auditorias/ADENDA_AUTOR_S10_V3_2026-09-27.json, historial_canónico. Conserva todas las posiciones y límites.",
+      "fecha": null
+    }
+  ],
+  "historial_canónico": [
+    {
+      "identidad": "C-2598",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_archivo": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+      "fila_original_integra": {
+        "#": "C-2598",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «límite o campo no publicado/localizado» tiene el valor literal «Valores publicados de una prueba de topología.».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite o campo no publicado/localizado: Valores publicados de una prueba de topología.",
+        "Atribución": "sintesis(C-028, C-029, C-030)",
+        "Fuente": "n/a; dependencias canónicas C-028; C-029; C-030; BN-115 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 8:límite o campo no publicado/localizado. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila_original": "e1efedfc419bcefb289a764b67b5b26a5959d6586761d558b3db4c8ce458b4d9",
+      "propuesta_v3_rechazada_nunca_canonica": {
+        "#": "C-2598",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «límite o campo no publicado/localizado» tiene el valor literal «Discrepancia numérica entre texto principal y pie de tabla suplementaria 2; no se adjudica un valor único [C-2894; C-2895]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite o campo no publicado/localizado: Discrepancia numérica entre texto principal y pie de tabla suplementaria 2; no se adjudica un valor único [C-2894; C-2895]",
+        "Atribución": "sintesis(C-2894, C-2895)",
+        "Fuente": "n/a; dependencias canónicas C-2894; C-2895",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 8:límite o campo no publicado/localizado. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_propuesta_rechazada": "322624ad4472ccc392912874794ead341b68fc17fcd72cf1dd12d6ed62fc0a30",
+      "fecha_retirada": null
+    },
+    {
+      "identidad": "C-2601",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_archivo": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+      "fila_original_integra": {
+        "#": "C-2601",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «límite o campo no publicado/localizado» tiene el valor literal «La conclusión queda condicionada al modelo indicado.».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite o campo no publicado/localizado: La conclusión queda condicionada al modelo indicado.",
+        "Atribución": "sintesis(C-029, C-028, C-031)",
+        "Fuente": "n/a; dependencias canónicas C-029; C-028; C-031; BN-115 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 9:límite o campo no publicado/localizado. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila_original": "07a4cdebdc7a6af57948e8018f20f4ce0322eef1ae4240a6fa4455239b5c327d",
+      "propuesta_v3_rechazada_nunca_canonica": {
+        "#": "C-2601",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «límite o campo no publicado/localizado» tiene el valor literal «Discrepancia numérica entre P10 y tabla suplementaria 11; el rechazo queda condicionado al modelo y no se adjudica un valor AU único [C-031; C-2893; C-2896]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "límite o campo no publicado/localizado: Discrepancia numérica entre P10 y tabla suplementaria 11; el rechazo queda condicionado al modelo y no se adjudica un valor AU único [C-031; C-2893; C-2896]",
+        "Atribución": "sintesis(C-031, C-2893, C-2896)",
+        "Fuente": "n/a; dependencias canónicas C-031; C-2893; C-2896",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 9:límite o campo no publicado/localizado. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_propuesta_rechazada": "be54fcf9a9b5f748b09f2aa7f0b326d94f26c6381e1145fd8d08a050316b0f7c",
+      "fecha_retirada": null
+    },
+    {
+      "identidad": "C-2612",
+      "ruta": "data/afirmaciones/15.csv",
+      "sha256_archivo": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac",
+      "fila_original_integra": {
+        "#": "C-2612",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «modelo» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-435]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "modelo: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-435]",
+        "Atribución": "sintesis(C-034, C-035, C-036)",
+        "Fuente": "n/a; dependencias canónicas C-034; C-035; C-036; BN-435; BN-115 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 12:modelo. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_fila_original": "9194f6d35bf146ed001c502cb7919f63bbffd577722b57449c25a1e14df66054",
+      "propuesta_v3_rechazada_nunca_canonica": {
+        "#": "C-2612",
+        "Afirmación": "Para estudio «Williams et al. 2020», el campo «modelo» tiene el valor literal «CAT+GTR+G4 con recodificación SR4 en las matrices de 21 y 43 genes [C-2890; C-035]».",
+        "Sujeto": "estudio «Williams et al. 2020»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "modelo: CAT+GTR+G4 con recodificación SR4 en las matrices de 21 y 43 genes [C-2890; C-035]",
+        "Atribución": "sintesis(C-2890, C-035)",
+        "Fuente": "n/a; dependencias canónicas C-2890; C-035",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/02/table-01-2-1-2-por-que-el-modelo-cambia-el-arbol.csv:fila 12:modelo. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_propuesta_rechazada": "9db1de01f5f9821400442c6f09148173f4d64f94ba50820e90c237de847cc5eb",
+      "fecha_retirada": null
+    }
+  ],
+  "limites": [
+    "No se altera ninguna fila canónica ni el CSV de sucesiones con esta propuesta.",
+    "Los tres estados de celda de V3 se conservan como propuestas rechazadas nunca integradas; no se presentan como historia canónica.",
+    "Las siete disposiciones conformes de V3 conservan exactamente contenido, fecha, evidencia y soportes; sus firmas no se transfieren a objetos modificados.",
+    "El constructor f0aca797 no respeta retiradas; su adaptación técnica requiere revisión independiente antes de integrar.",
+    "No se reescriben objetivos históricos rechazados ni consultas BN. La sucesión es documental, no una aprobación científica.",
+    "C-031 ya es una proposición atómica: se conserva como apoyo de la sucesión C-2601, al igual que el precedente C-681 reutiliza apoyos existentes; no se reutiliza ninguna clave retirada."
+  ],
+  "evidencia_autor": {
+    "ruta": "docs/auditorias/EVIDENCIA_AUTOR_ADENDA_S10_V3_2026-09-27.json",
+    "sha256": "a8e6aa8f6bd1f33ff7d98605b56bf49ec3534be804480ee29f654c198a2d4438"
+  }
+}

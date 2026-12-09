@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "tipo": "FE_DE_ERRATAS_ADITIVA_NO_CAMBIA_FILAS_NI_DICTAMEN",
+  "revisor": "/root/revision_residuales/candidatos_editoriales",
+  "fecha_errata_utc": "2026-09-27T18:05:49Z",
+  "original": {
+    "ruta": "docs/auditorias/revision_independiente_tres_glosas_perkinsela_2026-09-27.json",
+    "sha256": "76459421e684f2fa9a98eb18fa3ce97ee7430510d80d124399c4d93be5a30e7c"
+  },
+  "error": "Las claves sha256_fila_sin_lf y sha256_target_sin_lf del original se nombraron incorrectamente: sus valores son hashes JSON compacto Unicode ordenado CON LF final.",
+  "correccion": "Interpretar esos seis valores como *_con_lf. Se ofrecen ambos algoritmos calculados sobre los mismos objetos exactos para desambiguar. El original queda intacto; no se cambia la evidencia, filas, targets, fecha del dictamen nominal o alcance.",
+  "contrato_consumidor": "Validar estrictamente CON LF para los hashes declarados del operativo 764594 y de la propuesta 7315. Los valores sin LF sólo documentan la diferencia; no autorizan fallback ni aceptar indistintamente ambas convenciones.",
+  "serializacion": {
+    "comun": "json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode('utf-8')",
+    "con_lf": "SHA256(serializacion_comun + b'\\n')",
+    "sin_lf": "SHA256(serializacion_comun)"
+  },
+  "objetos": [
+    {
+      "claim_id": "C-2705",
+      "fila_sha256_con_lf": "d7356c3a0de456880a89850a81ab3ff95c81c061635c2efd61139298233d949c",
+      "fila_sha256_sin_lf": "e5305e046a8f38f0308f03892370d127d1cfc3c91554d668c1db392a4a50a510",
+      "target_sha256_con_lf": "451fbd46e89873bc1968e4247e099b1387dbb9b851168cef99776be7e9836705",
+      "target_sha256_sin_lf": "ef567aff0d37bc7a9177967c2aadc73b08b4c122795f25f2bc33933a1db0e04a",
+      "errata": "Las claves del operativo anterior dicen sin_lf pero contienen hashes con LF; no se altera el original."
+    },
+    {
+      "claim_id": "C-2706",
+      "fila_sha256_con_lf": "709beaa5d5e882a80d332afced2ab5d87cec0c3a47ef3cd3579f8b84e12ca645",
+      "fila_sha256_sin_lf": "8f7ff52b1e94fbaecf4c0ff61ae3ec4ca88e25d5e0e81e8e55ec5078d7e69fd1",
+      "target_sha256_con_lf": "92350d6190ecab0a86b723a4c6f20711e8b851b6ae649b8acd78613ea4cecf42",
+      "target_sha256_sin_lf": "b728d6e9baad501de9279b680d8c2bd6f71e8f0be7044c068ace86719a53fe31",
+      "errata": "Las claves del operativo anterior dicen sin_lf pero contienen hashes con LF; no se altera el original."
+    },
+    {
+      "claim_id": "C-2707",
+      "fila_sha256_con_lf": "60c5dea1fd728504c910de1601a6977a0ef4eb9ba3ce6add833e98962ee607b0",
+      "fila_sha256_sin_lf": "a1a0f884cd5da3d565c5fc1b66bb1f2afd046644952eb3eab2581a526edd0975",
+      "target_sha256_con_lf": "45a318510c9392a8439eb00e0d489d90b7a9a265499182cc225b639926d8b840",
+      "target_sha256_sin_lf": "3a36e189150b39a7ecb5514fcd2edad29f500a19c4ed37472232504d27476782",
+      "errata": "Las claves del operativo anterior dicen sin_lf pero contienen hashes con LF; no se altera el original."
+    }
+  ]
+}

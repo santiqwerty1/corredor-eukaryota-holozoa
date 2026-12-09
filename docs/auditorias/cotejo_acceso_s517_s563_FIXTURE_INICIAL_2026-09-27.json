@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "revisor": "/root/verificacion_fuentes_nuevas",
+  "inicio_utc": "2026-09-27T17:36:38Z",
+  "fin_utc": "2026-09-27T17:36:38Z",
+  "propuesta_sha256": "1e0e49844322d23d3fa7ad1749177fdf5d8a08d990c6c62012ceeaa16893fd4d",
+  "fixture_sha256": "6644f9d546ad9242e57de5a886dbfcf978f8f92c6f07ab20aa9db639a2e1fe9a",
+  "entradas_sha256": {
+    "docs/auditorias/PROPUESTA_AUTOR_ACCESO_S517_S563_2026-09-27.json": "1e0e49844322d23d3fa7ad1749177fdf5d8a08d990c6c62012ceeaa16893fd4d",
+    "docs/auditorias/PROPUESTA_REPARACION_C1664_C1642_C1121_V4_2026-09-27.json": "f617976321c0cc1d784812d57d7d08ff533c178e65ddea1877cdfe434126b7d4",
+    "docs/auditorias/PROPUESTA_AUTOR_6_CELDAS_S240_S352_V2_2026-09-27.json": "96d36be9adeed056a5c5f6da54321101b2dc25e7ae1bc28cb9258dae0b3e8bfa",
+    "docs/auditorias/integracion_fuentes_s10_s352_s517_s563_2026-09-27.json": "61cf9a8e661ec590fdd293e6c38e74f3602f6835bbbbd135a4f6dd094e3d7132",
+    "data/apendices/A_fuentes.csv": "3ca7177ccf58befcce10dbcf208da1385c4d53e5af130925e2788f9ecdabb6d8",
+    "exports/acceso_fuentes.csv": "8dc16c54c1e44e6b126efec71517c6756246233d0c1c4dd1176d914bc1229959",
+    "fuentes/S517 [2016] Independent origins of parasitism in Animalia - copia de autores.pdf": "61955ee69452e0303df9d90382515529529cefeb3513141d485f926711d5a247",
+    "fuentes/S563 [2016] Kinetoplastid Phylogenomics Reveals the Evolutionary Innovations Associated with the Origins of Parasitism.xml": "bef0178c91ff7ad19da896857bb861fc1dc2bf60ce02da5a99b7febc2df29094"
+  },
+  "artefactos": {
+    "fuentes/S517 [2016] Independent origins of parasitism in Animalia - copia de autores.pdf": {
+      "sha256": "61955ee69452e0303df9d90382515529529cefeb3513141d485f926711d5a247",
+      "bytes": 363273
+    },
+    "fuentes/S563 [2016] Kinetoplastid Phylogenomics Reveals the Evolutionary Innovations Associated with the Origins of Parasitism.xml": {
+      "sha256": "bef0178c91ff7ad19da896857bb861fc1dc2bf60ce02da5a99b7febc2df29094",
+      "bytes": 132768
+    }
+  },
+  "filas_despues_sha256_con_LF": {
+    "S517": "e1e498060485e5e5f2bacad390cc89d8330c928ca5126862957f5b521a292673",
+    "S563": "3fb83661dff70cf4b8cf70bebeb1b41a9ee22fe2d9966f6cf527c60a286a5351"
+  },
+  "A517_sha256_con_LF": "c9d474307debf37ae0a59ab95907e5ced2d598749af0f0fa0b8eadb6904d8c78",
+  "A563_prospectiva_sha256_con_LF": "a4dbf70df8748f1363d8a771710b630e74507146b17e1c18f897fb66ee394638",
+  "identidades_locales": {
+    "S517": {
+      "localizador": "PDF p.1, título/byline/cita/marca de descarga y pie; inspección visual de agente complementaria",
+      "sha256_texto_extraido_p1": "145a14338f36c365e262704aff1fc55357557759f479047181b945691ed7cdf9",
+      "paginas": 5,
+      "autores": [
+        "Sara B. Weinstein",
+        "Armand M. Kuris"
+      ],
+      "doi": "10.1098/rsbl.2016.0324",
+      "anyo": "2016",
+      "marca_descarga_historica": "2016-08-30",
+      "limite": "No consulta nueva al editor ni comprobación universal de correcciones; fecha local no se obtiene de PDF metadata."
+    },
+    "S563": {
+      "localizador": "JATS front/article-meta: title-group, contrib-group, article-id, pub-date, permissions/license; body/back presentes",
+      "sha256_article_meta_ET_unicode": "5369c34e43fe7d1a58d383d021f9f0e5f832fe30aa120bdc1ac3e1dbd5dd9f08",
+      "autores": [
+        "JacksonAndrew P",
+        "OttoThomas D",
+        "AslettMartin",
+        "ArmstrongStuart D",
+        "BringaudFrederic",
+        "SchlachtAlexander",
+        "HartleyCatherine",
+        "SandersMandy",
+        "WastlingJonathan M",
+        "DacksJoel B",
+        "Acosta-SerranoAlvaro",
+        "FieldMark C",
+        "GingerMichael L",
+        "BerrimanMatthew"
+      ],
+      "doi": "10.1016/j.cub.2015.11.055",
+      "fecha_publicacion": "2016-01-25",
+      "licencia": "This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).",
+      "limite": "Metadatos de estado locales no demuestran ausencia universal de correcciones; no se reconsulta Europe PMC."
+    }
+  },
+  "comprobaciones": [
+    {
+      "id": "propuesta_fija",
+      "pass": true
+    },
+    {
+      "id": "solo_dos_fuentes",
+      "pass": true
+    },
+    {
+      "id": "527_fuentes_acceso_unicas",
+      "pass": true
+    },
+    {
+      "id": "antes517_integro",
+      "pass": true
+    },
+    {
+      "id": "alta563_no_preexistente",
+      "pass": true
+    },
+    {
+      "id": "526_otras_no_son_delta",
+      "pass": true
+    },
+    {
+      "id": "S517_hash_archivo",
+      "pass": true
+    },
+    {
+      "id": "S517_fecha_actual_documental",
+      "pass": true
+    },
+    {
+      "id": "S517_impactos_solo_placeholders",
+      "pass": true
+    },
+    {
+      "id": "S517_integracion_mismos_bytes",
+      "pass": true
+    },
+    {
+      "id": "517_titulo_pdf",
+      "pass": true
+    },
+    {
+      "id": "517_autores_pdf",
+      "pass": true
+    },
+    {
+      "id": "517_doi_y_anyo_pdf",
+      "pass": true
+    },
+    {
+      "id": "517_cinco_paginas",
+      "pass": true
+    },
+    {
+      "id": "517_marca_antigua_distinta",
+      "pass": true
+    },
+    {
+      "id": "517_coincide_A",
+      "pass": true
+    },
+    {
+      "id": "517_procedencia_anterior",
+      "pass": true
+    },
+    {
+      "id": "517_no_afirma_editor_desbloqueado",
+      "pass": true
+    },
+    {
+      "id": "S563_hash_archivo",
+      "pass": true
+    },
+    {
+      "id": "S563_fecha_actual_documental",
+      "pass": true
+    },
+    {
+      "id": "S563_impactos_solo_placeholders",
+      "pass": true
+    },
+    {
+      "id": "S563_integracion_mismos_bytes",
+      "pass": true
+    },
+    {
+      "id": "563_titulo_doi",
+      "pass": true
+    },
+    {
+      "id": "563_fecha_publicacion",
+      "pass": true
+    },
+    {
+      "id": "563_autores14",
+      "pass": true
+    },
+    {
+      "id": "563_pmci_y_cuerpo",
+      "pass": false
+    },
+    {
+      "id": "563_licencia_nominal",
+      "pass": true
+    },
+    {
+      "id": "563_coincide_A_prospectiva",
+      "pass": true
+    },
+    {
+      "id": "563_url_archivo_xml_no_pdf",
+      "pass": true
+    },
+    {
+      "id": "563_antecedente_fecha",
+      "pass": true
+    },
+    {
+      "id": "entradas_releidas_estables",
+      "pass": true
+    }
+  ],
+  "fallos": [
+    {
+      "id": "563_pmci_y_cuerpo",
+      "pass": false
+    }
+  ],
+  "ciencia_adjudicada": false,
+  "integracion_ejecutada": false,
+  "impactos_computados": false
+}

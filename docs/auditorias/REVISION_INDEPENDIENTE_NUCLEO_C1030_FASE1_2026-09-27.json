@@ -1,0 +1,248 @@
+{
+  "fecha_utc": "2026-09-27T18:39:30Z",
+  "propuesta_sha256": "d333f9c29e33e57bb053eda3fa7eb085e2987582296dc736de1168e0d70ee329",
+  "filas": {
+    "C-2911": {
+      "sha256": "a6002bb800c654e82fa0c99a4c69856352a79c9cae973ac644c8a95a01251958",
+      "literal": {
+        "#": "C-2911",
+        "Afirmación": "Alves y colaboradores publicaron longitudes de 810–833 kbp para los cinco genomas de Kinetoplastibacterium secuenciados en su estudio.",
+        "Sujeto": "conjunto de cinco genomas de Kinetoplastibacterium secuenciados por Alves et al. 2013",
+        "Predicado": "tiene_longitud_ensamblada*",
+        "Objeto": "810–833 kbp en el conjunto de cinco genomas",
+        "Atribución": "expresa",
+        "Fuente": "S237 §Results and Discussion → Overall Genomic Content, segundo párrafo: «being between 810 and 833 kbp in length»; S237 §Materials and Methods → Genome Sequencing and Analysis, and Gene Calling and Annotation, primer párrafo",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "tiene_longitud_ensamblada* relaciona ensamblajes identificados con su longitud publicada; aquí el intervalo corresponde al conjunto de cinco, no a una medida individual. Roche 454, Newbler 2.3 y cierre mediante PCR de largo alcance, secuenciación capilar y cierre manual reconstruyeron las secuencias. No se convierte la unidad publicada ni se identifica longitud ensamblada con una medición citométrica.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    "C-2912": {
+      "sha256": "6f43038fcb05af916e71684333bfe640106c422bf052656d8fafa63915b2451d",
+      "literal": {
+        "#": "C-2912",
+        "Afirmación": "Maurya y colaboradores interpretan una pérdida de casi todo el divisoma en los Kinetoplastibacteria de su análisis.",
+        "Sujeto": "Kinetoplastibacteria incluidos en el análisis genómico de Maurya et al. 2025",
+        "Predicado": "pierde_rasgo",
+        "Objeto": "casi todo el divisoma según la interpretación comparativa de Maurya et al. 2025",
+        "Atribución": "expresa",
+        "Fuente": "S239 §DISCUSSION → Gene losses in Kinetoplastibacteria imply loss of autonomous division capacity, primer párrafo: «the divisome is nearly completely lost in the Kinetoplastibacteria» y «loss of the nearly entire core divisome appears to have occurred»; S239 §RESULTS → Kinetoplastibacteria lack most essential bacterial cell division genes, quinto párrafo: «almost all core divisome proteins besides FtsZ are missing»",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Interpretación de pérdida a partir de la comparación genómica; no observación temporal directa. Conserva los calificadores «nearly», «almost all» y «appears» y las excepciones del párrafo de resultados; no equivale a desaparición de todos los componentes ni registra aquí pérdida de autonomía funcional o una fecha de pérdida.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    "C-2913": {
+      "sha256": "5acbd7a3a3ee6414d3590fa45b2204da239ecc4aa5b58dcdc1a5d94cb703123f",
+      "literal": {
+        "#": "C-2913",
+        "Afirmación": "S237 identifica a Candidatus Kinetoplastibacterium crithidii como endosimbionte de Angomonas deanei en el muestreo de Alves y colaboradores.",
+        "Sujeto": "Angomonas deanei del muestreo de Alves et al. 2013",
+        "Predicado": "es_huesped_de",
+        "Objeto": "Candidatus Kinetoplastibacterium crithidii",
+        "Atribución": "expresa",
+        "Fuente": "S237 §Introduction, cuarto párrafo, lista de cinco simbiontes y hospedadores terminada en «respectively»; S237 §Materials and Methods → Organisms and Growth Conditions, primer párrafo",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "La correspondencia está enumerada explícitamente por los autores; el cultivo del hospedador se identifica como TCC036E. Se limita al par muestreado, sin asignar a esta especie el intervalo completo como valor individual.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    "C-2914": {
+      "sha256": "3d80ed062546d0fceb8e7077f7e816099cb041378522a8e0eb29e90c0881e4bf",
+      "literal": {
+        "#": "C-2914",
+        "Afirmación": "Alves y colaboradores seleccionaron Achromobacter xylosoxidans como representante de vida libre de Alcaligenaceae para la comparación genómica.",
+        "Sujeto": "Achromobacter xylosoxidans en el estudio de Alves et al. 2013",
+        "Predicado": "seleccionado_como_comparando*",
+        "Objeto": "representante de vida libre de Alcaligenaceae",
+        "Atribución": "expresa",
+        "Fuente": "S237 §Introduction, cuarto párrafo: «a free-living representative in the family»",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "seleccionado_como_comparando* relaciona un organismo con el papel que los autores le asignan en una comparación publicada; ejemplo: Achromobacter xylosoxidans como representante de vida libre. El papel no equivale a pariente más próximo ni excluye otros modos de vida; no se extrapola a una reconstrucción del estado ancestral.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    "C-2915": {
+      "sha256": "56eea0e81ce8a9117bc1854c3461f4728b8920f4c1047267d7608f074d416228",
+      "literal": {
+        "#": "C-2915",
+        "Afirmación": "Alves y colaboradores publicaron un tamaño genómico de 7.36 Mbp para Achromobacter xylosoxidans en su comparación.",
+        "Sujeto": "genoma de Achromobacter xylosoxidans comparado por Alves et al. 2013",
+        "Predicado": "tiene_longitud_ensamblada*",
+        "Objeto": "7.36 Mbp",
+        "Atribución": "expresa",
+        "Fuente": "S237 §Results and Discussion → Overall Genomic Content, tercer párrafo: «a 7.36 Mbp genome»; S237 Table 1, nota a: «numbers include plasmid-located sequences»; requiere inspección humana",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Valor de secuencia genómica incorporado a la comparación, incluidas secuencias plasmídicas según la nota a. No es una nueva secuenciación de este comparando declarada en este registro ni una medida citométrica. Se conserva la precisión original; el protocolo específico de ensamblaje del comparando no se ha cotejado aquí.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    "C-2916": {
+      "sha256": "84edf62cf77cab6fd676f9f3c2db9fe4a8b81fcf4a163fe378ea3637acae7bc1",
+      "literal": {
+        "#": "C-2916",
+        "Afirmación": "Alves y colaboradores sitúan probablemente en el Cretácico tardío la asociación ancestral entre tripanosomátidos y Betaproteobacteria, según trabajos previos.",
+        "Sujeto": "evento ancestral de asociación entre tripanosomátidos y Betaproteobacteria recogido por Alves et al. 2013",
+        "Predicado": "tiene_edad_estimada",
+        "Objeto": "Cretácico tardío, según la posición atribuida en S237",
+        "Atribución": "expresa",
+        "Fuente": "S237 §Results and Discussion → Overall Genomic Content, primer párrafo: «As previously suggested» y «was probably the result of a single event that occurred in the late Cretaceous Period», con citas a Du et al. 1994 y Teixeira et al. 2011",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Se registra sólo la ubicación temporal atribuida, no un recuento de orígenes ni un reloj nuevo realizado por S237. Tampoco es fecha directa de captura de la pareja individual. Los originales citados y sus calibraciones no se han inspeccionado en este lote. Se conserva «probably» y el periodo nominal sin convertirlo en Ma.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      }
+    },
+    "C-2917": {
+      "sha256": "25d56573c481cc5d5d4551e6d48401e99b2c2e47d7a696ce385674b1ee372a01",
+      "literal": {
+        "#": "C-2917",
+        "Afirmación": "La fila Genome length de la Table 1 de S237 consigna el literal «821,932» en la columna CKcri, correspondiente a Candidatus Kinetoplastibacterium crithidii.",
+        "Sujeto": "columna CKcri de la Table 1 de S237",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "Genome length: «821,932»",
+        "Atribución": "expresa",
+        "Fuente": "S237 Table 1 Comparative Genome Statistics, fila Genome length, columna CKcri y nota de abreviaturas; requiere inspección humana",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "tiene_valor_literal_de_campo* registra exclusivamente el contenido literal de esta celda identificada, no una magnitud convertida. La cabecera y la fila no imprimen unidad; esta transcripción no añade bp ni transforma el intervalo grupal de la prosa en medida individual. La adjudicación de una magnitud con unidad exacta permanece pendiente.",
+        "Resolución": "parcialmente resuelta",
+        "Vigencia": "vigente"
+      }
+    }
+  },
+  "fuentes": {
+    "S237": {
+      "ruta": "fuentes/S237 [2013] Genome Evolution and Phylogenomic Analysis of Candidatus Kinetoplastib.xml",
+      "sha256": "de1bae161ed09fc8e1930bc529114213272d7513fea484c3b9869305f8620021",
+      "pasajes": {
+        "./body/sec[1]/p[4]": {
+          "sha256_texto_normalizado_utf8": "988a0187065dbd53d8ae722cad020d62f2e8f9289b0e0f7be895d60b41e1aa18",
+          "caracteres": 1661,
+          "inicio_identificador": "Presently, six trypanosomatid species are known to harbor symbionts ( Teixeira et al. 2011"
+        },
+        "./body/sec[2]/sec[1]/p[1]": {
+          "sha256_texto_normalizado_utf8": "9b80dc9b227d25c8136e26f2df422c3e7df76fc6ba1e6f807e8fa0a2a2b31f7f",
+          "caracteres": 616,
+          "inicio_identificador": "As the endosymbionts cannot be grown outside of their trypanosomatid host, we proceeded to"
+        },
+        "./body/sec[2]/sec[3]/p[1]": {
+          "sha256_texto_normalizado_utf8": "92fa7703f9af71fee054da2a0be101a4026ad1535dfbc0a9639fa58cda9d90d4",
+          "caracteres": 2381,
+          "inicio_identificador": "Five micrograms of total kDNA-depleted genomic DNA was sequenced using standard pyrosequen"
+        },
+        "./body/sec[3]/sec[1]/p[1]": {
+          "sha256_texto_normalizado_utf8": "2d279ed4772373cf78a6a075877b0aa265eda0b778cae52132ef6c6d9f37669d",
+          "caracteres": 2378,
+          "inicio_identificador": "In this work, we sequence and characterize the genomes of five endosymbionts from trypanos"
+        },
+        "./body/sec[3]/sec[1]/p[2]": {
+          "sha256_texto_normalizado_utf8": "1eec9bd022574dee7a66e3f9868f838592c856f6699446df5c02c6634db0b48a",
+          "caracteres": 3842,
+          "inicio_identificador": "The genomes of the TPEs are markedly reduced in size compared with their closest nonendosy"
+        },
+        "./body/sec[3]/sec[1]/p[3]": {
+          "sha256_texto_normalizado_utf8": "7802b2859cd93b39f8524e6a6dd42f4e338360a10e9d163f7da1a64f21417218",
+          "caracteres": 1658,
+          "inicio_identificador": "The difference in genome size is much more marked in comparison with the free-living A. xy"
+        },
+        "./body/sec[3]/sec[1]/p[2]/table-wrap": {
+          "sha256_texto_normalizado_utf8": "434dc948aba0d06f060d417c4ddfc1ed5196190a0999ca158bb41dfa356d68b1",
+          "caracteres": 1110,
+          "inicio_identificador": "Table 1 Comparative Genome Statistics CKbla CKcri CKdes CKgal CKonc Tequi Axylo a Genome l"
+        }
+      }
+    },
+    "S239": {
+      "ruta": "fuentes/S239 [2025] A nucleus-encoded dynamin-like protein controls endosymbiont division.xml",
+      "sha256": "e50acf7ddec0084d7c0fa7309201b183590fcb0c35e2b18964ddc5c6135e584f",
+      "pasajes": {
+        "./body/sec[2]/sec[1]/p[4]": {
+          "sha256_texto_normalizado_utf8": "47546a38d50ea6a5885f11535554b0ae0c10ceeea50de9d8577c4e1f9eb88ea8",
+          "caracteres": 1037,
+          "inicio_identificador": "During cell division, the divisome orchestrates the coordinated invagination of the inner "
+        },
+        "./body/sec[2]/sec[1]/p[5]": {
+          "sha256_texto_normalizado_utf8": "1ccba9021a07ce1888699db8af18966311c55ceab447ee25100a37d9ed74067f",
+          "caracteres": 2096,
+          "inicio_identificador": "In E. coli , the divisome consists of over 30 proteins. In addition to FtsZ, FtsA, and Zip"
+        },
+        "./body/sec[3]/sec[2]/p[1]": {
+          "sha256_texto_normalizado_utf8": "7fbc0e7ff10a0003fd5b7f39235556945fdc78164ed6410cc58c8eb6fe91e303",
+          "caracteres": 1618,
+          "inicio_identificador": "In contrast to the elongasome, the divisome is nearly completely lost in the Kinetoplastib"
+        }
+      }
+    }
+  },
+  "tipo": "REVISION_INDEPENDIENTE_NUCLEO_SIETE_C_PROPUESTAS_NO_INTEGRACION",
+  "revisor": "/root",
+  "autor_propuesta": "/root/inspeccion_relojes",
+  "independencia": "No redacté las siete filas propuestas. Leí los pasajes primarios pertinentes antes de leer esta propuesta fija. Esta lectura no es la segunda revisión final del censo global ni sustituye el cotejo futuro de consumidores.",
+  "normalizacion_pasaje": "Unión de blancos de itertext con un espacio; UTF-8 sin LF para el hash de pasaje. XPath relativo a article. En p con tabla anidada el hash incluye dicha tabla; el XPath de table-wrap la identifica además separadamente.",
+  "dictamenes": {
+    "C-2911": {
+      "resultado": "CONFORME_NOMINAL",
+      "motivo": "El segundo párrafo de Overall Genomic Content publica entre810y833kbp para los cincoTPE. El primer párrafo de métodos correspondiente identificaRoche454,Newbler2.3,cierrePCR largo,capilar y manual. La fila no atribuye ese rango a una especie individual ni convierte unidades."
+    },
+    "C-2912": {
+      "resultado": "CONFORME_NOMINAL",
+      "motivo": "Discussion, Gene losses, P1 interpreta pérdida casi completa; la atribución a Maurya y los calificadores no se convierten en observación temporal directa. Results P4/P5 conservaMin/FtsZ,FtsK en5de6 yFtsA/FtsN-like enCa.K.sorsogonicusi. La fila afirma casi todo, no todos; no mezcla el muestreo de cincoS237 con el deS239."
+    },
+    "C-2913": {
+      "resultado": "CONFORME_NOMINAL",
+      "motivo": "IntroductionP4 enumera cinco endosimbiontes y cinco hospedadores con correspondencia respectively; el último par esCa.K.crithidii–A.deanei. Organisms and Growth ConditionsP1 identificaTCC036E. Sujeto y dirección del predicado coinciden con el papel hospedador."
+    },
+    "C-2914": {
+      "resultado": "CONFORME_NOMINAL",
+      "motivo": "IntroductionP4 seleccionaA.xylosoxidans como representante de vida libre de la familia; la misma fuente admite oportunismo. La fila restringe el enunciado al papel comparativo asignado por autores y no infiere pariente más próximo ni ecología exclusiva."
+    },
+    "C-2915": {
+      "resultado": "CONFORME_NOMINAL",
+      "motivo": "Overall Genomic ContentP3 publica7.36Mbp y Table1nota a incluye secuencias plasmídicas. La fila conserva esa precisión y reconoce que no se verificó aquí el protocolo específico del ensamblaje comparador. La aprobación de esta C no alcanza a la redacción ambigua de su F candidata."
+    },
+    "C-2916": {
+      "resultado": "CONFORME_NOMINAL_ATRIBUCION",
+      "motivo": "Overall Genomic ContentP1 sitúa probablemente el evento enlateCretaceous citandoDu1994/Teixeira2011. El registro atribuye expresamente esa posición aS237 y no pretende lectura de los originales, nueva calibración o fecha de captura del par individual. No cierra comparación de fechas ni sustituye otras posiciones."
+    },
+    "C-2917": {
+      "resultado": "CONFORME_TRANSCRIPCION_DOCUMENTAL_DELIMITADA",
+      "motivo": "Table1Genome length/CKcri contiene821,932 y la nota identificaCa.K.crithidii. El encabezado y fila no imprimen unidad. Es conforme la transcripción con esa limitación explícita; NO se aprueba821932bp como magnitud individual ni se declara satisfecho ese requisito cuantitativo."
+    }
+  },
+  "no_conformidades_integracion": [
+    {
+      "id": "NC-C1030-F01",
+      "objeto": "F_propuestas[1], método o proxy",
+      "detalle": "«comparación de genomas secuenciados en S237» puede atribuir a este trabajo la secuenciación de A.xylosoxidans; los métodos describen cincoTPE, no ese comparando. Debe describir la comparación publicada de genomas, sin esa atribución metodológica. No es NC de la C2915 que ya conserva el límite."
+    },
+    {
+      "id": "NC-C1030-B01",
+      "objeto": "B_altas_propuestas FtsZ/divisoma",
+      "detalle": "La categoría genérica concepto o magnitud no distingue la proteínaFtsZ del complejo/maquinaria divisoma pese a queS239 los identifica. Completar tipo y conservar primera aparición nominal; no validar solo coincidencia literal."
+    },
+    {
+      "id": "NC-C1030-F02",
+      "objeto": "F_C2917",
+      "detalle": "FilaF aún ausente para un literal numérico que aparecería en el documento. Registrar naturaleza documental y «no consta en la fuente» para unidad si se conserva, sin inferir bp ni llamar observación biológica a la lectura de una celda. Requiere revisión nominal de la fila que se proponga."
+    }
+  ],
+  "pendientes": [
+    "Añadir a la FuenteC2917 el apartado contenedor Results and Discussion → Overall Genomic Content junto a Table1; la identificación de celda es exacta, pero la política prospectiva exige también apartado recuperable.",
+    "Resolver consumidores2700–2704 y referenciasB/E/F/prosa/mapeos antes de retiradaC1030. No autorizar integración parcial.",
+    "A y F completos cambiaron por la adenda editorial revisada de18:34:22Z; S237/S239 y la F objetivo del lote no se reescribieron por ese delta. Rebasar snapshot sin ocultar versión anterior.",
+    "LaD usa «periodo geológico nominal»; es preferible «intervalo geológico nominal» sin adjudicar rango ICS a la expresión deS237. No convertir aMa."
+  ],
+  "limites": "Cotejo de siete filas exactas propuestas, no aprobación de todo el lote, fuentes íntegras, tabla completa, F/D/B, BN134, controles ni make verify. No cambió canon. Propuesta e historial anteriores deben conservarse."
+}

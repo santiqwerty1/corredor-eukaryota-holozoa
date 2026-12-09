@@ -1,0 +1,92 @@
+{
+  "tipo": "PROPUESTA_AUTORAL_ALTA_H83_H84",
+  "version": 1,
+  "autor": "/root/inspeccion_relojes",
+  "fecha_utc": "2026-09-27T17:27:12Z",
+  "estado": "PENDIENTE_REVISION_INDEPENDIENTE_NO_INTEGRADA",
+  "reserva": "H83/H84 autorizadas por raíz para C2841/C2842; no renumerar",
+  "fuente": {
+    "ruta": "fuentes/S240 [2017] Genome sequencing reveals metabolic and cellular interdependence in an.xml",
+    "sha256": "f48e9fa6e660c47322028ce349c68cc77429c9a45e18269023ab033a00068ad7",
+    "localizador": "S240 Results and Discussion, §Host-endosymbiont interactions, Par16",
+    "texto_normalizado": "How might Perkinsela sp. and P . pemaquidensis ‘communicate’? Using TEM and freeze-fracture cryo-SEM, we discovered invaginations on the surface of the endosymbiont, which appears bound by a single membrane (Fig. 1h,i , Supplementary Fig. S2.6.1 ). Intracellular vesicles with electron densities similar to the P . pemaquidensis cytoplasm were also apparent, like those seen in an early study of P . perniciosa 2 . These observations suggest that Perkinsela sp. carries out endocytosis (although with no flagellar pocket, the site of endocytosis in trypanosomes 32 , the process is presumably not restricted to any particular region of the plasma membrane). This idea is further supported by genomic data. The Perkinsela sp. genome encodes a varied set of proteins involved in clathrin-mediated endocytosis, exocytosis, and vesicular trafficking (e.g., clathrin, dynamin, SNARE proteins, and a set of Rab proteins) (Supplementary Note 2.6 ), as well as 66 putative membrane transporters with diverse substrate specificities (Supplementary Note 2.7 ). Although their intracellular destination(s) is unknown, we speculate that the endocytic vesicles of Perkinsela sp. serve to internalize amoeba-derived metabolites (and, possibly, enzymes), thereby allowing the contents of the amoeba cytoplasm to feed directly into the biochemical pathways of the endosymbiont (Supplementary Note 3.14 ). In the opposite direction, Perkinsela sp. may secrete key proteins and metabolites to its plasma membrane or out into the cytoplasm of its host (Fig. 4 ). These are hypotheses that can be tested experimentally.",
+    "sha256_pasaje_normalizado_utf8_lf": "4cd3157f7b525592c113acf86d09cd9b72de0498a13dbf5075cee96b41014fbd"
+  },
+  "base_inalterada": {
+    "ruta": "docs/auditorias/PROPUESTA_AUTOR_6_CELDAS_S240_S352_V2_2026-09-27.json",
+    "sha256": "96d36be9adeed056a5c5f6da54321101b2dc25e7ae1bc28cb9258dae0b3e8bfa"
+  },
+  "E_viva_sha256": "e27f802bb37e4adafb84d097acbadb78f2de108e8eb1378ee6067777240694b1",
+  "filas": [
+    {
+      "ruta": "data/apendices/E_hipotesis.csv",
+      "antes": null,
+      "despues": {
+        "clave": "H83",
+        "qué sostiene en una frase": "Tanifuji et al. proponen que las vesículas endocíticas de Perkinsela podrían internalizar metabolitos procedentes de la ameba hospedadora.",
+        "supuestos que da por buenos": "El mecanismo propuesto presupone actividad endocítica de Perkinsela; Par16 la sugiere a partir de invaginaciones, vesículas y datos genómicos, sin conocer el destino intracelular de las vesículas. La captación de metabolitos de la ameba se formula como especulación, no como transporte demostrado.",
+        "# de las filas que la componen": "C-2841",
+        "fuentes a favor": "S240 Results and Discussion, §Host-endosymbiont interactions, Par16; hipótesis explícita «we speculate»; apoyo morfológico/genómico descrito en el mismo párrafo, no ensayo de captación demostrado.",
+        "fuentes en contra": "No consta en el pasaje recuperado (S240 Par16) una fuente o resultado experimental contrario a esta hipótesis. El propio pasaje declara desconocido el destino intracelular de las vesículas; esto es un límite de evidencia, no una refutación.",
+        "con qué otras hipótesis es incompatible y en qué punto exacto": "No consta en el pasaje recuperado (S240 Par16) una incompatibilidad formulada con otra hipótesis ni un punto exacto de conflicto.",
+        "qué observación la falsaría": "No consta en el pasaje recuperado (S240 Par16) una observación falsadora concreta. Los autores dicen «These are hypotheses that can be tested experimentally», sin especificar allí ese ensayo."
+      },
+      "sha256_fila": "9fc67a2845de9fa1a970a7feb1d58b3cbe0e39c48290f9b20ce08c0423cb7435",
+      "soporte_C": {
+        "#": "C-2841",
+        "Afirmación": "Tanifuji et al. proponen que las vesículas endocíticas de Perkinsela podrían internalizar metabolitos procedentes de la ameba hospedadora.",
+        "Sujeto": "hipótesis de captación vesicular de metabolitos del hospedador por Perkinsela",
+        "Predicado": "propuesto_por",
+        "Objeto": "Tanifuji et al. 2017",
+        "Atribución": "expresa",
+        "Fuente": "S240 Results and Discussion, §Host-endosymbiont interactions, Par16; fragmento original: «we speculate»",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Se conserva la formulación especulativa del pasaje. El destino intracelular de las vesículas no se conoce allí; no se declara captación demostrada ni se vincula este mecanismo a los ocho candidatos EGT.",
+        "Resolución": "sin resolver",
+        "Vigencia": "vigente"
+      },
+      "sha256_soporte_C": "178a41f6d593ff6481aa5ec6afae0bbde8816328167a4552a00a5c915f96d39c",
+      "alcance": "Reflejo documental de la hipótesis expresa ya propuesta; no cambia Fuerza baja, Resolución sin resolver, modalidad ni datos.",
+      "revision_independiente": null
+    },
+    {
+      "ruta": "data/apendices/E_hipotesis.csv",
+      "antes": null,
+      "despues": {
+        "clave": "H84",
+        "qué sostiene en una frase": "Tanifuji et al. proponen que las vesículas endocíticas de Perkinsela podrían internalizar enzimas procedentes de la ameba hospedadora.",
+        "supuestos que da por buenos": "El mecanismo propuesto presupone actividad endocítica de Perkinsela; Par16 la sugiere a partir de invaginaciones, vesículas y datos genómicos, sin conocer el destino intracelular de las vesículas. La incorporación de enzimas conserva además la modalidad explícita «possibly»; no se identifican enzimas concretas importadas en esa formulación.",
+        "# de las filas que la componen": "C-2842",
+        "fuentes a favor": "S240 Results and Discussion, §Host-endosymbiont interactions, Par16; hipótesis explícita «we speculate» y «possibly, enzymes»; apoyo morfológico/genómico descrito en el mismo párrafo, no ensayo de captación demostrado.",
+        "fuentes en contra": "No consta en el pasaje recuperado (S240 Par16) una fuente o resultado experimental contrario a esta hipótesis. El propio pasaje declara desconocido el destino intracelular de las vesículas; esto es un límite de evidencia, no una refutación.",
+        "con qué otras hipótesis es incompatible y en qué punto exacto": "No consta en el pasaje recuperado (S240 Par16) una incompatibilidad formulada con otra hipótesis ni un punto exacto de conflicto.",
+        "qué observación la falsaría": "No consta en el pasaje recuperado (S240 Par16) una observación falsadora concreta. Los autores dicen «These are hypotheses that can be tested experimentally», sin especificar allí ese ensayo."
+      },
+      "sha256_fila": "dd651e27ee5077ffe2c15f3c31fe3bf23d2254bd70989ecb333d0e97ab50ba82",
+      "soporte_C": {
+        "#": "C-2842",
+        "Afirmación": "Tanifuji et al. proponen que las vesículas endocíticas de Perkinsela podrían internalizar enzimas procedentes de la ameba hospedadora.",
+        "Sujeto": "hipótesis de captación vesicular de enzimas del hospedador por Perkinsela",
+        "Predicado": "propuesto_por",
+        "Objeto": "Tanifuji et al. 2017",
+        "Atribución": "expresa",
+        "Fuente": "S240 Results and Discussion, §Host-endosymbiont interactions, Par16; fragmentos originales: «we speculate» y «possibly, enzymes»",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Hipótesis más restringida que la captación de metabolitos y con modalidad explícita de posibilidad. No demuestra importación proteica dirigida ni identifica enzimas retornadas como productos de los ocho genes candidatos.",
+        "Resolución": "sin resolver",
+        "Vigencia": "vigente"
+      },
+      "sha256_soporte_C": "061df51db5ca993d367e1415050360342b12ccf33930d100107e6e628c785880",
+      "alcance": "Reflejo documental de la hipótesis expresa ya propuesta; no cambia Fuerza baja, Resolución sin resolver, modalidad ni datos.",
+      "revision_independiente": null
+    }
+  ],
+  "limites": [
+    "Se releen Par15/16/17 del JATS para contexto; el soporte nominal de estas dos hipótesis es Par16, sin atribuir lectura nueva del suplemento que referencia.",
+    "No se propone transferencia génica demostrada, importación dirigida o correspondencia con los ocho candidatos EGT.",
+    "Los campos de contraevidencia, incompatibilidad y falsación se delimitan al pasaje; no declaran ausencia global en la literatura ni inventan observaciones falsadoras.",
+    "No hay modificación canónica, firmeza nueva ni aprobación del registro E completo."
+  ]
+}

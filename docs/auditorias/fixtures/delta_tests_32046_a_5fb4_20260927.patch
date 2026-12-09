@@ -1,0 +1,62 @@
+*** Begin Patch
+*** Update File: /home/santi/code/corredor-eukaryota-holozoa/tests/test_build_atomic_cell_claims.py
+@@
+         by_id = {row["#"]: row for row in claims}
++        canonical = {row["#"]: row for row in module._read(module.CLAIMS)[1]}
++        original_manifest = module._read(module.MANIFEST)[1]
++        successions = {row["fila_retirada"]: row["filas_sustitutas"].split("; ")
++                       for row in module._read(module.SUCCESSIONS)[1]}
++        retired = {
++            "C-2598", "C-2601", "C-2612", "C-2708", "C-2709",
++            "C-2468", "C-2469", "C-2474", "C-2475",
++        }
++        self.assertEqual(set(ids) & successions.keys(), retired)
++        self.assertEqual(claims_payload, module.CLAIMS.read_bytes())
++        self.assertEqual(manifest_payload, module.MANIFEST.read_bytes())
+@@
+-            self.assertIn(f"«{target['contenido']}»", claim["Afirmación"])
+-            self.assertIn(target["contenido"], claim["Objeto"])
+             self.assertNotEqual(claim["Fuente"], "")
+@@
+-            self.assertIn(target["claim_id"], entry["afirmaciones"])
++            if target["claim_id"] in retired:
++                self.assertEqual(claim, canonical[target["claim_id"]])
++                self.assertEqual((claim["Atribución"], claim["Predicado"], claim["Vigencia"]),
++                                 ("glosa", "tiene_estado*", "superada"))
++                supports = set(module._claim_refs(entry["afirmaciones"]))
++                self.assertNotIn(target["claim_id"], supports)
++                self.assertTrue(set(successions[target["claim_id"]]) <= supports)
++                self.assertFalse(supports & successions.keys())
++                self.assertIn(entry, original_manifest)
++                for successor in successions[target["claim_id"]]:
++                    self.assertIn(successor, claim["Afirmación"] + claim["Objeto"])
++            else:
++                self.assertIn(f"«{target['contenido']}»", claim["Afirmación"])
++                self.assertIn(target["contenido"], claim["Objeto"])
++                self.assertIn(target["claim_id"], entry["afirmaciones"])
+@@
+-        self.assertEqual(len(changed), 15)
++        added_corrections = (
++            {f"C-{n}" for n in range(2595, 2613)}
++            | {"C-2708", "C-2709", "C-2468", "C-2469", "C-2474", "C-2475", "C-2473"}
++        )
++        self.assertEqual(len(changed), 40)
++        self.assertTrue(added_corrections <= set(changed))
+         self.assertIn("C-2783", changed)
+-        previous_corrections = [key for key in changed if key != "C-2783"]
++        previous_corrections = [key for key in changed
++                                if key != "C-2783" and key not in added_corrections]
+@@
+         for claim_id in previous_corrections:
+@@
+                 "criterio discriminatorio de cercanía a protomitocondrias",
+             )
++        for claim_id in added_corrections:
++            old, new = old_by_id[claim_id], new_by_id[claim_id]
++            self.assertEqual(new["_contenido_previo"], old["contenido"])
++            self.assertEqual(new["_contenido_previo_sha256"], old["contenido_sha256"])
++            for key in old:
++                if key not in {"contenido", "contenido_sha256"}:
++                    self.assertEqual(new[key], old[key])
++            self.assertEqual(module._digest(new["contenido"]), new["contenido_sha256"])
+*** End Patch

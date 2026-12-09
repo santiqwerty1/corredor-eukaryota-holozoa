@@ -28,6 +28,62 @@ En su primera glosa se conservan juntos el término español y el inglés: atrac
 
 `dura*` relaciona un episodio o crono identificado en el sujeto con la duración publicada, y no calculada por el corpus, consignada en el objeto. [C-2570–C-2571] Ejemplo: C-2570 vincula el crono glacial Sturtiano con el intervalo publicado de 57,0–59,0 millones de años. [C-2570]
 
+`tiene_densidad_estimada*` relaciona un organismo o conjunto delimitado en el sujeto con una densidad inferida publicada, conservando en el objeto su unidad y el ámbito del modelo. [C-2822] Ejemplo: C-2822 vincula Sphaeroforma arctica con la densidad de intrones por kbp de secuencia codificante estimada mediante Malin en el análisis de S434; no la presenta como un recuento directo de todo el genoma. [C-2822; S434 Materials and methods, Comparative analysis of intron content]
+
+`tiene_recuento_inferido*` relaciona un conjunto delimitado en el sujeto con el número publicado de elementos que un procedimiento de inferencia asigna a ese conjunto, conservando la unidad y el muestreo en el objeto o sus calificadores. [C-1163; C-2824] Ejemplo: C-1163 vincula los genes nucleares clasificados como de origen mitocondrial por Wang y Wu con el recuento inferido de su muestra; C-2824 cuenta familias, no episodios de transferencia. [C-1163; C-2824; S560 Results and Discussion, Identifying mitochondria-derived nuclear genes]
+
+`tiene_proporcion_publicada*` relaciona un conjunto delimitado en el sujeto con la proporción publicada de una propiedad, conservando la unidad y el denominador en el objeto o sus calificadores. [C-2825; C-2828; C-2830; C-2832] No equipara publicación con validación independiente ni confunde clados, grupos de ortólogos y genes. [C-2825; C-2828; C-2832] Ejemplo: C-2828 relaciona los grupos candidatos a HGT de Rossoni y colaboradores con su proporción entre los grupos analizados; C-2830 expresa colocalización entre candidatos, no frecuencia de transferencias. [C-2828; C-2830]
+
+`tiene_limite_de_resolucion*` relaciona un análisis delimitado con una limitación de resolución declarada explícitamente por sus autores. [C-2835] Ejemplo: C-2835 vincula el análisis de Blochmannia de Degnan y colaboradores con la imposibilidad de situar temporalmente pérdidas particulares; no infiere ausencia de datos desde una búsqueda negativa. [C-2835]
+
+`tiene_parametro_dtl*` relaciona un conjunto de ramas filogenéticas con el parámetro publicado de duplicación, transferencia o pérdida estimado para ellas, conservando el estadístico y su dispersión. [C-2836–C-2837] Ejemplo: C-2836 registra la mediana y desviación estándar del parámetro de pérdida en ramas de establecimiento de endosimbiosis; no significa genes por año. [C-1120; C-2836]
+
+`difiere_documentalmente_de*` enlaza dos afirmaciones que transcriben valores distintos de pasajes documentales identificados para la comparación indicada. No declara falsa ninguna transcripción ni atribuye a los autores una refutación que no hayan publicado. [C-2894; C-2895; C-2896] Ejemplo: C-2896 enlaza el AU de P10 registrado en C-031 con el AU distinto de la tabla suplementaria 11 registrado en C-2893, sin escoger un valor único. [C-2896; S10 Results and Discussion → Analysis of core genes consistently supports two primary domains, not three, párrafo 5 (JATS P10); S10 Supplementary information → Supplementary Table 11, PDF p. 12]
+
+`tiene_longitud_ensamblada*` Relaciona un ensamblaje identificado con su longitud publicada. La longitud procede de reconstrucción desde lecturas; no equivale a medición citométrica del contenido completo de ADN. [C-2839] Ejemplo: C-2839.
+
+`localizado_en*` Registra un gen, dominio o familia identificado por un análisis delimitado; no atribuye una función experimental al objeto. [C-2845] Ejemplo: C-2845.
+
+`no_localizado_en*` Registra la falta de identificación de un objeto en un análisis y muestreo explícitos; no afirma una ausencia biológica universal. [C-2853] Ejemplo: C-2853.
+
+`tiene_distribucion_proteica*` Relaciona dominios identificados con su distribución publicada entre proteínas; no convierte presencia de dominios en una vía funcional. [C-2849] Ejemplo: C-2849.
+
+`tiene_valor_estimado*` Relaciona una magnitud con su estimación publicada conservando unidad y aproximación. [C-1037] Ejemplo: C-1037.
+
+`no_equivale_documentalmente_a*` Distingue el contenido explícito de una descripción documental de otra identificación que esa descripción no enuncia; no establece una ausencia biológica ni refuta una afirmación diferente. [C-2852] Ejemplo: C-2852.
+
+### 0.0.4. Sucesiones documentadas de filas
+
+La afirmación compuesta C-029 queda superada como registro científico y se sustituye por C-2905, C-2884. [C-029; glosa documental de sucesión]
+
+La afirmación compuesta C-030 queda superada como registro científico y se sustituye por C-2906, C-2885. [C-030; glosa documental de sucesión]
+
+La afirmación compuesta C-034 queda superada como registro científico y se sustituye por C-2907, C-2886, C-2887, C-2889. [C-034; glosa documental de sucesión]
+
+La síntesis multiclado que ocupaba esta fila fue retirada por no ser atómica; sus cuatro proposiciones permanecen en C-487, C-537, C-570 y C-580. [C-681; glosa documental de sucesión]
+
+La formulación compuesta original de C-1581 queda retirada del registro científico activo y sustituida por C-2843, C-2844, C-2903 y C-2904. [C-1581; glosa documental de sucesión]
+
+La formulación compuesta original de C-1664 queda retirada y descompuesta en C-2910, C-2879, C-2880, C-2881 y C-2882. [C-1664; glosa documental de sucesión]
+
+La clave C-2468 queda retirada como contenedor científico y se conserva como registro documental; sus proposiciones se registran separadamente en C-2843; C-2844; C-2845; C-2846; C-2847; C-2848; C-2849. [C-2468; glosa documental de sucesión]
+
+La clave C-2469 queda retirada como contenedor científico y se conserva como registro documental; sus proposiciones se registran separadamente en C-2853; C-2854; C-2855; C-2856; C-2857; C-2858; C-2859. [C-2469; glosa documental de sucesión]
+
+La clave C-2474 queda retirada como contenedor científico y se conserva como registro documental; sus proposiciones se registran separadamente en C-2860; C-2861; C-2865; C-2866; C-2867; C-2868; C-2875; C-2876; C-2877. [C-2474; glosa documental de sucesión]
+
+La clave C-2475 queda retirada como contenedor científico y se conserva como registro documental; sus proposiciones se registran separadamente en C-2862; C-2863; C-2864; C-2869; C-2870; C-2871; C-2872; C-2873; C-2874; C-2878. [C-2475; glosa documental de sucesión]
+
+La clave C-2598 se conserva como registro de retirada del contenedor histórico de celda; su contenido científico se descompone en C-2894; C-2895. [C-2598; glosa documental de sucesión]
+
+La clave C-2601 se conserva como registro de retirada del contenedor histórico de celda; su contenido científico se descompone en C-031; C-2893; C-2896. [C-2601; glosa documental de sucesión]
+
+La clave C-2612 se conserva como registro de retirada del contenedor histórico de celda; su contenido científico se descompone en C-2908; C-2909. [C-2612; glosa documental de sucesión]
+
+La clave C-2708 queda retirada como contenedor científico y se conserva como registro documental; sus proposiciones se registran separadamente en C-1037; C-2839. [C-2708; glosa documental de sucesión]
+
+La clave C-2709 queda retirada como contenedor científico y se conserva como registro documental; sus proposiciones se registran separadamente en C-2840; C-2841; C-2842. [C-2709; glosa documental de sucesión]
+
 ## 0.1. Clases de evidencia
 
 Un genoma ensamblado a partir de metagenomas (*metagenome-assembled genome*, MAG) se genera ensamblando lecturas metagenómicas en contigs y agrupándolos en bins poblacionales. [C-006; S559 §Metagenome-assembled genomes] Ese procedimiento reconstruye secuencias desde una comunidad y no constituye por sí mismo una observación de la célula, su morfología ni su fisiología en cultivo. [C-006; S559 §Metagenome-assembled genomes]

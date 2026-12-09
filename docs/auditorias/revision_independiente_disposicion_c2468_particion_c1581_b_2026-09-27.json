@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "claim_id": "C-2468",
+  "disposicion_sha256": "775775003059623ba0f1c2e817624a94d4f3d041148afefb0e995d000b2a6fda",
+  "revisor": "/root/revision_residuales/candidatos_editoriales",
+  "fecha_utc": "2026-09-27T16:30:22Z",
+  "dictamen": "CONFORME",
+  "independencia": "REVISION_INDEPENDIENTE_SIN_PARTICIPACION_EN_CORRECCION",
+  "cobertura": {
+    "posicion_textual_receptores_Monosiga": [
+      0,
+      1
+    ],
+    "posicion_textual_ligandos_Monosiga": [
+      0,
+      1
+    ],
+    "Patched_Monosiga": [
+      2
+    ],
+    "Dispatched_Monosiga": [
+      2
+    ],
+    "Hint_Hog_Monosiga": [
+      2,
+      3,
+      4
+    ],
+    "Hedge_Monosiga": [
+      2,
+      3,
+      4
+    ],
+    "dominios_en_proteinas_separadas": [
+      2,
+      3,
+      4
+    ],
+    "limite_contraste_y_funcion_Hedgehog": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "pasajes": [
+    {
+      "artefacto": "fuentes/S352 [2013] The Capsaspora genome reveals a complex unicellular prehistory of anim.xml",
+      "sha256_artefacto": "7c62b5db6668fc64d252e5e0621fbb0831be592eda21d90895594c6eb8e23f6c",
+      "localizador": "Gene repertoire of Capsaspora, párrafo hijo directo 4",
+      "fragmento_control": "Both Capsaspora and M. brevicollis lack receptors and ligands",
+      "sha256_pasaje": "9ead51962e724d863df9f227df84776902afbe56cf9066773b4c267d7c0d1d75"
+    },
+    {
+      "artefacto": "fuentes/S352 [2013] The Capsaspora genome reveals a complex unicellular prehistory of anim.xml",
+      "sha256_artefacto": "7c62b5db6668fc64d252e5e0621fbb0831be592eda21d90895594c6eb8e23f6c",
+      "localizador": "Methods, Gene family analysis",
+      "fragmento_control": "we inferred",
+      "sha256_pasaje": "1bac48aef5c2c2bff6c085d66b498c00ec5bad93b8dce6b95ad5e287a12c0d8d"
+    },
+    {
+      "artefacto": "fuentes/S352 [2013] The Capsaspora genome reveals a complex unicellular prehistory of anim.pdf",
+      "sha256_artefacto": "4aa789fa55f7df7872eca7df96b7536408ceb5e4a4af315eb1cf98bb158f857d",
+      "localizador": "Fig. 4 y leyenda; página física e impresa 6",
+      "fragmento_control": "Dotted components are absent in the C. owczarzaki genome; greyed when M. brevicollis has them.",
+      "sha256_pasaje": "ecf359360f026d7d7428c7f98693e206a28b50662b2c20fc76b943a757f91127"
+    },
+    {
+      "artefacto": "fuentes/S352 [2013] The Capsaspora genome reveals a complex unicellular prehistory of anim - Supplementary Information.pdf",
+      "sha256_artefacto": "d0f556e6436a6bb67ac99f65f645fbd0995491e27ebce0eaef9585050c388c23",
+      "localizador": "página física e impresa 95",
+      "fragmento_control": "The Hh-like protein identified in M. brevicollis is split up into two different proteins",
+      "sha256_pasaje": "51844d74d21126fc619e62b8d231cc7a65942167a0a9334235f87c2b5ec86bbc"
+    },
+    {
+      "artefacto": "fuentes/S352 [2013] The Capsaspora genome reveals a complex unicellular prehistory of anim - Supplementary Information.pdf",
+      "sha256_artefacto": "d0f556e6436a6bb67ac99f65f645fbd0995491e27ebce0eaef9585050c388c23",
+      "localizador": "página física e impresa 96",
+      "fragmento_control": "C-terminal part (Hint or Hog domain) of Hh",
+      "sha256_pasaje": "cf43490a4f6a95f1c3f622d2732ce7bb81f86ecc4ea8decdc090f529727d8d59"
+    }
+  ],
+  "limitaciones": "Cotejo nuevo del objeto 77577500 y siete C expresas exactas. Se leyeron el párrafo completo y Methods, se inspeccionaron visualmente Fig.4 con leyenda íntegra y Note5 pp95–96. Patched/Dispatched son componentes representados, no ensayo de función receptora ni prueba de vía Hedgehog completa; Hedge/Hog en dos proteínas no refutan por sí mismos ausencia de ligando completo. Se conserva la posición textual, la contraevidencia contextual C2850 y la incertidumbre. La partición autorizada no aprueba ciencia automáticamente. El suplemento está en /tmp/S352-supplement-preparacion-v2-20260927.pdf, su destino fuentes/ sigue prospectivo. Esta firma no aprueba C2473, C2852, mapeos pendientes, paquete completo ni el registro técnico de sucesiones."
+}

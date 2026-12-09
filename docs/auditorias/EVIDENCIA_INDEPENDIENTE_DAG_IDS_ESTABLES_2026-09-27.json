@@ -1,0 +1,5647 @@
+{
+  "revisor": "/root/revision_residuales/candidatos_editoriales",
+  "fecha_utc": "2026-09-27T16:42:07Z",
+  "archivos_fijos": {
+    "scripts/claim_dependency_graph.py": "4da57a10628df5e56d76264b5680ea28385518d0fbff55b4efa0d0a4314759af",
+    "scripts/validate.py": "bcd9ee70fb2a252ccd3e696a4de3cfe3273d7a809bcd7949661963903a797950",
+    "scripts/audit_full.py": "7c6dfc4cb9a2d7a0d8e203c50c64d520ad4eea0f8a2951d59d528673cecbfdb3",
+    "tests/test_claim_dependency_graph.py": "1a0f0859698963e784235e47e6c0f86926fa2d3a0d78bfd6f12cbec3d1fc499b",
+    "tests/test_audit_full.py": "9679166979bcb92398638fd6bae6d163894bd8cc07208288c8f2e79416ab8bb5"
+  },
+  "archivos_finales": {
+    "scripts/claim_dependency_graph.py": "4da57a10628df5e56d76264b5680ea28385518d0fbff55b4efa0d0a4314759af",
+    "scripts/validate.py": "bcd9ee70fb2a252ccd3e696a4de3cfe3273d7a809bcd7949661963903a797950",
+    "scripts/audit_full.py": "7c6dfc4cb9a2d7a0d8e203c50c64d520ad4eea0f8a2951d59d528673cecbfdb3",
+    "tests/test_claim_dependency_graph.py": "1a0f0859698963e784235e47e6c0f86926fa2d3a0d78bfd6f12cbec3d1fc499b",
+    "tests/test_audit_full.py": "9679166979bcb92398638fd6bae6d163894bd8cc07208288c8f2e79416ab8bb5"
+  },
+  "casos_consumidores": [
+    {
+      "caso": "DAG inverso de IDs",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-003)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-003)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-003",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [],
+      "validate_status": 0,
+      "validate_stdout": "VALIDACIÓN CORRECTA\n- afirmaciones: 3\n- fuentes: 1\n- entidades: 0\n- eventos: 0\n- fechas: 0\n- hipótesis: 0\n- magnitudes: 0\n- búsquedas negativas: 0\n- tablas canónicas: 7\n",
+      "audit_full_findings": [],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "diamante y premisa común",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-002, C-003)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-004)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-003",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-004)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-004",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [],
+      "validate_status": 0,
+      "validate_stdout": "VALIDACIÓN CORRECTA\n- afirmaciones: 4\n- fuentes: 1\n- entidades: 0\n- eventos: 0\n- fechas: 0\n- hipótesis: 0\n- magnitudes: 0\n- búsquedas negativas: 0\n- tablas canónicas: 7\n",
+      "audit_full_findings": [],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "ciclo largo y raíz ajena",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-004)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-003",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-002)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-004",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-003)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [
+        {
+          "kind": "cycle",
+          "claim_id": "C-003",
+          "detail": "Ciclo: C-002 -> C-004 -> C-003 -> C-002"
+        }
+      ],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 1 problema(s)\n- C-003: Ciclo: C-002 -> C-004 -> C-003 -> C-002\n",
+      "audit_full_findings": [
+        {
+          "code": "AF133",
+          "path": "data/afirmaciones",
+          "row": 4,
+          "key": "C-003",
+          "message": "Ciclo: C-002 -> C-004 -> C-003 -> C-002"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "autocita escondida en rango",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-001–C-003)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-003",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [
+        {
+          "kind": "self",
+          "claim_id": "C-002",
+          "detail": "Autorreferencia: C-002"
+        }
+      ],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 1 problema(s)\n- C-002: Autorreferencia: C-002\n",
+      "audit_full_findings": [
+        {
+          "code": "AF131",
+          "path": "data/afirmaciones",
+          "row": 3,
+          "key": "C-002",
+          "message": "Autorreferencia: C-002"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "interior de rango ausente",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-003–C-005)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-003",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-005",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [
+        {
+          "kind": "missing",
+          "claim_id": "C-001",
+          "detail": "Dependencia inexistente: C-004"
+        }
+      ],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 2 problema(s)\n- Secuencia C rota en posición 4: C-005 != C-004\n- C-001: Dependencia inexistente: C-004\n",
+      "audit_full_findings": [
+        {
+          "code": "AF103",
+          "path": "data/afirmaciones",
+          "row": 0,
+          "key": "n/a",
+          "message": "La secuencia C final no es continua y canónica"
+        },
+        {
+          "code": "AF131",
+          "path": "data/afirmaciones",
+          "row": 2,
+          "key": "C-001",
+          "message": "Dependencia de síntesis inexistente: C-004"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "ciclo a través de interior de rango",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-002–C-004)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-003",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-001)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-004",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [
+        {
+          "kind": "cycle",
+          "claim_id": "C-003",
+          "detail": "Ciclo: C-001 -> C-003 -> C-001"
+        }
+      ],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 1 problema(s)\n- C-003: Ciclo: C-001 -> C-003 -> C-001\n",
+      "audit_full_findings": [
+        {
+          "code": "AF133",
+          "path": "data/afirmaciones",
+          "row": 4,
+          "key": "C-003",
+          "message": "Ciclo: C-001 -> C-003 -> C-001"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "rango descendente",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-003–C-002)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-003",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [
+        {
+          "kind": "syntax",
+          "claim_id": "C-001",
+          "detail": "Atribución o síntesis inválida"
+        }
+      ],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 1 problema(s)\n- C-001: Atribución o síntesis inválida\n",
+      "audit_full_findings": [
+        {
+          "code": "AF130",
+          "path": "data/afirmaciones",
+          "row": 2,
+          "key": "C-001",
+          "message": "Síntesis con sintaxis o dependencias inválidas"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "solapamiento de rangos",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-002–C-003, C-003)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-003",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [
+        {
+          "kind": "syntax",
+          "claim_id": "C-001",
+          "detail": "Atribución o síntesis inválida"
+        }
+      ],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 1 problema(s)\n- C-001: Atribución o síntesis inválida\n",
+      "audit_full_findings": [
+        {
+          "code": "AF130",
+          "path": "data/afirmaciones",
+          "row": 2,
+          "key": "C-001",
+          "message": "Síntesis con sintaxis o dependencias inválidas"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "sintaxis sintesis(C-002 extra)",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-002 extra)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-003",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [
+        {
+          "kind": "syntax",
+          "claim_id": "C-001",
+          "detail": "Atribución o síntesis inválida"
+        }
+      ],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 1 problema(s)\n- C-001: Atribución o síntesis inválida\n",
+      "audit_full_findings": [
+        {
+          "code": "AF130",
+          "path": "data/afirmaciones",
+          "row": 2,
+          "key": "C-001",
+          "message": "Síntesis con sintaxis o dependencias inválidas"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "sintaxis sintesis(C-002;C-003)",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-002;C-003)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-003",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [
+        {
+          "kind": "syntax",
+          "claim_id": "C-001",
+          "detail": "Atribución o síntesis inválida"
+        }
+      ],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 1 problema(s)\n- C-001: Atribución o síntesis inválida\n",
+      "audit_full_findings": [
+        {
+          "code": "AF130",
+          "path": "data/afirmaciones",
+          "row": 2,
+          "key": "C-001",
+          "message": "Síntesis con sintaxis o dependencias inválidas"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "sintaxis sintesis(C-002,,C-003)",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-002,,C-003)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-003",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [
+        {
+          "kind": "syntax",
+          "claim_id": "C-001",
+          "detail": "Atribución o síntesis inválida"
+        }
+      ],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 1 problema(s)\n- C-001: Atribución o síntesis inválida\n",
+      "audit_full_findings": [
+        {
+          "code": "AF130",
+          "path": "data/afirmaciones",
+          "row": 2,
+          "key": "C-001",
+          "message": "Síntesis con sintaxis o dependencias inválidas"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "sintaxis sintesis(C-002) trailing",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-002) trailing",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-003",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [
+        {
+          "kind": "syntax",
+          "claim_id": "C-001",
+          "detail": "Atribución o síntesis inválida"
+        }
+      ],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 2 problema(s)\n- Atribución inválida en C-001: sintesis(C-002) trailing\n- C-001: Atribución o síntesis inválida\n",
+      "audit_full_findings": [
+        {
+          "code": "AF130",
+          "path": "data/afirmaciones",
+          "row": 2,
+          "key": "C-001",
+          "message": "Síntesis con sintaxis o dependencias inválidas"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "sintaxis sintesis()",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis()",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-003",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [
+        {
+          "kind": "syntax",
+          "claim_id": "C-001",
+          "detail": "Atribución o síntesis inválida"
+        }
+      ],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 2 problema(s)\n- Atribución inválida en C-001: sintesis()\n- C-001: Atribución o síntesis inválida\n",
+      "audit_full_findings": [
+        {
+          "code": "AF130",
+          "path": "data/afirmaciones",
+          "row": 2,
+          "key": "C-001",
+          "message": "Síntesis con sintaxis o dependencias inválidas"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "sintaxis sintesis(C-002,C-002)",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-002,C-002)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-003",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [
+        {
+          "kind": "syntax",
+          "claim_id": "C-001",
+          "detail": "Atribución o síntesis inválida"
+        }
+      ],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 1 problema(s)\n- C-001: Atribución o síntesis inválida\n",
+      "audit_full_findings": [
+        {
+          "code": "AF130",
+          "path": "data/afirmaciones",
+          "row": 2,
+          "key": "C-001",
+          "message": "Síntesis con sintaxis o dependencias inválidas"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "premisa retirada indirecta",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-002)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-003)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-003",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "tiene_estado*",
+          "Objeto": "objeto",
+          "Atribución": "glosa",
+          "Fuente": "n/a",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "superada"
+        }
+      ],
+      "issues": [
+        {
+          "kind": "retired",
+          "claim_id": "C-002",
+          "detail": "Registro retirado usado como premisa: C-003"
+        }
+      ],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 1 problema(s)\n- C-002: Registro retirado usado como premisa: C-003\n",
+      "audit_full_findings": [
+        {
+          "code": "AF134",
+          "path": "data/afirmaciones",
+          "row": 3,
+          "key": "C-002",
+          "message": "Registro retirado usado como premisa: C-003"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "retirada dentro de rango",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-002–C-004)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-003",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "tiene_estado*",
+          "Objeto": "objeto",
+          "Atribución": "glosa",
+          "Fuente": "n/a",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "superada"
+        },
+        {
+          "#": "C-004",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [
+        {
+          "kind": "retired",
+          "claim_id": "C-001",
+          "detail": "Registro retirado usado como premisa: C-003"
+        }
+      ],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 1 problema(s)\n- C-001: Registro retirado usado como premisa: C-003\n",
+      "audit_full_findings": [
+        {
+          "code": "AF134",
+          "path": "data/afirmaciones",
+          "row": 2,
+          "key": "C-001",
+          "message": "Registro retirado usado como premisa: C-003"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "glosa documental no inferida desde Motivo",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "glosa",
+          "Fuente": "n/a",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Mención documental de C-002",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [],
+      "validate_status": 0,
+      "validate_stdout": "VALIDACIÓN CORRECTA\n- afirmaciones: 2\n- fuentes: 1\n- entidades: 0\n- eventos: 0\n- fechas: 0\n- hipótesis: 0\n- magnitudes: 0\n- búsquedas negativas: 0\n- tablas canónicas: 7\n",
+      "audit_full_findings": [],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "glosa vigente no es tombstone por inferencia",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-002)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "glosa",
+          "Fuente": "n/a",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [],
+      "validate_status": 0,
+      "validate_stdout": "VALIDACIÓN CORRECTA\n- afirmaciones: 2\n- fuentes: 1\n- entidades: 0\n- eventos: 0\n- fechas: 0\n- hipótesis: 0\n- magnitudes: 0\n- búsquedas negativas: 0\n- tablas canónicas: 7\n",
+      "audit_full_findings": [],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "duplicado no elige versión favorable",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-002)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [
+        {
+          "kind": "duplicate",
+          "claim_id": "C-001",
+          "detail": "Identidad C duplicada"
+        }
+      ],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 3 problema(s)\n- Hay identificadores C duplicados.\n- Secuencia C rota en posición 2: C-001 != C-002\n- C-001: Identidad C duplicada\n",
+      "audit_full_findings": [
+        {
+          "code": "AF102",
+          "path": "data/afirmaciones",
+          "row": 0,
+          "key": "n/a",
+          "message": "Claves C duplicadas"
+        },
+        {
+          "code": "AF103",
+          "path": "data/afirmaciones",
+          "row": 0,
+          "key": "n/a",
+          "message": "La secuencia C final no es continua y canónica"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "clave no canónica conserva guardia secuencia",
+      "filas": [
+        {
+          "#": "C-0001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 1 problema(s)\n- Secuencia C rota en posición 1: C-0001 != C-001\n",
+      "audit_full_findings": [
+        {
+          "code": "AF103",
+          "path": "data/afirmaciones",
+          "row": 0,
+          "key": "n/a",
+          "message": "La secuencia C final no es continua y canónica"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "ciclo precedido por duplicado sigue cerrado",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-003)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-003",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "sintesis(C-002)",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [
+        {
+          "kind": "duplicate",
+          "claim_id": "C-001",
+          "detail": "Identidad C duplicada"
+        }
+      ],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 3 problema(s)\n- Hay identificadores C duplicados.\n- Secuencia C rota en posición 2: C-001 != C-002\n- C-001: Identidad C duplicada\n",
+      "audit_full_findings": [
+        {
+          "code": "AF102",
+          "path": "data/afirmaciones",
+          "row": 0,
+          "key": "n/a",
+          "message": "Claves C duplicadas"
+        },
+        {
+          "code": "AF103",
+          "path": "data/afirmaciones",
+          "row": 0,
+          "key": "n/a",
+          "message": "La secuencia C final no es continua y canónica"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "AF120 dos IDs sigue fallando",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "C-001",
+          "Predicado": "cuestionado_por",
+          "Objeto": "C-001",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [],
+      "validate_status": 0,
+      "validate_stdout": "VALIDACIÓN CORRECTA\n- afirmaciones: 2\n- fuentes: 1\n- entidades: 0\n- eventos: 0\n- fechas: 0\n- hipótesis: 0\n- magnitudes: 0\n- búsquedas negativas: 0\n- tablas canónicas: 7\n",
+      "audit_full_findings": [
+        {
+          "code": "AF120",
+          "path": "data/afirmaciones",
+          "row": 3,
+          "key": "C-002",
+          "message": "cuestionado_por requiere exactamente una C destino"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "AF120 cero IDs sigue fallando",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "cuestionado_por",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [],
+      "validate_status": 0,
+      "validate_stdout": "VALIDACIÓN CORRECTA\n- afirmaciones: 2\n- fuentes: 1\n- entidades: 0\n- eventos: 0\n- fechas: 0\n- hipótesis: 0\n- magnitudes: 0\n- búsquedas negativas: 0\n- tablas canónicas: 7\n",
+      "audit_full_findings": [
+        {
+          "code": "AF120",
+          "path": "data/afirmaciones",
+          "row": 3,
+          "key": "C-002",
+          "message": "cuestionado_por requiere exactamente una C destino"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "AF121 destino posterior sigue fallando",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "cuestionado_por",
+          "Objeto": "C-002",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [],
+      "validate_status": 0,
+      "validate_stdout": "VALIDACIÓN CORRECTA\n- afirmaciones: 2\n- fuentes: 1\n- entidades: 0\n- eventos: 0\n- fechas: 0\n- hipótesis: 0\n- magnitudes: 0\n- búsquedas negativas: 0\n- tablas canónicas: 7\n",
+      "audit_full_findings": [
+        {
+          "code": "AF121",
+          "path": "data/afirmaciones",
+          "row": 2,
+          "key": "C-001",
+          "message": "Destino cuestionado inexistente o no anterior"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "AF121 autocita sigue fallando",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "cuestionado_por",
+          "Objeto": "C-001",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [],
+      "validate_status": 0,
+      "validate_stdout": "VALIDACIÓN CORRECTA\n- afirmaciones: 1\n- fuentes: 1\n- entidades: 0\n- eventos: 0\n- fechas: 0\n- hipótesis: 0\n- magnitudes: 0\n- búsquedas negativas: 0\n- tablas canónicas: 7\n",
+      "audit_full_findings": [
+        {
+          "code": "AF121",
+          "path": "data/afirmaciones",
+          "row": 2,
+          "key": "C-001",
+          "message": "Destino cuestionado inexistente o no anterior"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "AF121 destino ausente sigue fallando",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "cuestionado_por",
+          "Objeto": "C-999",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [],
+      "validate_status": 1,
+      "validate_stdout": "VALIDACIÓN FALLIDA: 1 problema(s)\n- Referencias C indefinidas: ['C-999']\n",
+      "audit_full_findings": [
+        {
+          "code": "AF121",
+          "path": "data/afirmaciones",
+          "row": 2,
+          "key": "C-001",
+          "message": "Destino cuestionado inexistente o no anterior"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "contraafirmación anterior correcta",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        },
+        {
+          "#": "C-002",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "cuestionado_por",
+          "Objeto": "C-001",
+          "Atribución": "expresa",
+          "Fuente": "S01 Results p. 1",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [],
+      "validate_status": 0,
+      "validate_stdout": "VALIDACIÓN CORRECTA\n- afirmaciones: 2\n- fuentes: 1\n- entidades: 0\n- eventos: 0\n- fechas: 0\n- hipótesis: 0\n- magnitudes: 0\n- búsquedas negativas: 0\n- tablas canónicas: 7\n",
+      "audit_full_findings": [],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "glosa bibliográfica conserva AF203",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "glosa",
+          "Fuente": "S01 Results",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [],
+      "validate_status": 0,
+      "validate_stdout": "VALIDACIÓN CORRECTA\n- afirmaciones: 1\n- fuentes: 1\n- entidades: 0\n- eventos: 0\n- fechas: 0\n- hipótesis: 0\n- magnitudes: 0\n- búsquedas negativas: 0\n- tablas canónicas: 7\n",
+      "audit_full_findings": [
+        {
+          "code": "AF203",
+          "path": "data/afirmaciones",
+          "row": 2,
+          "key": "C-001",
+          "message": "Glosa conserva fuente bibliográfica S"
+        }
+      ],
+      "resultado": "PASS"
+    },
+    {
+      "caso": "localizador ausente conserva AF202",
+      "filas": [
+        {
+          "#": "C-001",
+          "Afirmación": "Proposición ficticia",
+          "Sujeto": "sujeto",
+          "Predicado": "posee_rasgo",
+          "Objeto": "objeto",
+          "Atribución": "expresa",
+          "Fuente": "S01",
+          "Aceptación": "no evaluado",
+          "Fuerza": "media",
+          "Motivo": "Objeto ficticio para probar integridad.",
+          "Resolución": "resuelta",
+          "Vigencia": "vigente"
+        }
+      ],
+      "issues": [],
+      "validate_status": 0,
+      "validate_stdout": "VALIDACIÓN CORRECTA\n- afirmaciones: 1\n- fuentes: 1\n- entidades: 0\n- eventos: 0\n- fechas: 0\n- hipótesis: 0\n- magnitudes: 0\n- búsquedas negativas: 0\n- tablas canónicas: 7\n",
+      "audit_full_findings": [
+        {
+          "code": "AF202",
+          "path": "data/afirmaciones",
+          "row": 2,
+          "key": "C-001",
+          "message": "Fuente sin localizador propio: S01"
+        }
+      ],
+      "resultado": "PASS"
+    }
+  ],
+  "oraculo_propio": {
+    "metodo": "clausura transitiva booleana",
+    "semilla": 731209,
+    "casos": [
+      {
+        "n": 2,
+        "repeticion": 0,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 1,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 2,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 3,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 4,
+        "ciclico": true
+      },
+      {
+        "n": 2,
+        "repeticion": 5,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 6,
+        "ciclico": true
+      },
+      {
+        "n": 2,
+        "repeticion": 7,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 8,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 9,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 10,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 11,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 12,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 13,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 14,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 15,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 16,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 17,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 18,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 19,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 20,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 21,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 22,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 23,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 24,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 25,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 26,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 27,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 28,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 29,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 30,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 31,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 32,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 33,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 34,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 35,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 36,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 37,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 38,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 39,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 40,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 41,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 42,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 43,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 44,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 45,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 46,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 47,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 48,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 49,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 50,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 51,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 52,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 53,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 54,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 55,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 56,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 57,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 58,
+        "ciclico": false
+      },
+      {
+        "n": 2,
+        "repeticion": 59,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 0,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 1,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 2,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 3,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 4,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 5,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 6,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 7,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 8,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 9,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 10,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 11,
+        "ciclico": true
+      },
+      {
+        "n": 3,
+        "repeticion": 12,
+        "ciclico": true
+      },
+      {
+        "n": 3,
+        "repeticion": 13,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 14,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 15,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 16,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 17,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 18,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 19,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 20,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 21,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 22,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 23,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 24,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 25,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 26,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 27,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 28,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 29,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 30,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 31,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 32,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 33,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 34,
+        "ciclico": true
+      },
+      {
+        "n": 3,
+        "repeticion": 35,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 36,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 37,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 38,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 39,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 40,
+        "ciclico": true
+      },
+      {
+        "n": 3,
+        "repeticion": 41,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 42,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 43,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 44,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 45,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 46,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 47,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 48,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 49,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 50,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 51,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 52,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 53,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 54,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 55,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 56,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 57,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 58,
+        "ciclico": false
+      },
+      {
+        "n": 3,
+        "repeticion": 59,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 0,
+        "ciclico": true
+      },
+      {
+        "n": 4,
+        "repeticion": 1,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 2,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 3,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 4,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 5,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 6,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 7,
+        "ciclico": true
+      },
+      {
+        "n": 4,
+        "repeticion": 8,
+        "ciclico": true
+      },
+      {
+        "n": 4,
+        "repeticion": 9,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 10,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 11,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 12,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 13,
+        "ciclico": true
+      },
+      {
+        "n": 4,
+        "repeticion": 14,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 15,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 16,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 17,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 18,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 19,
+        "ciclico": true
+      },
+      {
+        "n": 4,
+        "repeticion": 20,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 21,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 22,
+        "ciclico": true
+      },
+      {
+        "n": 4,
+        "repeticion": 23,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 24,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 25,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 26,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 27,
+        "ciclico": true
+      },
+      {
+        "n": 4,
+        "repeticion": 28,
+        "ciclico": true
+      },
+      {
+        "n": 4,
+        "repeticion": 29,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 30,
+        "ciclico": true
+      },
+      {
+        "n": 4,
+        "repeticion": 31,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 32,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 33,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 34,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 35,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 36,
+        "ciclico": true
+      },
+      {
+        "n": 4,
+        "repeticion": 37,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 38,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 39,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 40,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 41,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 42,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 43,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 44,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 45,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 46,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 47,
+        "ciclico": true
+      },
+      {
+        "n": 4,
+        "repeticion": 48,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 49,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 50,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 51,
+        "ciclico": true
+      },
+      {
+        "n": 4,
+        "repeticion": 52,
+        "ciclico": true
+      },
+      {
+        "n": 4,
+        "repeticion": 53,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 54,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 55,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 56,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 57,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 58,
+        "ciclico": false
+      },
+      {
+        "n": 4,
+        "repeticion": 59,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 0,
+        "ciclico": true
+      },
+      {
+        "n": 5,
+        "repeticion": 1,
+        "ciclico": true
+      },
+      {
+        "n": 5,
+        "repeticion": 2,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 3,
+        "ciclico": true
+      },
+      {
+        "n": 5,
+        "repeticion": 4,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 5,
+        "ciclico": true
+      },
+      {
+        "n": 5,
+        "repeticion": 6,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 7,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 8,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 9,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 10,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 11,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 12,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 13,
+        "ciclico": true
+      },
+      {
+        "n": 5,
+        "repeticion": 14,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 15,
+        "ciclico": true
+      },
+      {
+        "n": 5,
+        "repeticion": 16,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 17,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 18,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 19,
+        "ciclico": true
+      },
+      {
+        "n": 5,
+        "repeticion": 20,
+        "ciclico": true
+      },
+      {
+        "n": 5,
+        "repeticion": 21,
+        "ciclico": true
+      },
+      {
+        "n": 5,
+        "repeticion": 22,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 23,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 24,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 25,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 26,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 27,
+        "ciclico": true
+      },
+      {
+        "n": 5,
+        "repeticion": 28,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 29,
+        "ciclico": true
+      },
+      {
+        "n": 5,
+        "repeticion": 30,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 31,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 32,
+        "ciclico": true
+      },
+      {
+        "n": 5,
+        "repeticion": 33,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 34,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 35,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 36,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 37,
+        "ciclico": true
+      },
+      {
+        "n": 5,
+        "repeticion": 38,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 39,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 40,
+        "ciclico": true
+      },
+      {
+        "n": 5,
+        "repeticion": 41,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 42,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 43,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 44,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 45,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 46,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 47,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 48,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 49,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 50,
+        "ciclico": true
+      },
+      {
+        "n": 5,
+        "repeticion": 51,
+        "ciclico": true
+      },
+      {
+        "n": 5,
+        "repeticion": 52,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 53,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 54,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 55,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 56,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 57,
+        "ciclico": false
+      },
+      {
+        "n": 5,
+        "repeticion": 58,
+        "ciclico": true
+      },
+      {
+        "n": 5,
+        "repeticion": 59,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 0,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 1,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 2,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 3,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 4,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 5,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 6,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 7,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 8,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 9,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 10,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 11,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 12,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 13,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 14,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 15,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 16,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 17,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 18,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 19,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 20,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 21,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 22,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 23,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 24,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 25,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 26,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 27,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 28,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 29,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 30,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 31,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 32,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 33,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 34,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 35,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 36,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 37,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 38,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 39,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 40,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 41,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 42,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 43,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 44,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 45,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 46,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 47,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 48,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 49,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 50,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 51,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 52,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 53,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 54,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 55,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 56,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 57,
+        "ciclico": false
+      },
+      {
+        "n": 6,
+        "repeticion": 58,
+        "ciclico": true
+      },
+      {
+        "n": 6,
+        "repeticion": 59,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 0,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 1,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 2,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 3,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 4,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 5,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 6,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 7,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 8,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 9,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 10,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 11,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 12,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 13,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 14,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 15,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 16,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 17,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 18,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 19,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 20,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 21,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 22,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 23,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 24,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 25,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 26,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 27,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 28,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 29,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 30,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 31,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 32,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 33,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 34,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 35,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 36,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 37,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 38,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 39,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 40,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 41,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 42,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 43,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 44,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 45,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 46,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 47,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 48,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 49,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 50,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 51,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 52,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 53,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 54,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 55,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 56,
+        "ciclico": true
+      },
+      {
+        "n": 7,
+        "repeticion": 57,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 58,
+        "ciclico": false
+      },
+      {
+        "n": 7,
+        "repeticion": 59,
+        "ciclico": false
+      },
+      {
+        "n": 8,
+        "repeticion": 0,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 1,
+        "ciclico": false
+      },
+      {
+        "n": 8,
+        "repeticion": 2,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 3,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 4,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 5,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 6,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 7,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 8,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 9,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 10,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 11,
+        "ciclico": false
+      },
+      {
+        "n": 8,
+        "repeticion": 12,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 13,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 14,
+        "ciclico": false
+      },
+      {
+        "n": 8,
+        "repeticion": 15,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 16,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 17,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 18,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 19,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 20,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 21,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 22,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 23,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 24,
+        "ciclico": false
+      },
+      {
+        "n": 8,
+        "repeticion": 25,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 26,
+        "ciclico": false
+      },
+      {
+        "n": 8,
+        "repeticion": 27,
+        "ciclico": false
+      },
+      {
+        "n": 8,
+        "repeticion": 28,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 29,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 30,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 31,
+        "ciclico": false
+      },
+      {
+        "n": 8,
+        "repeticion": 32,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 33,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 34,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 35,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 36,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 37,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 38,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 39,
+        "ciclico": false
+      },
+      {
+        "n": 8,
+        "repeticion": 40,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 41,
+        "ciclico": false
+      },
+      {
+        "n": 8,
+        "repeticion": 42,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 43,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 44,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 45,
+        "ciclico": false
+      },
+      {
+        "n": 8,
+        "repeticion": 46,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 47,
+        "ciclico": false
+      },
+      {
+        "n": 8,
+        "repeticion": 48,
+        "ciclico": false
+      },
+      {
+        "n": 8,
+        "repeticion": 49,
+        "ciclico": false
+      },
+      {
+        "n": 8,
+        "repeticion": 50,
+        "ciclico": false
+      },
+      {
+        "n": 8,
+        "repeticion": 51,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 52,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 53,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 54,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 55,
+        "ciclico": false
+      },
+      {
+        "n": 8,
+        "repeticion": 56,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 57,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 58,
+        "ciclico": true
+      },
+      {
+        "n": 8,
+        "repeticion": 59,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 0,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 1,
+        "ciclico": false
+      },
+      {
+        "n": 9,
+        "repeticion": 2,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 3,
+        "ciclico": false
+      },
+      {
+        "n": 9,
+        "repeticion": 4,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 5,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 6,
+        "ciclico": false
+      },
+      {
+        "n": 9,
+        "repeticion": 7,
+        "ciclico": false
+      },
+      {
+        "n": 9,
+        "repeticion": 8,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 9,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 10,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 11,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 12,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 13,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 14,
+        "ciclico": false
+      },
+      {
+        "n": 9,
+        "repeticion": 15,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 16,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 17,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 18,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 19,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 20,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 21,
+        "ciclico": false
+      },
+      {
+        "n": 9,
+        "repeticion": 22,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 23,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 24,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 25,
+        "ciclico": false
+      },
+      {
+        "n": 9,
+        "repeticion": 26,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 27,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 28,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 29,
+        "ciclico": false
+      },
+      {
+        "n": 9,
+        "repeticion": 30,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 31,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 32,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 33,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 34,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 35,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 36,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 37,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 38,
+        "ciclico": false
+      },
+      {
+        "n": 9,
+        "repeticion": 39,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 40,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 41,
+        "ciclico": false
+      },
+      {
+        "n": 9,
+        "repeticion": 42,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 43,
+        "ciclico": false
+      },
+      {
+        "n": 9,
+        "repeticion": 44,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 45,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 46,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 47,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 48,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 49,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 50,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 51,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 52,
+        "ciclico": false
+      },
+      {
+        "n": 9,
+        "repeticion": 53,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 54,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 55,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 56,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 57,
+        "ciclico": true
+      },
+      {
+        "n": 9,
+        "repeticion": 58,
+        "ciclico": false
+      },
+      {
+        "n": 9,
+        "repeticion": 59,
+        "ciclico": false
+      },
+      {
+        "n": 10,
+        "repeticion": 0,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 1,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 2,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 3,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 4,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 5,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 6,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 7,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 8,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 9,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 10,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 11,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 12,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 13,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 14,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 15,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 16,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 17,
+        "ciclico": false
+      },
+      {
+        "n": 10,
+        "repeticion": 18,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 19,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 20,
+        "ciclico": false
+      },
+      {
+        "n": 10,
+        "repeticion": 21,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 22,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 23,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 24,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 25,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 26,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 27,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 28,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 29,
+        "ciclico": false
+      },
+      {
+        "n": 10,
+        "repeticion": 30,
+        "ciclico": false
+      },
+      {
+        "n": 10,
+        "repeticion": 31,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 32,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 33,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 34,
+        "ciclico": false
+      },
+      {
+        "n": 10,
+        "repeticion": 35,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 36,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 37,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 38,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 39,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 40,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 41,
+        "ciclico": false
+      },
+      {
+        "n": 10,
+        "repeticion": 42,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 43,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 44,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 45,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 46,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 47,
+        "ciclico": false
+      },
+      {
+        "n": 10,
+        "repeticion": 48,
+        "ciclico": false
+      },
+      {
+        "n": 10,
+        "repeticion": 49,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 50,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 51,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 52,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 53,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 54,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 55,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 56,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 57,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 58,
+        "ciclico": true
+      },
+      {
+        "n": 10,
+        "repeticion": 59,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 0,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 1,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 2,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 3,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 4,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 5,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 6,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 7,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 8,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 9,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 10,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 11,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 12,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 13,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 14,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 15,
+        "ciclico": false
+      },
+      {
+        "n": 11,
+        "repeticion": 16,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 17,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 18,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 19,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 20,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 21,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 22,
+        "ciclico": false
+      },
+      {
+        "n": 11,
+        "repeticion": 23,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 24,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 25,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 26,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 27,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 28,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 29,
+        "ciclico": false
+      },
+      {
+        "n": 11,
+        "repeticion": 30,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 31,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 32,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 33,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 34,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 35,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 36,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 37,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 38,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 39,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 40,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 41,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 42,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 43,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 44,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 45,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 46,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 47,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 48,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 49,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 50,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 51,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 52,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 53,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 54,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 55,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 56,
+        "ciclico": false
+      },
+      {
+        "n": 11,
+        "repeticion": 57,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 58,
+        "ciclico": true
+      },
+      {
+        "n": 11,
+        "repeticion": 59,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 0,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 1,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 2,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 3,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 4,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 5,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 6,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 7,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 8,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 9,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 10,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 11,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 12,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 13,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 14,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 15,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 16,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 17,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 18,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 19,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 20,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 21,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 22,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 23,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 24,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 25,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 26,
+        "ciclico": false
+      },
+      {
+        "n": 12,
+        "repeticion": 27,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 28,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 29,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 30,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 31,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 32,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 33,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 34,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 35,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 36,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 37,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 38,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 39,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 40,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 41,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 42,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 43,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 44,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 45,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 46,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 47,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 48,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 49,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 50,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 51,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 52,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 53,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 54,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 55,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 56,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 57,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 58,
+        "ciclico": true
+      },
+      {
+        "n": 12,
+        "repeticion": 59,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 0,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 1,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 2,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 3,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 4,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 5,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 6,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 7,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 8,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 9,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 10,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 11,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 12,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 13,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 14,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 15,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 16,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 17,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 18,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 19,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 20,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 21,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 22,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 23,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 24,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 25,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 26,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 27,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 28,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 29,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 30,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 31,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 32,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 33,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 34,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 35,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 36,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 37,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 38,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 39,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 40,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 41,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 42,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 43,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 44,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 45,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 46,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 47,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 48,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 49,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 50,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 51,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 52,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 53,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 54,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 55,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 56,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 57,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 58,
+        "ciclico": true
+      },
+      {
+        "n": 13,
+        "repeticion": 59,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 0,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 1,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 2,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 3,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 4,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 5,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 6,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 7,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 8,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 9,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 10,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 11,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 12,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 13,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 14,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 15,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 16,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 17,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 18,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 19,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 20,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 21,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 22,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 23,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 24,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 25,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 26,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 27,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 28,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 29,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 30,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 31,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 32,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 33,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 34,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 35,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 36,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 37,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 38,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 39,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 40,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 41,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 42,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 43,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 44,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 45,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 46,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 47,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 48,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 49,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 50,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 51,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 52,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 53,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 54,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 55,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 56,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 57,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 58,
+        "ciclico": true
+      },
+      {
+        "n": 14,
+        "repeticion": 59,
+        "ciclico": true
+      }
+    ],
+    "cantidad": 780
+  },
+  "cadena_7000": "PASS",
+  "ciclo_7000": "PASS",
+  "catalogo_vivo": {
+    "filas": 2838,
+    "incidencias": []
+  },
+  "limite": "Fixtures ficticias, no dictámenes científicos. Validate.main real con render/export/control aislados; audit_claims con índice y CSV temporales reales. Ningún canon ni firma modificado.",
+  "dictamen": "CONFORME",
+  "alcance": "Integridad estructural del delta DAG y su consumo en validate/audit_claims, no aprobación científica ni global.",
+  "fecha_dictamen_utc": "2026-09-27T16:43:15Z",
+  "independencia": "REVISION_INDEPENDIENTE_SIN_PARTICIPACION_EN_CORRECCION",
+  "tests_disponibles_repetidos": {
+    "chunk_id": "48cc87",
+    "wall_time_seconds": 0.789382755,
+    "exit_code": 0,
+    "original_token_count": 38,
+    "output": "..................................................\n----------------------------------------------------------------------\nRan 50 tests in 0.664s\n\nOK\n"
+  },
+  "validate_vivo": {
+    "chunk_id": "b33c18",
+    "wall_time_seconds": 2.5455901880000003,
+    "exit_code": 1,
+    "original_token_count": 17,
+    "output": "VALIDACIÓN FALLIDA: 1 problema(s)\n- manifest.json desactualizado.\n"
+  },
+  "audit_claims_vivo": {
+    "filas": 2838,
+    "hallazgos": [
+      {
+        "code": "AF110",
+        "key": "C-2836",
+        "row": 2837,
+        "message": "Predicado personalizado sin * o con sintaxis inválida"
+      },
+      {
+        "code": "AF110",
+        "key": "C-2837",
+        "row": 2838,
+        "message": "Predicado personalizado sin * o con sintaxis inválida"
+      }
+    ],
+    "limite": "Fuera del delta DAG. No se declara cierre de auditoría integral."
+  }
+}

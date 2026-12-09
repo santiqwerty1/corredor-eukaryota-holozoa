@@ -1,0 +1,539 @@
+{
+  "version": 1,
+  "autor": "/root",
+  "fecha_utc": "2026-09-27T16:51:03Z",
+  "estado": "PROPUESTA_NO_INTEGRADA_PENDIENTE_REVISION",
+  "base": {
+    "ruta": "docs/auditorias/PROPUESTA_REPARACION_C1664_C1642_C1121_V4_2026-09-27.json",
+    "sha256": "f617976321c0cc1d784812d57d7d08ff533c178e65ddea1877cdfe434126b7d4"
+  },
+  "motivo": "La autorización general posterior exige conservar también C-1664 como fila de registro de su descomposición. La propuesta V4 había mantenido esa clave para una de las proposiciones. Se corrige la identidad sin cambiar la proposición científica ya revisada.",
+  "historial": {
+    "original_canonico": {
+      "#": "C-1664",
+      "Afirmación": "Se han reconstruido al menos 223 orígenes de parasitismo en 15 filos animales y al menos 16 orígenes de simbiosis obligada en 89 familias de insectos, pero no una frecuencia pan-eucariota de parasitismo intracelular o simbiosis obligada.",
+      "Sujeto": "orígenes de parasitismo y simbiosis obligada en muestreos restringidos",
+      "Predicado": "tiene_numero_de_origenes*",
+      "Objeto": "≥223 en Animalia y ≥16 en insectos",
+      "Atribución": "sintesis(C-1121)",
+      "Fuente": "S517 resumen; S513 resultados; BN-113",
+      "Aceptación": "no evaluado",
+      "Fuerza": "alta",
+      "Motivo": "Las definiciones y denominadores difieren: parasitismo animal no equivale a parasitismo intracelular y el censo de insectos no representa Eukaryota.",
+      "Resolución": "parcialmente resuelta",
+      "Vigencia": "vigente"
+    },
+    "sha256_original": "a2cf038097ae07d496c0ed44452535830cbc222599c77c4c2635741c1ab84161",
+    "propuesta_v4_nunca_integrada": {
+      "#": "C-1664",
+      "Afirmación": "Weinstein y Kuris reconstruyeron al menos 223 orígenes independientes de parasitismo en un censo restringido a animales como consumidores y presas/huéspedes, definido por alimentación sobre un único individuo huésped durante al menos una fase vital.",
+      "Sujeto": "orígenes independientes de parasitismo en el censo de Animalia de Weinstein y Kuris 2016",
+      "Predicado": "tiene_recuento_inferido*",
+      "Objeto": "al menos 223 orígenes de parasitismo",
+      "Atribución": "expresa",
+      "Fuente": "S517 Results and discussion, primer párrafo, p. 2: «at least 223 times»; Material and methods, primer párrafo, p. 2: «only Animalia as both consumers and prey/hosts», «single individual» y «during at least one life-history stage»",
+      "Aceptación": "no evaluado",
+      "Fuerza": "media",
+      "Motivo": "Reconstrucción bibliográfica de grupos monofiléticos con filogenias disponibles bajo la definición operacional declarada. El mínimo depende de definición, resolución filogenética y conocimiento de ciclos; no mide una frecuencia pan-eucariota ni sólo parasitismo intracelular. El método incluye parasitoides, castradores, macroparásitos y patógenos y excluye micropredadores y asociaciones no alimentarias.",
+      "Resolución": "parcialmente resuelta",
+      "Vigencia": "vigente"
+    },
+    "sha256_propuesta_v4": "dba2bd472308d2dd96cd56613051298748d8b1b8a5cb2c133050e7632ff96b12",
+    "fecha_retirada": null
+  },
+  "C_retiro": {
+    "ruta": "data/afirmaciones/13.csv",
+    "antes": {
+      "#": "C-1664",
+      "Afirmación": "Se han reconstruido al menos 223 orígenes de parasitismo en 15 filos animales y al menos 16 orígenes de simbiosis obligada en 89 familias de insectos, pero no una frecuencia pan-eucariota de parasitismo intracelular o simbiosis obligada.",
+      "Sujeto": "orígenes de parasitismo y simbiosis obligada en muestreos restringidos",
+      "Predicado": "tiene_numero_de_origenes*",
+      "Objeto": "≥223 en Animalia y ≥16 en insectos",
+      "Atribución": "sintesis(C-1121)",
+      "Fuente": "S517 resumen; S513 resultados; BN-113",
+      "Aceptación": "no evaluado",
+      "Fuerza": "alta",
+      "Motivo": "Las definiciones y denominadores difieren: parasitismo animal no equivale a parasitismo intracelular y el censo de insectos no representa Eukaryota.",
+      "Resolución": "parcialmente resuelta",
+      "Vigencia": "vigente"
+    },
+    "despues": {
+      "#": "C-1664",
+      "Afirmación": "La formulación compuesta original de C-1664 queda retirada y descompuesta en C-2910, C-2879, C-2880, C-2881 y C-2882.",
+      "Sujeto": "registro C-1664",
+      "Predicado": "tiene_estado*",
+      "Objeto": "registro retirado; sustitutas C-2910, C-2879, C-2880, C-2881 y C-2882",
+      "Atribución": "glosa",
+      "Fuente": "n/a",
+      "Aceptación": "no evaluado",
+      "Fuerza": "alta",
+      "Motivo": "Retirada conforme al protocolo autorizado de filas no atómicas. El original íntegro y la corrección V4 propuesta, nunca integrada, se conservan por separado en docs/auditorias/ADENDA_AUTOR_SUCESION_C1664_2026-09-27.json. Se mantienen los dos recuentos de orígenes, sus dos denominadores y el resultado documental de la búsqueda; este último no demuestra inexistencia. C-2883 conserva el límite publicado de resolución familiar. La fuerza califica únicamente la certeza del acto documental, no la ciencia.",
+      "Resolución": "resuelta",
+      "Vigencia": "superada"
+    },
+    "sha256_despues": "a33d70195c56990b51f20bc55cc1ec673ef1e3618339325bb80a7dae640cff66"
+  },
+  "C_alta": {
+    "ruta": "data/afirmaciones/15.csv",
+    "fila": {
+      "#": "C-2910",
+      "Afirmación": "Weinstein y Kuris reconstruyeron al menos 223 orígenes independientes de parasitismo en un censo restringido a animales como consumidores y presas/huéspedes, definido por alimentación sobre un único individuo huésped durante al menos una fase vital.",
+      "Sujeto": "orígenes independientes de parasitismo en el censo de Animalia de Weinstein y Kuris 2016",
+      "Predicado": "tiene_recuento_inferido*",
+      "Objeto": "al menos 223 orígenes de parasitismo",
+      "Atribución": "expresa",
+      "Fuente": "S517 Results and discussion, primer párrafo, p. 2: «at least 223 times»; Material and methods, primer párrafo, p. 2: «only Animalia as both consumers and prey/hosts», «single individual» y «during at least one life-history stage»",
+      "Aceptación": "no evaluado",
+      "Fuerza": "media",
+      "Motivo": "Reconstrucción bibliográfica de grupos monofiléticos con filogenias disponibles bajo la definición operacional declarada. El mínimo depende de definición, resolución filogenética y conocimiento de ciclos; no mide una frecuencia pan-eucariota ni sólo parasitismo intracelular. El método incluye parasitoides, castradores, macroparásitos y patógenos y excluye micropredadores y asociaciones no alimentarias.",
+      "Resolución": "parcialmente resuelta",
+      "Vigencia": "vigente"
+    },
+    "sha256_fila": "92ccf8ada754b3249903eb93b533e143fb5c2ea205a5a7648dd4ced0dad6c0a4"
+  },
+  "sucesion_propuesta": {
+    "fila_retirada": "C-1664",
+    "filas_sustitutas": "C-2910; C-2879; C-2880; C-2881; C-2882",
+    "motivo": "Descomposición autorizada de fila compuesta; original íntegro y propuesta V4 nunca integrada preservados en docs/auditorias/ADENDA_AUTOR_SUCESION_C1664_2026-09-27.json. No reutiliza el ID ni elimina posiciones o límites.",
+    "fecha": null
+  },
+  "deltas_desde_v4": [
+    {
+      "puntero": "F_sustituciones/0/nuevas/0",
+      "antes_v4": {
+        "magnitud": "orígenes independientes de parasitismo",
+        "valor tal como lo publica la fuente": "al menos 223",
+        "unidad original": "orígenes",
+        "organismo, nodo o intervalo al que se aplica": "Animalia como consumidores y presas/huéspedes, según definición de Weinstein y Kuris 2016",
+        "método o proxy": "censo bibliográfico y filogenias; alimentación sobre un único huésped durante al menos una fase vital",
+        "incertidumbre publicada": "mínimo; dependiente de definición, resolución y conocimiento de ciclos",
+        "observado o inferido": "inferido",
+        "fuente con localizador": "S517 Results and discussion, primer párrafo, p. 2: «at least 223 times»; Material and methods, primer párrafo, p. 2: «only Animalia as both consumers and prey/hosts», «single individual» y «during at least one life-history stage»",
+        "#": "C-1664"
+      },
+      "despues": {
+        "magnitud": "orígenes independientes de parasitismo",
+        "valor tal como lo publica la fuente": "al menos 223",
+        "unidad original": "orígenes",
+        "organismo, nodo o intervalo al que se aplica": "Animalia como consumidores y presas/huéspedes, según definición de Weinstein y Kuris 2016",
+        "método o proxy": "censo bibliográfico y filogenias; alimentación sobre un único huésped durante al menos una fase vital",
+        "incertidumbre publicada": "mínimo; dependiente de definición, resolución y conocimiento de ciclos",
+        "observado o inferido": "inferido",
+        "fuente con localizador": "S517 Results and discussion, primer párrafo, p. 2: «at least 223 times»; Material and methods, primer párrafo, p. 2: «only Animalia as both consumers and prey/hosts», «single individual» y «during at least one life-history stage»",
+        "#": "C-2910"
+      },
+      "motivo": "Ancla cuantitativa expresa, no glosa retirada.",
+      "sha256_despues": "31dafefc9e040c09e635406c8d386418df10bcbf4ee3e5e19dee2e6a02e9e26e"
+    },
+    {
+      "puntero": "B_altas/0",
+      "antes_v4": {
+        "etiqueta preferida": "orígenes independientes de parasitismo en el censo de Animalia de Weinstein y Kuris 2016",
+        "tipo": "magnitud",
+        "sinónimos y grafías alternativas": "n/a",
+        "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+        "# de la fila del registro donde aparece por primera vez": "C-1664"
+      },
+      "despues": {
+        "etiqueta preferida": "orígenes independientes de parasitismo en el censo de Animalia de Weinstein y Kuris 2016",
+        "tipo": "magnitud",
+        "sinónimos y grafías alternativas": "n/a",
+        "marcas (⚠, ≈, †, [F], [H]) como atributos de la fila": "n/a",
+        "# de la fila del registro donde aparece por primera vez": "C-2910"
+      },
+      "motivo": "La etiqueta remite al sujeto científico expreso.",
+      "sha256_despues": "98bd9273b90e97a1ded08a0a27b9f52866811c3dc97c4bb14b7eb6377629d1e9"
+    },
+    {
+      "puntero": "prosa/0/propuesta",
+      "antes_v4": "Weinstein y Kuris reconstruyeron al menos 223 orígenes independientes de parasitismo y registraron su presencia en 15 filos animales, restringiendo consumidores y presas/huéspedes a Animalia y definiendo alimentación sobre un único individuo huésped durante al menos una fase vital. [C-1664; C-2879; S517 Results and discussion, primer y segundo párrafos, p. 2; Material and methods, primer párrafo, p. 2] Cornwallis y colaboradores reconstruyeron al menos 16 orígenes de simbiosis obligada distribuidos en 89 familias de insectos, con límites de resolución dentro de las familias. [C-2880–C-2881; C-2883; S513 Evolutionary origins of obligate symbiosis, P7; Methods → Specific analyses, P60–P61] El resultado documental de BN-113 sigue siendo «NO LOCALIZADO EN ESTA SESIÓN» para la estimación pan-eucariota buscada; no se afirma que tal estimación no exista. [C-2882; BN-113 términos exactos y resultado; glosa]",
+      "despues": "Weinstein y Kuris reconstruyeron al menos 223 orígenes independientes de parasitismo y registraron su presencia en 15 filos animales, restringiendo consumidores y presas/huéspedes a Animalia y definiendo alimentación sobre un único individuo huésped durante al menos una fase vital. [C-2910; C-2879; S517 Results and discussion, primer y segundo párrafos, p. 2; Material and methods, primer párrafo, p. 2] Cornwallis y colaboradores reconstruyeron al menos 16 orígenes de simbiosis obligada distribuidos en 89 familias de insectos, con límites de resolución dentro de las familias. [C-2880–C-2881; C-2883; S513 Evolutionary origins of obligate symbiosis, P7; Methods → Specific analyses, P60–P61] El resultado documental de BN-113 sigue siendo «NO LOCALIZADO EN ESTA SESIÓN» para la estimación pan-eucariota buscada; no se afirma que tal estimación no exista. [C-2882; BN-113 términos exactos y resultado; glosa]",
+      "motivo": "Enlaces de las proposiciones separadas; no convierte la glosa de retirada en apoyo.",
+      "sha256_despues": "9170142c22f49b7a89f65f961e1c693bff86719c19c7003e764d7ffce304ae88"
+    },
+    {
+      "puntero": "prosa/1/propuesta",
+      "antes_v4": "No se localizó una partición universal y exhaustiva de orígenes multicelulares para las tres rutas de este corpus ni una frecuencia pan-eucariota de parasitismo intracelular o simbiosis obligada; los recuentos de animales e insectos conservan denominadores restringidos. [C-1606; C-1662; C-1664; C-2879–C-2883; S458; BN-113; S517 Results and discussion, p. 2; S513 Evolutionary origins of obligate symbiosis, P7]",
+      "despues": "No se localizó una partición universal y exhaustiva de orígenes multicelulares para las tres rutas de este corpus ni una frecuencia pan-eucariota de parasitismo intracelular o simbiosis obligada; los recuentos de animales e insectos conservan denominadores restringidos. [C-1606; C-1662; C-2910; C-2879–C-2883; S458; BN-113; S517 Results and discussion, p. 2; S513 Evolutionary origins of obligate symbiosis, P7]",
+      "motivo": "Enlaces de las proposiciones separadas; no convierte la glosa de retirada en apoyo.",
+      "sha256_despues": "af27fc58817a14d7a47694edb66276256a31fdbfff1e6220d864d0756f55b98d"
+    },
+    {
+      "puntero": "C_correcciones/3/propuesta",
+      "antes_v4": {
+        "#": "C-1665",
+        "Afirmación": "La revisión de Bartošová-Sojková et al. documenta transiciones paralelas en Kinetoplastea, Holomycota y Apicomplexa, pero no usa esos tres grupos como denominador de todos los eucariotas.",
+        "Sujeto": "revisión de parasitismo intracelular de Bartošová-Sojková et al.",
+        "Predicado": "no_equivale_a*",
+        "Objeto": "estimación pan-eucariota de frecuencia",
+        "Atribución": "expresa",
+        "Fuente": "S460 resumen y alcance",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "La fila queda limitada a S460; los recuentos animales o de insectos y sus denominadores distintos permanecen en C-1664 y C-2879–C-2881 y no se transfieren a esta afirmación.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "despues": {
+        "#": "C-1665",
+        "Afirmación": "La revisión de Bartošová-Sojková et al. documenta transiciones paralelas en Kinetoplastea, Holomycota y Apicomplexa, pero no usa esos tres grupos como denominador de todos los eucariotas.",
+        "Sujeto": "revisión de parasitismo intracelular de Bartošová-Sojková et al.",
+        "Predicado": "no_equivale_a*",
+        "Objeto": "estimación pan-eucariota de frecuencia",
+        "Atribución": "expresa",
+        "Fuente": "S460 resumen y alcance",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "La fila queda limitada a S460; los recuentos animales o de insectos y sus denominadores distintos permanecen en C-2910 y C-2879–C-2881 y no se transfieren a esta afirmación.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "motivo": "Sólo destino documental; no se aprueba la proposición S460.",
+      "sha256_despues": "2e27feab8ace38dbde48e9ee1b1dc439962a38fb214d27e1da4ec2cd106d3c54"
+    },
+    {
+      "puntero": "tablas_correcciones/0/propuesta",
+      "antes_v4": {
+        "proceso": "parasitismo y simbiosis obligada",
+        "recuento o rango recuperado": "≥223 orígenes de parasitismo en 15 filos animales; ≥16 orígenes de simbiosis obligada en 89 familias de insectos",
+        "criterio y autor": "Weinstein y Kuris: definición consumidor–huésped restringida a Animalia en ambos papeles y filogenias disponibles; Cornwallis et al.: BPMM sobre familias de insectos",
+        "estado": "BN-113: NO LOCALIZADO EN ESTA SESIÓN para la frecuencia pan-eucariota buscada",
+        "límite principal": "parasitismo animal no equivale a intracelular; ningún recuento tiene denominador pan-eucariota",
+        "filas": "C-1664; C-1665; C-2879–C-2883; S517 Material and methods y Results and discussion, p. 2; S513 Evolutionary origins of obligate symbiosis, P7; Methods, P60–P61; BN-113"
+      },
+      "despues": {
+        "proceso": "parasitismo y simbiosis obligada",
+        "recuento o rango recuperado": "≥223 orígenes de parasitismo en 15 filos animales; ≥16 orígenes de simbiosis obligada en 89 familias de insectos",
+        "criterio y autor": "Weinstein y Kuris: definición consumidor–huésped restringida a Animalia en ambos papeles y filogenias disponibles; Cornwallis et al.: BPMM sobre familias de insectos",
+        "estado": "BN-113: NO LOCALIZADO EN ESTA SESIÓN para la frecuencia pan-eucariota buscada",
+        "límite principal": "parasitismo animal no equivale a intracelular; ningún recuento tiene denominador pan-eucariota",
+        "filas": "C-2910; C-1665; C-2879–C-2883; S517 Material and methods y Results and discussion, p. 2; S513 Evolutionary origins of obligate symbiosis, P7; Methods, P60–P61; BN-113"
+      },
+      "motivo": "Conserva todas las posiciones y sus C separadas.",
+      "sha256_despues": "d8944e1a4e1549da0cb9799619cabd1d5c25c7e5416841db5ce575477fc92105"
+    }
+  ],
+  "mapeos_desde_canon": [
+    {
+      "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "fila": 2257,
+      "antes": {
+        "csv_path": "data/tablas/13/table-55d-13-9-recuentos-de-origenes-y-perdidas.csv",
+        "fila": "13",
+        "columna": "recuento o rango recuperado",
+        "contenido_sha256": "2eca0aa3a5151561cf2a60d114716cdb0b86c642a9ff7103d231a99de7bb286e",
+        "contenido": "≥223 orígenes de parasitismo en 15 filos animales; ≥16 orígenes de simbiosis obligada en 89 familias de insectos",
+        "afirmaciones": "C-1664",
+        "base_semantica": "cotejo_literal_celda_C",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Cotejo de autor: C-1664 afirma el valor o límite acotado de esta celda; pendiente segunda revisión independiente."
+      },
+      "despues": {
+        "csv_path": "data/tablas/13/table-55d-13-9-recuentos-de-origenes-y-perdidas.csv",
+        "fila": "13",
+        "columna": "recuento o rango recuperado",
+        "contenido_sha256": "2eca0aa3a5151561cf2a60d114716cdb0b86c642a9ff7103d231a99de7bb286e",
+        "contenido": "≥223 orígenes de parasitismo en 15 filos animales; ≥16 orígenes de simbiosis obligada en 89 familias de insectos",
+        "afirmaciones": "C-2910; C-2879; C-2880; C-2881",
+        "base_semantica": "Afirmación+Objeto+Motivo",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Asignación autoral por componente de la celda a las proposiciones separadas; pendiente revisión ajena de esta adenda. La etiqueta REVISADA no acredita por sí sola conformidad científica."
+      },
+      "sha256_archivo_base": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+      "sha256_despues": "7b7645005f713c792c478bef3b3a1a9a304fd2f8a544e854eba595e54256cf3e"
+    },
+    {
+      "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "fila": 2258,
+      "antes": {
+        "csv_path": "data/tablas/13/table-55d-13-9-recuentos-de-origenes-y-perdidas.csv",
+        "fila": "13",
+        "columna": "criterio y autor",
+        "contenido_sha256": "279437d74bd8db560cb62247132e4c3d52ba5feda7f800e421a9a080142028c0",
+        "contenido": "Weinstein y Kuris: definición operacional y filogenias animales; Cornwallis et al.: reconstrucción en familias de insectos",
+        "afirmaciones": "C-1664",
+        "base_semantica": "cotejo_literal_celda_C",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Cotejo de autor: C-1664 afirma el valor o límite acotado de esta celda; pendiente segunda revisión independiente."
+      },
+      "despues": {
+        "csv_path": "data/tablas/13/table-55d-13-9-recuentos-de-origenes-y-perdidas.csv",
+        "fila": "13",
+        "columna": "criterio y autor",
+        "contenido_sha256": "05fe4258b5aaa2aa69ba18c027b0c2f9458f6008f5f5f7e96359d08571b5ba3a",
+        "contenido": "Weinstein y Kuris: definición consumidor–huésped restringida a Animalia en ambos papeles y filogenias disponibles; Cornwallis et al.: BPMM sobre familias de insectos",
+        "afirmaciones": "C-2910; C-2880",
+        "base_semantica": "Afirmación+Objeto+Motivo",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Asignación autoral por componente de la celda a las proposiciones separadas; pendiente revisión ajena de esta adenda. La etiqueta REVISADA no acredita por sí sola conformidad científica."
+      },
+      "sha256_archivo_base": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+      "sha256_despues": "fee247a099e6d366d7c9c66efd1eaf0c17abe9dc90dcd17dd28dcb511cf60e47"
+    },
+    {
+      "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "fila": 2259,
+      "antes": {
+        "csv_path": "data/tablas/13/table-55d-13-9-recuentos-de-origenes-y-perdidas.csv",
+        "fila": "13",
+        "columna": "estado",
+        "contenido_sha256": "bc5e73bf4a241078702062176b21026970ca3716286c5741cffad1b649803909",
+        "contenido": "sin frecuencia pan-eucariota localizada",
+        "afirmaciones": "C-1664",
+        "base_semantica": "cotejo_literal_celda_C",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Cotejo de autor: C-1664 afirma el valor o límite acotado de esta celda; pendiente segunda revisión independiente."
+      },
+      "despues": {
+        "csv_path": "data/tablas/13/table-55d-13-9-recuentos-de-origenes-y-perdidas.csv",
+        "fila": "13",
+        "columna": "estado",
+        "contenido_sha256": "7074938f9fd1313ea0bbf8b297bdf503ae3f339ed03fd37043449ab2c0bf7dcc",
+        "contenido": "BN-113: NO LOCALIZADO EN ESTA SESIÓN para la frecuencia pan-eucariota buscada",
+        "afirmaciones": "C-2882",
+        "base_semantica": "Afirmación+Objeto+Motivo",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Asignación autoral por componente de la celda a las proposiciones separadas; pendiente revisión ajena de esta adenda. La etiqueta REVISADA no acredita por sí sola conformidad científica."
+      },
+      "sha256_archivo_base": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+      "sha256_despues": "c096be986bcb2d9e6869ed50a7214efb50994f816b359df92494eb6999f91f25"
+    },
+    {
+      "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+      "fila": 2260,
+      "antes": {
+        "csv_path": "data/tablas/13/table-55d-13-9-recuentos-de-origenes-y-perdidas.csv",
+        "fila": "13",
+        "columna": "límite principal",
+        "contenido_sha256": "b933df90bfcfb26bab950c9f25a1ffb58e4c489ac7c0ead2a60f9293d7178a6a",
+        "contenido": "parasitismo animal no equivale a intracelular; ningún recuento tiene denominador pan-eucariota",
+        "afirmaciones": "C-1664",
+        "base_semantica": "cotejo_literal_celda_C",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Cotejo de autor: C-1664 afirma el valor o límite acotado de esta celda; pendiente segunda revisión independiente."
+      },
+      "despues": {
+        "csv_path": "data/tablas/13/table-55d-13-9-recuentos-de-origenes-y-perdidas.csv",
+        "fila": "13",
+        "columna": "límite principal",
+        "contenido_sha256": "b933df90bfcfb26bab950c9f25a1ffb58e4c489ac7c0ead2a60f9293d7178a6a",
+        "contenido": "parasitismo animal no equivale a intracelular; ningún recuento tiene denominador pan-eucariota",
+        "afirmaciones": "C-2910; C-2880; C-2882",
+        "base_semantica": "Afirmación+Objeto+Motivo",
+        "estado_revision": "REVISADA",
+        "nota_adjudicacion": "Asignación autoral por componente de la celda a las proposiciones separadas; pendiente revisión ajena de esta adenda. La etiqueta REVISADA no acredita por sí sola conformidad científica."
+      },
+      "sha256_archivo_base": "bb4d26cd4bb6074a8d5cae5a2918cf220dd3bcfc11dddfcd7cf2d8b779ab5dc3",
+      "sha256_despues": "f7209cebcbc29eea0a46cbac2bbcb1260d73cac6620846e9c0b81c57e06e323d"
+    }
+  ],
+  "controles_desde_canon": [
+    {
+      "ruta": "data/auditoria/requisitos_disposiciones.csv",
+      "identidad": "R-0271",
+      "antes": {
+        "id_requisito": "R-0271",
+        "tipo": "CONTROL_ESTRUCTURAL",
+        "estado_disposicion": "CONTROL_DEFINIDO",
+        "afirmaciones_exactas": "C-1617; C-1618; C-1619; C-1620; C-1621; C-1622; C-1623; C-1624; C-1625; C-1626; C-1627; C-1628; C-1629; C-1630; C-1631; C-1632; C-1633; C-1634; C-1635; C-1636; C-1637; C-1638; C-1639; C-1640; C-1641; C-1642; C-1643; C-1644; C-1645; C-1646; C-1647; C-1648; C-1649; C-1650; C-1651; C-1652; C-1653; C-1654; C-1655; C-1656; C-1657; C-1658; C-1659; C-1660; C-1661; C-1662; C-1663; C-1664; C-1665; C-1666; C-1667; C-1668; C-1669; C-1670; C-1671; C-1672; C-1673; C-1674; C-1675; C-1676; C-1677; C-1678; C-1679",
+        "tablas_exactas": "table-55a-13-3-escalas-de-division-y-ambiente; table-55b-13-4-tasas-de-mutacion-directas; table-55c-13-6-cronologia-de-endosimbiosis-e-integracion; table-55d-13-9-recuentos-de-origenes-y-perdidas",
+        "fuentes_exactas": "S58; S59; S79; S207; S243; S245; S246; S275; S276; S278; S281; S282; S411; S424; S432; S433; S445; S447; S448; S449; S450; S451; S452; S453; S454; S455; S456; S457; S458; S459; S460; S507; S509; S513; S517; S519",
+        "busquedas_negativas_exactas": "n/a",
+        "busquedas_ejecutadas_exactas": "n/a",
+        "control_o_rollup": "CONTROL::R-0271::DURACION_TASA_UNIDAD_FUENTE_POR_PUNTO",
+        "artefacto_control": "docs/auditorias/controles_requisitos/R-0271.csv",
+        "alcance_o_censo": "PENDIENTE",
+        "comando_o_consulta": "PENDIENTE",
+        "resultado_control": "PENDIENTE",
+        "huella_control_sha256": "PENDIENTE",
+        "accion": "Pendiente de prueba nominal automatizada o revisión manual independiente; conservar CONTROL_DEFINIDO."
+      },
+      "despues": {
+        "id_requisito": "R-0271",
+        "tipo": "CONTROL_ESTRUCTURAL",
+        "estado_disposicion": "CONTROL_DEFINIDO",
+        "afirmaciones_exactas": "C-1617; C-1618; C-1619; C-1620; C-1621; C-1622; C-1623; C-1624; C-1625; C-1626; C-1627; C-1628; C-1629; C-1630; C-1631; C-1632; C-1633; C-1634; C-1635; C-1636; C-1637; C-1638; C-1639; C-1640; C-1641; C-1642; C-1643; C-1644; C-1645; C-1646; C-1647; C-1648; C-1649; C-1650; C-1651; C-1652; C-1653; C-1654; C-1655; C-1656; C-1657; C-1658; C-1659; C-1660; C-1661; C-1662; C-1663; C-1664; C-1665; C-1666; C-1667; C-1668; C-1669; C-1670; C-1671; C-1672; C-1673; C-1674; C-1675; C-1676; C-1677; C-1678; C-1679; C-2879; C-2880; C-2881; C-2882; C-2883; C-2910",
+        "tablas_exactas": "table-55a-13-3-escalas-de-division-y-ambiente; table-55b-13-4-tasas-de-mutacion-directas; table-55c-13-6-cronologia-de-endosimbiosis-e-integracion; table-55d-13-9-recuentos-de-origenes-y-perdidas",
+        "fuentes_exactas": "S58; S59; S79; S207; S243; S245; S246; S275; S276; S278; S281; S282; S411; S424; S432; S433; S445; S447; S448; S449; S450; S451; S452; S453; S454; S455; S456; S457; S458; S459; S460; S507; S509; S513; S517; S519",
+        "busquedas_negativas_exactas": "n/a",
+        "busquedas_ejecutadas_exactas": "n/a",
+        "control_o_rollup": "CONTROL::R-0271::DURACION_TASA_UNIDAD_FUENTE_POR_PUNTO",
+        "artefacto_control": "docs/auditorias/controles_requisitos/R-0271.csv",
+        "alcance_o_censo": "PENDIENTE",
+        "comando_o_consulta": "PENDIENTE",
+        "resultado_control": "PENDIENTE",
+        "huella_control_sha256": "PENDIENTE",
+        "accion": "Pendiente de prueba nominal automatizada o revisión manual independiente; conservar CONTROL_DEFINIDO."
+      },
+      "sha256_archivo_base": "1a4bb9ecbbd31e1ecf38999a4b0f3c759185767f7777191915084db2a5d19053",
+      "sha256_despues": "6e1fd41f08799d587e71c4a16cc0374e67c2331e6aaad6a9f757a2d65bbd7b04"
+    },
+    {
+      "ruta": "data/auditoria/requisitos_disposiciones.csv",
+      "identidad": "R-0281",
+      "antes": {
+        "id_requisito": "R-0281",
+        "tipo": "CONTROL_ESTRUCTURAL",
+        "estado_disposicion": "CONTROL_DEFINIDO",
+        "afirmaciones_exactas": "C-1649; C-1650; C-1651; C-1652; C-1653; C-1654; C-1655; C-1656; C-1657; C-1658; C-1659; C-1660; C-1661; C-1662; C-1663; C-1664; C-1665; C-1666; C-1667",
+        "tablas_exactas": "table-55d-13-9-recuentos-de-origenes-y-perdidas",
+        "fuentes_exactas": "S59; S79; S243; S245; S246; S275; S276; S278; S282; S411; S445; S456; S457; S458; S460; S509; S513; S517",
+        "busquedas_negativas_exactas": "n/a",
+        "busquedas_ejecutadas_exactas": "n/a",
+        "control_o_rollup": "CONTROL::R-0281::RECUENTO_AUTOR_CRITERIO_POR_PROCESO",
+        "artefacto_control": "docs/auditorias/controles_requisitos/R-0281.csv",
+        "alcance_o_censo": "PENDIENTE",
+        "comando_o_consulta": "PENDIENTE",
+        "resultado_control": "PENDIENTE",
+        "huella_control_sha256": "PENDIENTE",
+        "accion": "Pendiente de prueba nominal automatizada o revisión manual independiente; conservar CONTROL_DEFINIDO."
+      },
+      "despues": {
+        "id_requisito": "R-0281",
+        "tipo": "CONTROL_ESTRUCTURAL",
+        "estado_disposicion": "CONTROL_DEFINIDO",
+        "afirmaciones_exactas": "C-1649; C-1650; C-1651; C-1652; C-1653; C-1654; C-1655; C-1656; C-1657; C-1658; C-1659; C-1660; C-1661; C-1662; C-1663; C-1664; C-1665; C-1666; C-1667; C-2879; C-2880; C-2881; C-2882; C-2883; C-2910",
+        "tablas_exactas": "table-55d-13-9-recuentos-de-origenes-y-perdidas",
+        "fuentes_exactas": "S59; S79; S243; S245; S246; S275; S276; S278; S282; S411; S445; S456; S457; S458; S460; S509; S513; S517",
+        "busquedas_negativas_exactas": "n/a",
+        "busquedas_ejecutadas_exactas": "n/a",
+        "control_o_rollup": "CONTROL::R-0281::RECUENTO_AUTOR_CRITERIO_POR_PROCESO",
+        "artefacto_control": "docs/auditorias/controles_requisitos/R-0281.csv",
+        "alcance_o_censo": "PENDIENTE",
+        "comando_o_consulta": "PENDIENTE",
+        "resultado_control": "PENDIENTE",
+        "huella_control_sha256": "PENDIENTE",
+        "accion": "Pendiente de prueba nominal automatizada o revisión manual independiente; conservar CONTROL_DEFINIDO."
+      },
+      "sha256_archivo_base": "1a4bb9ecbbd31e1ecf38999a4b0f3c759185767f7777191915084db2a5d19053",
+      "sha256_despues": "1a657e8fc51f7db20aac8e4a34f434368106103d89b4f8a956c4d0d223c15f67"
+    },
+    {
+      "ruta": "data/auditoria/requisitos_disposiciones.csv",
+      "identidad": "R-0286",
+      "antes": {
+        "id_requisito": "R-0286",
+        "tipo": "CIENTIFICO",
+        "estado_disposicion": "HUECO_ACTIVO",
+        "afirmaciones_exactas": "C-1664; C-1665; C-1666",
+        "tablas_exactas": "table-55d-13-9-recuentos-de-origenes-y-perdidas",
+        "fuentes_exactas": "S79; S457; S458; S460; S513; S517",
+        "busquedas_negativas_exactas": "BN-113",
+        "busquedas_ejecutadas_exactas": "n/a",
+        "control_o_rollup": "n/a",
+        "artefacto_control": "n/a",
+        "alcance_o_censo": "n/a",
+        "comando_o_consulta": "n/a",
+        "resultado_control": "n/a",
+        "huella_control_sha256": "n/a",
+        "accion": "Recuentos acotados y ausencia de frecuencia pan-eucariota comparable."
+      },
+      "despues": {
+        "id_requisito": "R-0286",
+        "tipo": "CIENTIFICO",
+        "estado_disposicion": "HUECO_ACTIVO",
+        "afirmaciones_exactas": "C-1664; C-1665; C-1666; C-2879; C-2880; C-2881; C-2882; C-2883; C-2910",
+        "tablas_exactas": "table-55d-13-9-recuentos-de-origenes-y-perdidas",
+        "fuentes_exactas": "S79; S457; S458; S460; S513; S517",
+        "busquedas_negativas_exactas": "BN-113",
+        "busquedas_ejecutadas_exactas": "n/a",
+        "control_o_rollup": "n/a",
+        "artefacto_control": "n/a",
+        "alcance_o_censo": "n/a",
+        "comando_o_consulta": "n/a",
+        "resultado_control": "n/a",
+        "huella_control_sha256": "n/a",
+        "accion": "Recuentos acotados y ausencia de frecuencia pan-eucariota comparable."
+      },
+      "sha256_archivo_base": "1a4bb9ecbbd31e1ecf38999a4b0f3c759185767f7777191915084db2a5d19053",
+      "sha256_despues": "09ccbc83dbceda97cb5b10423a80f2c7724a6aa053b75de005eb62c72df9efee"
+    },
+    {
+      "ruta": "data/auditoria/requisitos_disposiciones.csv",
+      "identidad": "R-0287",
+      "antes": {
+        "id_requisito": "R-0287",
+        "tipo": "CONTROL_ESTRUCTURAL",
+        "estado_disposicion": "CONTROL_DEFINIDO",
+        "afirmaciones_exactas": "C-1649; C-1650; C-1651; C-1652; C-1653; C-1654; C-1655; C-1656; C-1657; C-1658; C-1659; C-1660; C-1661; C-1662; C-1663; C-1664; C-1665; C-1666; C-1667",
+        "tablas_exactas": "table-55d-13-9-recuentos-de-origenes-y-perdidas",
+        "fuentes_exactas": "S59; S79; S243; S245; S246; S275; S276; S278; S282; S411; S445; S456; S457; S458; S460; S509; S513; S517",
+        "busquedas_negativas_exactas": "n/a",
+        "busquedas_ejecutadas_exactas": "n/a",
+        "control_o_rollup": "CONTROL::R-0287::RANGO_Y_AUTOR_EXTREMOS_RECUENTO_DISPUTADO",
+        "artefacto_control": "docs/auditorias/controles_requisitos/R-0287.csv",
+        "alcance_o_censo": "PENDIENTE",
+        "comando_o_consulta": "PENDIENTE",
+        "resultado_control": "PENDIENTE",
+        "huella_control_sha256": "PENDIENTE",
+        "accion": "Pendiente de prueba nominal automatizada o revisión manual independiente; conservar CONTROL_DEFINIDO."
+      },
+      "despues": {
+        "id_requisito": "R-0287",
+        "tipo": "CONTROL_ESTRUCTURAL",
+        "estado_disposicion": "CONTROL_DEFINIDO",
+        "afirmaciones_exactas": "C-1649; C-1650; C-1651; C-1652; C-1653; C-1654; C-1655; C-1656; C-1657; C-1658; C-1659; C-1660; C-1661; C-1662; C-1663; C-1664; C-1665; C-1666; C-1667; C-2879; C-2880; C-2881; C-2882; C-2883; C-2910",
+        "tablas_exactas": "table-55d-13-9-recuentos-de-origenes-y-perdidas",
+        "fuentes_exactas": "S59; S79; S243; S245; S246; S275; S276; S278; S282; S411; S445; S456; S457; S458; S460; S509; S513; S517",
+        "busquedas_negativas_exactas": "n/a",
+        "busquedas_ejecutadas_exactas": "n/a",
+        "control_o_rollup": "CONTROL::R-0287::RANGO_Y_AUTOR_EXTREMOS_RECUENTO_DISPUTADO",
+        "artefacto_control": "docs/auditorias/controles_requisitos/R-0287.csv",
+        "alcance_o_censo": "PENDIENTE",
+        "comando_o_consulta": "PENDIENTE",
+        "resultado_control": "PENDIENTE",
+        "huella_control_sha256": "PENDIENTE",
+        "accion": "Pendiente de prueba nominal automatizada o revisión manual independiente; conservar CONTROL_DEFINIDO."
+      },
+      "sha256_archivo_base": "1a4bb9ecbbd31e1ecf38999a4b0f3c759185767f7777191915084db2a5d19053",
+      "sha256_despues": "f8cfddb50f775bd2b5d6b2926131623c877b22516c1dc397d21dad31b5382fa5"
+    }
+  ],
+  "preservaciones": [
+    "Todos los demás campos de C-2910 son idénticos a la C-1664 prospectiva revisada en V4; cambiar de clave no importa una firma sin nueva revisión nominal.",
+    "C-2879–C-2883 permanecen íntegramente como en V4; sus cifras, fuentes y límites no cambian.",
+    "C-1121 y C-1642 permanecen como en V4; C-1665 cambia sólo la referencia de Motivo sin adjudicar su ciencia.",
+    "A/S517 contiene una nota histórica de uso por una sola C; no se reescribe esa anotación retrospectiva para fingir que siempre citó la nueva clave.",
+    "Los derivados (procedencia, censos de magnitudes, traza, freeze y controles con huellas) requieren regeneración y revisión después de integrar; no se da por vigente su estado actual.",
+    "Los datos congelados iniciales y la evidencia de auditoría antigua permanecen intactos.",
+    "La cobertura R incluye el registro retirado como objeto a comprobar, no como evidencia científica; mantiene estados previos sin cierre."
+  ],
+  "C_dependiente_desde_canon": {
+    "ruta": "data/afirmaciones/13.csv",
+    "antes": {
+      "#": "C-1666",
+      "Afirmación": "Los recuentos de orígenes dependen de la definición del rasgo, la topología, el muestreo y la unidad contada.",
+      "Sujeto": "recuento de orígenes independientes",
+      "Predicado": "depende_de*",
+      "Objeto": "criterio, topología, muestreo y unidad",
+      "Atribución": "sintesis(C-1649, C-1654, C-1657, C-1660, C-1664)",
+      "Fuente": "S79; S457; S458; S460",
+      "Aceptación": "consenso amplio",
+      "Fuerza": "alta",
+      "Motivo": "Cambiar cualquiera de esos componentes puede fusionar o separar eventos reconstruidos.",
+      "Resolución": "resuelta",
+      "Vigencia": "vigente"
+    },
+    "despues": {
+      "#": "C-1666",
+      "Afirmación": "Los recuentos de orígenes dependen de la definición del rasgo, la topología, el muestreo y la unidad contada.",
+      "Sujeto": "recuento de orígenes independientes",
+      "Predicado": "depende_de*",
+      "Objeto": "criterio, topología, muestreo y unidad",
+      "Atribución": "sintesis(C-1649, C-1654, C-1657, C-1660, C-2910, C-2880, C-2883)",
+      "Fuente": "S79; S457; S458; S460; S517 Material and methods y Results and discussion, p. 2; S513 Evolutionary origins of obligate symbiosis, P7; Methods → Specific analyses, P60–P61",
+      "Aceptación": "consenso amplio",
+      "Fuerza": "alta",
+      "Motivo": "Cambiar cualquiera de esos componentes puede fusionar o separar eventos reconstruidos.",
+      "Resolución": "resuelta",
+      "Vigencia": "vigente"
+    },
+    "sha256_archivo_base": "bd73c68d1a6d8302e952708479b8cc3de6e321f47c59aa89cd6edcb11f18a7e9",
+    "limite": "Actualización de las premisas nominales correspondientes a la antigua C-1664; las otras cuatro premisas, la aceptación y la generalidad científica de C-1666 requieren todavía su propio censo/revisión. No se promueve este delta a conformidad integral de esa fila.",
+    "sha256_despues": "a6806ec81d7b7179df5357047ca68ce8c0918636365f80b6b4590035d4df04b6"
+  },
+  "huellas_archivos_base": {
+    "data/afirmaciones/13.csv": "bd73c68d1a6d8302e952708479b8cc3de6e321f47c59aa89cd6edcb11f18a7e9",
+    "data/afirmaciones/15.csv": "e5fa927ad150cec64bb2d49d1d6d32180d2a02f13d97fb324833174a796aceac"
+  }
+}

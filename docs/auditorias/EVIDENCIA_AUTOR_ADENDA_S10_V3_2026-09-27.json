@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "autor": "/root",
+  "fecha_utc": "2026-09-27T16:43:40Z",
+  "estado": "EVIDENCIA_AUTORAL_NO_DICTAMEN",
+  "antecedente_v3": {
+    "ruta": "docs/auditorias/PROPUESTA_AUTOR_S10_C028_C036_V3_2026-09-27.json",
+    "sha256": "1de85ffcd16f8c9b1a1664a59cdd3275a3bd1349a8716ce7e2ad1201ffc38c10"
+  },
+  "dictamen_reparado": {
+    "ruta": "docs/auditorias/revision_independiente_propuesta_s10_v3_2026-09-27.json",
+    "sha256": "dc694dd87f85e016f2dbb2fbabb4720f06c944f4e6abcc539a55c85d6bab24c5"
+  },
+  "fuentes": {
+    "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.xml": {
+      "sha256": "7e6d524b255fe17298149e1f0295b5350413ae68b5f6242f44f3014101cb5c98",
+      "bytes": 151030
+    },
+    "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.pdf": {
+      "sha256": "6591a788679345020c30c61533273fa385e72d19f1297d6115f85ec3d3455768",
+      "bytes": 374804
+    },
+    "/tmp/s10-figuras-cierre-20260927.pBwbOd/EMS84653-supplement-Supplementary_information.pdf": {
+      "sha256": "dfe47e4d3e8a1fb086db29ae6f423cf92d55037ef411f77bc4fa84cb4d01d6c5",
+      "bytes": 10820718
+    }
+  },
+  "normalizacion_pasajes": "JATS: join(itertext), blancos colapsados mediante split/join, LF final. Suplemento: página PDF extraída con pdftotext -layout y blancos colapsados, LF final; localizador identifica tabla/fila/columna y se comprobó visualmente.",
+  "pasajes": {
+    "F3": {
+      "sha256": "4c296222944ee435ef50ce13f0bf15482786c51c4388f098a9fbafca7e3baa71"
+    },
+    "P31": {
+      "sha256": "b09dce5a96c86240ea0e72cfe5d481bbef2b35a7c873279c3345619891c3d268"
+    },
+    "supl_pdf_13": {
+      "sha256": "cf2f6039ae71e5bdec64451bc5482abf255e951783670e2eea38d88edee9e847"
+    }
+  },
+  "altas": [
+    {
+      "id": "C-2908",
+      "sha256_fila": "bbbe25bbd4113c795d4ff575c9f7f2082a445cf5cf56c6cfe4b5550ea1efb438",
+      "pasajes": [
+        "F3",
+        "P31",
+        "supl_pdf_13"
+      ],
+      "justificacion": "Una relación análisis–método por panel. F3 identifica cada inferencia como bayesiana, modelo CAT+GTR+G4 y recodificación de cuatro estados; P31 describe el procedimiento bayesiano; ST11 distingue las dos matrices con SR4."
+    },
+    {
+      "id": "C-2909",
+      "sha256_fila": "b17f0c9e61572fdced785169b9b711e81590c4da7264423a4d54502e18426d79",
+      "pasajes": [
+        "F3",
+        "P31",
+        "supl_pdf_13"
+      ],
+      "justificacion": "Una relación análisis–método por panel. F3 identifica cada inferencia como bayesiana, modelo CAT+GTR+G4 y recodificación de cuatro estados; P31 describe el procedimiento bayesiano; ST11 distingue las dos matrices con SR4."
+    }
+  ],
+  "alcance": "Cotejo autoral del método, no del soporte posterior. Los tres enlaces F se reparan hacia C cuantitativas ya nominalmente revisadas. Las tres retiradas conservan por separado original canónico y propuesta V3 rechazada; nunca usan glosa como evidencia biológica.",
+  "celdas_c2612": {
+    "contenido_nuevo": "CAT+GTR+G4 con recodificación SR4 en las matrices de 21 y 43 genes [C-2908; C-2909]",
+    "sha256_nuevo": "8435265ea22e2f6a7e87c664119304d68739b8efa8985ebca8f640a539bb5458",
+    "afirmaciones_soporte": {
+      "C-2908": "bbbe25bbd4113c795d4ff575c9f7f2082a445cf5cf56c6cfe4b5550ea1efb438",
+      "C-2909": "b17f0c9e61572fdced785169b9b711e81590c4da7264423a4d54502e18426d79"
+    },
+    "componentes": [
+      "Modelo CAT+GTR+G4 con SR4 mediante inferencia bayesiana para la matriz de 21 genes (figura 3a)",
+      "Modelo CAT+GTR+G4 con SR4 mediante inferencia bayesiana para la matriz de 43 genes (figura 3b)"
+    ]
+  },
+  "historial": [
+    {
+      "id": "C-2598",
+      "sha256_original": "e1efedfc419bcefb289a764b67b5b26a5959d6586761d558b3db4c8ce458b4d9",
+      "sha256_propuesta_v3_no_canonica": "322624ad4472ccc392912874794ead341b68fc17fcd72cf1dd12d6ed62fc0a30"
+    },
+    {
+      "id": "C-2601",
+      "sha256_original": "07a4cdebdc7a6af57948e8018f20f4ce0322eef1ae4240a6fa4455239b5c327d",
+      "sha256_propuesta_v3_no_canonica": "be54fcf9a9b5f748b09f2aa7f0b326d94f26c6381e1145fd8d08a050316b0f7c"
+    },
+    {
+      "id": "C-2612",
+      "sha256_original": "9194f6d35bf146ed001c502cb7919f63bbffd577722b57449c25a1e14df66054",
+      "sha256_propuesta_v3_no_canonica": "9db1de01f5f9821400442c6f09148173f4d64f94ba50820e90c237de847cc5eb"
+    }
+  ],
+  "limites": [
+    "No se altera ninguna fila canónica ni el CSV de sucesiones con esta propuesta.",
+    "Los tres estados de celda de V3 se conservan como propuestas rechazadas nunca integradas; no se presentan como historia canónica.",
+    "Las siete disposiciones conformes de V3 conservan exactamente contenido, fecha, evidencia y soportes; sus firmas no se transfieren a objetos modificados.",
+    "El constructor f0aca797 no respeta retiradas; su adaptación técnica requiere revisión independiente antes de integrar.",
+    "No se reescriben objetivos históricos rechazados ni consultas BN. La sucesión es documental, no una aprobación científica.",
+    "C-031 ya es una proposición atómica: se conserva como apoyo de la sucesión C-2601, al igual que el precedente C-681 reutiliza apoyos existentes; no se reutiliza ninguna clave retirada."
+  ]
+}

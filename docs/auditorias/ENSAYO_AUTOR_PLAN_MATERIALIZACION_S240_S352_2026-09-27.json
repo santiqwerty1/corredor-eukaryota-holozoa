@@ -1,0 +1,65 @@
+{
+  "tipo": "ENSAYO_AUTORAL_DE_PLAN_NO_INTEGRACION",
+  "autor": "/root/inspeccion_relojes",
+  "inicio_utc": "2026-09-27T17:37:50Z",
+  "fin_utc": "2026-09-27T17:37:54Z",
+  "plan": {
+    "ruta": "docs/auditorias/PLAN_AUTOR_MATERIALIZACION_S240_S352_2026-09-27.json",
+    "sha256": "efb6b7ad3facd05cf20d837e68c2d0c110e4c03deae91d0a7b64f31af96c15a7"
+  },
+  "fixture": {
+    "ruta": "docs/auditorias/fixtures/plan_materializacion_s240_s352_20260927.py",
+    "sha256": "b68d13a230852ce87f406b259ab98ab48ebd1d8a106efd8e7a25fd8ea46a278a"
+  },
+  "comando": [
+    "/usr/bin/python3",
+    "docs/auditorias/fixtures/plan_materializacion_s240_s352_20260927.py",
+    "--adjudicacion-seis",
+    "docs/auditorias/adjudicacion_independiente_mapeos_seis_retiradas_2026-09-27.json",
+    "--sha-adjudicacion-seis",
+    "6e8232b9c8640582c0fd06dde6e5694e2b3623b29a0f4d9be68039f73a4dfd20",
+    "--revision-dos-anclas",
+    "docs/auditorias/REVISION_INDEPENDIENTE_SEIS_RETIRADAS_B_E_2026-09-27.md",
+    "--sha-revision-dos-anclas",
+    "b3ed0046e9fb846114769805dfc503035b864c07b8fe89ee267e2e1c4a1b3e50",
+    "--revision-hipotesis",
+    "docs/auditorias/REVISION_INDEPENDIENTE_SEIS_RETIRADAS_B_E_2026-09-27.md",
+    "--sha-revision-hipotesis",
+    "b3ed0046e9fb846114769805dfc503035b864c07b8fe89ee267e2e1c4a1b3e50"
+  ],
+  "runs": [
+    {
+      "inicio_utc": "2026-09-27T17:37:50Z",
+      "fin_utc": "2026-09-27T17:37:52Z",
+      "exit_code": 0,
+      "sha256_stdout": "efb6b7ad3facd05cf20d837e68c2d0c110e4c03deae91d0a7b64f31af96c15a7",
+      "bytes": 270044,
+      "igual_archivo_fijado": true
+    },
+    {
+      "inicio_utc": "2026-09-27T17:37:52Z",
+      "fin_utc": "2026-09-27T17:37:54Z",
+      "exit_code": 0,
+      "sha256_stdout": "efb6b7ad3facd05cf20d837e68c2d0c110e4c03deae91d0a7b64f31af96c15a7",
+      "bytes": 270044,
+      "igual_archivo_fijado": true
+    }
+  ],
+  "operaciones": 172,
+  "por_tipo": {
+    "fila": 141,
+    "texto": 5,
+    "disposicion": 6,
+    "archivo": 13,
+    "sucesion": 7
+  },
+  "entradas_verificadas": 37,
+  "entradas_intactas_al_final": true,
+  "historias_aun_ausentes": 13,
+  "huellas_operaciones_recalculadas": true,
+  "fechas_sucesion_null": 7,
+  "canon_escrito": false,
+  "historia_materializada": false,
+  "aprobacion_independiente": false,
+  "alcance": "Composición de deltas ya fijados, precondiciones vigentes y repetibilidad byte exacta de este plan. No es ejecución del constructor, ni make verify, ni prueba de punto fijo del corpus integrado."
+}

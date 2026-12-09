@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "revisor": "/root/verificacion_fuentes_nuevas",
+  "inicio_utc": "2026-09-27T18:21:52Z",
+  "fin_utc": "2026-09-27T18:21:53Z",
+  "dictamen": "DERIVADOS_DECLARADOS_REPRODUCIDOS",
+  "fixture_sha256": "f62e7924a6c17c4dad8e9491047ba5d4e557ecfc5960b47ef39a90ef737e6c5c",
+  "entradas_sha256": {
+    "data/apendices/H_recuento_control.csv": "46d1ae2a78dc38bbd655a064fb8ecbf0ff36296def0009361fab0d9d4df30df9",
+    "data/tablas/19/claims-19.csv": "b425f8d189871d1bbb3208781ec5f48d4079556dc653e2d55fdab9e344624bde",
+    "scripts/corpus_io.py": "4d7d35fb8649d41e4c137da16e1991a1a4117d8c46b68aa5d7fc3ae0c462fef7",
+    "scripts/build_section19_claims.py": "c9ed966d0d33e6fe98dd9a219f5f561cb4a0dc456f1f1bc419159e6ceeb01a5e"
+  },
+  "detalles": [
+    {
+      "ruta": "data/apendices/H_recuento_control.csv",
+      "antes_snapshot_sha256": "68e589a1a428748780c6269a74146d7fc1edaeefce39fe65afaaf35b4c5f890e",
+      "despues_capturado_sha256": "46d1ae2a78dc38bbd655a064fb8ecbf0ff36296def0009361fab0d9d4df30df9",
+      "builder_sha256": "46d1ae2a78dc38bbd655a064fb8ecbf0ff36296def0009361fab0d9d4df30df9",
+      "deltas": [
+        {
+          "fila_csv": 2,
+          "antes": {
+            "control": "número total de fuentes distintas",
+            "valor": "527"
+          },
+          "despues": {
+            "control": "número total de fuentes distintas",
+            "valor": "528"
+          }
+        },
+        {
+          "fila_csv": 4,
+          "antes": {
+            "control": "número de filas del registro",
+            "valor": "2838"
+          },
+          "despues": {
+            "control": "número de filas del registro",
+            "valor": "2910"
+          }
+        },
+        {
+          "fila_csv": 6,
+          "antes": {
+            "control": "número de entidades consolidadas",
+            "valor": "1518"
+          },
+          "despues": {
+            "control": "número de entidades consolidadas",
+            "valor": "1594"
+          }
+        },
+        {
+          "fila_csv": 8,
+          "antes": {
+            "control": "número de hipótesis consolidadas",
+            "valor": "82"
+          },
+          "despues": {
+            "control": "número de hipótesis consolidadas",
+            "valor": "84"
+          }
+        },
+        {
+          "fila_csv": 10,
+          "antes": {
+            "control": "número de magnitudes consolidadas",
+            "valor": "620"
+          },
+          "despues": {
+            "control": "número de magnitudes consolidadas",
+            "valor": "641"
+          }
+        },
+        {
+          "fila_csv": 17,
+          "antes": {
+            "control": "síntesis que dependen de una fila posterior",
+            "valor": "0"
+          },
+          "despues": {
+            "control": "síntesis que dependen de una fila posterior",
+            "valor": "19"
+          }
+        },
+        {
+          "fila_csv": 23,
+          "antes": {
+            "control": "número actual de afirmaciones que dependen de una sola fuente",
+            "valor": "1532"
+          },
+          "despues": {
+            "control": "número actual de afirmaciones que dependen de una sola fuente",
+            "valor": "1596"
+          }
+        },
+        {
+          "fila_csv": 24,
+          "antes": {
+            "control": "número actual de fuentes que son soporte único de al menos una afirmación",
+            "valor": "434"
+          },
+          "despues": {
+            "control": "número actual de fuentes que son soporte único de al menos una afirmación",
+            "valor": "435"
+          }
+        }
+      ],
+      "n_filas_antes": 25,
+      "n_filas_despues": 25
+    },
+    {
+      "ruta": "data/tablas/19/claims-19.csv",
+      "antes_snapshot_sha256": "f1e741032e83bfdb0e352321216727cb60cc27a61f0439aa60bfca9267c16b51",
+      "despues_capturado_sha256": "b425f8d189871d1bbb3208781ec5f48d4079556dc653e2d55fdab9e344624bde",
+      "builder_sha256": "b425f8d189871d1bbb3208781ec5f48d4079556dc653e2d55fdab9e344624bde",
+      "deltas": [
+        {
+          "fila_csv": 25,
+          "antes": {
+            "id_vista": "V19-024",
+            "id_afirmacion_canonica": "C-1188",
+            "proposicion": "La atribución de origen bacteriano a un gen eucariota requiere filogenia, contexto genómico, cobertura, composición y exclusión de contaminación.",
+            "ruta_canonica": "data/afirmaciones/09.csv",
+            "sha256_fila_canonica": "99a95bda83ff98c655a6d6fc9f211a2e1dbd80a6b932e8247939f9c158903284"
+          },
+          "despues": {
+            "id_vista": "V19-024",
+            "id_afirmacion_canonica": "C-1188",
+            "proposicion": "Rossoni y colaboradores atribuyeron candidatos a HGT en Cyanidiales mediante filogenias con homólogos procariotas, filtros para distinguir transferencia endosimbiótica y comprobación del contexto genómico con lecturas largas.",
+            "ruta_canonica": "data/afirmaciones/09.csv",
+            "sha256_fila_canonica": "9a6a71d8a8cc69e907cf5d6cf2a351abad1054522eef6fa5146fdb101125f0cf"
+          }
+        },
+        {
+          "fila_csv": 26,
+          "antes": {
+            "id_vista": "V19-025",
+            "id_afirmacion_canonica": "C-1197",
+            "proposicion": "El episodio de los tardígrados muestra que contaminación, binning y cobertura pueden simular transferencia horizontal masiva.",
+            "ruta_canonica": "data/afirmaciones/09.csv",
+            "sha256_fila_canonica": "8289f84d6d796b3622eacc5b6e3e7a1c865863b066c13d2aa0d967460f1c1755"
+          },
+          "despues": {
+            "id_vista": "V19-025",
+            "id_afirmacion_canonica": "C-1197",
+            "proposicion": "El episodio de los tardígrados ejemplifica un falso positivo de HGT masiva debido a contaminación no detectada en los datos ensamblados.",
+            "ruta_canonica": "data/afirmaciones/09.csv",
+            "sha256_fila_canonica": "0a268bc16a1b9f44f8072c9c547cd338d7df0f343f6f2492c48d8e4271381d1e"
+          }
+        },
+        {
+          "fila_csv": 27,
+          "antes": {
+            "id_vista": "V19-026",
+            "id_afirmacion_canonica": "C-1199",
+            "proposicion": "La controversia sobre HGT eucariota es en parte una disputa sobre denominador, filtros y unidad de recuento.",
+            "ruta_canonica": "data/afirmaciones/09.csv",
+            "sha256_fila_canonica": "2fa1eabb132374f0a9574c9f7b970befc7fee765edf93836188cac22eb6eb39d"
+          },
+          "despues": {
+            "id_vista": "V19-026",
+            "id_afirmacion_canonica": "C-1199",
+            "proposicion": "La controversia sobre HGT eucariota es en parte una disputa sobre denominador, filtros y unidad de recuento.",
+            "ruta_canonica": "data/afirmaciones/09.csv",
+            "sha256_fila_canonica": "1456f146c11b5d285324daf9b3facd75352a4700fe687e81f0711b01c8393039"
+          }
+        }
+      ],
+      "n_filas_antes": 56,
+      "n_filas_despues": 56
+    }
+  ],
+  "comprobaciones": [
+    {
+      "id": "data/apendices/H_recuento_control.csv:misma_captura",
+      "pass": true
+    },
+    {
+      "id": "data/apendices/H_recuento_control.csv:bytes_builder_reales",
+      "pass": true
+    },
+    {
+      "id": "data/tablas/19/claims-19.csv:misma_captura",
+      "pass": true
+    },
+    {
+      "id": "data/tablas/19/claims-19.csv:bytes_builder_reales",
+      "pass": true
+    },
+    {
+      "id": "data/apendices/H_recuento_control.csv:relectura",
+      "pass": true
+    },
+    {
+      "id": "data/tablas/19/claims-19.csv:relectura",
+      "pass": true
+    },
+    {
+      "id": "scripts/corpus_io.py:relectura",
+      "pass": true
+    },
+    {
+      "id": "scripts/build_section19_claims.py:relectura",
+      "pass": true
+    }
+  ],
+  "fallos": [],
+  "limite": "Los dos flags históricos no son cambios científicos fuera del lote: corresponden a regeneraciones anunciadas antes de la captura y reproducibles por sus builders. Se conserva el resultado original. No se adjudican científicamente las C1188/C1197 ni se interpreta el recuento H como conformidad global. La NC de duplicados cronológicos sigue abierta."
+}

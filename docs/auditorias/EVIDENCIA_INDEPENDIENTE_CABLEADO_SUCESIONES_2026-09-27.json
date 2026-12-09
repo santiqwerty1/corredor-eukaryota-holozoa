@@ -1,0 +1,37 @@
+{
+  "revisor": "/root/revision_residuales/candidatos_editoriales",
+  "fecha_utc": "2026-09-27T16:50:49Z",
+  "archivos": {
+    "Makefile": "6c20a6a3300b00a7f78b1878ccf9fbb963bb65d41c6499f0880ce0fbcc820282",
+    "scripts/check_claim_successions.py": "e2ebc93da039cacca0ce23be4a444ae1e8c84abd3289119991cb1050593b8e80",
+    "scripts/check_isolated_verify.py": "4064b6ddcde9090a7e762bff40d396662ea46820215fa2185c88b3f8a9d745e9"
+  },
+  "resultados": [
+    {
+      "caso": "checker inválido corta consumidores en copia",
+      "status": 2,
+      "stdout": "python3 scripts/reconstruct_audit_inputs.py --check\npython3 scripts/sync_claim_key_map.py\npython3 scripts/check_preserved_rows.py\npython3 scripts/check_claim_successions.py\nSUCESIONES NO VÁLIDAS: Sustitutas ausentes de C-001: C-003\n",
+      "stderr": "make: *** [Makefile:22: verify-core] Error 1\n",
+      "scripts_marcadores": [
+        "reconstruct_audit_inputs.py",
+        "sync_claim_key_map.py",
+        "check_preserved_rows.py"
+      ]
+    },
+    {
+      "caso": "checker válido habilita siguiente consumidor ficticio",
+      "status": 2,
+      "stdout": "python3 scripts/reconstruct_audit_inputs.py --check\npython3 scripts/sync_claim_key_map.py\npython3 scripts/check_preserved_rows.py\npython3 scripts/check_claim_successions.py\n{\n  \"afirmaciones\": 3,\n  \"aprobacion_cientifica\": false,\n  \"entradas_sha256\": {\n    \"data/afirmaciones/01.csv\": \"c0e8008489c958f93805c1b343de0e716365fb1b830c92a4f77acacdb4b546c2\",\n    \"data/auditoria/sucesiones_afirmaciones.csv\": \"7b8c0d298a4c9dd1e7d9ac8f1b3ced50e1b73cf5de359fd34d3eb58587d4491a\"\n  },\n  \"historial_original\": \"NO_VERIFICADO_POR_ESTE_CONTROL\",\n  \"resultado\": \"INTEGRIDAD_DOCUMENTAL_VALIDA\",\n  \"sucesiones\": 1\n}\npython3 scripts/build_material_g_trace.py\n",
+      "stderr": "make: *** [Makefile:23: verify-core] Error 6\n",
+      "scripts_marcadores": [
+        "reconstruct_audit_inputs.py",
+        "sync_claim_key_map.py",
+        "check_preserved_rows.py",
+        "build_material_g_trace.py"
+      ]
+    }
+  ],
+  "limite": "Dos fixtures propias; copia real del helper de aislamiento y Makefile exacto. Predecesores y consumidor posterior son marcadores. No ejecución ni conformidad de make verify del repositorio.",
+  "dictamen": "CONFORME",
+  "alcance": "Sólo llamada Makefile y copia aislada del control de sucesiones; no puerta completa."
+}

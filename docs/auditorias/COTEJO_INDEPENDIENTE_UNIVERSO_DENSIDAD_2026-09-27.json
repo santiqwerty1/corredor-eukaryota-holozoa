@@ -1,0 +1,63 @@
+{
+  "tipo": "COTEJO_INDEPENDIENTE_COBERTURA_LITERAL_NO_CENSO_SEMANTICO",
+  "revisor": "/root",
+  "inicio_utc": "2026-09-27T19:13:48Z",
+  "fin_utc": "2026-09-27T19:13:49Z",
+  "indice_sha256": "d723fe70ed78cf1b212028c07243f8f5903206b7eee0c55ed13d56002cf5fbd1",
+  "comprobaciones_por_tipo": {
+    "huella_indice": 1,
+    "membresia_partes": 1,
+    "huella_parte": 73,
+    "entrada_actual": 132,
+    "orden": 1,
+    "membresia_plantillas": 1,
+    "membresia_csv": 1,
+    "orden_plantillas_inventariadas": 1,
+    "plantilla_bytes": 26,
+    "plantilla_hash": 26,
+    "coordenada_literal_plantilla": 47710,
+    "tablas_exactas": 1,
+    "filas_csv_exactas": 97,
+    "metadatos_csv": 150,
+    "intervalo_shard": 150,
+    "valor_celda_individual": 65085,
+    "ocurrencias_exactas": 1,
+    "ocurrencia_unica_por_tabla": 1,
+    "proyeccion_placeholder": 194,
+    "literal_sintetico": 26,
+    "informe_proyectado": 2,
+    "informe_observado": 2,
+    "entrada_relectura_final": 206,
+    "barrido_final_identidades": 206
+  },
+  "comprobaciones": 114094,
+  "fallos": 0,
+  "totales": {
+    "lineas": 4771,
+    "bytes_plantillas": 400273,
+    "filas_csv_datos": 7238,
+    "celdas_con_cabeceras": 65085,
+    "textos_sinteticos": 26
+  },
+  "archivos_capturados": 206,
+  "informes": [
+    {
+      "ruta": "docs/informe.md",
+      "sha256_proyeccion_propia": "79c5252cbfedc2226ad5fa8113232ff4102c32b18535375b229418535821eda3",
+      "sha256_observado": "3de202eac0e9b676c52d9d3a7536179e11b9639a0d31cf662762be059a3dc2df",
+      "desfase_bytes": 3039
+    },
+    {
+      "ruta": "docs/informe_completo_autocontenido.md",
+      "sha256_proyeccion_propia": "55ecfd784bad01df2c58f024e19c10fe9a9282298c3d49ff0df9debc79fe43de",
+      "sha256_observado": "d4c638a09a12a21538042ceaf09688779f450fbfff36b53df3fe7ca9234178ef",
+      "desfase_bytes": 3039
+    }
+  ],
+  "limites": [
+    "No utiliza generador autoral para reconstruir unidades ni textos esperados.",
+    "No clasifica tipos semánticos, no aprueba fronteras, NO_APLICA, densidad o apoyo científico.",
+    "La proyección propia reproduce el formato del renderer leído; no certifica su seguridad o corrección universal.",
+    "La cobertura vale para estos bytes y membresías, no para una futura edición silenciosa."
+  ]
+}

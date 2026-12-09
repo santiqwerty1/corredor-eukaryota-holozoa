@@ -1,0 +1,1399 @@
+{
+  "tipo": "PROPUESTA_DOCUMENTAL_RETIRADA_SEIS_CONTENEDORES",
+  "version": 1,
+  "autor": "/root/inspeccion_relojes",
+  "fecha_utc": "2026-09-27T17:16:48Z",
+  "estado": "PENDIENTE_REVISION_INDEPENDIENTE_NO_INTEGRADA",
+  "rama": "codex/cierre-plan-pendiente",
+  "evidencia_autor": {
+    "ruta": "docs/auditorias/EVIDENCIA_AUTOR_RETIRADA_SEIS_CONTENEDORES_2026-09-27.json",
+    "sha256": "f1e173d9ebf8fe69c7ac75e6ec09e0e6d3dacc5b100e89984023113f1f0e7f71"
+  },
+  "orden_overlay": [
+    "docs/auditorias/PROPUESTA_AUTOR_6_CELDAS_S240_S352_V2_2026-09-27.json",
+    "docs/auditorias/PROPUESTA_AUTOR_ADENDA_S240_S352_V2_2026-09-27.json",
+    "docs/auditorias/PROPUESTA_AUTOR_PARTICION_C1581_B_2026-09-27.json",
+    "docs/auditorias/PROPUESTA_AUTOR_PARTICION_C1581_B_V2_2026-09-27.json",
+    "docs/auditorias/PROPUESTA_AUTOR_RETIRADA_SEIS_CONTENEDORES_2026-09-27.json"
+  ],
+  "registros": [
+    {
+      "claim_id": "C-2708",
+      "ruta_C": "data/afirmaciones/15.csv",
+      "antes_canonico": {
+        "#": "C-2708",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «genoma del socio comparado con parientes de vida libre» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-473]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "genoma del socio comparado con parientes de vida libre: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-473]",
+        "Atribución": "sintesis(C-1036, C-1037, C-1038, C-1039, C-1040, C-1041, C-1042, C-1987)",
+        "Fuente": "n/a; dependencias canónicas C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; C-1987; BN-473; BN-111 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:genoma del socio comparado con parientes de vida libre. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_canonico": "dfaa41efd866277a321bbd4e1ebeb83c24ffe5c6737d2101422b72511c4d10d0",
+      "despues_registro": {
+        "#": "C-2708",
+        "Afirmación": "La clave C-2708 queda retirada como contenedor científico y se conserva como registro documental; sus proposiciones se registran separadamente en C-1037; C-2839.",
+        "Sujeto": "registro C-2708",
+        "Predicado": "tiene_estado*",
+        "Objeto": "retirado como contenedor; sustitutas C-1037; C-2839",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "tiene_estado* relaciona una fila con su estado documental; ejemplo: C-2708, retirada como contenedor. El original canónico íntegro, que todavía describía un hueco de consulta, se conserva en data/auditoria/historial_afirmaciones/C-2708_2026-09-27.csv, con huella de fila dfaa41efd866277a321bbd4e1ebeb83c24ffe5c6737d2101422b72511c4d10d0. La proyección compuesta propuesta se conserva por separado en data/auditoria/historial_afirmaciones/C-2708_proyeccion_no_integrada_2026-09-27.csv; nunca se presenta como ciencia previamente integrada. Se preservan todos los componentes y límites de la celda mediante las sustitutas expresas; la consulta BN-473 y el rechazo histórico no se borran ni se reinterpretan como ausencia científica. Esta fila no aporta evidencia, fuerza ni una conclusión científica adicional. Resuelta califica sólo el registro documental de la retirada.",
+        "Resolución": "resuelta",
+        "Vigencia": "superada"
+      },
+      "sha256_despues_registro": "e74cbdf26bb35ef3e6068f6aadc8d061e0a6742ba777e7273a02114e87052b31",
+      "historial_original": {
+        "ruta_destino": "data/auditoria/historial_afirmaciones/C-2708_2026-09-27.csv",
+        "contenido_csv_utf8": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-2708\",\"Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «genoma del socio comparado con parientes de vida libre» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-473]».\",\"caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»\",\"tiene_valor_literal_de_campo*\",\"genoma del socio comparado con parientes de vida libre: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-473]\",\"sintesis(C-1036, C-1037, C-1038, C-1039, C-1040, C-1041, C-1042, C-1987)\",\"n/a; dependencias canónicas C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; C-1987; BN-473; BN-111 términos exactos y resultado\",\"no evaluado\",\"media\",\"Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:genoma del socio comparado con parientes de vida libre. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.\",\"resuelta\",\"vigente\"\n",
+        "sha256_bytes": "0b0434338c687884a27ea567addca0334fe0ad87699fe5f2384cd9c1ac6ca7ae",
+        "sha256_fila": "dfaa41efd866277a321bbd4e1ebeb83c24ffe5c6737d2101422b72511c4d10d0",
+        "clase": "ORIGINAL_CANONICO_ANTES_DE_RETIRADA",
+        "materializado": false
+      },
+      "historial_proyeccion_no_integrada": {
+        "ruta_destino": "data/auditoria/historial_afirmaciones/C-2708_proyeccion_no_integrada_2026-09-27.csv",
+        "contenido_csv_utf8": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-2708\",\"Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «genoma del socio comparado con parientes de vida libre» tiene el valor literal «Comparación nuclear: Perkinsela sp., tamaño estimado ~9.5 Mbp [C-1037]; Bodo saltans cepa Konstanz, comparando de vida libre, tamaño reconstruido por ensamblaje 39.9 Mbp [C-2839]. Límite: no se calcula una razón ni se adjudica aquí la comparación del genoma mitocondrial.».\",\"caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»\",\"tiene_valor_literal_de_campo*\",\"genoma del socio comparado con parientes de vida libre: Comparación nuclear: Perkinsela sp., tamaño estimado ~9.5 Mbp [C-1037]; Bodo saltans cepa Konstanz, comparando de vida libre, tamaño reconstruido por ensamblaje 39.9 Mbp [C-2839]. Límite: no se calcula una razón ni se adjudica aquí la comparación del genoma mitocondrial.\",\"sintesis(C-1037, C-2839)\",\"n/a; dependencias canónicas C-1037; C-2839\",\"no evaluado\",\"media\",\"Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:genoma del socio comparado con parientes de vida libre. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.\",\"resuelta\",\"vigente\"\n",
+        "sha256_bytes": "de6f13f311545603458984c2760178f1e6d8249a99fa2c2267762fe97c16ffa4",
+        "sha256_fila": "728eb7605d38215ee9320056cd2d31e58921ca6c826c5a084717cf121cb30fa9",
+        "clase": "PROYECCION_PROPUESTA_NO_INTEGRADA_RECHAZADA_POR_ATOMICIDAD",
+        "materializado": false
+      },
+      "sucesion_prospectiva": {
+        "fila_retirada": "C-2708",
+        "filas_sustitutas": "C-1037; C-2839",
+        "motivo": "Retirada documental del contenedor cuya proyección científica compuesta fue declarada no atómica; original canónico íntegro en data/auditoria/historial_afirmaciones/C-2708_2026-09-27.csv (fila SHA-256 dfaa41efd866277a321bbd4e1ebeb83c24ffe5c6737d2101422b72511c4d10d0); proyección nunca integrada en data/auditoria/historial_afirmaciones/C-2708_proyeccion_no_integrada_2026-09-27.csv. Las proposiciones expresas y las disposiciones revisadas se conservan sin cambio; no se reutiliza el ID para una de las mitades.",
+        "fecha": "__UTC_REAL_DE_INTEGRACION__"
+      },
+      "mapeo_prospectivo": {
+        "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+        "antes": {
+          "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+          "fila": "7",
+          "columna": "genoma del socio comparado con parientes de vida libre",
+          "contenido_sha256": "7bca140dd364e02c0196303da87f3d8fb79c4e7afcb6e13fe97e3e0272a8df4c",
+          "contenido": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-473]",
+          "afirmaciones": "C-2708",
+          "base_semantica": "cotejo_literal_C_atomica_por_celda",
+          "estado_revision": "REVISADA",
+          "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+        },
+        "sha256_antes": "d98f689f697187923bd6bb250ec525fed107d3e45969d3030ccd64462230dd1a",
+        "despues": {
+          "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+          "fila": "7",
+          "columna": "genoma del socio comparado con parientes de vida libre",
+          "contenido_sha256": "e1e6be220e49c81955be181397bf72b08348799cc5e575885f26343de7d4a5cd",
+          "contenido": "Comparación nuclear: Perkinsela sp., tamaño estimado ~9.5 Mbp [C-1037]; Bodo saltans cepa Konstanz, comparando de vida libre, tamaño reconstruido por ensamblaje 39.9 Mbp [C-2839]. Límite: no se calcula una razón ni se adjudica aquí la comparación del genoma mitocondrial.",
+          "afirmaciones": "C-1037; C-2839",
+          "base_semantica": "cita_en_celda",
+          "estado_revision": "PENDIENTE_REVISION_INDEPENDIENTE",
+          "nota_adjudicacion": "Propuesta autoral de mapeo directo a todas las C expresas inline; excluye la clave retirada. Requiere cotejo nominal independiente, sin heredar la revisión del contenido anterior."
+        },
+        "sha256_despues": "366681d4960f561b04ab4e3d16a246e01026972c57c34ef2073f4375f3bbdf02",
+        "revision_independiente": null
+      },
+      "celda_y_disposicion_inalteradas": {
+        "localizador": {
+          "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+          "fila": "7",
+          "columna": "genoma del socio comparado con parientes de vida libre"
+        },
+        "contenido_nuevo": "Comparación nuclear: Perkinsela sp., tamaño estimado ~9.5 Mbp [C-1037]; Bodo saltans cepa Konstanz, comparando de vida libre, tamaño reconstruido por ensamblaje 39.9 Mbp [C-2839]. Límite: no se calcula una razón ni se adjudica aquí la comparación del genoma mitocondrial.",
+        "sha256_contenido_nuevo": "e1e6be220e49c81955be181397bf72b08348799cc5e575885f26343de7d4a5cd",
+        "componentes": [
+          "genoma_nuclear_Perkinsela_estimado",
+          "genoma_Bodo_ensamblado_y_comparando_libre",
+          "limite_comparacion_mitocondrial_y_cociente"
+        ],
+        "limites_pendientes": "no se calcula una razón ni se adjudica aquí la comparación del genoma mitocondrial.",
+        "sha256_disposicion_sin_revision": "8a9c2ddde587874adca4ed2e9e6fa139e53a913ae0790174425b2977d2704512",
+        "sha256_objeto_disposicion_propuesto": "4cdc0e8a35974ef784491f2a170942f0315951100bdcae999f140ba0b39da749",
+        "soportes": {
+          "C-1037": {
+            "fila": {
+              "#": "C-1037",
+              "Afirmación": "Tanifuji et al. estimaron el tamaño del genoma nuclear de Perkinsela sp. en ~9.5 Mbp.",
+              "Sujeto": "genoma nuclear de Perkinsela",
+              "Predicado": "tiene_valor_estimado*",
+              "Objeto": "~9.5 Mbp",
+              "Atribución": "expresa",
+              "Fuente": "S240 Results and Discussion, §Endosymbiont and host nuclear genome sequencing, Par7; fragmento original: «was estimated to be»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "alta",
+              "Motivo": "tiene_valor_estimado* relaciona una magnitud con su estimación publicada, conservando unidad y aproximación. La fuente expresa tamaño total estimado a partir de scaffolds asignados al núcleo de Perkinsela. No es una medición directa de ADN por citometría ni una cifra mitocondrial.",
+              "Resolución": "resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "58ccfa35bf952f266fc3e77239bc24347428d2a4b87285fd82c7e763c75c4ae8"
+          },
+          "C-2839": {
+            "fila": {
+              "#": "C-2839",
+              "Afirmación": "Tanifuji et al. consignan 39.9 Mbp para el tamaño genómico nuclear del flagelado de vida libre Bodo saltans cepa Konstanz reconstruido por ensamblaje.",
+              "Sujeto": "ensamblaje genómico nuclear de Bodo saltans cepa Konstanz",
+              "Predicado": "tiene_longitud_ensamblada*",
+              "Objeto": "39.9 Mbp",
+              "Atribución": "expresa",
+              "Fuente": "S240 Results and Discussion, §Biology of a kinetoplastid endosymbiont, Par10 y Table 1, fila Genome size (Mbp), columna Bodo saltans, nota b/ref. 25; requiere inspección humana; S563 Results and Discussion, §Comparative Analysis of Kinetoplastid Genomes, primer párrafo; Experimental Procedures, §DNA Preparation and Sequencing y §Genome Assembly; fragmentos originales: S240 Par10 «free-living» y S563 Results, §Comparative Analysis of Kinetoplastid Genomes «genome was assembled»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "tiene_longitud_ensamblada* relaciona un ensamblaje identificado con su longitud publicada, no con una medición citométrica del genoma completo. Se conserva 39.9 Mbp de S240; S563 describe Illumina HiSeq, corrección SGA, ensamblaje Velvet, scaffolding SSPACE, cierre de huecos con Gapfiller e Image, depuración bacteriana, corrección de errores de bases con ICORN y partición de scaffolds con REAPR. Es una reconstrucción desde lecturas: F se clasifica inferido por ese procedimiento, no por leer una tabla. No se calcula equivalencia ni cociente.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "1433f1df7f1faa5101d6961aa7870d516c50a47ba978f4d3d7ad7ce8a45d5a7c"
+          }
+        },
+        "revision_preexistente": {
+          "ruta": "docs/auditorias/revision_independiente_disposicion_c2708_particion_c1581_b_2026-09-27.json",
+          "sha256": "bb1fb445b855c6ed27307f75f45a5996a823588d2eb7e92adb3fb87c60e758be",
+          "alcance": "Referencia a revisión exacta ajena preservada, no aprobación de esta retirada ni del mapa nuevo."
+        }
+      },
+      "dictamen_previo_atomicidad": {
+        "ruta": "docs/auditorias/EVIDENCIA_INDEPENDIENTE_ATOMICIDAD_SEIS_CONTENEDORES_2026-09-27.json",
+        "sha256": "9fc8b7fb928fb863af68bf0773404dd991367d52833d1add2c99ce25bf549f4e",
+        "dictamen": "NO_CONFORME",
+        "razon": "Perkinsela: ~9.5 Mbp estimados y Bodo: 39.9 Mbp ensamblados son dos objetos/taxones y mediciones separables; el límite editorial no los fusiona."
+      },
+      "revision_independiente_nueva": null
+    },
+    {
+      "claim_id": "C-2709",
+      "ruta_C": "data/afirmaciones/15.csv",
+      "antes_canonico": {
+        "#": "C-2709",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «EGT al núcleo; importación de proteínas de vuelta» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-474]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "EGT al núcleo; importación de proteínas de vuelta: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-474]",
+        "Atribución": "sintesis(C-1036, C-1037, C-1038, C-1039, C-1040, C-1041, C-1042)",
+        "Fuente": "n/a; dependencias canónicas C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; BN-474; BN-111 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:EGT al núcleo; importación de proteínas de vuelta. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_canonico": "ee5591342b21f01667e72a159e4d5f5442470dcc831dc236216c5eb98482b39b",
+      "despues_registro": {
+        "#": "C-2709",
+        "Afirmación": "La clave C-2709 queda retirada como contenedor científico y se conserva como registro documental; sus proposiciones se registran separadamente en C-2840; C-2841; C-2842.",
+        "Sujeto": "registro C-2709",
+        "Predicado": "tiene_estado*",
+        "Objeto": "retirado como contenedor; sustitutas C-2840; C-2841; C-2842",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "tiene_estado* relaciona una fila con su estado documental; ejemplo: C-2709, retirada como contenedor. El original canónico íntegro, que todavía describía un hueco de consulta, se conserva en data/auditoria/historial_afirmaciones/C-2709_2026-09-27.csv, con huella de fila ee5591342b21f01667e72a159e4d5f5442470dcc831dc236216c5eb98482b39b. La proyección compuesta propuesta se conserva por separado en data/auditoria/historial_afirmaciones/C-2709_proyeccion_no_integrada_2026-09-27.csv; nunca se presenta como ciencia previamente integrada. Se preservan todos los componentes y límites de la celda mediante las sustitutas expresas; la consulta BN-474 y el rechazo histórico no se borran ni se reinterpretan como ausencia científica. Esta fila no aporta evidencia, fuerza ni una conclusión científica adicional. Resuelta califica sólo el registro documental de la retirada.",
+        "Resolución": "resuelta",
+        "Vigencia": "superada"
+      },
+      "sha256_despues_registro": "08e489ba91d2c48215037dcbda1ea9d32e7ed705fbc1d022972e22a074d5b9fc",
+      "historial_original": {
+        "ruta_destino": "data/auditoria/historial_afirmaciones/C-2709_2026-09-27.csv",
+        "contenido_csv_utf8": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-2709\",\"Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «EGT al núcleo; importación de proteínas de vuelta» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-474]».\",\"caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»\",\"tiene_valor_literal_de_campo*\",\"EGT al núcleo; importación de proteínas de vuelta: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-474]\",\"sintesis(C-1036, C-1037, C-1038, C-1039, C-1040, C-1041, C-1042)\",\"n/a; dependencias canónicas C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; BN-474; BN-111 términos exactos y resultado\",\"no evaluado\",\"media\",\"Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:EGT al núcleo; importación de proteínas de vuelta. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.\",\"resuelta\",\"vigente\"\n",
+        "sha256_bytes": "364ffe079bc73ad9286dc45ebb94f40d2acf78cd67872833a4d574d6a5abd687",
+        "sha256_fila": "ee5591342b21f01667e72a159e4d5f5442470dcc831dc236216c5eb98482b39b",
+        "clase": "ORIGINAL_CANONICO_ANTES_DE_RETIRADA",
+        "materializado": false
+      },
+      "historial_proyeccion_no_integrada": {
+        "ruta_destino": "data/auditoria/historial_afirmaciones/C-2709_proyeccion_no_integrada_2026-09-27.csv",
+        "contenido_csv_utf8": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-2709\",\"Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «EGT al núcleo; importación de proteínas de vuelta» tiene el valor literal «EGT candidata: 8 genes probablemente derivados de Perkinsela en el núcleo de Paramoeba pemaquidensis entre 3,846 alineamientos con filogenias interpretables [C-2840]. Captación de vuelta: hipótesis vesicular para metabolitos [C-2841] y, separadamente, para posibles enzimas del hospedador [C-2842]. Límite: el retorno dirigido de productos de esos ocho genes candidatos queda no resuelto en esta adjudicación.».\",\"caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»\",\"tiene_valor_literal_de_campo*\",\"EGT al núcleo; importación de proteínas de vuelta: EGT candidata: 8 genes probablemente derivados de Perkinsela en el núcleo de Paramoeba pemaquidensis entre 3,846 alineamientos con filogenias interpretables [C-2840]. Captación de vuelta: hipótesis vesicular para metabolitos [C-2841] y, separadamente, para posibles enzimas del hospedador [C-2842]. Límite: el retorno dirigido de productos de esos ocho genes candidatos queda no resuelto en esta adjudicación.\",\"sintesis(C-2840, C-2841, C-2842)\",\"n/a; dependencias canónicas C-2840; C-2841; C-2842\",\"no evaluado\",\"baja\",\"Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:EGT al núcleo; importación de proteínas de vuelta. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.\",\"resuelta\",\"vigente\"\n",
+        "sha256_bytes": "d882e2909cf20531c55f017a624488314896155d77e505cbc3eae833a12f5ac9",
+        "sha256_fila": "c7f30232528b4026113d7b32b58b9028fee9f701e1312e69b53c924361ad4de3",
+        "clase": "PROYECCION_PROPUESTA_NO_INTEGRADA_RECHAZADA_POR_ATOMICIDAD",
+        "materializado": false
+      },
+      "sucesion_prospectiva": {
+        "fila_retirada": "C-2709",
+        "filas_sustitutas": "C-2840; C-2841; C-2842",
+        "motivo": "Retirada documental del contenedor cuya proyección científica compuesta fue declarada no atómica; original canónico íntegro en data/auditoria/historial_afirmaciones/C-2709_2026-09-27.csv (fila SHA-256 ee5591342b21f01667e72a159e4d5f5442470dcc831dc236216c5eb98482b39b); proyección nunca integrada en data/auditoria/historial_afirmaciones/C-2709_proyeccion_no_integrada_2026-09-27.csv. Las proposiciones expresas y las disposiciones revisadas se conservan sin cambio; no se reutiliza el ID para una de las mitades.",
+        "fecha": "__UTC_REAL_DE_INTEGRACION__"
+      },
+      "mapeo_prospectivo": {
+        "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+        "antes": {
+          "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+          "fila": "7",
+          "columna": "EGT al núcleo; importación de proteínas de vuelta",
+          "contenido_sha256": "6ddc0890b6d2e2cfa59eb7f534b539f6cf43434d2f02a36d117c01951966d911",
+          "contenido": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-474]",
+          "afirmaciones": "C-2709",
+          "base_semantica": "cotejo_literal_C_atomica_por_celda",
+          "estado_revision": "REVISADA",
+          "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+        },
+        "sha256_antes": "97d4eb8231ce336e80e1c9a3708728a9302e044b7277f977ad4fa3cf2807bb3a",
+        "despues": {
+          "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+          "fila": "7",
+          "columna": "EGT al núcleo; importación de proteínas de vuelta",
+          "contenido_sha256": "6b92e5f4ab3ec21ca9589f49586c922b3b61435003ee61a9b2b6a6932ec0a124",
+          "contenido": "EGT candidata: 8 genes probablemente derivados de Perkinsela en el núcleo de Paramoeba pemaquidensis entre 3,846 alineamientos con filogenias interpretables [C-2840]. Captación de vuelta: hipótesis vesicular para metabolitos [C-2841] y, separadamente, para posibles enzimas del hospedador [C-2842]. Límite: el retorno dirigido de productos de esos ocho genes candidatos queda no resuelto en esta adjudicación.",
+          "afirmaciones": "C-2840; C-2841; C-2842",
+          "base_semantica": "cita_en_celda",
+          "estado_revision": "PENDIENTE_REVISION_INDEPENDIENTE",
+          "nota_adjudicacion": "Propuesta autoral de mapeo directo a todas las C expresas inline; excluye la clave retirada. Requiere cotejo nominal independiente, sin heredar la revisión del contenido anterior."
+        },
+        "sha256_despues": "b6b6d1210944ab7f295bc60921e0ac119733a180110af3a4774434cfb9c54ece",
+        "revision_independiente": null
+      },
+      "celda_y_disposicion_inalteradas": {
+        "localizador": {
+          "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+          "fila": "7",
+          "columna": "EGT al núcleo; importación de proteínas de vuelta"
+        },
+        "contenido_nuevo": "EGT candidata: 8 genes probablemente derivados de Perkinsela en el núcleo de Paramoeba pemaquidensis entre 3,846 alineamientos con filogenias interpretables [C-2840]. Captación de vuelta: hipótesis vesicular para metabolitos [C-2841] y, separadamente, para posibles enzimas del hospedador [C-2842]. Límite: el retorno dirigido de productos de esos ocho genes candidatos queda no resuelto en esta adjudicación.",
+        "sha256_contenido_nuevo": "6b92e5f4ab3ec21ca9589f49586c922b3b61435003ee61a9b2b6a6932ec0a124",
+        "componentes": [
+          "EGT_candidata_y_denominador",
+          "hipotesis_captacion_metabolitos",
+          "hipotesis_captacion_enzimas",
+          "limite_retorno_productos_EGT"
+        ],
+        "limites_pendientes": "el retorno dirigido de productos de esos ocho genes candidatos queda no resuelto en esta adjudicación.",
+        "sha256_disposicion_sin_revision": "68b732543469c480a44460d8ea2b80a66c2b65867df9d363bcde63177f435673",
+        "sha256_objeto_disposicion_propuesto": "2540061a683737e3daeacb69145723f8260f72adc30cc11d1812a917d1d9d1f9",
+        "soportes": {
+          "C-2840": {
+            "fila": {
+              "#": "C-2840",
+              "Afirmación": "Tanifuji et al. identificaron en el núcleo de Paramoeba pemaquidensis 8 genes probablemente derivados de Perkinsela entre 3,846 alineamientos proteicos con filogenias interpretables.",
+              "Sujeto": "genes nucleares de Paramoeba pemaquidensis candidatos a EGT desde Perkinsela",
+              "Predicado": "tiene_recuento_inferido*",
+              "Objeto": "8 genes candidatos entre 3,846 alineamientos con filogenias interpretables",
+              "Atribución": "expresa",
+              "Fuente": "S240 Results and Discussion, §Host-endosymbiont interactions, Par14; Methods, §Phylogenomics, Sec14; fragmento original: «likely derived from the endosymbiont»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "El origen es una inferencia filogenómica: BLASTP/FastTree, curación y comprobación de topologías con RAxML LG+G+F y PhyloBayes CAT. No son ocho eventos observados ni genes de retorno demostrado. El denominador es el conjunto de alineamientos interpretables, no todo el genoma hospedador.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "26c7343cc6f40c6c23beff459b2d6dc24cc749286775dc0c5089310e869f932d"
+          },
+          "C-2841": {
+            "fila": {
+              "#": "C-2841",
+              "Afirmación": "Tanifuji et al. proponen que las vesículas endocíticas de Perkinsela podrían internalizar metabolitos procedentes de la ameba hospedadora.",
+              "Sujeto": "hipótesis de captación vesicular de metabolitos del hospedador por Perkinsela",
+              "Predicado": "propuesto_por",
+              "Objeto": "Tanifuji et al. 2017",
+              "Atribución": "expresa",
+              "Fuente": "S240 Results and Discussion, §Host-endosymbiont interactions, Par16; fragmento original: «we speculate»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "baja",
+              "Motivo": "Se conserva la formulación especulativa del pasaje. El destino intracelular de las vesículas no se conoce allí; no se declara captación demostrada ni se vincula este mecanismo a los ocho candidatos EGT.",
+              "Resolución": "sin resolver",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "178a41f6d593ff6481aa5ec6afae0bbde8816328167a4552a00a5c915f96d39c"
+          },
+          "C-2842": {
+            "fila": {
+              "#": "C-2842",
+              "Afirmación": "Tanifuji et al. proponen que las vesículas endocíticas de Perkinsela podrían internalizar enzimas procedentes de la ameba hospedadora.",
+              "Sujeto": "hipótesis de captación vesicular de enzimas del hospedador por Perkinsela",
+              "Predicado": "propuesto_por",
+              "Objeto": "Tanifuji et al. 2017",
+              "Atribución": "expresa",
+              "Fuente": "S240 Results and Discussion, §Host-endosymbiont interactions, Par16; fragmentos originales: «we speculate» y «possibly, enzymes»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "baja",
+              "Motivo": "Hipótesis más restringida que la captación de metabolitos y con modalidad explícita de posibilidad. No demuestra importación proteica dirigida ni identifica enzimas retornadas como productos de los ocho genes candidatos.",
+              "Resolución": "sin resolver",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "061df51db5ca993d367e1415050360342b12ccf33930d100107e6e628c785880"
+          }
+        },
+        "revision_preexistente": {
+          "ruta": "docs/auditorias/revision_independiente_disposicion_c2709_s240_s352_v2_2026-09-27.json",
+          "sha256": "eeda2c8c66eb401fd55ba1362dd638d670cbc311722e2728093371fbe447442f",
+          "alcance": "Referencia a revisión exacta ajena preservada, no aprobación de esta retirada ni del mapa nuevo."
+        }
+      },
+      "dictamen_previo_atomicidad": {
+        "ruta": "docs/auditorias/EVIDENCIA_INDEPENDIENTE_ATOMICIDAD_SEIS_CONTENEDORES_2026-09-27.json",
+        "sha256": "9fc8b7fb928fb863af68bf0773404dd991367d52833d1add2c99ce25bf549f4e",
+        "dictamen": "NO_CONFORME",
+        "razon": "El recuento de 8 candidatos EGT en 3846 alineamientos es separable de la hipótesis de vesículas para metabolitos y de la hipótesis para enzimas; son tres proposiciones, además del límite de retorno."
+      },
+      "revision_independiente_nueva": null
+    },
+    {
+      "claim_id": "C-2468",
+      "ruta_C": "data/afirmaciones/15.csv",
+      "antes_canonico": {
+        "#": "C-2468",
+        "Afirmación": "Para familia o sistema «Hedgehog», el campo «Monosiga» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-329]».",
+        "Sujeto": "familia o sistema «Hedgehog»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "Monosiga: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-329]",
+        "Atribución": "sintesis(C-1992)",
+        "Fuente": "n/a; dependencias canónicas C-1992; BN-329 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:Monosiga. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_canonico": "e5aa5b3b287edca9fffdd9ce9ce26570f8edc74ebb6e687d5a695de792b72153",
+      "despues_registro": {
+        "#": "C-2468",
+        "Afirmación": "La clave C-2468 queda retirada como contenedor científico y se conserva como registro documental; sus proposiciones se registran separadamente en C-2843; C-2844; C-2845; C-2846; C-2847; C-2848; C-2849.",
+        "Sujeto": "registro C-2468",
+        "Predicado": "tiene_estado*",
+        "Objeto": "retirado como contenedor; sustitutas C-2843; C-2844; C-2845; C-2846; C-2847; C-2848; C-2849",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "tiene_estado* relaciona una fila con su estado documental; ejemplo: C-2468, retirada como contenedor. El original canónico íntegro, que todavía describía un hueco de consulta, se conserva en data/auditoria/historial_afirmaciones/C-2468_2026-09-27.csv, con huella de fila e5aa5b3b287edca9fffdd9ce9ce26570f8edc74ebb6e687d5a695de792b72153. La proyección compuesta propuesta se conserva por separado en data/auditoria/historial_afirmaciones/C-2468_proyeccion_no_integrada_2026-09-27.csv; nunca se presenta como ciencia previamente integrada. Se preservan todos los componentes y límites de la celda mediante las sustitutas expresas; la consulta BN-329 y el rechazo histórico no se borran ni se reinterpretan como ausencia científica. Esta fila no aporta evidencia, fuerza ni una conclusión científica adicional. Resuelta califica sólo el registro documental de la retirada.",
+        "Resolución": "resuelta",
+        "Vigencia": "superada"
+      },
+      "sha256_despues_registro": "0a1bb2fce262c24a2df0c5a4d01ec24891de9b778d6bde500c77f4f0de380843",
+      "historial_original": {
+        "ruta_destino": "data/auditoria/historial_afirmaciones/C-2468_2026-09-27.csv",
+        "contenido_csv_utf8": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-2468\",\"Para familia o sistema «Hedgehog», el campo «Monosiga» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-329]».\",\"familia o sistema «Hedgehog»\",\"tiene_valor_literal_de_campo*\",\"Monosiga: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-329]\",\"sintesis(C-1992)\",\"n/a; dependencias canónicas C-1992; BN-329 términos exactos y resultado\",\"no evaluado\",\"alta\",\"Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:Monosiga. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.\",\"resuelta\",\"vigente\"\n",
+        "sha256_bytes": "fbf227153c6964ad0d742341c5d764b47dd036bf27fd4e9fa66382cff4d37301",
+        "sha256_fila": "e5aa5b3b287edca9fffdd9ce9ce26570f8edc74ebb6e687d5a695de792b72153",
+        "clase": "ORIGINAL_CANONICO_ANTES_DE_RETIRADA",
+        "materializado": false
+      },
+      "historial_proyeccion_no_integrada": {
+        "ruta_destino": "data/auditoria/historial_afirmaciones/C-2468_proyeccion_no_integrada_2026-09-27.csv",
+        "contenido_csv_utf8": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-2468\",\"Para familia o sistema «Hedgehog», el campo «Monosiga» tiene el valor literal «Posición textual de Suga et al.: falta de receptores [C-2843] y, por separado, de ligandos [C-2844] del sistema Hedgehog en Monosiga brevicollis. Componentes publicados: Patched [C-2845], Dispatched [C-2846], parte Hint/Hog [C-2847] y dominio Hedge [C-2848]; Hedge y Hog se sitúan en proteínas diferentes [C-2849]. Límite: se preservan ambas descripciones; la función de una vía Hedgehog completa queda no resuelta y no se equipara a la presencia de componentes.».\",\"familia o sistema «Hedgehog»\",\"tiene_valor_literal_de_campo*\",\"Monosiga: Posición textual de Suga et al.: falta de receptores [C-2843] y, por separado, de ligandos [C-2844] del sistema Hedgehog en Monosiga brevicollis. Componentes publicados: Patched [C-2845], Dispatched [C-2846], parte Hint/Hog [C-2847] y dominio Hedge [C-2848]; Hedge y Hog se sitúan en proteínas diferentes [C-2849]. Límite: se preservan ambas descripciones; la función de una vía Hedgehog completa queda no resuelta y no se equipara a la presencia de componentes.\",\"sintesis(C-2843, C-2844, C-2845, C-2846, C-2847, C-2848, C-2849)\",\"n/a; dependencias canónicas C-2843; C-2844; C-2845; C-2846; C-2847; C-2848; C-2849\",\"no evaluado\",\"baja\",\"Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:Monosiga. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.\",\"resuelta\",\"vigente\"\n",
+        "sha256_bytes": "194542bc054d5ad2faadbf854d7be8fff39eabee74ad4190e8399f47f7f8fdba",
+        "sha256_fila": "bc27c0967f452eea470a3cd7e3e1a738d32de8a4f5b7b3060836aa288109775c",
+        "clase": "PROYECCION_PROPUESTA_NO_INTEGRADA_RECHAZADA_POR_ATOMICIDAD",
+        "materializado": false
+      },
+      "sucesion_prospectiva": {
+        "fila_retirada": "C-2468",
+        "filas_sustitutas": "C-2843; C-2844; C-2845; C-2846; C-2847; C-2848; C-2849",
+        "motivo": "Retirada documental del contenedor cuya proyección científica compuesta fue declarada no atómica; original canónico íntegro en data/auditoria/historial_afirmaciones/C-2468_2026-09-27.csv (fila SHA-256 e5aa5b3b287edca9fffdd9ce9ce26570f8edc74ebb6e687d5a695de792b72153); proyección nunca integrada en data/auditoria/historial_afirmaciones/C-2468_proyeccion_no_integrada_2026-09-27.csv. Las proposiciones expresas y las disposiciones revisadas se conservan sin cambio; no se reutiliza el ID para una de las mitades.",
+        "fecha": "__UTC_REAL_DE_INTEGRACION__"
+      },
+      "mapeo_prospectivo": {
+        "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+        "antes": {
+          "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+          "fila": "7",
+          "columna": "Monosiga",
+          "contenido_sha256": "8e525c6f1357d2a706115d250f5c8363c76836e342d121aa7e095f9fc429b7ee",
+          "contenido": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-329]",
+          "afirmaciones": "C-2468",
+          "base_semantica": "cotejo_literal_C_atomica_por_celda",
+          "estado_revision": "REVISADA",
+          "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+        },
+        "sha256_antes": "902192e92c28c0f53fdd02d5a4f26c2eecd6039d473a4ebcd46635f2bf356563",
+        "despues": {
+          "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+          "fila": "7",
+          "columna": "Monosiga",
+          "contenido_sha256": "9b2b14deb7f475399f19e072675b8c8155ff80b36a7adb21a2792207f7bc6a75",
+          "contenido": "Posición textual de Suga et al.: falta de receptores [C-2843] y, por separado, de ligandos [C-2844] del sistema Hedgehog en Monosiga brevicollis. Componentes publicados: Patched [C-2845], Dispatched [C-2846], parte Hint/Hog [C-2847] y dominio Hedge [C-2848]; Hedge y Hog se sitúan en proteínas diferentes [C-2849]. Límite: se preservan ambas descripciones; la función de una vía Hedgehog completa queda no resuelta y no se equipara a la presencia de componentes.",
+          "afirmaciones": "C-2843; C-2844; C-2845; C-2846; C-2847; C-2848; C-2849",
+          "base_semantica": "cita_en_celda",
+          "estado_revision": "PENDIENTE_REVISION_INDEPENDIENTE",
+          "nota_adjudicacion": "Propuesta autoral de mapeo directo a todas las C expresas inline; excluye la clave retirada. Requiere cotejo nominal independiente, sin heredar la revisión del contenido anterior."
+        },
+        "sha256_despues": "22577d749b7cd9799dbeebb85cad49fbea925c9dae3fd3ad555dad7aa4a40f8b",
+        "revision_independiente": null
+      },
+      "celda_y_disposicion_inalteradas": {
+        "localizador": {
+          "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+          "fila": "7",
+          "columna": "Monosiga"
+        },
+        "contenido_nuevo": "Posición textual de Suga et al.: falta de receptores [C-2843] y, por separado, de ligandos [C-2844] del sistema Hedgehog en Monosiga brevicollis. Componentes publicados: Patched [C-2845], Dispatched [C-2846], parte Hint/Hog [C-2847] y dominio Hedge [C-2848]; Hedge y Hog se sitúan en proteínas diferentes [C-2849]. Límite: se preservan ambas descripciones; la función de una vía Hedgehog completa queda no resuelta y no se equipara a la presencia de componentes.",
+        "sha256_contenido_nuevo": "9b2b14deb7f475399f19e072675b8c8155ff80b36a7adb21a2792207f7bc6a75",
+        "componentes": [
+          "posicion_textual_receptores_Monosiga",
+          "posicion_textual_ligandos_Monosiga",
+          "Patched_Monosiga",
+          "Dispatched_Monosiga",
+          "Hint_Hog_Monosiga",
+          "Hedge_Monosiga",
+          "dominios_en_proteinas_separadas",
+          "limite_contraste_y_funcion_Hedgehog"
+        ],
+        "limites_pendientes": "se preservan ambas descripciones; la función de una vía Hedgehog completa queda no resuelta y no se equipara a la presencia de componentes.",
+        "sha256_disposicion_sin_revision": "775775003059623ba0f1c2e817624a94d4f3d041148afefb0e995d000b2a6fda",
+        "sha256_objeto_disposicion_propuesto": "58c4d9fd915ea798a7e8da328633aadb12a46576172b33d5a91ed390b3ae2a7e",
+        "soportes": {
+          "C-2843": {
+            "fila": {
+              "#": "C-2843",
+              "Afirmación": "El párrafo general de Suga et al. atribuye a Monosiga brevicollis la falta de receptores del sistema Hedgehog.",
+              "Sujeto": "posición textual de Suga et al. sobre receptores Hedgehog de Monosiga brevicollis",
+              "Predicado": "propuesto_por",
+              "Objeto": "Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «lack receptors and ligands»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "baja",
+              "Motivo": "Se registra sólo la parte referente a receptores en un organismo, como posición textual. Fig. 4 representa Patched en Monosiga; C-2850 enlaza esta contraevidencia. No se reinterpreta la generalización como ausencia de todos los componentes ni como resultado funcional. El alcance es el genoma de Monosiga analizado y las familias que el estudio pudo anotar; no se extrapola a otros linajes ni constituye un ensayo de función.",
+              "Resolución": "sin resolver",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "cbccb5de575df180dfa0909e26a36322ca8fc753839db01bafe6a6170fc604b1"
+          },
+          "C-2844": {
+            "fila": {
+              "#": "C-2844",
+              "Afirmación": "El párrafo general de Suga et al. atribuye a Monosiga brevicollis la falta de ligandos del sistema Hedgehog.",
+              "Sujeto": "posición textual de Suga et al. sobre ligandos Hedgehog de Monosiga brevicollis",
+              "Predicado": "propuesto_por",
+              "Objeto": "Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «lack receptors and ligands»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "baja",
+              "Motivo": "Se separa la proposición referente a ligandos. Los dominios Hedge/Hog se describen en proteínas distintas; eso no prueba un ligando Hedgehog completo o su función, pero impide generalizar la frase a ausencia indiferenciada de sus componentes. El alcance es el genoma de Monosiga analizado y las familias que el estudio pudo anotar; no se extrapola a otros linajes ni constituye un ensayo de función.",
+              "Resolución": "sin resolver",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "da6b0c4e0c04e5cc6c10a7e1e3f9718d6fcbca51baaf908250509616684af376"
+          },
+          "C-2845": {
+            "fila": {
+              "#": "C-2845",
+              "Afirmación": "Suga et al. representan Patched como componente presente en Monosiga brevicollis en Fig. 4.",
+              "Sujeto": "Patched en Monosiga brevicollis",
+              "Predicado": "localizado_en*",
+              "Objeto": "repertorio genómico comparado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; leyenda: «greyed when M. brevicollis has them»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "localizado_en* registra un gen, dominio o familia identificado por un análisis delimitado, sin atribuirle una función experimental. Rótulo gris punteado en la figura, leído según su leyenda; no se infiere recepción funcional del ligando Hedgehog.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "b155ea1f86ca430f675c2c28a22e76ea5983eb1fc51365e6fa5a2d78e28a4421"
+          },
+          "C-2846": {
+            "fila": {
+              "#": "C-2846",
+              "Afirmación": "Suga et al. representan Dispatched como componente presente en Monosiga brevicollis en Fig. 4.",
+              "Sujeto": "Dispatched en Monosiga brevicollis",
+              "Predicado": "localizado_en*",
+              "Objeto": "repertorio genómico comparado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; leyenda: «greyed when M. brevicollis has them»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "localizado_en* registra un gen, dominio o familia identificado por un análisis delimitado, sin atribuirle una función experimental. Rótulo gris punteado en la figura, leído según su leyenda; no se infiere secreción funcional del ligando Hedgehog.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "73b6bbc20eec7edcb5a72b35a63c702365320484f694f387cd51d6300f7fd4e0"
+          },
+          "C-2847": {
+            "fila": {
+              "#": "C-2847",
+              "Afirmación": "Suga et al. describen en Monosiga brevicollis una proteína con similitud a la parte C-terminal Hint o Hog de Hedgehog.",
+              "Sujeto": "proteína con dominio Hint o Hog de Monosiga brevicollis",
+              "Predicado": "localizado_en*",
+              "Objeto": "repertorio genómico comparado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "La descripción se refiere a una parte homóloga de la proteína, no a un ligando completo. La figura distingue el dominio Hog del dominio Hedge; no se atribuye actividad de señalización.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "180c16e4e726f4937643c8f73eae1a4546525ea65b0761d7f774b1ad00d4e808"
+          },
+          "C-2848": {
+            "fila": {
+              "#": "C-2848",
+              "Afirmación": "Suga et al. describen en Monosiga brevicollis una proteína que contiene la parte N-terminal Hedge de Hedgehog.",
+              "Sujeto": "proteína con dominio Hedge de Monosiga brevicollis",
+              "Predicado": "localizado_en*",
+              "Objeto": "repertorio genómico comparado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "El objeto es el dominio Hedge descrito por la fuente; no se completa por inferencia una arquitectura Hedgehog metazoana ni su función.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "0cd33c4ec6504cb6aea0b9f5c729f6fc6ed0bb490ec1d8a8d5acdefbfc611434"
+          },
+          "C-2849": {
+            "fila": {
+              "#": "C-2849",
+              "Afirmación": "Suga et al. sitúan los dominios Hedge y Hog de Monosiga brevicollis en proteínas diferentes.",
+              "Sujeto": "distribución de los dominios Hedge y Hog de Monosiga brevicollis",
+              "Predicado": "tiene_distribucion_proteica*",
+              "Objeto": "proteínas diferentes",
+              "Atribución": "expresa",
+              "Fuente": "S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; leyenda: «two domains hedge and hog are found in different proteins»; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "tiene_distribucion_proteica* relaciona dominios identificados con su distribución publicada entre proteínas. Es una relación entre partes y portadores, no dos presencias reunidas ni una afirmación sobre una vía funcional.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "c295db6b7a87c8d338e2f3e1fb97525c9401492ec1d5287767a63678774e5fd2"
+          }
+        },
+        "revision_preexistente": {
+          "ruta": "docs/auditorias/revision_independiente_disposicion_c2468_particion_c1581_b_2026-09-27.json",
+          "sha256": "c97cf0141e6389a05fe77b665a26b0c6461f8e67a844fc66761bd706aa6c46ac",
+          "alcance": "Referencia a revisión exacta ajena preservada, no aprobación de esta retirada ni del mapa nuevo."
+        }
+      },
+      "dictamen_previo_atomicidad": {
+        "ruta": "docs/auditorias/EVIDENCIA_INDEPENDIENTE_ATOMICIDAD_SEIS_CONTENEDORES_2026-09-27.json",
+        "sha256": "9fc8b7fb928fb863af68bf0773404dd991367d52833d1add2c99ce25bf549f4e",
+        "dictamen": "NO_CONFORME",
+        "razon": "La posición textual sobre receptores difiere de la de ligandos; Patched, Dispatched, Hint/Hog, Hedge y la disposición de dominios en proteínas son objetos contrastables por separado."
+      },
+      "revision_independiente_nueva": null
+    },
+    {
+      "claim_id": "C-2469",
+      "ruta_C": "data/afirmaciones/15.csv",
+      "antes_canonico": {
+        "#": "C-2469",
+        "Afirmación": "Para familia o sistema «Hedgehog», el campo «Capsaspora» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-330]».",
+        "Sujeto": "familia o sistema «Hedgehog»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "Capsaspora: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-330]",
+        "Atribución": "sintesis(C-1992)",
+        "Fuente": "n/a; dependencias canónicas C-1992; BN-330 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:Capsaspora. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_canonico": "eb62df50aa13960c00d428ef3f99aa2f6ba5cd41dfe65b5f364bffa212ffcfa5",
+      "despues_registro": {
+        "#": "C-2469",
+        "Afirmación": "La clave C-2469 queda retirada como contenedor científico y se conserva como registro documental; sus proposiciones se registran separadamente en C-2853; C-2854; C-2855; C-2856; C-2857; C-2858; C-2859.",
+        "Sujeto": "registro C-2469",
+        "Predicado": "tiene_estado*",
+        "Objeto": "retirado como contenedor; sustitutas C-2853; C-2854; C-2855; C-2856; C-2857; C-2858; C-2859",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "tiene_estado* relaciona una fila con su estado documental; ejemplo: C-2469, retirada como contenedor. El original canónico íntegro, que todavía describía un hueco de consulta, se conserva en data/auditoria/historial_afirmaciones/C-2469_2026-09-27.csv, con huella de fila eb62df50aa13960c00d428ef3f99aa2f6ba5cd41dfe65b5f364bffa212ffcfa5. La proyección compuesta propuesta se conserva por separado en data/auditoria/historial_afirmaciones/C-2469_proyeccion_no_integrada_2026-09-27.csv; nunca se presenta como ciencia previamente integrada. Se preservan todos los componentes y límites de la celda mediante las sustitutas expresas; la consulta BN-330 y el rechazo histórico no se borran ni se reinterpretan como ausencia científica. Esta fila no aporta evidencia, fuerza ni una conclusión científica adicional. Resuelta califica sólo el registro documental de la retirada.",
+        "Resolución": "resuelta",
+        "Vigencia": "superada"
+      },
+      "sha256_despues_registro": "a6c648ff3a26faa8a04bf91339768b38e5d63c7bec02f056eab5b55282e82803",
+      "historial_original": {
+        "ruta_destino": "data/auditoria/historial_afirmaciones/C-2469_2026-09-27.csv",
+        "contenido_csv_utf8": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-2469\",\"Para familia o sistema «Hedgehog», el campo «Capsaspora» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-330]».\",\"familia o sistema «Hedgehog»\",\"tiene_valor_literal_de_campo*\",\"Capsaspora: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-330]\",\"sintesis(C-1992)\",\"n/a; dependencias canónicas C-1992; BN-330 términos exactos y resultado\",\"no evaluado\",\"alta\",\"Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:Capsaspora. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.\",\"resuelta\",\"vigente\"\n",
+        "sha256_bytes": "2f91f0ad75411833b83e01b7ffb1dcde1f4a85aff6b59bc606e40c40ba8fd1df",
+        "sha256_fila": "eb62df50aa13960c00d428ef3f99aa2f6ba5cd41dfe65b5f364bffa212ffcfa5",
+        "clase": "ORIGINAL_CANONICO_ANTES_DE_RETIRADA",
+        "materializado": false
+      },
+      "historial_proyeccion_no_integrada": {
+        "ruta_destino": "data/auditoria/historial_afirmaciones/C-2469_proyeccion_no_integrada_2026-09-27.csv",
+        "contenido_csv_utf8": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-2469\",\"Para familia o sistema «Hedgehog», el campo «Capsaspora» tiene el valor literal «En Capsaspora owczarzaki, Suga et al. no identificaron Hh [C-2853], Dispatched [C-2854], Patched [C-2855], Smoothened [C-2856], el dominio Hint/Hog [C-2857] ni el dominio Hedge [C-2858]. La ortología bona fide de CAOG_06541 respecto de Gli queda no resuelta [C-2859]. Límite: resultados del análisis genómico publicado, no una ausencia universal por clado ni ensayo de función.».\",\"familia o sistema «Hedgehog»\",\"tiene_valor_literal_de_campo*\",\"Capsaspora: En Capsaspora owczarzaki, Suga et al. no identificaron Hh [C-2853], Dispatched [C-2854], Patched [C-2855], Smoothened [C-2856], el dominio Hint/Hog [C-2857] ni el dominio Hedge [C-2858]. La ortología bona fide de CAOG_06541 respecto de Gli queda no resuelta [C-2859]. Límite: resultados del análisis genómico publicado, no una ausencia universal por clado ni ensayo de función.\",\"sintesis(C-2853, C-2854, C-2855, C-2856, C-2857, C-2858, C-2859)\",\"n/a; dependencias canónicas C-2853; C-2854; C-2855; C-2856; C-2857; C-2858; C-2859\",\"no evaluado\",\"media\",\"Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:Capsaspora. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.\",\"resuelta\",\"vigente\"\n",
+        "sha256_bytes": "e87080edfd74e868f3bd8befd04a63dc92c3cec0ade09effd0e0dbdb3bb45801",
+        "sha256_fila": "29b8702e7f41d652e58ebdd4bc0e011961c1747eca69e79cdb2f8451069b2dac",
+        "clase": "PROYECCION_PROPUESTA_NO_INTEGRADA_RECHAZADA_POR_ATOMICIDAD",
+        "materializado": false
+      },
+      "sucesion_prospectiva": {
+        "fila_retirada": "C-2469",
+        "filas_sustitutas": "C-2853; C-2854; C-2855; C-2856; C-2857; C-2858; C-2859",
+        "motivo": "Retirada documental del contenedor cuya proyección científica compuesta fue declarada no atómica; original canónico íntegro en data/auditoria/historial_afirmaciones/C-2469_2026-09-27.csv (fila SHA-256 eb62df50aa13960c00d428ef3f99aa2f6ba5cd41dfe65b5f364bffa212ffcfa5); proyección nunca integrada en data/auditoria/historial_afirmaciones/C-2469_proyeccion_no_integrada_2026-09-27.csv. Las proposiciones expresas y las disposiciones revisadas se conservan sin cambio; no se reutiliza el ID para una de las mitades.",
+        "fecha": "__UTC_REAL_DE_INTEGRACION__"
+      },
+      "mapeo_prospectivo": {
+        "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+        "antes": {
+          "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+          "fila": "7",
+          "columna": "Capsaspora",
+          "contenido_sha256": "a35b5b757538eb090246b88e060ba384e1bed68bcf382ae60f2f0868b55bbd3f",
+          "contenido": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-330]",
+          "afirmaciones": "C-2469",
+          "base_semantica": "cotejo_literal_C_atomica_por_celda",
+          "estado_revision": "REVISADA",
+          "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+        },
+        "sha256_antes": "6a084d103ca54402491625bc8492311303bd52158aa88fa3c7b493d2a69548b2",
+        "despues": {
+          "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+          "fila": "7",
+          "columna": "Capsaspora",
+          "contenido_sha256": "4779971ea1bca688575bdf7fc04f94476d284da6681fad4a71939582fc86dfb1",
+          "contenido": "En Capsaspora owczarzaki, Suga et al. no identificaron Hh [C-2853], Dispatched [C-2854], Patched [C-2855], Smoothened [C-2856], el dominio Hint/Hog [C-2857] ni el dominio Hedge [C-2858]. La ortología bona fide de CAOG_06541 respecto de Gli queda no resuelta [C-2859]. Límite: resultados del análisis genómico publicado, no una ausencia universal por clado ni ensayo de función.",
+          "afirmaciones": "C-2853; C-2854; C-2855; C-2856; C-2857; C-2858; C-2859",
+          "base_semantica": "cita_en_celda",
+          "estado_revision": "PENDIENTE_REVISION_INDEPENDIENTE",
+          "nota_adjudicacion": "Propuesta autoral de mapeo directo a todas las C expresas inline; excluye la clave retirada. Requiere cotejo nominal independiente, sin heredar la revisión del contenido anterior."
+        },
+        "sha256_despues": "cd2d2026807e42ea56a5fd7c0eec823adc3fc0bd267b75a493c413243a646939",
+        "revision_independiente": null
+      },
+      "celda_y_disposicion_inalteradas": {
+        "localizador": {
+          "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+          "fila": "7",
+          "columna": "Capsaspora"
+        },
+        "contenido_nuevo": "En Capsaspora owczarzaki, Suga et al. no identificaron Hh [C-2853], Dispatched [C-2854], Patched [C-2855], Smoothened [C-2856], el dominio Hint/Hog [C-2857] ni el dominio Hedge [C-2858]. La ortología bona fide de CAOG_06541 respecto de Gli queda no resuelta [C-2859]. Límite: resultados del análisis genómico publicado, no una ausencia universal por clado ni ensayo de función.",
+        "sha256_contenido_nuevo": "4779971ea1bca688575bdf7fc04f94476d284da6681fad4a71939582fc86dfb1",
+        "componentes": [
+          "Hh_Capsaspora",
+          "Dispatched_Capsaspora",
+          "Patched_Capsaspora",
+          "Smoothened_Capsaspora",
+          "Hint_Hog_Capsaspora",
+          "Hedge_Capsaspora",
+          "Gli_ortologia_Capsaspora",
+          "limite_genomico_y_funcional"
+        ],
+        "limites_pendientes": "resultados del análisis genómico publicado, no una ausencia universal por clado ni ensayo de función.",
+        "sha256_disposicion_sin_revision": "ae27235263a93876bc1e2b2dc018036ed17b2ac25ca03d691c9423c42745e6d1",
+        "sha256_objeto_disposicion_propuesto": "18e135495eb6b91a9815c6503ed3732e48a5b37392268c110b6eac839318d91e",
+        "soportes": {
+          "C-2853": {
+            "fila": {
+              "#": "C-2853",
+              "Afirmación": "Suga et al. no identificaron Hedgehog (Hh) en el genoma de Capsaspora owczarzaki analizado.",
+              "Sujeto": "Hedgehog (Hh) de Capsaspora owczarzaki",
+              "Predicado": "no_localizado_en*",
+              "Objeto": "genoma de Capsaspora owczarzaki analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «does not have»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "no_localizado_en* registra la falta de identificación de un objeto por el análisis delimitado, no una ausencia biológica universal. La fuente distingue este ligando; método comparativo de homología de genes/dominios, no ensayo de función.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "84b2db71e1dbbadab33b512ff03abc77e2bc8adc1f1fa23ad63e3466f1c85595"
+          },
+          "C-2854": {
+            "fila": {
+              "#": "C-2854",
+              "Afirmación": "Suga et al. no identificaron Dispatched en el genoma de Capsaspora owczarzaki analizado.",
+              "Sujeto": "Dispatched de Capsaspora owczarzaki",
+              "Predicado": "no_localizado_en*",
+              "Objeto": "genoma de Capsaspora owczarzaki analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «does not have»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "no_localizado_en* registra la falta de identificación de un objeto por el análisis delimitado, no una ausencia biológica universal. La fuente distingue este componente asociado a secreción; método comparativo de homología de genes/dominios, no ensayo de función.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "36e56f67829ecda33f59e721237d6a216700d6dee197a74c45af7f31866bd52a"
+          },
+          "C-2855": {
+            "fila": {
+              "#": "C-2855",
+              "Afirmación": "Suga et al. no identificaron Patched en el genoma de Capsaspora owczarzaki analizado.",
+              "Sujeto": "Patched de Capsaspora owczarzaki",
+              "Predicado": "no_localizado_en*",
+              "Objeto": "genoma de Capsaspora owczarzaki analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «does not have»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "no_localizado_en* registra la falta de identificación de un objeto por el análisis delimitado, no una ausencia biológica universal. La fuente distingue este componente asociado a recepción; método comparativo de homología de genes/dominios, no ensayo de función.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "bf04036596d576d10dea545d787adc0fc7f1a82cb60857834b02446ca48807f2"
+          },
+          "C-2856": {
+            "fila": {
+              "#": "C-2856",
+              "Afirmación": "Suga et al. no identificaron Smoothened en el genoma de Capsaspora owczarzaki analizado.",
+              "Sujeto": "Smoothened de Capsaspora owczarzaki",
+              "Predicado": "no_localizado_en*",
+              "Objeto": "genoma de Capsaspora owczarzaki analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «does not have»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "no_localizado_en* registra la falta de identificación de un objeto por el análisis delimitado, no una ausencia biológica universal. La fuente distingue este componente asociado a recepción; método comparativo de homología de genes/dominios, no ensayo de función.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "83a397cf3960e622644f53ed5cf8505b52e0ef6c9038f4c5d15b3e2a29e914b6"
+          },
+          "C-2857": {
+            "fila": {
+              "#": "C-2857",
+              "Afirmación": "Suga et al. no identificaron el dominio Hint o Hog en el genoma de Capsaspora owczarzaki analizado.",
+              "Sujeto": "dominio Hint o Hog de Capsaspora owczarzaki",
+              "Predicado": "no_localizado_en*",
+              "Objeto": "genoma de Capsaspora owczarzaki analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «neither Hint»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Se conserva la negación nominal del dominio; no se extiende a todas las proteínas con alguna función comparable ni a otros linajes.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "1e054bcb2172dc35f247765a20482a489452e18daed8fed4f39191ef487754b2"
+          },
+          "C-2858": {
+            "fila": {
+              "#": "C-2858",
+              "Afirmación": "Suga et al. no identificaron el dominio Hedge en el genoma de Capsaspora owczarzaki analizado.",
+              "Sujeto": "dominio Hedge de Capsaspora owczarzaki",
+              "Predicado": "no_localizado_en*",
+              "Objeto": "genoma de Capsaspora owczarzaki analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «nor Hedge domain»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Es una negación separada de la del dominio Hint/Hog y limitada al análisis genómico publicado.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "63135350c41a099d93440987c9f48d37990440e73595afd63907ea8df953862c"
+          },
+          "C-2859": {
+            "fila": {
+              "#": "C-2859",
+              "Afirmación": "Suga et al. dejan sin resolver si CAOG_06541 de Capsaspora owczarzaki es un ortólogo bona fide de Gli.",
+              "Sujeto": "ortología de CAOG_06541 de Capsaspora owczarzaki respecto de Gli",
+              "Predicado": "tiene_limite_de_resolucion*",
+              "Objeto": "ortología bona fide no resuelta",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; p. 96, fragmento original: «remains unclear»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "La similitud de los dedos de zinc no resuelve la ortología; no se convierte el símbolo de Fig. 4 en ausencia de cualquier proteína semejante a Gli.",
+              "Resolución": "sin resolver",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "38c09b44e78c4f7dbddc45eb4f9e1a3aebd7ca028833603ca38fae39109bac68"
+          }
+        },
+        "revision_preexistente": {
+          "ruta": "docs/auditorias/revision_independiente_disposicion_c2469_s240_s352_v2_2026-09-27.json",
+          "sha256": "b0cb15da156e2b9053c19a5c99994a79037ac2b70d4a3b3f4d71615c899532f5",
+          "alcance": "Referencia a revisión exacta ajena preservada, no aprobación de esta retirada ni del mapa nuevo."
+        }
+      },
+      "dictamen_previo_atomicidad": {
+        "ruta": "docs/auditorias/EVIDENCIA_INDEPENDIENTE_ATOMICIDAD_SEIS_CONTENEDORES_2026-09-27.json",
+        "sha256": "9fc8b7fb928fb863af68bf0773404dd991367d52833d1add2c99ce25bf549f4e",
+        "dictamen": "NO_CONFORME",
+        "razon": "No identificar Hh, Dispatched, Patched, Smoothened, Hint/Hog o Hedge en Capsaspora son seis resultados separables; la ortología de Gli es otro objeto."
+      },
+      "revision_independiente_nueva": null
+    },
+    {
+      "claim_id": "C-2474",
+      "ruta_C": "data/afirmaciones/15.csv",
+      "antes_canonico": {
+        "#": "C-2474",
+        "Afirmación": "Para familia o sistema «GPCR y otras señales», el campo «Monosiga» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-334]».",
+        "Sujeto": "familia o sistema «GPCR y otras señales»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "Monosiga: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-334]",
+        "Atribución": "sintesis(C-1992)",
+        "Fuente": "n/a; dependencias canónicas C-1992; BN-334 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 8:Monosiga. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_canonico": "c4d9cd72ca979b0dbc9bea253c3dd681120d445dc4f8dab5af5479e551d8b188",
+      "despues_registro": {
+        "#": "C-2474",
+        "Afirmación": "La clave C-2474 queda retirada como contenedor científico y se conserva como registro documental; sus proposiciones se registran separadamente en C-2860; C-2861; C-2865; C-2866; C-2867; C-2868; C-2875; C-2876; C-2877.",
+        "Sujeto": "registro C-2474",
+        "Predicado": "tiene_estado*",
+        "Objeto": "retirado como contenedor; sustitutas C-2860; C-2861; C-2865; C-2866; C-2867; C-2868; C-2875; C-2876; C-2877",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "tiene_estado* relaciona una fila con su estado documental; ejemplo: C-2474, retirada como contenedor. El original canónico íntegro, que todavía describía un hueco de consulta, se conserva en data/auditoria/historial_afirmaciones/C-2474_2026-09-27.csv, con huella de fila c4d9cd72ca979b0dbc9bea253c3dd681120d445dc4f8dab5af5479e551d8b188. La proyección compuesta propuesta se conserva por separado en data/auditoria/historial_afirmaciones/C-2474_proyeccion_no_integrada_2026-09-27.csv; nunca se presenta como ciencia previamente integrada. Se preservan todos los componentes y límites de la celda mediante las sustitutas expresas; la consulta BN-334 y el rechazo histórico no se borran ni se reinterpretan como ausencia científica. Esta fila no aporta evidencia, fuerza ni una conclusión científica adicional. Resuelta califica sólo el registro documental de la retirada.",
+        "Resolución": "resuelta",
+        "Vigencia": "superada"
+      },
+      "sha256_despues_registro": "8f7a8aa482420720d8db948750b8d2930ac76428b90896465d6641a405754ab6",
+      "historial_original": {
+        "ruta_destino": "data/auditoria/historial_afirmaciones/C-2474_2026-09-27.csv",
+        "contenido_csv_utf8": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-2474\",\"Para familia o sistema «GPCR y otras señales», el campo «Monosiga» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-334]».\",\"familia o sistema «GPCR y otras señales»\",\"tiene_valor_literal_de_campo*\",\"Monosiga: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-334]\",\"sintesis(C-1992)\",\"n/a; dependencias canónicas C-1992; BN-334 términos exactos y resultado\",\"no evaluado\",\"alta\",\"Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 8:Monosiga. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.\",\"resuelta\",\"vigente\"\n",
+        "sha256_bytes": "f4fea9ef6b88f04366ed02f035cc63ab5518e04c7d9765095d3ef95a681885f8",
+        "sha256_fila": "c4d9cd72ca979b0dbc9bea253c3dd681120d445dc4f8dab5af5479e551d8b188",
+        "clase": "ORIGINAL_CANONICO_ANTES_DE_RETIRADA",
+        "materializado": false
+      },
+      "historial_proyeccion_no_integrada": {
+        "ruta_destino": "data/auditoria/historial_afirmaciones/C-2474_proyeccion_no_integrada_2026-09-27.csv",
+        "contenido_csv_utf8": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-2474\",\"Para familia o sistema «GPCR y otras señales», el campo «Monosiga» tiene el valor literal «Monosiga brevicollis: Rhodopsin no identificada [C-2860]; la falta de ligandos de ese sistema es una posición textual separada de Suga et al. [C-2861]. Familias 7TM identificadas: Glutamate [C-2865], Adhesion / Secretin [C-2866], cAMP [C-2867] y GPR108-like [C-2868]. No identificadas: Frizzled [C-2875], ITR-like [C-2876] y OA1-like [C-2877]. Límite: no se adjudican el acoplamiento funcional de cada receptor ni otras señales ajenas a estas familias.».\",\"familia o sistema «GPCR y otras señales»\",\"tiene_valor_literal_de_campo*\",\"Monosiga: Monosiga brevicollis: Rhodopsin no identificada [C-2860]; la falta de ligandos de ese sistema es una posición textual separada de Suga et al. [C-2861]. Familias 7TM identificadas: Glutamate [C-2865], Adhesion / Secretin [C-2866], cAMP [C-2867] y GPR108-like [C-2868]. No identificadas: Frizzled [C-2875], ITR-like [C-2876] y OA1-like [C-2877]. Límite: no se adjudican el acoplamiento funcional de cada receptor ni otras señales ajenas a estas familias.\",\"sintesis(C-2860, C-2861, C-2865, C-2866, C-2867, C-2868, C-2875, C-2876, C-2877)\",\"n/a; dependencias canónicas C-2860; C-2861; C-2865; C-2866; C-2867; C-2868; C-2875; C-2876; C-2877\",\"no evaluado\",\"media\",\"Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 8:Monosiga. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.\",\"resuelta\",\"vigente\"\n",
+        "sha256_bytes": "2115efa68dab0c9c5d6221a5374d437d980146a1ac7f4e235d84a5a6446f1f44",
+        "sha256_fila": "e3e7508f2f6485ee472ce9ca05fda65bff3ac9e09c40512479d3e8835d0cee24",
+        "clase": "PROYECCION_PROPUESTA_NO_INTEGRADA_RECHAZADA_POR_ATOMICIDAD",
+        "materializado": false
+      },
+      "sucesion_prospectiva": {
+        "fila_retirada": "C-2474",
+        "filas_sustitutas": "C-2860; C-2861; C-2865; C-2866; C-2867; C-2868; C-2875; C-2876; C-2877",
+        "motivo": "Retirada documental del contenedor cuya proyección científica compuesta fue declarada no atómica; original canónico íntegro en data/auditoria/historial_afirmaciones/C-2474_2026-09-27.csv (fila SHA-256 c4d9cd72ca979b0dbc9bea253c3dd681120d445dc4f8dab5af5479e551d8b188); proyección nunca integrada en data/auditoria/historial_afirmaciones/C-2474_proyeccion_no_integrada_2026-09-27.csv. Las proposiciones expresas y las disposiciones revisadas se conservan sin cambio; no se reutiliza el ID para una de las mitades.",
+        "fecha": "__UTC_REAL_DE_INTEGRACION__"
+      },
+      "mapeo_prospectivo": {
+        "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+        "antes": {
+          "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+          "fila": "8",
+          "columna": "Monosiga",
+          "contenido_sha256": "aa1be1720cd47dfbb2aaea48fedf681ed6c72285356f2db4d00d3c2823461ca5",
+          "contenido": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-334]",
+          "afirmaciones": "C-2474",
+          "base_semantica": "cotejo_literal_C_atomica_por_celda",
+          "estado_revision": "REVISADA",
+          "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+        },
+        "sha256_antes": "eeb4428d847ab63223b9a2dbfed849825161d30499482c3c5000a084194e02a3",
+        "despues": {
+          "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+          "fila": "8",
+          "columna": "Monosiga",
+          "contenido_sha256": "7fb883b8f7c1d1387a362247dc1d81b074dc532f3b4477e9f439de031d765f3a",
+          "contenido": "Monosiga brevicollis: Rhodopsin no identificada [C-2860]; la falta de ligandos de ese sistema es una posición textual separada de Suga et al. [C-2861]. Familias 7TM identificadas: Glutamate [C-2865], Adhesion / Secretin [C-2866], cAMP [C-2867] y GPR108-like [C-2868]. No identificadas: Frizzled [C-2875], ITR-like [C-2876] y OA1-like [C-2877]. Límite: no se adjudican el acoplamiento funcional de cada receptor ni otras señales ajenas a estas familias.",
+          "afirmaciones": "C-2860; C-2861; C-2865; C-2866; C-2867; C-2868; C-2875; C-2876; C-2877",
+          "base_semantica": "cita_en_celda",
+          "estado_revision": "PENDIENTE_REVISION_INDEPENDIENTE",
+          "nota_adjudicacion": "Propuesta autoral de mapeo directo a todas las C expresas inline; excluye la clave retirada. Requiere cotejo nominal independiente, sin heredar la revisión del contenido anterior."
+        },
+        "sha256_despues": "97642a3ab536895051bb26fdb29776d97dc2621c4f622bc9cce086f216ac2585",
+        "revision_independiente": null
+      },
+      "celda_y_disposicion_inalteradas": {
+        "localizador": {
+          "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+          "fila": "8",
+          "columna": "Monosiga"
+        },
+        "contenido_nuevo": "Monosiga brevicollis: Rhodopsin no identificada [C-2860]; la falta de ligandos de ese sistema es una posición textual separada de Suga et al. [C-2861]. Familias 7TM identificadas: Glutamate [C-2865], Adhesion / Secretin [C-2866], cAMP [C-2867] y GPR108-like [C-2868]. No identificadas: Frizzled [C-2875], ITR-like [C-2876] y OA1-like [C-2877]. Límite: no se adjudican el acoplamiento funcional de cada receptor ni otras señales ajenas a estas familias.",
+        "sha256_contenido_nuevo": "7fb883b8f7c1d1387a362247dc1d81b074dc532f3b4477e9f439de031d765f3a",
+        "componentes": [
+          "Rhodopsin_receptores_Monosiga",
+          "Rhodopsin_ligandos_posicion_Monosiga",
+          "familia_Glutamate_Monosiga",
+          "familia_Adhesion / Secretin_Monosiga",
+          "familia_cAMP_Monosiga",
+          "familia_GPR108-like_Monosiga",
+          "Frizzled_Monosiga",
+          "ITR_like_Monosiga",
+          "OA1_like_Monosiga",
+          "limite_funcion_y_otras_senales"
+        ],
+        "limites_pendientes": "no se adjudican el acoplamiento funcional de cada receptor ni otras señales ajenas a estas familias.",
+        "sha256_disposicion_sin_revision": "677f853560fc329aa845378334a7e30ce424180fb9d6798d2ab7d51a41b1ebfc",
+        "sha256_objeto_disposicion_propuesto": "460070882ee339ef42a75fae24bbdbfe499acdf108c4bdfa39ff55772a7b1c5e",
+        "soportes": {
+          "C-2860": {
+            "fila": {
+              "#": "C-2860",
+              "Afirmación": "Suga et al. no identificaron la familia Rhodopsin de receptores 7TM en el genoma de Monosiga brevicollis analizado.",
+              "Sujeto": "familia Rhodopsin de receptores 7TM en Monosiga brevicollis",
+              "Predicado": "no_localizado_en*",
+              "Objeto": "genoma de Monosiga brevicollis analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Note 5, §Seven transmembrane receptors and G protein signaling, p. física e impresa 94, primer párrafo; fragmento original: «lacks»; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "La negativa se limita a la familia Rhodopsin; otras familias de receptores 7TM aparecen en el mismo análisis. No se niegan todos los GPCR ni sus mecanismos intracelulares.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "4fcb24c602c302aab80be4e977f85c92108744a2bd7aa66e5f123ad6aa6bd8e6"
+          },
+          "C-2861": {
+            "fila": {
+              "#": "C-2861",
+              "Afirmación": "El párrafo general de Suga et al. atribuye a Monosiga brevicollis la falta de ligandos del sistema de receptores de la familia Rhodopsin.",
+              "Sujeto": "posición textual de Suga et al. sobre ligandos de Rhodopsin en Monosiga brevicollis",
+              "Predicado": "propuesto_por",
+              "Objeto": "Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «lack receptors and ligands»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Se conserva separada la atribución negativa de ligandos del párrafo general; no se deduce del símbolo de un receptor ni de la ausencia de otra familia. No adjudica la identidad o función de todos los posibles ligandos de otras señales.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "5dc10847adc2469078fcc647c1b731494f3042b4007d8f5a82eb990bdb6d67b9"
+          },
+          "C-2865": {
+            "fila": {
+              "#": "C-2865",
+              "Afirmación": "Suga et al. identificaron la familia Glutamate de receptores 7TM en el genoma de Monosiga brevicollis analizado.",
+              "Sujeto": "familia Glutamate de receptores 7TM en Monosiga brevicollis",
+              "Predicado": "localizado_en*",
+              "Objeto": "genoma de Monosiga brevicollis analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila Glutamate (PF00003), columna Monosiga brevicollis; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Un punto en esa intersección representa presencia de gen según la leyenda; HMMER, búsqueda recíproca Blast y filogenias RAxML sustentan la clasificación. La anotación de familia no demuestra acoplamiento funcional de cada receptor.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "2a2a44c1e91648ca8e86f43d9300313bf385308186a14959f89450b6e8f21210"
+          },
+          "C-2866": {
+            "fila": {
+              "#": "C-2866",
+              "Afirmación": "Suga et al. identificaron la familia Adhesion / Secretin de receptores 7TM en el genoma de Monosiga brevicollis analizado.",
+              "Sujeto": "familia Adhesion / Secretin de receptores 7TM en Monosiga brevicollis",
+              "Predicado": "localizado_en*",
+              "Objeto": "genoma de Monosiga brevicollis analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila Adhesion / Secretin (PF00002), columna Monosiga brevicollis; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Un punto en esa intersección representa presencia de gen según la leyenda; HMMER, búsqueda recíproca Blast y filogenias RAxML sustentan la clasificación. La anotación de familia no demuestra acoplamiento funcional de cada receptor.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "3c54834d1f7b4851659a8dfe68b714691716791cd62e8dfeeff06f9c979a347f"
+          },
+          "C-2867": {
+            "fila": {
+              "#": "C-2867",
+              "Afirmación": "Suga et al. identificaron la familia cAMP de receptores 7TM en el genoma de Monosiga brevicollis analizado.",
+              "Sujeto": "familia cAMP de receptores 7TM en Monosiga brevicollis",
+              "Predicado": "localizado_en*",
+              "Objeto": "genoma de Monosiga brevicollis analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila cAMP (PF05462), columna Monosiga brevicollis; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Un punto en esa intersección representa presencia de gen según la leyenda; HMMER, búsqueda recíproca Blast y filogenias RAxML sustentan la clasificación. La anotación de familia no demuestra acoplamiento funcional de cada receptor.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "b639c4015a36896d1cc83460dbb0196f111399b280e4528e2c487aeb92fb6d2c"
+          },
+          "C-2868": {
+            "fila": {
+              "#": "C-2868",
+              "Afirmación": "Suga et al. identificaron la familia GPR108-like de receptores 7TM en el genoma de Monosiga brevicollis analizado.",
+              "Sujeto": "familia GPR108-like de receptores 7TM en Monosiga brevicollis",
+              "Predicado": "localizado_en*",
+              "Objeto": "genoma de Monosiga brevicollis analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila GPR108-like (PF06814), columna Monosiga brevicollis; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Un punto en esa intersección representa presencia de gen según la leyenda; HMMER, búsqueda recíproca Blast y filogenias RAxML sustentan la clasificación. La anotación de familia no demuestra acoplamiento funcional de cada receptor.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "a426af97a3804c38e61151fab2cb1d6c3a5efa7cb21016a3359137b8e59946f9"
+          },
+          "C-2875": {
+            "fila": {
+              "#": "C-2875",
+              "Afirmación": "Suga et al. no identificaron la familia Frizzled de receptores 7TM en el genoma de Monosiga brevicollis analizado.",
+              "Sujeto": "familia Frizzled de receptores 7TM en Monosiga brevicollis",
+              "Predicado": "no_localizado_en*",
+              "Objeto": "genoma de Monosiga brevicollis analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; S352 Methods, §Gene family analysis; fragmento original: «presence and absence»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Resultado de homología delimitado a esta familia y organismo. La fila Frizzled sin punto en Fig. S26 se lee con la leyenda de presencia/ausencia; no se interpreta como ausencia de toda señalización.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "886746fd26ee305299c4c69630c1d8f64a1ca08632871ad7436c9b74c1c02e61"
+          },
+          "C-2876": {
+            "fila": {
+              "#": "C-2876",
+              "Afirmación": "Suga et al. no identificaron la familia ITR-like de receptores 7TM en el genoma de Monosiga brevicollis analizado.",
+              "Sujeto": "familia ITR-like de receptores 7TM en Monosiga brevicollis",
+              "Predicado": "no_localizado_en*",
+              "Objeto": "genoma de Monosiga brevicollis analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Note 5, §Seven transmembrane receptors and G protein signaling, p. física e impresa 94, primer párrafo; fragmento original: «absent»; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Resultado de homología delimitado a esta familia y organismo. La fila ITR-like sin punto en Fig. S26 se lee con la leyenda de presencia/ausencia; no se interpreta como ausencia de toda señalización.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "c65770c1e3bad199fd1fd17238e3736661ccf3abbbbf8672fa6b0b16054fe595"
+          },
+          "C-2877": {
+            "fila": {
+              "#": "C-2877",
+              "Afirmación": "Suga et al. no identificaron la familia OA1-like de receptores 7TM en el genoma de Monosiga brevicollis analizado.",
+              "Sujeto": "familia OA1-like de receptores 7TM en Monosiga brevicollis",
+              "Predicado": "no_localizado_en*",
+              "Objeto": "genoma de Monosiga brevicollis analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Note 5, §Seven transmembrane receptors and G protein signaling, p. física e impresa 94, primer párrafo; fragmento original: «absent»; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Resultado de homología delimitado a esta familia y organismo. La fila OA1-like sin punto en Fig. S26 se lee con la leyenda de presencia/ausencia; no se interpreta como ausencia de toda señalización.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "4263ccb0148c80c22ff7128b84c7a3c337143985a459c5010dfbc877d005c066"
+          }
+        },
+        "revision_preexistente": {
+          "ruta": "docs/auditorias/revision_independiente_disposicion_c2474_adenda_s240_s352_v2_2026-09-27.json",
+          "sha256": "91e4655b0b3966b5a58de80b8506d6c4f93c3fb4b44b2461a77d149f8eec15b2",
+          "alcance": "Referencia a revisión exacta ajena preservada, no aprobación de esta retirada ni del mapa nuevo."
+        }
+      },
+      "dictamen_previo_atomicidad": {
+        "ruta": "docs/auditorias/EVIDENCIA_INDEPENDIENTE_ATOMICIDAD_SEIS_CONTENEDORES_2026-09-27.json",
+        "sha256": "9fc8b7fb928fb863af68bf0773404dd991367d52833d1add2c99ce25bf549f4e",
+        "dictamen": "NO_CONFORME",
+        "razon": "La no-identificación de Rhodopsin y la posición sobre sus ligandos son separables de cada identificación/no-identificación de familia 7TM; una familia podría cambiar sin las demás."
+      },
+      "revision_independiente_nueva": null
+    },
+    {
+      "claim_id": "C-2475",
+      "ruta_C": "data/afirmaciones/15.csv",
+      "antes_canonico": {
+        "#": "C-2475",
+        "Afirmación": "Para familia o sistema «GPCR y otras señales», el campo «Capsaspora» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-335]».",
+        "Sujeto": "familia o sistema «GPCR y otras señales»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "Capsaspora: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-335]",
+        "Atribución": "sintesis(C-1992)",
+        "Fuente": "n/a; dependencias canónicas C-1992; BN-335 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "alta",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 8:Capsaspora. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes_canonico": "2880295914bf32d3ae50d0ab52d0a656aa4f38930c45cfd4cbdf74be9773f80e",
+      "despues_registro": {
+        "#": "C-2475",
+        "Afirmación": "La clave C-2475 queda retirada como contenedor científico y se conserva como registro documental; sus proposiciones se registran separadamente en C-2862; C-2863; C-2864; C-2869; C-2870; C-2871; C-2872; C-2873; C-2874; C-2878.",
+        "Sujeto": "registro C-2475",
+        "Predicado": "tiene_estado*",
+        "Objeto": "retirado como contenedor; sustitutas C-2862; C-2863; C-2864; C-2869; C-2870; C-2871; C-2872; C-2873; C-2874; C-2878",
+        "Atribución": "glosa",
+        "Fuente": "n/a",
+        "Aceptación": "no evaluado",
+        "Fuerza": "desconocida",
+        "Motivo": "tiene_estado* relaciona una fila con su estado documental; ejemplo: C-2475, retirada como contenedor. El original canónico íntegro, que todavía describía un hueco de consulta, se conserva en data/auditoria/historial_afirmaciones/C-2475_2026-09-27.csv, con huella de fila 2880295914bf32d3ae50d0ab52d0a656aa4f38930c45cfd4cbdf74be9773f80e. La proyección compuesta propuesta se conserva por separado en data/auditoria/historial_afirmaciones/C-2475_proyeccion_no_integrada_2026-09-27.csv; nunca se presenta como ciencia previamente integrada. Se preservan todos los componentes y límites de la celda mediante las sustitutas expresas; la consulta BN-335 y el rechazo histórico no se borran ni se reinterpretan como ausencia científica. Esta fila no aporta evidencia, fuerza ni una conclusión científica adicional. Resuelta califica sólo el registro documental de la retirada.",
+        "Resolución": "resuelta",
+        "Vigencia": "superada"
+      },
+      "sha256_despues_registro": "6c2c95dec72982fb950d4857b2042a8efeb69c7c279becc27193330a8aa893ed",
+      "historial_original": {
+        "ruta_destino": "data/auditoria/historial_afirmaciones/C-2475_2026-09-27.csv",
+        "contenido_csv_utf8": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-2475\",\"Para familia o sistema «GPCR y otras señales», el campo «Capsaspora» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-335]».\",\"familia o sistema «GPCR y otras señales»\",\"tiene_valor_literal_de_campo*\",\"Capsaspora: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-335]\",\"sintesis(C-1992)\",\"n/a; dependencias canónicas C-1992; BN-335 términos exactos y resultado\",\"no evaluado\",\"alta\",\"Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 8:Capsaspora. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.\",\"resuelta\",\"vigente\"\n",
+        "sha256_bytes": "dc7789ade36f847f278511b62b8f349c008014697f9f6b19773ac3cb391ffac3",
+        "sha256_fila": "2880295914bf32d3ae50d0ab52d0a656aa4f38930c45cfd4cbdf74be9773f80e",
+        "clase": "ORIGINAL_CANONICO_ANTES_DE_RETIRADA",
+        "materializado": false
+      },
+      "historial_proyeccion_no_integrada": {
+        "ruta_destino": "data/auditoria/historial_afirmaciones/C-2475_proyeccion_no_integrada_2026-09-27.csv",
+        "contenido_csv_utf8": "\"#\",\"Afirmación\",\"Sujeto\",\"Predicado\",\"Objeto\",\"Atribución\",\"Fuente\",\"Aceptación\",\"Fuerza\",\"Motivo\",\"Resolución\",\"Vigencia\"\n\"C-2475\",\"Para familia o sistema «GPCR y otras señales», el campo «Capsaspora» tiene el valor literal «Capsaspora owczarzaki: Rhodopsin no identificada [C-2862]; la falta de ligandos de ese sistema es una posición textual separada de Suga et al. [C-2863]. Se publican seis de ocho familias 7TM [C-2864]: Glutamate [C-2869], Adhesion / Secretin [C-2870], cAMP [C-2871], ITR-like [C-2872], GPR108-like [C-2873] y OA1-like [C-2874]. Frizzled no fue identificada [C-2878]. Límite: no se adjudican el acoplamiento funcional de cada receptor ni otras señales ajenas a estas familias.».\",\"familia o sistema «GPCR y otras señales»\",\"tiene_valor_literal_de_campo*\",\"Capsaspora: Capsaspora owczarzaki: Rhodopsin no identificada [C-2862]; la falta de ligandos de ese sistema es una posición textual separada de Suga et al. [C-2863]. Se publican seis de ocho familias 7TM [C-2864]: Glutamate [C-2869], Adhesion / Secretin [C-2870], cAMP [C-2871], ITR-like [C-2872], GPR108-like [C-2873] y OA1-like [C-2874]. Frizzled no fue identificada [C-2878]. Límite: no se adjudican el acoplamiento funcional de cada receptor ni otras señales ajenas a estas familias.\",\"sintesis(C-2862, C-2863, C-2864, C-2869, C-2870, C-2871, C-2872, C-2873, C-2874, C-2878)\",\"n/a; dependencias canónicas C-2862; C-2863; C-2864; C-2869; C-2870; C-2871; C-2872; C-2873; C-2874; C-2878\",\"no evaluado\",\"media\",\"Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 8:Capsaspora. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.\",\"resuelta\",\"vigente\"\n",
+        "sha256_bytes": "543c8e9a6fde26fcc2f4560fa61e81578ab2f01813558b3c540df42b7b560e6a",
+        "sha256_fila": "cf7bc7ed40ecc4d719c97ae823fafc8b538e043f101ef3cc66d14df1f293c514",
+        "clase": "PROYECCION_PROPUESTA_NO_INTEGRADA_RECHAZADA_POR_ATOMICIDAD",
+        "materializado": false
+      },
+      "sucesion_prospectiva": {
+        "fila_retirada": "C-2475",
+        "filas_sustitutas": "C-2862; C-2863; C-2864; C-2869; C-2870; C-2871; C-2872; C-2873; C-2874; C-2878",
+        "motivo": "Retirada documental del contenedor cuya proyección científica compuesta fue declarada no atómica; original canónico íntegro en data/auditoria/historial_afirmaciones/C-2475_2026-09-27.csv (fila SHA-256 2880295914bf32d3ae50d0ab52d0a656aa4f38930c45cfd4cbdf74be9773f80e); proyección nunca integrada en data/auditoria/historial_afirmaciones/C-2475_proyeccion_no_integrada_2026-09-27.csv. Las proposiciones expresas y las disposiciones revisadas se conservan sin cambio; no se reutiliza el ID para una de las mitades.",
+        "fecha": "__UTC_REAL_DE_INTEGRACION__"
+      },
+      "mapeo_prospectivo": {
+        "ruta": "data/auditoria/mapeo_celdas_afirmaciones.csv",
+        "antes": {
+          "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+          "fila": "8",
+          "columna": "Capsaspora",
+          "contenido_sha256": "ac11db3bfd278bc3ecc79929e18c19c801795a03957413bb0d59f4a936716c22",
+          "contenido": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-335]",
+          "afirmaciones": "C-2475",
+          "base_semantica": "cotejo_literal_C_atomica_por_celda",
+          "estado_revision": "REVISADA",
+          "nota_adjudicacion": "Corrección de autor posterior al dictamen independiente: la C atómica reproduce solo esta celda; pendiente rerevisión ajena."
+        },
+        "sha256_antes": "0223b6e4058714dad104787c5058c8b0638ba7aafed786732a3b9a88bb4055aa",
+        "despues": {
+          "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+          "fila": "8",
+          "columna": "Capsaspora",
+          "contenido_sha256": "38802a4c9a8aefac16b81ff74f05120a7867990f9fd43ac4b240cfc20fd69e27",
+          "contenido": "Capsaspora owczarzaki: Rhodopsin no identificada [C-2862]; la falta de ligandos de ese sistema es una posición textual separada de Suga et al. [C-2863]. Se publican seis de ocho familias 7TM [C-2864]: Glutamate [C-2869], Adhesion / Secretin [C-2870], cAMP [C-2871], ITR-like [C-2872], GPR108-like [C-2873] y OA1-like [C-2874]. Frizzled no fue identificada [C-2878]. Límite: no se adjudican el acoplamiento funcional de cada receptor ni otras señales ajenas a estas familias.",
+          "afirmaciones": "C-2862; C-2863; C-2864; C-2869; C-2870; C-2871; C-2872; C-2873; C-2874; C-2878",
+          "base_semantica": "cita_en_celda",
+          "estado_revision": "PENDIENTE_REVISION_INDEPENDIENTE",
+          "nota_adjudicacion": "Propuesta autoral de mapeo directo a todas las C expresas inline; excluye la clave retirada. Requiere cotejo nominal independiente, sin heredar la revisión del contenido anterior."
+        },
+        "sha256_despues": "06922057d17ececdd2f4314f2a4eff6e15188c4163385768ec0fec88924003f1",
+        "revision_independiente": null
+      },
+      "celda_y_disposicion_inalteradas": {
+        "localizador": {
+          "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+          "fila": "8",
+          "columna": "Capsaspora"
+        },
+        "contenido_nuevo": "Capsaspora owczarzaki: Rhodopsin no identificada [C-2862]; la falta de ligandos de ese sistema es una posición textual separada de Suga et al. [C-2863]. Se publican seis de ocho familias 7TM [C-2864]: Glutamate [C-2869], Adhesion / Secretin [C-2870], cAMP [C-2871], ITR-like [C-2872], GPR108-like [C-2873] y OA1-like [C-2874]. Frizzled no fue identificada [C-2878]. Límite: no se adjudican el acoplamiento funcional de cada receptor ni otras señales ajenas a estas familias.",
+        "sha256_contenido_nuevo": "38802a4c9a8aefac16b81ff74f05120a7867990f9fd43ac4b240cfc20fd69e27",
+        "componentes": [
+          "Rhodopsin_receptores_Capsaspora",
+          "Rhodopsin_ligandos_posicion_Capsaspora",
+          "recuento_publicado_seis_de_ocho",
+          "familia_Glutamate_Capsaspora",
+          "familia_Adhesion / Secretin_Capsaspora",
+          "familia_cAMP_Capsaspora",
+          "familia_ITR-like_Capsaspora",
+          "familia_GPR108-like_Capsaspora",
+          "familia_OA1-like_Capsaspora",
+          "Frizzled_Capsaspora",
+          "limite_funcion_y_otras_senales"
+        ],
+        "limites_pendientes": "no se adjudican el acoplamiento funcional de cada receptor ni otras señales ajenas a estas familias.",
+        "sha256_disposicion_sin_revision": "ff934a0106273148cd7a1a6fc05a218d6fa12275b85fe62d6bd567e3ea87bab4",
+        "sha256_objeto_disposicion_propuesto": "afa820e24a2e8712126ccbab686a1677c6c4f7091079263f397b2d8dfbcab817",
+        "soportes": {
+          "C-2862": {
+            "fila": {
+              "#": "C-2862",
+              "Afirmación": "Suga et al. no identificaron la familia Rhodopsin de receptores 7TM en el genoma de Capsaspora owczarzaki analizado.",
+              "Sujeto": "familia Rhodopsin de receptores 7TM en Capsaspora owczarzaki",
+              "Predicado": "no_localizado_en*",
+              "Objeto": "genoma de Capsaspora owczarzaki analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Note 5, §Seven transmembrane receptors and G protein signaling, p. física e impresa 94, primer párrafo; fragmento original: «lacks»; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "La negativa se limita a la familia Rhodopsin; otras familias de receptores 7TM aparecen en el mismo análisis. No se niegan todos los GPCR ni sus mecanismos intracelulares.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "745dff7adaa8b6b1239157f2255e90986828f0cd846678b776fa3aa08d8e8b9f"
+          },
+          "C-2863": {
+            "fila": {
+              "#": "C-2863",
+              "Afirmación": "El párrafo general de Suga et al. atribuye a Capsaspora owczarzaki la falta de ligandos del sistema de receptores de la familia Rhodopsin.",
+              "Sujeto": "posición textual de Suga et al. sobre ligandos de Rhodopsin en Capsaspora owczarzaki",
+              "Predicado": "propuesto_por",
+              "Objeto": "Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «lack receptors and ligands»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Se conserva separada la atribución negativa de ligandos del párrafo general; no se deduce del símbolo de un receptor ni de la ausencia de otra familia. No adjudica la identidad o función de todos los posibles ligandos de otras señales.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "c84de621bb0420eee6e287508663c721b87e06ade113f8cb278116ab61be2072"
+          },
+          "C-2864": {
+            "fila": {
+              "#": "C-2864",
+              "Afirmación": "Suga et al. registran en Capsaspora owczarzaki seis de las ocho familias de receptores 7TM de su clasificación.",
+              "Sujeto": "familias de receptores 7TM de Capsaspora owczarzaki en Suga et al. 2013",
+              "Predicado": "tiene_recuento_inferido*",
+              "Objeto": "seis familias de un universo publicado de ocho",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Note 5, §Seven transmembrane receptors and G protein signaling, p. física e impresa 94, primer párrafo; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Recuento publicado, no suma propia de puntos de una figura. La clasificación usa homología global y arquitectura de dominios; 7TM se denomina también GPCR porque la mayoría transmite señales por proteínas G, no porque se haya probado cada acoplamiento individual.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "3e9565d78e99749e2011c96a37e4e252a1032a8f3ecedcb083a56d1355952083"
+          },
+          "C-2869": {
+            "fila": {
+              "#": "C-2869",
+              "Afirmación": "Suga et al. identificaron la familia Glutamate de receptores 7TM en el genoma de Capsaspora owczarzaki analizado.",
+              "Sujeto": "familia Glutamate de receptores 7TM en Capsaspora owczarzaki",
+              "Predicado": "localizado_en*",
+              "Objeto": "genoma de Capsaspora owczarzaki analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila Glutamate (PF00003), columna Capsaspora owczarzaki; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Un punto en esa intersección representa presencia de gen según la leyenda; HMMER, búsqueda recíproca Blast y filogenias RAxML sustentan la clasificación. La anotación de familia no demuestra acoplamiento funcional de cada receptor.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "0a6843387fee142662272b1a99a2079e1cd13fa59164547ed471c7ae761f00a1"
+          },
+          "C-2870": {
+            "fila": {
+              "#": "C-2870",
+              "Afirmación": "Suga et al. identificaron la familia Adhesion / Secretin de receptores 7TM en el genoma de Capsaspora owczarzaki analizado.",
+              "Sujeto": "familia Adhesion / Secretin de receptores 7TM en Capsaspora owczarzaki",
+              "Predicado": "localizado_en*",
+              "Objeto": "genoma de Capsaspora owczarzaki analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila Adhesion / Secretin (PF00002), columna Capsaspora owczarzaki; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Un punto en esa intersección representa presencia de gen según la leyenda; HMMER, búsqueda recíproca Blast y filogenias RAxML sustentan la clasificación. La anotación de familia no demuestra acoplamiento funcional de cada receptor.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "301af3b6e8c55c81dbfa4edf95c911121f092ae61a248b6ccd0c537b1195dcc6"
+          },
+          "C-2871": {
+            "fila": {
+              "#": "C-2871",
+              "Afirmación": "Suga et al. identificaron la familia cAMP de receptores 7TM en el genoma de Capsaspora owczarzaki analizado.",
+              "Sujeto": "familia cAMP de receptores 7TM en Capsaspora owczarzaki",
+              "Predicado": "localizado_en*",
+              "Objeto": "genoma de Capsaspora owczarzaki analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila cAMP (PF05462), columna Capsaspora owczarzaki; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Un punto en esa intersección representa presencia de gen según la leyenda; HMMER, búsqueda recíproca Blast y filogenias RAxML sustentan la clasificación. La anotación de familia no demuestra acoplamiento funcional de cada receptor.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "c4c999960aab5fe8b2f0cb6d6b9c3c656ad0cfa6911b2723187782111f871195"
+          },
+          "C-2872": {
+            "fila": {
+              "#": "C-2872",
+              "Afirmación": "Suga et al. identificaron la familia ITR-like de receptores 7TM en el genoma de Capsaspora owczarzaki analizado.",
+              "Sujeto": "familia ITR-like de receptores 7TM en Capsaspora owczarzaki",
+              "Predicado": "localizado_en*",
+              "Objeto": "genoma de Capsaspora owczarzaki analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila ITR-like (PF10192), columna Capsaspora owczarzaki; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Un punto en esa intersección representa presencia de gen según la leyenda; HMMER, búsqueda recíproca Blast y filogenias RAxML sustentan la clasificación. La anotación de familia no demuestra acoplamiento funcional de cada receptor.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "0767c4924a157c9653287a5bcf38b1fe08dc8784d18185c6c247983a59b7bbb9"
+          },
+          "C-2873": {
+            "fila": {
+              "#": "C-2873",
+              "Afirmación": "Suga et al. identificaron la familia GPR108-like de receptores 7TM en el genoma de Capsaspora owczarzaki analizado.",
+              "Sujeto": "familia GPR108-like de receptores 7TM en Capsaspora owczarzaki",
+              "Predicado": "localizado_en*",
+              "Objeto": "genoma de Capsaspora owczarzaki analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila GPR108-like (PF06814), columna Capsaspora owczarzaki; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Un punto en esa intersección representa presencia de gen según la leyenda; HMMER, búsqueda recíproca Blast y filogenias RAxML sustentan la clasificación. La anotación de familia no demuestra acoplamiento funcional de cada receptor.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "08aa58ddec8ce5a605d1a82c1e86ec33cfbab826739152085a2f9a7c9d5f2635"
+          },
+          "C-2874": {
+            "fila": {
+              "#": "C-2874",
+              "Afirmación": "Suga et al. identificaron la familia OA1-like de receptores 7TM en el genoma de Capsaspora owczarzaki analizado.",
+              "Sujeto": "familia OA1-like de receptores 7TM en Capsaspora owczarzaki",
+              "Predicado": "localizado_en*",
+              "Objeto": "genoma de Capsaspora owczarzaki analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila OA1-like (PF02101), columna Capsaspora owczarzaki; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Un punto en esa intersección representa presencia de gen según la leyenda; HMMER, búsqueda recíproca Blast y filogenias RAxML sustentan la clasificación. La anotación de familia no demuestra acoplamiento funcional de cada receptor.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "339b81317d396d588d45267ad8a9d64095944522853a30f9a576f253ba078e63"
+          },
+          "C-2878": {
+            "fila": {
+              "#": "C-2878",
+              "Afirmación": "Suga et al. no identificaron la familia Frizzled de receptores 7TM en el genoma de Capsaspora owczarzaki analizado.",
+              "Sujeto": "familia Frizzled de receptores 7TM en Capsaspora owczarzaki",
+              "Predicado": "no_localizado_en*",
+              "Objeto": "genoma de Capsaspora owczarzaki analizado por Suga et al. 2013",
+              "Atribución": "expresa",
+              "Fuente": "S352 Supplementary Information, Note 5, §Other signal transduction systems, p. física e impresa 96, párrafo que comienza «Similarly»; fragmento original: «None»; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana",
+              "Aceptación": "no evaluado",
+              "Fuerza": "media",
+              "Motivo": "Resultado de homología delimitado a esta familia y organismo. La fila Frizzled sin punto en Fig. S26 se lee con la leyenda de presencia/ausencia; no se interpreta como ausencia de toda señalización.",
+              "Resolución": "parcialmente resuelta",
+              "Vigencia": "vigente"
+            },
+            "sha256_fila": "6eb67151dcafcd51ec17f46b60649ad61b88081cec84c7dcc7f6974d173310ae"
+          }
+        },
+        "revision_preexistente": {
+          "ruta": "docs/auditorias/revision_independiente_disposicion_c2475_s240_s352_v2_2026-09-27.json",
+          "sha256": "138c2b458ca107aa37b2474a862c5ce0ae8179865ef0afa865dc9728d3766969",
+          "alcance": "Referencia a revisión exacta ajena preservada, no aprobación de esta retirada ni del mapa nuevo."
+        }
+      },
+      "dictamen_previo_atomicidad": {
+        "ruta": "docs/auditorias/EVIDENCIA_INDEPENDIENTE_ATOMICIDAD_SEIS_CONTENEDORES_2026-09-27.json",
+        "sha256": "9fc8b7fb928fb863af68bf0773404dd991367d52833d1add2c99ce25bf549f4e",
+        "dictamen": "NO_CONFORME",
+        "razon": "La no-identificación de Rhodopsin, la posición sobre ligandos, el recuento seis/ocho y cada familia 7TM/Frizzled son proposiciones separables."
+      },
+      "revision_independiente_nueva": null
+    }
+  ],
+  "instrucciones": [
+    "Mantener intactas las cuatro propuestas antecedentes y todas sus revisiones, incluidas las NC. Esta propuesta sólo sustituye las seis proyecciones contenedoras por registros documentales.",
+    "Materializar exactamente original canónico e historia de proyección separados antes de inscribir retiradas. El archivo proyección_no_integrada nunca debe rotularse como canon previo.",
+    "No modificar los816targets,410residuales,408BNhistóricas, contenido de las seis celdas, componentes, C expresas, F/B, fuentes ni disposiciones revisadas.",
+    "El manifiesto nuevo debe ser adjudicado por un revisor independiente con filas exactas; su estado pendiente no es operativo ni puede promoverlo el autor.",
+    "Las sucesiones se anexarán con UTC real de aplicación, sin reescribir entradas previas ni reutilizar IDs; validar previamente ausencia de colisiones y presencia de todos los soportes.",
+    "El builder debe conservar las seis glosas completas y no usarlas para dependencias ni Fuerza. No generar nunca la proyección compuesta para incorporarla al registro científico.",
+    "Regenerar derivados sólo después de revisar/integrar el delta. La presente comprobación de integridad no sustituye la revisión científica ni técnica ajena."
+  ],
+  "consumidores_a_regenerar_no_aprobados": [
+    "registro_afir CSV/Markdown/exports",
+    "trazabilidad/mapeos derivados",
+    "censo y matrices que fijan huellas C",
+    "recuentos y manifest.json"
+  ],
+  "dictamen_autoral": "Propuesta y comprobaciones propias; pendiente revisión independiente nominal de historia, seis registros, sucesiones y seis mapas. Sin cierre científico/global."
+}

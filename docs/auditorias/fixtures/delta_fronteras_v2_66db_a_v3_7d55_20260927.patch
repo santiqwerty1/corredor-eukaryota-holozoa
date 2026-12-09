@@ -1,0 +1,109 @@
+--- a/scripts/reviewed_sentence_spans.py
++++ b/scripts/reviewed_sentence_spans.py
+@@ -1,6 +1,6 @@
+ """Strict nominal boundary adjudications, NOT density or scientific approval.
+ 
+-Contract: docs/auditorias/CONTRATO_AUTOR_CONSUMIDOR_FRONTERAS_V2_2026-09-27.md.
++Contract: docs/auditorias/CONTRATO_AUTOR_CONSUMIDOR_FRONTERAS_V3_2026-09-27.md.
+ No CLI, corpus edits, lexical approvals, inherited claims or automatic dates.
+ The caller supplies the full ordered scope; its completeness is a separate gate.
+ """
+@@ -282,6 +282,27 @@
+     return result
+ 
+ 
++def _postposed_anchor(text: str, start: int, citation_by_end: dict[int, int], parser) -> int | None:
++    """Find the preceding terminal through closers/nominal citation chains.
++
++    This only recognizes formal postposition. A leading/inline citation is not
++    assigned to an earlier statement by guessing, and no cut is moved here.
++    """
++    cursor = start
++    while cursor:
++        if text[cursor - 1].isspace():
++            cursor -= 1
++        elif cursor in citation_by_end:
++            cursor = citation_by_end[cursor]
++        elif text[cursor - 1] in parser.TERMINALS:
++            return cursor - 1
++        elif text[cursor - 1] in parser.TERMINAL_CLOSERS:
++            cursor -= 1
++        else:
++            return None
++    return None
++
++
+ def _compose(block: dict, choices: object, parser) -> list[dict]:
+     _require(type(choices) is list and len(choices) == len(block["fronteras"]), "Faltan o sobran elecciones")
+     cuts = _cuts(block["spans_provisionales"])
+@@ -301,10 +322,16 @@
+         _require(start < left <= right < end and not text[left:right].strip(), "Fronteras incompatibles o solapadas")
+         spans.append(_span(text, start, left)); start = right
+     spans.append(_span(text, start, end)); _coverage(text, spans)
+-    for match in parser.CITATION_START.finditer(text):
+-        finish = parser.citation_end(text, match.start())
+-        _require(finish is not None and sum(s["inicio"] <= match.start() and finish <= s["fin"] for s in spans) == 1,
++    citations = [(m.start(), parser.citation_end(text, m.start()))
++                 for m in parser.CITATION_START.finditer(text)]
++    citation_by_end = {end: start for start, end in citations if end is not None}
++    for start, finish in citations:
++        owners = [s for s in spans if finish is not None and s["inicio"] <= start and finish <= s["fin"]]
++        _require(len(owners) == 1,
+                  "Grupo de cita dividido o no asignable a su span propio")
++        anchor = _postposed_anchor(text, start, citation_by_end, parser)
++        _require(anchor is None or owners[0]["inicio"] <= anchor < owners[0]["fin"],
++                 "Cita pospuesta separada del tramo precedente; requiere propuesta compatible nueva")
+     return spans
+ 
+ 
+--- a/tests/test_reviewed_sentence_spans.py
++++ b/tests/test_reviewed_sentence_spans.py
+@@ -387,5 +387,48 @@
+         f.flush()
+         self.assertEqual(len(f.run()), 1)
+ 
++    def test_postposed_nominal_citation_cannot_be_detached_by_reviewed_cut(self):
++        for citation in ["[C-001]", "[S10 p. 3]", "[BN-114]", "[C-001] [S10 p. 3] [BN-114]",
++                         "[C-001][S10 p. 3]", "[C-001](https://example.org/a_(b))",
++                         '[C-001](https://example.org/a "título") [S10 p. 3]']:
++            for closer in ["", "»", "**"]:
++                with self.subTest(citation=citation, closer=closer):
++                    text = f"Se analizaron spp.{closer} {citation} Otro resultado. [C-002]"
++                    f = self.case(text, "abreviatura")
++                    self.assertEqual(len(f.run()), 1)
++                    boundary = f.proposal["bloque"]["fronteras"][0]
++                    cut = boundary["alternativas"]["corte"][0]["fin"]
++                    next_statement = text.index("Otro resultado.")
++                    # The invalid expected proposal is explicit, not generated
++                    # through the production composer under test.
++                    starts_ends = [(0,cut),(cut+1,next_statement-1),(next_statement,len(text))]
++                    f.proposal["elecciones"][0]["alternativa"] = "corte"
++                    f.proposal["spans_elegidos"] = [{"inicio":a,"fin":b,"texto":text[a:b]} for a,b in starts_ends]
++                    f.flush(rebind=True)
++                    before = copy.deepcopy(f.proposal)
++                    with self.assertRaisesRegex(spans.SpanReviewError, "Cita pospuesta separada"):
++                        f.run()
++                    self.assertEqual(f.proposal, before)
++
++    def test_leading_citations_are_not_blindly_joined_to_prior_or_following_spans(self):
++        for text in ["[C-001]. Modelo B. este dato. [C-002]",
++                     "[S10 p. 3] [BN-114]. Modelo B. este dato. [C-002]",
++                     "[C-001] Modelo B. este dato. [C-002]"]:
++            with self.subTest(text=text):
++                f = self.case(text, "corte")
++                actual = next(iter(f.run().values()))
++                self.assertEqual(actual, f.proposal["spans_elegidos"])
++                self.assertIn("C-002", actual[-1]["texto"])
++                self.assertNotIn("C-002", actual[0]["texto"])
++
++    def test_postposed_chain_anchor_is_not_replaced_by_last_citation(self):
++        text = 'Resultado.» [C-001](https://example.org/a_(b)) [S10 p. 3] [BN-114]'
++        parser = spans._segmenter((REPO / spans.SEGMENTER).read_bytes())
++        groups = [(m.start(),parser.citation_end(text,m.start())) for m in parser.CITATION_START.finditer(text)]
++        by_end = {end:start for start,end in groups}
++        expected = text.index('.')
++        for start,_ in groups:
++            self.assertEqual(spans._postposed_anchor(text,start,by_end,parser),expected)
++
+ 
+ if __name__ == "__main__": unittest.main()

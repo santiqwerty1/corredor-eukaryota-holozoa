@@ -206,6 +206,14 @@ El ensamblaje de referencia de Sphaeroforma arctica JP610 registra 121.6 Mb. [C-
 
 El linaje ichthyofónido ancestral y sus descendientes muestran densidades de intrones elevadas frente a Corallochytrium en la reconstrucción comparativa publicada. [C-1566; S434 figs. 5–6]
 
+Las estadísticas de Grau-Bové et al. registran 18319 genes para Sphaeroforma arctica (Sarc) en el conjunto procedente de Broad Institute Multicellularity Initiative. [C-2821; S434 Materials and methods, Generation of a species tree and ortholog datasets for comparative analyses; Figure 1—source data 1 v3, Sheet1, C27/E27; Figure 1—source data 2 v3, Full1, A25/B25/E25; requiere inspección humana]
+
+Su análisis probabilístico de intrones con Malin, basado en 342 grupos de ortólogos de 40 genomas, publica para Sphaeroforma arctica una densidad de 4.80483247137073 intrones por kbp de secuencia codificante. [C-2822; S434 Materials and methods, Comparative analysis of intron content; Figure 5—source data 1 v3, Full1, A31/B31/D31/O31; requiere inspección humana]
+
+Es una estimación del modelo comparativo, no un promedio observado sobre todos los genes de la anotación. [C-2822; S434 Materials and methods, Comparative analysis of intron content; Figure 5—source data 1 v3, Full1, A31/B31/D31/O31; requiere inspección humana]
+
+El tamaño de ensamblaje, el recuento de genes y la densidad se atribuyen por separado a sus fuentes: no se afirma que S434 y el registro RefSeq S446 correspondan a la misma versión de anotación. [C-1565; C-2821–C-2822; glosa de alcance documental]
+
 El registro de ensamblaje GCA_000142905.1 confirma que existe un genoma de Thecamonas trahens disponible para comparación. [C-1567; S442 registro de ensamblaje]
 
 Una tabla comparativa publicada informa para Thecamonas trahens 26.68 Mb, 10,544 péptidos predichos, 1.04 intrones por gen y 442.67 bp de longitud media de intrón. [C-1568; S483 tabla 3]
@@ -246,9 +254,85 @@ Los autores infirieron, con la formulación acotada “appears to have arisen”
 
 El muestreo de 19 transcriptomas choanoflagelados reveló componentes de Notch y Delta en distribuciones mosaico. [C-1580; S435 fig. 2 y suplementos]
 
-En una comparación distinta y acotada a dos genomas, Suga et al. no localizaron receptores ni ligandos de la vía Hedgehog en *Capsaspora owczarzaki* ni *Monosiga brevicollis*. [C-1581; S352 §Signalling pathways]
+La formulación compuesta original de C-1581 queda retirada del registro científico activo y sustituida por C-2843, C-2844, C-2903 y C-2904. [C-1581; glosa de registro; original íntegro en data/auditoria/historial_afirmaciones/C-1581_2026-09-27.csv]
+
+El párrafo general de Suga et al. atribuye a Monosiga brevicollis la falta de receptores del sistema Hedgehog. [C-2843; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «lack receptors and ligands»; expresa]
+
+El párrafo general de Suga et al. atribuye a Monosiga brevicollis la falta de ligandos del sistema Hedgehog. [C-2844; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «lack receptors and ligands»; expresa]
+
+El párrafo general de Suga et al. atribuye a Capsaspora owczarzaki la falta de receptores del sistema Hedgehog. [C-2903; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «Both Capsaspora and M. brevicollis lack receptors and ligands»; el párrafo enumera «Hedgehog»; Methods, §Gene family analysis, «we inferred»; expresa]
+
+El párrafo general de Suga et al. atribuye a Capsaspora owczarzaki la falta de ligandos del sistema Hedgehog. [C-2904; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «Both Capsaspora and M. brevicollis lack receptors and ligands»; el párrafo enumera «Hedgehog»; Methods, §Gene family analysis, «we inferred»; expresa]
+
+Suga et al. representan Patched como componente presente en Monosiga brevicollis en Fig. 4. [C-2845; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; leyenda: «greyed when M. brevicollis has them»; expresa]
+
+Suga et al. representan Dispatched como componente presente en Monosiga brevicollis en Fig. 4. [C-2846; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; leyenda: «greyed when M. brevicollis has them»; expresa]
+
+Suga et al. describen en Monosiga brevicollis una proteína con similitud a la parte C-terminal Hint o Hog de Hedgehog. [C-2847; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; expresa]
+
+Suga et al. describen en Monosiga brevicollis una proteína que contiene la parte N-terminal Hedge de Hedgehog. [C-2848; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; expresa]
+
+Suga et al. sitúan los dominios Hedge y Hog de Monosiga brevicollis en proteínas diferentes. [C-2849; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; leyenda: «two domains hedge and hog are found in different proteins»; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; expresa]
+
+La posición sobre ausencia de receptores de Monosiga en C-2843 queda cuestionada por la representación de Patched en C-2845. [C-2850; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; S352 Fig. 4, p. física e impresa 6, bloque HedgeHog y leyenda completa; requiere inspección humana; sintesis(C-2843, C-2845)]
+
+La contraevidencia contextual al componente sobre receptores de Monosiga de la formulación original de C-1581 queda enlazada a su sustituta C-2843 mediante C-2850. [C-2851; n/a; cotejo documental del original íntegro en data/auditoria/historial_afirmaciones/C-1581_2026-09-27.csv (fila SHA-256 9bdb1a21bbf293aed15a0e5a71b4bc62ac893567a672da0f7a356d3fd3f0ce16) y de C-2843, C-2845 y C-2850; glosa]
+
+La descripción de dominios Hedge y Hog en proteínas distintas de C-2849 no equivale documentalmente a la identificación de un ligando Hedgehog completo. [C-2852; n/a; glosa documental de C-2847, C-2848 y C-2849]
+
+Suga et al. no identificaron Hedgehog (Hh) en el genoma de Capsaspora owczarzaki analizado. [C-2853; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «does not have»; expresa]
+
+Suga et al. no identificaron Dispatched en el genoma de Capsaspora owczarzaki analizado. [C-2854; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «does not have»; expresa]
+
+Suga et al. no identificaron Patched en el genoma de Capsaspora owczarzaki analizado. [C-2855; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «does not have»; expresa]
+
+Suga et al. no identificaron Smoothened en el genoma de Capsaspora owczarzaki analizado. [C-2856; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «does not have»; expresa]
+
+Suga et al. no identificaron el dominio Hint o Hog en el genoma de Capsaspora owczarzaki analizado. [C-2857; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «neither Hint»; expresa]
+
+Suga et al. no identificaron el dominio Hedge en el genoma de Capsaspora owczarzaki analizado. [C-2858; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; fragmento original: «nor Hedge domain»; expresa]
+
+Suga et al. dejan sin resolver si CAOG_06541 de Capsaspora owczarzaki es un ortólogo bona fide de Gli. [C-2859; S352 Supplementary Information, Note 5, §Other signal transduction systems, pp. físicas e impresas 95–96, segundo párrafo que continúa tras el salto de página; p. 96, fragmento original: «remains unclear»; expresa]
 
 Los receptores acoplados a proteína G y otras familias de señalización tienen historias anteriores a Metazoa y expansiones y pérdidas posteriores. [C-1582; S352 resultados; S434 figs. 2–4; S435]
+
+Suga et al. no identificaron la familia Rhodopsin de receptores 7TM en el genoma de Monosiga brevicollis analizado. [C-2860; S352 Supplementary Information, Note 5, §Seven transmembrane receptors and G protein signaling, p. física e impresa 94, primer párrafo; fragmento original: «lacks»; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; expresa]
+
+El párrafo general de Suga et al. atribuye a Monosiga brevicollis la falta de ligandos del sistema de receptores de la familia Rhodopsin. [C-2861; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «lack receptors and ligands»; expresa]
+
+Suga et al. no identificaron la familia Rhodopsin de receptores 7TM en el genoma de Capsaspora owczarzaki analizado. [C-2862; S352 Supplementary Information, Note 5, §Seven transmembrane receptors and G protein signaling, p. física e impresa 94, primer párrafo; fragmento original: «lacks»; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; expresa]
+
+El párrafo general de Suga et al. atribuye a Capsaspora owczarzaki la falta de ligandos del sistema de receptores de la familia Rhodopsin. [C-2863; S352 Results, §Gene repertoire of Capsaspora, cuarto párrafo; fragmento original: «lack receptors and ligands»; expresa]
+
+Suga et al. registran en Capsaspora owczarzaki seis de las ocho familias de receptores 7TM de su clasificación. [C-2864; S352 Supplementary Information, Note 5, §Seven transmembrane receptors and G protein signaling, p. física e impresa 94, primer párrafo; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»; expresa]
+
+Suga et al. identificaron la familia Glutamate de receptores 7TM en el genoma de Monosiga brevicollis analizado. [C-2865; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila Glutamate (PF00003), columna Monosiga brevicollis; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»; expresa]
+
+Suga et al. identificaron la familia Adhesion / Secretin de receptores 7TM en el genoma de Monosiga brevicollis analizado. [C-2866; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila Adhesion / Secretin (PF00002), columna Monosiga brevicollis; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»; expresa]
+
+Suga et al. identificaron la familia cAMP de receptores 7TM en el genoma de Monosiga brevicollis analizado. [C-2867; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila cAMP (PF05462), columna Monosiga brevicollis; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»; expresa]
+
+Suga et al. identificaron la familia GPR108-like de receptores 7TM en el genoma de Monosiga brevicollis analizado. [C-2868; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila GPR108-like (PF06814), columna Monosiga brevicollis; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»; expresa]
+
+Suga et al. identificaron la familia Glutamate de receptores 7TM en el genoma de Capsaspora owczarzaki analizado. [C-2869; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila Glutamate (PF00003), columna Capsaspora owczarzaki; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»; expresa]
+
+Suga et al. identificaron la familia Adhesion / Secretin de receptores 7TM en el genoma de Capsaspora owczarzaki analizado. [C-2870; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila Adhesion / Secretin (PF00002), columna Capsaspora owczarzaki; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»; expresa]
+
+Suga et al. identificaron la familia cAMP de receptores 7TM en el genoma de Capsaspora owczarzaki analizado. [C-2871; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila cAMP (PF05462), columna Capsaspora owczarzaki; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»; expresa]
+
+Suga et al. identificaron la familia ITR-like de receptores 7TM en el genoma de Capsaspora owczarzaki analizado. [C-2872; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila ITR-like (PF10192), columna Capsaspora owczarzaki; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»; expresa]
+
+Suga et al. identificaron la familia GPR108-like de receptores 7TM en el genoma de Capsaspora owczarzaki analizado. [C-2873; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila GPR108-like (PF06814), columna Capsaspora owczarzaki; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»; expresa]
+
+Suga et al. identificaron la familia OA1-like de receptores 7TM en el genoma de Capsaspora owczarzaki analizado. [C-2874; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; fila OA1-like (PF02101), columna Capsaspora owczarzaki; S352 Methods, §Gene family analysis; formulación metodológica: «we inferred»; expresa]
+
+Suga et al. no identificaron la familia Frizzled de receptores 7TM en el genoma de Monosiga brevicollis analizado. [C-2875; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; S352 Methods, §Gene family analysis; fragmento original: «presence and absence»; expresa]
+
+Suga et al. no identificaron la familia ITR-like de receptores 7TM en el genoma de Monosiga brevicollis analizado. [C-2876; S352 Supplementary Information, Note 5, §Seven transmembrane receptors and G protein signaling, p. física e impresa 94, primer párrafo; fragmento original: «absent»; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; expresa]
+
+Suga et al. no identificaron la familia OA1-like de receptores 7TM en el genoma de Monosiga brevicollis analizado. [C-2877; S352 Supplementary Information, Note 5, §Seven transmembrane receptors and G protein signaling, p. física e impresa 94, primer párrafo; fragmento original: «absent»; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; expresa]
+
+Suga et al. no identificaron la familia Frizzled de receptores 7TM en el genoma de Capsaspora owczarzaki analizado. [C-2878; S352 Supplementary Information, Note 5, §Other signal transduction systems, p. física e impresa 96, párrafo que comienza «Similarly»; fragmento original: «None»; S352 Supplementary Information, Fig. S26, p. física e impresa 43, bloque 7TM receptor y columnas nominales; leyenda en p. 44; requiere inspección humana; expresa]
 
 Los 235 dominios que Suga y colaboradores clasificaron como innovaciones del tallo metazoano incluyen ligandos y componentes extracelulares ausentes en los unicelulares comparados. [C-1583; S352 fig. 2; resultados]
 

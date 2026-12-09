@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "tipo": "EVIDENCIA_AUTORAL_NO_REVISION_INDEPENDIENTE",
+  "autor": "/root/revision_residuales/candidatos_editoriales",
+  "captura_utc_observada": "2026-09-27T18:46:48Z",
+  "rama_observada": "codex/cierre-plan-pendiente",
+  "objetos_congelados": [
+    {
+      "ruta": "scripts/reviewed_sentence_spans.py",
+      "sha256": "fc640bcbd7a2a5be20d82320203cbf0a7ce13f6d39457437191a5f105f5b7444"
+    },
+    {
+      "ruta": "tests/test_reviewed_sentence_spans.py",
+      "sha256": "b23fbdd623b4951c831406bb524734571b595626d24e0f7134c09303ee5ccc4f"
+    },
+    {
+      "ruta": "docs/auditorias/CONTRATO_AUTOR_CONSUMIDOR_FRONTERAS_V1_2026-09-27.md",
+      "sha256": "0c991b157cfa9f32fe0e790757273b482e94f3ea15876a544e74cef0850e85a9"
+    }
+  ],
+  "entradas_existentes_no_editadas_por_este_autor": [
+    {
+      "ruta": "scripts/build_content_trace.py",
+      "sha256_lectura_inicial_y_final": "f6f808cf1102901616ca8e77984f4c4e5db11493d902169b0e35ca334f1f3854"
+    },
+    {
+      "ruta": "tests/test_content_trace_sentence_boundaries.py",
+      "sha256_lectura_inicial_y_final": "9d1a9545f7f2bd39e436de7c9d451eec4fc3551a65f65a354c015d43f5264296"
+    }
+  ],
+  "ejecucion_final": {
+    "comando": "python3 -m unittest tests.test_reviewed_sentence_spans tests.test_content_trace_sentence_boundaries",
+    "session_id_herramienta": 11510,
+    "tests": 71,
+    "tests_nuevos": 25,
+    "tests_existentes": 46,
+    "duracion_reportada_segundos": 5.231,
+    "exit_code": 1,
+    "fallos": 1,
+    "errores": 0,
+    "stdout_terminal": "...F..................................................................\n======================================================================\nFAIL: test_diagnostic_cannot_point_at_a_different_cut (tests.test_reviewed_sentence_spans.ReviewedSentenceSpansTests.test_diagnostic_cannot_point_at_a_different_cut)\n----------------------------------------------------------------------\nscripts.reviewed_sentence_spans.SpanReviewError: Texto omitido entre spans\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/santi/code/corredor-eukaryota-holozoa/tests/test_reviewed_sentence_spans.py\", line 323, in test_diagnostic_cannot_point_at_a_different_cut\n    with self.assertRaisesRegex(spans.SpanReviewError, \"no corresponde\"):\nAssertionError: \"no corresponde\" does not match \"Texto omitido entre spans\"\n\n----------------------------------------------------------------------\nRan 71 tests in 5.231s\n\nFAILED (failures=1)\n",
+    "limite_temporal": "No se registró la hora de inicio o fin de esta corrida; captura_utc_observada es la lectura posterior real del reloj, no una fecha reconstruida de ejecución."
+  },
+  "fallo_autoral_fixture": {
+    "test": "test_diagnostic_cannot_point_at_a_different_cut",
+    "texto": "Modelo B. este D. dato.",
+    "offset_punto_omitido": 16,
+    "rangos_usados": [[0,16],[17,23]],
+    "diagnostico": "El fixture omite el punto de índice 16: falla cobertura antes de alcanzar el rechazo esperado por corte asociado a otro punto.",
+    "reparacion_propuesta_no_aplicada": "Usar rangos [0,17) y [18,23), conservando la expectativa del rechazo 'no corresponde'. No cambiar código para aceptar la omisión."
+  },
+  "corridas_anteriores_no_sustituyen_final": [
+    {"tests":69,"duracion_reportada_segundos":4.725,"exit_code":0,"session_id_herramienta":11520},
+    {"tests":69,"duracion_reportada_segundos":4.981,"exit_code":0,"session_id_herramienta":60484}
+  ],
+  "observacion_revisor_pendiente": {
+    "comunicada_por": "/root",
+    "objeto": "_Inputs.verify",
+    "descripcion": "Hipótesis de ventana secuencial: al releer la última nota, una mutación de contexto ya verificado podría no detectarse antes de devolver spans. El autor no la ha corregido ni la considera refutada por sus tests.",
+    "estado": "PENDIENTE_REPRODUCCION_Y_DICTAMEN_AJENO"
+  },
+  "fronteras_reales_firmadas": 0,
+  "integracion_pipeline": false,
+  "aprobacion_independiente": false,
+  "densidad_completa_cerrada": false,
+  "ciencia_aprobada": false
+}

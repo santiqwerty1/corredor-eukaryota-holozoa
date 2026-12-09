@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "claim_id": "C-2612",
+  "disposicion_sha256": "98c304251a86ece4d5448e4d2ef9e792ff000a4a775449e7a6750bbcfd874689",
+  "revisor": "/root/verificacion_fuentes_nuevas",
+  "fecha_utc": "2026-09-27T16:55:46Z",
+  "dictamen": "CONFORME",
+  "independencia": "REVISION_INDEPENDIENTE_SIN_PARTICIPACION_EN_CORRECCION",
+  "cobertura": {
+    "Modelo CAT+GTR+G4 con SR4 mediante inferencia bayesiana para la matriz de 21 genes (figura 3a)": [
+      0,
+      2,
+      3
+    ],
+    "Modelo CAT+GTR+G4 con SR4 mediante inferencia bayesiana para la matriz de 43 genes (figura 3b)": [
+      1,
+      2,
+      4
+    ]
+  },
+  "pasajes": [
+    {
+      "artefacto": "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.xml",
+      "sha256_artefacto": "7e6d524b255fe17298149e1f0295b5350413ae68b5f6242f44f3014101cb5c98",
+      "localizador": "JATS F3, leyenda de figura 3a y cierre SR4; PDF físico p.34 inspeccionado visualmente por este agente",
+      "fragmento_control": "Bayesian phylogeny of 21 concatenated proteins",
+      "sha256_pasaje": "4c296222944ee435ef50ce13f0bf15482786c51c4388f098a9fbafca7e3baa71"
+    },
+    {
+      "artefacto": "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.xml",
+      "sha256_artefacto": "7e6d524b255fe17298149e1f0295b5350413ae68b5f6242f44f3014101cb5c98",
+      "localizador": "JATS F3, leyenda de figura 3b y cierre SR4; PDF físico p.34 inspeccionado visualmente por este agente",
+      "fragmento_control": "Bayesian phylogeny of 43 genes",
+      "sha256_pasaje": "4c296222944ee435ef50ce13f0bf15482786c51c4388f098a9fbafca7e3baa71"
+    },
+    {
+      "artefacto": "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life.xml",
+      "sha256_artefacto": "7e6d524b255fe17298149e1f0295b5350413ae68b5f6242f44f3014101cb5c98",
+      "localizador": "JATS P31, Methods → Phylogenetics, procedimiento bayesiano",
+      "fragmento_control": "PhyloBayes-MPI",
+      "sha256_pasaje": "b09dce5a96c86240ea0e72cfe5d481bbef2b35a7c873279c3345619891c3d268"
+    },
+    {
+      "artefacto": "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life - suplemento.pdf",
+      "sha256_artefacto": "dfe47e4d3e8a1fb086db29ae6f423cf92d55037ef411f77bc4fa84cb4d01d6c5",
+      "localizador": "Supplementary Table 11, PDF p.13, fila 21 genes/125 taxa, CAT+GTR+G4, SR4-recoded data; inspección visual de agente",
+      "fragmento_control": "SR4-recoded data",
+      "sha256_pasaje": "cf2f6039ae71e5bdec64451bc5482abf255e951783670e2eea38d88edee9e847"
+    },
+    {
+      "artefacto": "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life - suplemento.pdf",
+      "sha256_artefacto": "dfe47e4d3e8a1fb086db29ae6f423cf92d55037ef411f77bc4fa84cb4d01d6c5",
+      "localizador": "Supplementary Table 11, PDF p.13, fila 43 genes/92 taxa, CAT+GTR+G4, SR4-recoded data; inspección visual de agente",
+      "fragmento_control": "43 genes, 92 taxa",
+      "sha256_pasaje": "cf2f6039ae71e5bdec64451bc5482abf255e951783670e2eea38d88edee9e847"
+    }
+  ],
+  "limitaciones": "Revisión independiente de la transición nominal de celda y sus dos componentes, no aprobación de la C-2612 compuesta ni del código. C-2612 debe materializarse como glosa superada y ambas C-2908/C-2909 como proposiciones separadas con estas huellas; ningún constructor puede resucitar el contenedor. El suplemento se leyó en /tmp/s10-figuras-cierre-20260927.pBwbOd/EMS84653-supplement-Supplementary_information.pdf con la SHA aquí consignada; la ruta fuentes/ es destino futuro y aún no existe. No se ha ejecutado el consumidor real ni se aprueba integración, BN-435, todos los modelos de S10, fuentes, censo, controles o cierre global. No se equiparan los muestreos 21/125 y 43/92. Huellas de pasajes: texto completo del nodo JATS o página PDF, blancos colapsados y LF final. Las siete firmas V3 previas permanecen intactas."
+}

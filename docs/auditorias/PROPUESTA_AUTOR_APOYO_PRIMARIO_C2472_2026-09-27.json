@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "autor": "/root",
+  "fecha_utc": "2026-09-27T17:13:27Z",
+  "estado": "PROPUESTA_AUTORAL_NO_INTEGRADA_NO_APROBADA",
+  "alcance": "Apoyo primario nominal de C-2472 y fuerza independiente de la antigua candidata rechazada C-1581. No cambia contenido de celda, ni targets históricos, ni POSITIVE_CLAIMS.",
+  "target_historico": {
+    "csv_path": "data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv",
+    "fila": "7",
+    "columna": "Metazoa",
+    "contenido_sha256": "5ccdfa7edbe69aaeec74305710af19af3b4d915a86861c9281b8e4b47bc7b15e",
+    "contenido": "presente",
+    "afirmaciones_previas": "C-1581",
+    "claim_id": "C-2472",
+    "revisor_origen": "Codex-Revisor-A",
+    "evidencia_dictamen": "La celda afirma «presente», pero las C asignadas no cubren la presencia en este linaje o dejan sin sostén una cláusula sobre criterio, función, matriz completa o alcance. C cotejadas: C-1581: Suga et al. no localizaron receptores ni ligandos de la vía Hedgehog en Capsaspora owczarzaki ni Monosiga brevicollis. Localizadores: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:Metazoa;C-1581 Corrección de autor v3: valor positivo retirado tras rerevisión; hueco nominal pendiente de nueva revisión independiente. Corrección de autor v3: pasaje positivo nominal localizado; pendiente de nueva revisión independiente."
+  },
+  "antes": {
+    "#": "C-2472",
+    "Afirmación": "Para familia o sistema «Hedgehog», el campo «Metazoa» tiene el valor literal «presente».",
+    "Sujeto": "familia o sistema «Hedgehog»",
+    "Predicado": "tiene_valor_literal_de_campo*",
+    "Objeto": "Metazoa: presente",
+    "Atribución": "expresa",
+    "Fuente": "S435 §Introduction; párrafo que comienza ‘Although close to 1000 genomes’",
+    "Aceptación": "no evaluado",
+    "Fuerza": "alta",
+    "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:Metazoa. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+    "Resolución": "resuelta",
+    "Vigencia": "vigente"
+  },
+  "sha256_antes": "d2261bd5078ed38cd7db4db8efa34855e3b0f28fa387872f2cd0e6e67afffc34",
+  "despues": {
+    "#": "C-2472",
+    "Afirmación": "Para familia o sistema «Hedgehog», el campo «Metazoa» tiene el valor literal «presente».",
+    "Sujeto": "familia o sistema «Hedgehog»",
+    "Predicado": "tiene_valor_literal_de_campo*",
+    "Objeto": "Metazoa: presente",
+    "Atribución": "expresa",
+    "Fuente": "S435 Results §Choanozoan-specific gene families: innovation and loss, párrafo 3 (JATS sec[@id='s2-4']/p[3]); §Animal-specific gene families: innovation and loss, párrafo 1 (sec[@id='s2-3']/p[1]); Introduction, párrafo 3 (sec[@id='s1']/p[3], límite de alcance)",
+    "Aceptación": "no evaluado",
+    "Fuerza": "alta",
+    "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/12/table-54-12-10-1-repertorio-funcional-localizado.csv:fila 7:Metazoa. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia. Fuerza alta para la presencia de Hedgehog en el repertorio de Metazoa: S435 lo identifica expresamente como vía de señalización animal y como familia génica del linaje animal. No significa presencia en todos los animales: el propio trabajo registra su pérdida en C. elegans. No acredita función experimental en cada especie ni ausencia en todos los no metazoos; no toma fuerza ni evidencia de C-1581.",
+    "Resolución": "resuelta",
+    "Vigencia": "vigente"
+  },
+  "evidencias": [
+    {
+      "ruta": "fuentes/S435 [2018] Gene family innovation conservation and loss on the animal stem lineag.xml",
+      "sha256_artefacto": "195bca8cc8b4c253c8f7a78f2bb85b91fa0d65129e10dbec220dce78dc3d8bb2",
+      "localizador": ".//sec[@id='s1']/p[3]",
+      "seccion": "Introduction",
+      "sha256_pasaje_normalizado": "d8f388799cd0cf36a41996a8272ca213015c29cfeca21683f7b478431b7042d1",
+      "fragmento_control": "Hedgehog and NF-κΒ in C. elegans"
+    },
+    {
+      "ruta": "fuentes/S435 [2018] Gene family innovation conservation and loss on the animal stem lineag.xml",
+      "sha256_artefacto": "195bca8cc8b4c253c8f7a78f2bb85b91fa0d65129e10dbec220dce78dc3d8bb2",
+      "localizador": ".//sec[@id='s2-3']/p[1]",
+      "seccion": "Animal-specific gene families: innovation and loss",
+      "sha256_pasaje_normalizado": "c5f3d29130b5eeb6e23a23d1c90496e2d8802711d91436e99a0d04568351c29a",
+      "fragmento_control": "signaling proteins and transcription factors such as TGF-β, Hedgehog, Pax and Sox"
+    },
+    {
+      "ruta": "fuentes/S435 [2018] Gene family innovation conservation and loss on the animal stem lineag.xml",
+      "sha256_artefacto": "195bca8cc8b4c253c8f7a78f2bb85b91fa0d65129e10dbec220dce78dc3d8bb2",
+      "localizador": ".//sec[@id='s2-4']/p[3]",
+      "seccion": "Choanozoan-specific gene families: innovation and loss",
+      "sha256_pasaje_normalizado": "dfabfe26a307f8837e8c4d7e802ce9e4c41735bfc9e5a873acd0f28952f97079",
+      "fragmento_control": "several signature animal signaling pathways, such as Hedgehog"
+    }
+  ],
+  "componentes": {
+    "sujeto": "Hedgehog como familia o sistema en el repertorio de Metazoa; no se cuantifica prevalencia por especie.",
+    "predicado_objeto": "La celda Metazoa dice presente. Resultados clasifica Hedgehog expresamente como vía animal y como familia génica animal.",
+    "atribucion": "expresa: clasificación textual en Results; no síntesis de la falta en Capsaspora/Monosiga.",
+    "fuerza_motivo": "Alta para la presencia delimitada en el repertorio animal, no para universalidad ni función experimental. La pérdida en C. elegans es excepción explícita preservada en Motivo y Fuente.",
+    "aceptacion": "no evaluado, sin convertir un artículo en consenso.",
+    "resolucion_vigencia": "resuelta/vigente para presencia delimitada; no afirma que esté cerrado el censo global."
+  },
+  "limites": [
+    "No afirma todos los animales ni todos sus receptores/ligandos presentes.",
+    "No declara ausencia en todos los no metazoos ni evalúa actividad funcional experimental.",
+    "No modifica ni convierte en negativas las dos consultas históricas positivas C-2472/C-2489.",
+    "Ninguna aprobación científica se deduce de hashes o del generador."
+  ],
+  "integracion_propuesta": "Tras revisión ajena: reemplazar únicamente Fuente y Motivo de C-2472 por el objeto después, conservar la celda presente y su ID; fijar en el generador la fila nominal adjudicada para esa identidad exacta, sin calcular fuerza desde C-1581 ni desde una fila viva arbitraria. Cualquier corrección con C propias conserva prioridad. La reparación de código requiere revisión técnica separada."
+}

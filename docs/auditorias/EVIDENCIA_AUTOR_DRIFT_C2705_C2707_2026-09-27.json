@@ -1,0 +1,225 @@
+{
+  "captura_utc": "2026-09-27T17:47:27Z",
+  "autor": "/root/inspeccion_relojes",
+  "constructor_sha256": "760892c34f00ff582223fcf08e48a6cf46adf2dbd2a3cb65f9da6aa459bbe066",
+  "operaciones_conjuntas": 1607,
+  "proyecciones": [
+    {
+      "id": "C-2705",
+      "target": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "7",
+        "columna": "aporte documentado del hospedador; aporte documentado del socio",
+        "contenido_sha256": "c7dfe878e60e85fd44e9dd8177c7dab9e99921a7816ec2c9ec74ca1e141ba45f",
+        "contenido": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]",
+        "afirmaciones_previas": "C-1039",
+        "claim_id": "C-2705",
+        "revisor_origen": "Codex D (segunda revisión independiente)",
+        "evidencia_dictamen": "La C describe la asociación o un rasgo positivo, pero la celda añade campos negativos (transmisión, genoma, EGT/importación, obligación, fecha o comparación) sin C literal. Cotejo: C-1039: Las rutas metabólicas de Perkinsela y Paramoeba son complementarias e interdependientes. Localizadores: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:aporte documentado del hospedador; aporte documentado del socio; data/auditoria/mapeo_celdas_afirmaciones.csv:data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv|7|aporte documentado del hospedador; aporte documentado del socio; data/afirmaciones/09.csv:C-1039 Corrección de autor v3: valor positivo retirado tras rerevisión; hueco nominal pendiente de nueva revisión independiente."
+      },
+      "target_sha256": "451fbd46e89873bc1968e4247e099b1387dbb9b851168cef99776be7e9836705",
+      "fila_tabla_prospectiva": {
+        "caso ordenado por grado de integración": "Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*",
+        "hospedador": "*Paramoeba*",
+        "socio": "*Perkinsela*",
+        "aporte documentado del hospedador; aporte documentado del socio": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]",
+        "antigüedad estimada del inicio": "NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+        "transmisión": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]",
+        "genoma del socio comparado con parientes de vida libre": "Comparación nuclear: Perkinsela sp., tamaño estimado ~9.5 Mbp [C-1037]; Bodo saltans cepa Konstanz, comparando de vida libre, tamaño reconstruido por ensamblaje 39.9 Mbp [C-2839]. Límite: no se calcula una razón ni se adjudica aquí la comparación del genoma mitocondrial.",
+        "EGT al núcleo; importación de proteínas de vuelta": "EGT candidata: 8 genes probablemente derivados de Perkinsela en el núcleo de Paramoeba pemaquidensis entre 3,846 alineamientos con filogenias interpretables [C-2840]. Captación de vuelta: hipótesis vesicular para metabolitos [C-2841] y, separadamente, para posibles enzimas del hospedador [C-2842]. Límite: el retorno dirigido de productos de esos ocho genes candidatos queda no resuelto en esta adjudicación.",
+        "estado obligado, facultativo o reversible": "obligada",
+        "filas": "C-1036–C-1042; BN-111; C-2839; C-2840; C-2841; C-2842"
+      },
+      "fila_tabla_sha256": "287fb7e46fc9300c6d12e26b8603fa81e05c21bf02aa4a8def34d61590d00711",
+      "antes": {
+        "#": "C-2705",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «aporte documentado del hospedador; aporte documentado del socio» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "aporte documentado del hospedador; aporte documentado del socio: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]",
+        "Atribución": "sintesis(C-1036, C-1037, C-1038, C-1039, C-1040, C-1041, C-1042)",
+        "Fuente": "n/a; dependencias canónicas C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; BN-471; BN-111 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:aporte documentado del hospedador; aporte documentado del socio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes": "fce6fb4c535d494a379dbd17f842961f604e2a2d7fa239e2009726230f93bb12",
+      "proyeccion_constructor": {
+        "#": "C-2705",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «aporte documentado del hospedador; aporte documentado del socio» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "aporte documentado del hospedador; aporte documentado del socio: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]",
+        "Atribución": "sintesis(C-1036, C-1037, C-1038, C-1039, C-1040, C-1041, C-1042, C-2839, C-2840, C-2841, C-2842)",
+        "Fuente": "n/a; dependencias canónicas C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; C-2839; C-2840; C-2841; C-2842; BN-471; BN-111 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:aporte documentado del hospedador; aporte documentado del socio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_proyeccion": "9aecb00fe48632641df799a22b3943fe4c19b096ff97e9904712f294dede6785",
+      "cambios": {
+        "Atribución": {
+          "antes": "sintesis(C-1036, C-1037, C-1038, C-1039, C-1040, C-1041, C-1042)",
+          "despues": "sintesis(C-1036, C-1037, C-1038, C-1039, C-1040, C-1041, C-1042, C-2839, C-2840, C-2841, C-2842)"
+        },
+        "Fuente": {
+          "antes": "n/a; dependencias canónicas C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; BN-471; BN-111 términos exactos y resultado",
+          "despues": "n/a; dependencias canónicas C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; C-2839; C-2840; C-2841; C-2842; BN-471; BN-111 términos exactos y resultado"
+        },
+        "Fuerza": {
+          "antes": "media",
+          "despues": "baja"
+        }
+      }
+    },
+    {
+      "id": "C-2706",
+      "target": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "7",
+        "columna": "antigüedad estimada del inicio",
+        "contenido_sha256": "1436becb5ed6dc141426168eb9d3857e4595b1ee72e8eed4d56c00f157d5a0c0",
+        "contenido": "NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+        "afirmaciones_previas": "C-1987",
+        "claim_id": "C-2706",
+        "revisor_origen": "Codex D (segunda revisión independiente)",
+        "evidencia_dictamen": "La C de glosa solo declara cobertura parcial o huecos agregados del catálogo; no identifica literalmente este objeto, fila y campo ni todos los detalles de la celda. Cotejo: C-1987: La búsqueda BN-134 localizó antigüedad de inicio y tamaño genómico solo para subconjuntos del catálogo de asociaciones de la tabla 43, no para cada asociación bajo un método y comparando homogéneos. Localizadores: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:antigüedad estimada del inicio; data/auditoria/mapeo_celdas_afirmaciones.csv:data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv|7|antigüedad estimada del inicio; data/afirmaciones/15.csv:C-1987"
+      },
+      "target_sha256": "92350d6190ecab0a86b723a4c6f20711e8b851b6ae649b8acd78613ea4cecf42",
+      "fila_tabla_prospectiva": {
+        "caso ordenado por grado de integración": "Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*",
+        "hospedador": "*Paramoeba*",
+        "socio": "*Perkinsela*",
+        "aporte documentado del hospedador; aporte documentado del socio": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]",
+        "antigüedad estimada del inicio": "NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+        "transmisión": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]",
+        "genoma del socio comparado con parientes de vida libre": "Comparación nuclear: Perkinsela sp., tamaño estimado ~9.5 Mbp [C-1037]; Bodo saltans cepa Konstanz, comparando de vida libre, tamaño reconstruido por ensamblaje 39.9 Mbp [C-2839]. Límite: no se calcula una razón ni se adjudica aquí la comparación del genoma mitocondrial.",
+        "EGT al núcleo; importación de proteínas de vuelta": "EGT candidata: 8 genes probablemente derivados de Perkinsela en el núcleo de Paramoeba pemaquidensis entre 3,846 alineamientos con filogenias interpretables [C-2840]. Captación de vuelta: hipótesis vesicular para metabolitos [C-2841] y, separadamente, para posibles enzimas del hospedador [C-2842]. Límite: el retorno dirigido de productos de esos ocho genes candidatos queda no resuelto en esta adjudicación.",
+        "estado obligado, facultativo o reversible": "obligada",
+        "filas": "C-1036–C-1042; BN-111; C-2839; C-2840; C-2841; C-2842"
+      },
+      "fila_tabla_sha256": "287fb7e46fc9300c6d12e26b8603fa81e05c21bf02aa4a8def34d61590d00711",
+      "antes": {
+        "#": "C-2706",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «antigüedad estimada del inicio» tiene el valor literal «NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "antigüedad estimada del inicio: NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+        "Atribución": "sintesis(C-1036, C-1037, C-1038, C-1039, C-1040, C-1041, C-1042, C-1987)",
+        "Fuente": "n/a; dependencias canónicas C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; C-1987; BN-111 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:antigüedad estimada del inicio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes": "8cf4f9bb5bbb498ac1285fd033df63673970723fa22b8a0daf40860ac9208621",
+      "proyeccion_constructor": {
+        "#": "C-2706",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «antigüedad estimada del inicio» tiene el valor literal «NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "antigüedad estimada del inicio: NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+        "Atribución": "sintesis(C-1036, C-1037, C-1038, C-1039, C-1040, C-1041, C-1042, C-1987, C-2839, C-2840, C-2841, C-2842)",
+        "Fuente": "n/a; dependencias canónicas C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; C-1987; C-2839; C-2840; C-2841; C-2842; BN-111 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:antigüedad estimada del inicio. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_proyeccion": "8631aa69b098b6f773ba854c946fa804fc8cc54caa6ed3c519569b282e82bde2",
+      "cambios": {
+        "Atribución": {
+          "antes": "sintesis(C-1036, C-1037, C-1038, C-1039, C-1040, C-1041, C-1042, C-1987)",
+          "despues": "sintesis(C-1036, C-1037, C-1038, C-1039, C-1040, C-1041, C-1042, C-1987, C-2839, C-2840, C-2841, C-2842)"
+        },
+        "Fuente": {
+          "antes": "n/a; dependencias canónicas C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; C-1987; BN-111 términos exactos y resultado",
+          "despues": "n/a; dependencias canónicas C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; C-1987; C-2839; C-2840; C-2841; C-2842; BN-111 términos exactos y resultado"
+        },
+        "Fuerza": {
+          "antes": "media",
+          "despues": "baja"
+        }
+      }
+    },
+    {
+      "id": "C-2707",
+      "target": {
+        "csv_path": "data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv",
+        "fila": "7",
+        "columna": "transmisión",
+        "contenido_sha256": "d3d152e169b3746228bef15b586c567143fda8ad61192205e3daf3d05ba8cba3",
+        "contenido": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]",
+        "afirmaciones_previas": "C-1042",
+        "claim_id": "C-2707",
+        "revisor_origen": "Codex D (segunda revisión independiente)",
+        "evidencia_dictamen": "La C describe la asociación o un rasgo positivo, pero la celda añade campos negativos (transmisión, genoma, EGT/importación, obligación, fecha o comparación) sin C literal. Cotejo: C-1042: El caso Perkinsela–Paramoeba documenta una asociación obligada en la que se conservan dos núcleos eucariotas y dos linajes mitocondriales distintos. Localizadores: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:transmisión; data/auditoria/mapeo_celdas_afirmaciones.csv:data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv|7|transmisión; data/afirmaciones/09.csv:C-1042 Corrección de autor v3: valor positivo retirado tras rerevisión; hueco nominal pendiente de nueva revisión independiente."
+      },
+      "target_sha256": "45a318510c9392a8439eb00e0d489d90b7a9a265499182cc225b639926d8b840",
+      "fila_tabla_prospectiva": {
+        "caso ordenado por grado de integración": "Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*",
+        "hospedador": "*Paramoeba*",
+        "socio": "*Perkinsela*",
+        "aporte documentado del hospedador; aporte documentado del socio": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-471]",
+        "antigüedad estimada del inicio": "NO LOCALIZADO EN ESTA SESIÓN para el inicio de la asociación",
+        "transmisión": "HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]",
+        "genoma del socio comparado con parientes de vida libre": "Comparación nuclear: Perkinsela sp., tamaño estimado ~9.5 Mbp [C-1037]; Bodo saltans cepa Konstanz, comparando de vida libre, tamaño reconstruido por ensamblaje 39.9 Mbp [C-2839]. Límite: no se calcula una razón ni se adjudica aquí la comparación del genoma mitocondrial.",
+        "EGT al núcleo; importación de proteínas de vuelta": "EGT candidata: 8 genes probablemente derivados de Perkinsela en el núcleo de Paramoeba pemaquidensis entre 3,846 alineamientos con filogenias interpretables [C-2840]. Captación de vuelta: hipótesis vesicular para metabolitos [C-2841] y, separadamente, para posibles enzimas del hospedador [C-2842]. Límite: el retorno dirigido de productos de esos ocho genes candidatos queda no resuelto en esta adjudicación.",
+        "estado obligado, facultativo o reversible": "obligada",
+        "filas": "C-1036–C-1042; BN-111; C-2839; C-2840; C-2841; C-2842"
+      },
+      "fila_tabla_sha256": "287fb7e46fc9300c6d12e26b8603fa81e05c21bf02aa4a8def34d61590d00711",
+      "antes": {
+        "#": "C-2707",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «transmisión» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "transmisión: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]",
+        "Atribución": "sintesis(C-1036, C-1037, C-1038, C-1039, C-1040, C-1041, C-1042)",
+        "Fuente": "n/a; dependencias canónicas C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; BN-472; BN-111 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "media",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:transmisión. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_antes": "a12d9e00db343d1ce08328ba9f0e199c39c0776de8f86bfd78d63dfdcc3bef3e",
+      "proyeccion_constructor": {
+        "#": "C-2707",
+        "Afirmación": "Para caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*», el campo «transmisión» tiene el valor literal «HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]».",
+        "Sujeto": "caso ordenado por grado de integración «Mecanismo: endosimbiosis eucariota obligada — *Paramoeba*–*Perkinsela*»",
+        "Predicado": "tiene_valor_literal_de_campo*",
+        "Objeto": "transmisión: HUECO DE TRAZABILIDAD: la consulta literal exacta del valor anterior no produjo coincidencias en los artefactos de fuentes/; no se adjudica un valor para este campo [BN-472]",
+        "Atribución": "sintesis(C-1036, C-1037, C-1038, C-1039, C-1040, C-1041, C-1042, C-2839, C-2840, C-2841, C-2842)",
+        "Fuente": "n/a; dependencias canónicas C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; C-2839; C-2840; C-2841; C-2842; BN-472; BN-111 términos exactos y resultado",
+        "Aceptación": "no evaluado",
+        "Fuerza": "baja",
+        "Motivo": "Afirmación atómica de celda; cierre de trazabilidad v1: data/tablas/09/table-43-9-4-1-fichas-comparativas-por-grado-de-integracion.csv:fila 7:transmisión. La proposición conserva una sola celda, su identidad de fila y su modalidad; no hereda valores de otra celda ni convierte un hueco en ausencia.",
+        "Resolución": "resuelta",
+        "Vigencia": "vigente"
+      },
+      "sha256_proyeccion": "dc40d8a372bf614864f9fa5575bf3ad26889c4be619df0a30f54c0d2a6f4c6b3",
+      "cambios": {
+        "Atribución": {
+          "antes": "sintesis(C-1036, C-1037, C-1038, C-1039, C-1040, C-1041, C-1042)",
+          "despues": "sintesis(C-1036, C-1037, C-1038, C-1039, C-1040, C-1041, C-1042, C-2839, C-2840, C-2841, C-2842)"
+        },
+        "Fuente": {
+          "antes": "n/a; dependencias canónicas C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; BN-472; BN-111 términos exactos y resultado",
+          "despues": "n/a; dependencias canónicas C-1036; C-1037; C-1038; C-1039; C-1040; C-1041; C-1042; C-2839; C-2840; C-2841; C-2842; BN-472; BN-111 términos exactos y resultado"
+        },
+        "Fuerza": {
+          "antes": "media",
+          "despues": "baja"
+        }
+      }
+    }
+  ],
+  "canon_escrito": false
+}

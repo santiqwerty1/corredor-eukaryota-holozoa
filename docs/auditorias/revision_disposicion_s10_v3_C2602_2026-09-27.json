@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "claim_id": "C-2602",
+  "disposicion_sha256": "afe0c00e864c155191b8bf6e067e1e46b561a120bd7dfad1b21cf8de7d4b6810",
+  "revisor": "/root/verificacion_fuentes_nuevas",
+  "fecha_utc": "2026-09-27T16:37:13Z",
+  "dictamen": "CONFORME",
+  "independencia": "REVISION_INDEPENDIENTE_SIN_PARTICIPACION_EN_CORRECCION",
+  "cobertura": {
+    "Estudio: reanálisis de Williams et al. de la matriz de Da Cunha et al.": [
+      0,
+      1
+    ],
+    "Matriz: 35 genes": [
+      0
+    ],
+    "Muestreo: 81 taxones": [
+      0
+    ]
+  },
+  "pasajes": [
+    {
+      "artefacto": "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life - suplemento.pdf",
+      "sha256_artefacto": "dfe47e4d3e8a1fb086db29ae6f423cf92d55037ef411f77bc4fa84cb4d01d6c5",
+      "localizador": "Supplementary Table11, PDFp12, primeras filas35genes/81taxa: reanálisisDaCunha(ref2); Dataset/Model/Support. Página completa normalizada, filas inspeccionadas visualmente.",
+      "fragmento_control": "81",
+      "sha256_pasaje": "bbc887ed692d067efb071e359bd43db6e0343c9f7e930977130fc6b1af60552c"
+    },
+    {
+      "artefacto": "fuentes/S10 [2020] Phylogenomics provides robust support for a two-domains tree of life - suplemento.pdf",
+      "sha256_artefacto": "dfe47e4d3e8a1fb086db29ae6f423cf92d55037ef411f77bc4fa84cb4d01d6c5",
+      "localizador": "References, PDFp42, referencia2: Da Cunha etal2017. Página completa normalizada.",
+      "fragmento_control": "Da Cunha",
+      "sha256_pasaje": "f30e62c5f45843031214ee141d2f8059c98349892a3776d65e518dc145765f2b"
+    }
+  ],
+  "limitaciones": "Nueva revisión nominal V3 de esta disposición exacta; lectura y cotejo propio, no importación de firma V2. Sólo la proposición y sus componentes declarados quedan conformes. No aprueba paquete S10 (NO_CONFORME), C2598/C2601/C2612, BN115, censo global ni controles. El suplemento se leyó en /tmp/s10-figuras-cierre-20260927.pBwbOd/EMS84653-supplement-Supplementary_information.pdf con SHA declarado; la ruta fuentes/ es futura, aún no materializada. No se ejecutó consumidor real contra C/archivos futuros. Integración y bytes deberán verificarse aparte. No reescribe consultas negativas ni su rechazo histórico, ni prueba ausencia biológica. Lista completa de especies, posiciones del alineamiento y método integral fuera de esta proposición siguen sin cierre. Normalización: XML join(itertext) sin separador; PDF pdftotext -layout página; espacios colapsados yLF paraSHA."
+}
